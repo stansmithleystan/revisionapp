@@ -27,6 +27,7 @@ export const T = {
   sky: '#1D6BC9', // bleu fleuve (Lingala)
   coral: '#C8472A',
   chili: '#C73A22', // rouge piment (Espagnol)
+  indigo: '#3A49A8', // indigo (Japonais)
   // Fonds teintés (réponses justes, fausses, à revoir)
   tealBg: '#DDF3F0',
   roseBg: '#FCE4EC',
@@ -39,6 +40,7 @@ export const T = {
   headEn: '#FBEBD3',
   headLn: '#DCEAFB',
   headEs: '#FBE1DA',
+  headJa: '#E4E7F8',
 } as const;
 
 /** Couleur de chaque section, partout dans l'app (badges, cartes de l'accueil). */
@@ -49,4 +51,5 @@ export const SECTION = {
   en: T.amber,
   ln: T.sky,
   es: T.chili,
+  ja: T.indigo,
 } as const;

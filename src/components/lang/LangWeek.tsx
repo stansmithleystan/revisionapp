@@ -129,6 +129,7 @@ function Lesson({
                 model={e.ok}
                 onSpeak={C.speak ?? undefined}
                 speakLabel={C.speakLabel}
+                speakRun={C.speakRun}
                 compactTables
               />
             )}

@@ -39,7 +39,12 @@ export const noAcc = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/
  * Verbes : plusieurs formes acceptées (« burnt / burned »), une seule suffit.
  * Renvoie 'ok', 'accent' (juste à un accent près : compte comme une erreur) ou 'ko'.
  */
-export function okVerb(inp: string, ans: string): 'ok' | 'accent' | 'ko' {
+export function okVerb(inp: string, ans: string, nz?: Nz): 'ok' | 'accent' | 'ko' {
+  // Langue avec sa propre normalisation (japonais : rōmaji ou kana) : une des formes données suffit.
+  if (nz) {
+    const v = nz(inp);
+    return v && ans.split(' / ').some((a) => nz(a) === v) ? 'ok' : 'ko';
+  }
   const i = norm(inp).replace(/\s*\/\s*/g, '/');
   if (!i) return 'ko';
   const alts = ans.split(' / ').map(norm);
@@ -94,6 +99,150 @@ export function nzEsAcc(x: string | undefined) {
 }
 /** Espagnol, pour corriger les exercices : un accent oublié est toléré (et signalé). */
 export const nzEs: Nz = (x) => noAcc(nzEsAcc(x));
+
+// ---------- Japonais ----------
+/** Lecture en rōmaji de chaque hiragana (les katakana sont d'abord ramenés aux hiragana). */
+const KR: Record<string, string> = {
+  あ: 'a',
+  い: 'i',
+  う: 'u',
+  え: 'e',
+  お: 'o',
+  か: 'ka',
+  き: 'ki',
+  く: 'ku',
+  け: 'ke',
+  こ: 'ko',
+  が: 'ga',
+  ぎ: 'gi',
+  ぐ: 'gu',
+  げ: 'ge',
+  ご: 'go',
+  さ: 'sa',
+  し: 'shi',
+  す: 'su',
+  せ: 'se',
+  そ: 'so',
+  ざ: 'za',
+  じ: 'ji',
+  ず: 'zu',
+  ぜ: 'ze',
+  ぞ: 'zo',
+  た: 'ta',
+  ち: 'chi',
+  つ: 'tsu',
+  て: 'te',
+  と: 'to',
+  だ: 'da',
+  ぢ: 'ji',
+  づ: 'zu',
+  で: 'de',
+  ど: 'do',
+  な: 'na',
+  に: 'ni',
+  ぬ: 'nu',
+  ね: 'ne',
+  の: 'no',
+  は: 'ha',
+  ひ: 'hi',
+  ふ: 'fu',
+  へ: 'he',
+  ほ: 'ho',
+  ば: 'ba',
+  び: 'bi',
+  ぶ: 'bu',
+  べ: 'be',
+  ぼ: 'bo',
+  ぱ: 'pa',
+  ぴ: 'pi',
+  ぷ: 'pu',
+  ぺ: 'pe',
+  ぽ: 'po',
+  ま: 'ma',
+  み: 'mi',
+  む: 'mu',
+  め: 'me',
+  も: 'mo',
+  や: 'ya',
+  ゆ: 'yu',
+  よ: 'yo',
+  ら: 'ra',
+  り: 'ri',
+  る: 'ru',
+  れ: 're',
+  ろ: 'ro',
+  わ: 'wa',
+  を: 'o',
+  ん: 'n',
+  ぁ: 'a',
+  ぃ: 'i',
+  ぅ: 'u',
+  ぇ: 'e',
+  ぉ: 'o',
+  ゔ: 'vu',
+};
+/** Kana → rōmaji (petit tsu, sons combinés en ya/yu/yo, petites voyelles). */
+export function kanaToRomaji(text: string): string {
+  const s = text.replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  let o = '';
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (c === 'っ') {
+      const r = KR[s[i + 1]] ?? '';
+      o += r.startsWith('ch') ? 't' : (r[0] ?? '');
+      continue;
+    }
+    if (c === 'ー') continue;
+    if ('ゃゅょ'.includes(c)) {
+      const y = ({ ゃ: 'a', ゅ: 'u', ょ: 'o' } as Record<string, string>)[c];
+      if (/(sh|ch|j)i$/.test(o)) o = o.slice(0, -1) + y;
+      else if (o.endsWith('i')) o = o.slice(0, -1) + 'y' + y;
+      else o += 'y' + y;
+      continue;
+    }
+    if ('ぁぃぅぇぉ'.includes(c) && o.length) {
+      o = o.replace(/[aiueo]$/, '') + KR[c];
+      continue;
+    }
+    o += KR[c] ?? c;
+  }
+  return o;
+}
+/**
+ * Japonais : une réponse en kana ou en rōmaji (Hepburn ou Kunrei, avec ou sans traits sur les
+ * voyelles longues) est ramenée à une même forme, pour comparer « たべます », « tabemasu »…
+ */
+export const nzJa: Nz = (x) => {
+  let s = kanaToRomaji(String(x || '').normalize('NFKC'))
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+  s = s
+    .replace(/[’‘`´']/g, '')
+    .replace(/[—–-]/g, '')
+    .replace(/[.,!?;:()[\]"«»…→/。、！？「」・〜~ ]/g, '');
+  s = s
+    .replace(/wo/g, 'o')
+    .replace(/tch/g, 'tty')
+    .replace(/sh/g, 'sy')
+    .replace(/ch/g, 'ty')
+    .replace(/ts/g, 't')
+    .replace(/j/g, 'zy')
+    .replace(/f/g, 'h')
+    .replace(/(sy|ty|zy)i/g, (_m, a: string) => a[0] + 'i')
+    .replace(/m(?=[bmp])/g, 'n');
+  s = s.replace(/ha/g, 'wa').replace(/he/g, 'e');
+  return s
+    .replace(/([aiueo])\1+/g, '$1')
+    .replace(/ou/g, 'o')
+    .replace(/ei/g, 'e')
+    .replace(/nn/g, 'n');
+};
+/** Japonais à lire à voix haute : la partie en kana ou kanji, sans le rōmaji ni la traduction. */
+export const sayJa = (x: string) =>
+  (x.includes(' / ') ? x.split(' / ')[1] : x.split(' · ')[0]).replace(/\s*\([^)]*\)/g, '').trim();
+/** Un passage contient-il du japonais (kana ou kanji) ? */
+export const hasJapanese = (x: string) => /[\u3040-\u30ff\u4e00-\u9faf]/.test(x);
 
 export function grade(it: ExItem, v: string[], self: boolean | undefined, nz: Nz) {
   const a = it.a ?? [];

@@ -23,16 +23,19 @@ type Look = {
   onSpeak?: (text: string) => void;
   /** Libellé du bouton de lecture des modèles. */
   speakLabel?: string;
+  /** Passages des modèles à lire (par défaut, ceux en italique ; en japonais, ceux en kana). */
+  speakRun?: (r: Run) => boolean;
   /** Tableaux de 3 colonnes ou moins affichés en grille compacte, même sur téléphone. */
   compactTables?: boolean;
 };
 
-/** Texte en italique d'une suite de blocs (les phrases modèles en anglais). */
-function italicText(blocks: Block[]): string {
+/** Texte à lire d'une suite de blocs : par défaut le texte en italique (les phrases modèles), sinon les passages choisis par `only`. */
+function italicText(blocks: Block[], only?: (r: Run) => boolean): string {
+  const pick = only ?? ((r: Run) => !!r.i);
   const lines: string[] = [];
   const take = (runs: Run[]) => {
     const t = runs
-      .filter((r) => r.i)
+      .filter(pick)
       .map((r) => r.s)
       .join(' ')
       .trim();
@@ -40,7 +43,8 @@ function italicText(blocks: Block[]): string {
   };
   blocks.forEach((b) => {
     if (b.t === 'p') take(b.r);
-    else if (b.t === 'ul' || b.t === 'ol') b.items.forEach((it) => lines.push(it.map((r) => r.s).join('')));
+    else if (b.t === 'ul' || b.t === 'ol')
+      b.items.forEach((it) => lines.push((only ? it.filter(only) : it).map((r) => r.s).join('')));
   });
   return lines
     .join('\n')
@@ -251,7 +255,7 @@ export function Blocks({ blocks, ...look }: { blocks: Block[] } & Look) {
                 >
                   {b.v === 'model' && look.onSpeak ? (
                     <Pressable
-                      onPress={() => look.onSpeak!(italicText(b.blocks))}
+                      onPress={() => look.onSpeak!(italicText(b.blocks, look.speakRun))}
                       accessibilityRole="button"
                       style={({ pressed }) => [
                         styles.say,

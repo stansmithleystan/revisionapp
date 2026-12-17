@@ -18,7 +18,7 @@ export type EnState = {
   known: Record<string, 0 | 1>;
   /** Carnet d'erreurs par semaine. */
   notes: Record<number, string>;
-  /** Verbes au quiz : 1 = su, 0 = erreur. */
+  /** Verbes au quiz : 1 = su, 0 = erreur. En japonais, les kana du quiz y sont aussi, sous la clé « kana:signe ». */
   verbs: Record<string, 0 | 1>;
   /** Exercices par semaine puis par index. */
   ex: Record<number, Record<number, ExState>>;
@@ -98,6 +98,7 @@ const contexts = {
   en: createContext<Ctx | null>(null),
   ln: createContext<Ctx | null>(null),
   es: createContext<Ctx | null>(null),
+  ja: createContext<Ctx | null>(null),
 };
 
 /** Progression d'un cours de langue, sauvegardée sur le téléphone sous `course.storageKey`. */

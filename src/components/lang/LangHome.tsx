@@ -26,7 +26,10 @@ export function LangHome() {
   const started = checksOf(state, cur.n).some(Boolean);
   const rv = toReview(state, C);
   const doneWeeks = weeks.filter((w) => weekDone(state, w.n)).length;
-  const verbsKnown = Object.values(state.verbs).filter((x) => x === 1).length;
+  // Les kana du quiz (japonais) sont rangés avec les verbes, sous « kana:… » : on les compte à part.
+  const verbsKnown = Object.entries(state.verbs).filter(([k, x]) => x === 1 && !k.startsWith('kana:')).length;
+  const kanaKnown = Object.entries(state.verbs).filter(([k, x]) => x === 1 && k.startsWith('kana:')).length;
+  const kanaTotal = C.kana?.filter((x) => x[0] !== '-').length ?? 0;
 
   return (
     <ScrollView contentContainerStyle={{ paddingBottom: 32 }}>
@@ -121,6 +124,23 @@ export function LangHome() {
               })}
           </View>
         ))}
+
+        {C.kana && (
+          <View style={[styles.band, depth, { backgroundColor: e.blue }]}>
+            <Text style={styles.bandTitle}>Hiragana et katakana</Text>
+            <Text style={styles.bandText}>
+              Les {kanaTotal} kana en tableaux, avec un quiz de lecture.
+              {kanaKnown ? ` ${kanaKnown} kana sus.` : ''}
+            </Text>
+            <Pressable
+              onPress={() => router.push(`${C.base}/kana` as Href)}
+              style={styles.bandBtn}
+              accessibilityRole="button"
+            >
+              <Text style={[styles.bandBtnText, { color: e.blue }]}>Apprendre les kana</Text>
+            </Pressable>
+          </View>
+        )}
 
         <View style={[styles.band, depth, { backgroundColor: e.red }]}>
           <Text style={styles.bandTitle}>{C.verbsTitle}</Text>

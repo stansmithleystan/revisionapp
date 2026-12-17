@@ -89,7 +89,12 @@ export function EnDeck({ initial, global }: { initial: Item[]; global?: boolean 
           {global ? ` · semaine ${n}` : ''}
         </Text>
         {en && C.speak && (
-          <Pressable onPress={() => C.speak?.(card[0])} style={styles.spk} accessibilityRole="button" hitSlop={8}>
+          <Pressable
+            onPress={() => C.speak?.(C.say ? C.say(card[0]) : card[0])}
+            style={styles.spk}
+            accessibilityRole="button"
+            hitSlop={8}
+          >
             <Text style={styles.spkText}>▶ Écouter</Text>
           </Pressable>
         )}

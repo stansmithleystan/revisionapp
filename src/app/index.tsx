@@ -8,7 +8,7 @@ import { Character3D } from '../components/Character3D';
 import type { CharacterKind } from '../components/Character3D';
 import { themes } from '../lib/content';
 import { SECTION, T } from '../lib/theme';
-import { EN, ES, LN } from '../lib/course';
+import { EN, ES, JA, LN } from '../lib/course';
 import { useLangProgress, weekDone } from '../lib/enProgress';
 import { lessons } from '../lib/francais';
 import { useFrProgress } from '../lib/frProgress';
@@ -17,7 +17,7 @@ import { allCards, cardState, MASTERED_BOX } from '../lib/ve';
 import { useVeProgress } from '../lib/veProgress';
 
 type Section = {
-  href: '/amf' | '/francais' | '/politique' | '/anglais' | '/lingala' | '/espagnol';
+  href: '/amf' | '/francais' | '/politique' | '/anglais' | '/lingala' | '/espagnol' | '/japonais';
   badge: string;
   /** Couleur vive de la section. */
   color: string;
@@ -38,6 +38,7 @@ const KIND: Record<Section['href'], CharacterKind> = {
   '/anglais': 'en',
   '/espagnol': 'es',
   '/lingala': 'ln',
+  '/japonais': 'ja',
 };
 
 /**
@@ -58,6 +59,7 @@ export default function Accueil() {
   const en = useLangProgress('en').state;
   const ln = useLangProgress('ln').state;
   const es = useLangProgress('es').state;
+  const ja = useLangProgress('ja').state;
 
   const secAll = themes.reduce((a, t) => a + t.sections.length, 0);
   const secRead = themes.reduce((a, t) => a + t.sections.filter((_, i) => amf.read[`${t.n}:${i}`]).length, 0);
@@ -66,6 +68,7 @@ export default function Accueil() {
   const enDone = EN.weeks.filter((w) => weekDone(en, w.n)).length;
   const lnDone = LN.weeks.filter((w) => weekDone(ln, w.n)).length;
   const esDone = ES.weeks.filter((w) => weekDone(es, w.n)).length;
+  const jaDone = JA.weeks.filter((w) => weekDone(ja, w.n)).length;
   const veDone = cards.filter((x) => cardState(ve, x.id).b >= MASTERED_BOX).length;
 
   const sections: Section[] = [
@@ -128,6 +131,16 @@ export default function Accueil() {
       desc: 'Du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
       pct: lnDone / LN.weeks.length,
       info: `${lnDone}/${LN.weeks.length} semaines terminées`,
+    },
+    {
+      href: '/japonais',
+      deep: T.headJa,
+      badge: '日本',
+      color: SECTION.ja,
+      title: 'Japonais en 12 semaines',
+      desc: 'Du grand débutant au JLPT N5 : kana, leçons, exercices corrigés, cartes mémoire et conjugaison.',
+      pct: jaDone / JA.weeks.length,
+      info: `${jaDone}/${JA.weeks.length} semaines terminées`,
     },
   ];
 

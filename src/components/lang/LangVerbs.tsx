@@ -82,7 +82,7 @@ function FamButtons({ cur, onPick }: { cur: number; onPick: (f: number) => void 
 function Table({ head }: { head: React.ReactElement }) {
   const c = useColors();
   const e = useEnColors();
-  const { verbs, verbSearch, speak } = useCourse();
+  const { verbs, verbSearch, speak, say = (x: string) => x } = useCourse();
   const [q, setQ] = useState('');
   const [fam, setFam] = useState(0);
   const nq = norm(q);
@@ -128,7 +128,7 @@ function Table({ head }: { head: React.ReactElement }) {
           </View>
           {speak && (
             <Pressable
-              onPress={() => speak([v.inf, ...v.forms].map((x) => x.replace(' / ', ', ')).join('. ') + '.')}
+              onPress={() => speak([v.inf, ...v.forms].map((x) => say(x).replace(' / ', ', ')).join('. ') + '.')}
               accessibilityRole="button"
               accessibilityLabel={`Écouter ${v.inf}`}
               style={[styles.sp, { borderColor: c.line }]}
@@ -178,7 +178,7 @@ function Families() {
 function Quiz() {
   const c = useColors();
   const e = useEnColors();
-  const { verbs, verbForms, verbQuizNote, speak } = useCourse();
+  const { verbs, verbForms, verbQuizNote, speak, verbNz, say = (x: string) => x } = useCourse();
   const { state, setVerb } = useEnProgress();
   const [fam, setFam] = useState(0);
   const [err, setErr] = useState(false);
@@ -205,7 +205,7 @@ function Quiz() {
   const check = () => {
     if (!v) return;
     if (res) return next();
-    const r = v.forms.map((f, k) => okVerb(ans[k] ?? '', f));
+    const r = v.forms.map((f, k) => okVerb(ans[k] ?? '', f, verbNz));
     setRes(r);
     setVerb(v.inf, r.every((x) => x === 'ok') ? 1 : 0);
   };
@@ -238,13 +238,14 @@ function Quiz() {
         <>
           <FadeIn key={v.inf} duration={420} tilt={70}>
             <Sway3D amp={5} style={[styles.qcard, depth, { backgroundColor: e.deep }]}>
-              <Text style={styles.qbase}>{v.inf}</Text>
+              {/* Les verbes japonais (kanji, kana et rōmaji) sont longs : police plus petite. */}
+              <Text style={[styles.qbase, v.inf.length > 12 && { fontSize: 30 }]}>{v.inf}</Text>
               <Text style={{ color: e.onDeep, marginTop: 4 }}>
                 {v.fr} · famille {v.fam}
               </Text>
               {speak && (
                 <Pressable
-                  onPress={() => speak(v.inf)}
+                  onPress={() => speak(say(v.inf))}
                   style={[styles.say, { backgroundColor: e.ok }]}
                   accessibilityRole="button"
                 >

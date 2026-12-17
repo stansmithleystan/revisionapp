@@ -5,7 +5,7 @@ import { IntroDone, Screen3D } from '../components/anim';
 import { Splash } from '../components/Splash';
 import { StatusBar } from 'expo-status-bar';
 import { useColors } from '../lib/colors';
-import { EN, ES, LN } from '../lib/course';
+import { EN, ES, JA, LN } from '../lib/course';
 import { LangProgressProvider } from '../lib/enProgress';
 import { FrProgressProvider } from '../lib/frProgress';
 import { VeProgressProvider } from '../lib/veProgress';
@@ -50,6 +50,11 @@ export default function RootLayout() {
     headerTintColor: T.ink,
     headerShadowVisible: false,
   };
+  const jaHeader = {
+    headerStyle: { backgroundColor: T.headJa },
+    headerTintColor: T.ink,
+    headerShadowVisible: false,
+  };
   const lnHeader = {
     headerStyle: { backgroundColor: T.headLn },
     headerTintColor: T.ink,
@@ -67,59 +72,67 @@ export default function RootLayout() {
           <LangProgressProvider course={EN}>
             <LangProgressProvider course={LN}>
               <LangProgressProvider course={ES}>
-                <IntroDone.Provider value={!loading}>
-                  {/* Sur le web, l'app tient dans une colonne de téléphone centrée ; sur mobile, elle prend tout l'écran. */}
-                  <View style={web ? webFrame : { flex: 1 }}>
-                    <StatusBar style="dark" />
-                    <Stack
-                      // Chaque écran entre en 3D (voir Screen3D).
-                      screenLayout={({ children, navigation }) => (
-                        <Screen3D navigation={navigation}>{children}</Screen3D>
-                      )}
-                      screenOptions={{
-                        headerStyle: { backgroundColor: c.bg },
-                        headerTintColor: c.ink,
-                        headerTitleStyle: { fontWeight: '800' },
-                        headerBackTitle: 'Retour',
-                        contentStyle: { backgroundColor: c.bg },
-                      }}
-                    >
-                      <Stack.Screen name="index" options={{ headerShown: false, title: 'Sections' }} />
-                      {/* Accueils des sections : on y entre et on en sort uniquement par l'accueil (pas d'onglets). */}
-                      <Stack.Screen name="amf" options={{ headerShown: false, title: 'AMF' }} />
-                      <Stack.Screen name="francais" options={{ headerShown: false, title: 'Français' }} />
-                      <Stack.Screen name="politique" options={{ headerShown: false, title: 'Ve République' }} />
-                      <Stack.Screen name="anglais" options={{ headerShown: false, title: 'Anglais' }} />
-                      <Stack.Screen name="espagnol" options={{ headerShown: false, title: 'Espagnol' }} />
-                      <Stack.Screen name="lingala" options={{ headerShown: false, title: 'Lingala' }} />
-                      {/* Certification AMF */}
-                      <Stack.Screen name="parcours" options={{ title: 'Parcours' }} />
-                      <Stack.Screen name="examen" options={{ title: 'Examen blanc' }} />
-                      <Stack.Screen name="erreurs" options={{ title: 'Mes erreurs' }} />
-                      <Stack.Screen name="fiche" options={{ title: 'Chiffres clés' }} />
-                      {/* Cours de français */}
-                      <Stack.Screen name="francais/lecon/[id]" options={{ title: 'Leçon', ...navyHeader }} />
-                      <Stack.Screen name="francais/exo/[id]" options={{ title: 'Exercice', ...navyHeader }} />
-                      <Stack.Screen name="francais/dictee/[id]" options={{ title: 'Dictée', ...navyHeader }} />
-                      {/* Ve République */}
-                      <Stack.Screen name="ve/chapitre/[i]" options={{ title: 'Chapitre', ...veHeader }} />
-                      <Stack.Screen name="ve/jeu/[g]" options={{ title: 'Jeu', ...veHeader }} />
-                      {/* Anglais en 12 semaines */}
-                      <Stack.Screen name="anglais/semaine/[n]" options={{ title: 'Semaine', ...enHeader }} />
-                      <Stack.Screen name="anglais/verbes" options={{ title: 'Verbes irréguliers', ...enHeader }} />
-                      <Stack.Screen name="anglais/revision" options={{ title: 'Révision', ...enHeader }} />
-                      {/* Lingala en 12 semaines */}
-                      <Stack.Screen name="lingala/semaine/[n]" options={{ title: 'Semaine', ...lnHeader }} />
-                      <Stack.Screen name="lingala/verbes" options={{ title: 'Conjugaison', ...lnHeader }} />
-                      <Stack.Screen name="lingala/revision" options={{ title: 'Révision', ...lnHeader }} />
-                      {/* Espagnol en 12 semaines */}
-                      <Stack.Screen name="espagnol/semaine/[n]" options={{ title: 'Semaine', ...esHeader }} />
-                      <Stack.Screen name="espagnol/verbes" options={{ title: 'Verbes irréguliers', ...esHeader }} />
-                      <Stack.Screen name="espagnol/revision" options={{ title: 'Révision', ...esHeader }} />
-                    </Stack>
-                    {loading && <Splash onDone={done} />}
-                  </View>
-                </IntroDone.Provider>
+                <LangProgressProvider course={JA}>
+                  <IntroDone.Provider value={!loading}>
+                    {/* Sur le web, l'app tient dans une colonne de téléphone centrée ; sur mobile, elle prend tout l'écran. */}
+                    <View style={web ? webFrame : { flex: 1 }}>
+                      <StatusBar style="dark" />
+                      <Stack
+                        // Chaque écran entre en 3D (voir Screen3D).
+                        screenLayout={({ children, navigation }) => (
+                          <Screen3D navigation={navigation}>{children}</Screen3D>
+                        )}
+                        screenOptions={{
+                          headerStyle: { backgroundColor: c.bg },
+                          headerTintColor: c.ink,
+                          headerTitleStyle: { fontWeight: '800' },
+                          headerBackTitle: 'Retour',
+                          contentStyle: { backgroundColor: c.bg },
+                        }}
+                      >
+                        <Stack.Screen name="index" options={{ headerShown: false, title: 'Sections' }} />
+                        {/* Accueils des sections : on y entre et on en sort uniquement par l'accueil (pas d'onglets). */}
+                        <Stack.Screen name="amf" options={{ headerShown: false, title: 'AMF' }} />
+                        <Stack.Screen name="francais" options={{ headerShown: false, title: 'Français' }} />
+                        <Stack.Screen name="politique" options={{ headerShown: false, title: 'Ve République' }} />
+                        <Stack.Screen name="anglais" options={{ headerShown: false, title: 'Anglais' }} />
+                        <Stack.Screen name="espagnol" options={{ headerShown: false, title: 'Espagnol' }} />
+                        <Stack.Screen name="japonais" options={{ headerShown: false, title: 'Japonais' }} />
+                        <Stack.Screen name="lingala" options={{ headerShown: false, title: 'Lingala' }} />
+                        {/* Certification AMF */}
+                        <Stack.Screen name="parcours" options={{ title: 'Parcours' }} />
+                        <Stack.Screen name="examen" options={{ title: 'Examen blanc' }} />
+                        <Stack.Screen name="erreurs" options={{ title: 'Mes erreurs' }} />
+                        <Stack.Screen name="fiche" options={{ title: 'Chiffres clés' }} />
+                        {/* Cours de français */}
+                        <Stack.Screen name="francais/lecon/[id]" options={{ title: 'Leçon', ...navyHeader }} />
+                        <Stack.Screen name="francais/exo/[id]" options={{ title: 'Exercice', ...navyHeader }} />
+                        <Stack.Screen name="francais/dictee/[id]" options={{ title: 'Dictée', ...navyHeader }} />
+                        {/* Ve République */}
+                        <Stack.Screen name="ve/chapitre/[i]" options={{ title: 'Chapitre', ...veHeader }} />
+                        <Stack.Screen name="ve/jeu/[g]" options={{ title: 'Jeu', ...veHeader }} />
+                        {/* Anglais en 12 semaines */}
+                        <Stack.Screen name="anglais/semaine/[n]" options={{ title: 'Semaine', ...enHeader }} />
+                        <Stack.Screen name="anglais/verbes" options={{ title: 'Verbes irréguliers', ...enHeader }} />
+                        <Stack.Screen name="anglais/revision" options={{ title: 'Révision', ...enHeader }} />
+                        {/* Lingala en 12 semaines */}
+                        <Stack.Screen name="lingala/semaine/[n]" options={{ title: 'Semaine', ...lnHeader }} />
+                        <Stack.Screen name="lingala/verbes" options={{ title: 'Conjugaison', ...lnHeader }} />
+                        <Stack.Screen name="lingala/revision" options={{ title: 'Révision', ...lnHeader }} />
+                        {/* Espagnol en 12 semaines */}
+                        <Stack.Screen name="espagnol/semaine/[n]" options={{ title: 'Semaine', ...esHeader }} />
+                        <Stack.Screen name="espagnol/verbes" options={{ title: 'Verbes irréguliers', ...esHeader }} />
+                        <Stack.Screen name="espagnol/revision" options={{ title: 'Révision', ...esHeader }} />
+                        {/* Japonais en 12 semaines */}
+                        <Stack.Screen name="japonais/semaine/[n]" options={{ title: 'Semaine', ...jaHeader }} />
+                        <Stack.Screen name="japonais/verbes" options={{ title: 'Conjugaison', ...jaHeader }} />
+                        <Stack.Screen name="japonais/revision" options={{ title: 'Révision', ...jaHeader }} />
+                        <Stack.Screen name="japonais/kana" options={{ title: 'Kana', ...jaHeader }} />
+                      </Stack>
+                      {loading && <Splash onDone={done} />}
+                    </View>
+                  </IntroDone.Provider>
+                </LangProgressProvider>
               </LangProgressProvider>
             </LangProgressProvider>
           </LangProgressProvider>

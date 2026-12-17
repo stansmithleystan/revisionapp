@@ -7,7 +7,7 @@
  */
 import * as THREE from 'three';
 
-export type CharacterKind = 'amf' | 'fr' | 've' | 'en' | 'es' | 'ln';
+export type CharacterKind = 'amf' | 'fr' | 've' | 'en' | 'es' | 'ln' | 'ja';
 
 type Look = {
   skin: number;
@@ -50,6 +50,8 @@ const LOOKS: Record<CharacterKind, Look> = {
   es: { skin: 0xd8a07a, hair: 0x1a1110, hairStyle: 'bun', top: 0xff6a4d, pants: 0x1a1110, shoes: 0x1a1110 },
   // Danseur en chemise colorée.
   ln: { skin: 0x7a4a2c, hair: 0x120c0a, hairStyle: 'curly', top: 0x5ab0ff, pants: 0xf2f3f7, shoes: 0x120c0a },
+  // Yukata indigo à ceinture rouge, chignon, éventail.
+  ja: { skin: 0xf3d2b5, hair: 0x15100e, hairStyle: 'bun', top: 0x2e3a8c, pants: 0x2e3a8c, shoes: 0xf2f3f7 },
 };
 
 /** Les pièces animées du personnage. */
@@ -169,6 +171,22 @@ export function build(kind: CharacterKind): Rig {
     skirt.position.y = 0.95;
     body.add(skirt);
   }
+  if (kind === 'ja') {
+    // Yukata : robe droite jusqu'aux chevilles, col croisé blanc et ceinture (obi) rouge.
+    const robe = new THREE.Mesh(new THREE.CylinderGeometry(0.33, 0.4, 0.95, 24, 1, true), mat(0x2e3a8c, 0.6));
+    robe.material.side = THREE.DoubleSide;
+    robe.position.y = 0.6;
+    const obi = new THREE.Mesh(new THREE.CylinderGeometry(0.355, 0.355, 0.17, 24), mat(0xd12e63, 0.5));
+    obi.scale.z = 0.78;
+    obi.position.y = 1.12;
+    body.add(robe, obi);
+    [-1, 1].forEach((side) => {
+      const collar = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.42, 0.03), mat(0xf2f3f7, 0.5));
+      collar.position.set(side * 0.07, 1.48, 0.26);
+      collar.rotation.z = side * 0.45;
+      body.add(collar);
+    });
+  }
   if (kind === 'fr') {
     // Marinière : rayures bleues.
     [1.18, 1.32, 1.46].forEach((y) => {
@@ -209,6 +227,19 @@ export function build(kind: CharacterKind): Rig {
     pencil.position.set(0, -0.72, 0.12);
     pencil.rotation.x = -0.9;
     armR.add(pencil);
+  }
+  if (kind === 'ja') {
+    // Éventail ouvert (un demi-disque) tenu dans la main droite.
+    const fan = new THREE.Mesh(
+      new THREE.CircleGeometry(0.26, 20, 0, Math.PI),
+      new THREE.MeshBasicMaterial({ color: 0xf6e7c8, side: THREE.DoubleSide }),
+    );
+    fan.position.set(0, -0.72, 0.1);
+    fan.rotation.set(-0.2, 0, Math.PI / 2);
+    const rib = new THREE.Mesh(new THREE.TorusGeometry(0.26, 0.012, 4, 20, Math.PI), mat(0xd12e63, 0.5));
+    rib.position.copy(fan.position);
+    rib.rotation.copy(fan.rotation);
+    armR.add(fan, rib);
   }
   if (kind === 'en') {
     const book = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.38, 0.08), mat(0xc8102e, 0.5));
@@ -349,6 +380,21 @@ export function pose(kind: CharacterKind, r: Rig, t: number) {
       r.body.rotation.z = s(t * 4) * 0.08;
       r.legL.rotation.x = s(t * 4) * 0.3;
       r.legR.rotation.x = -s(t * 4) * 0.3;
+      break;
+    }
+    case 'ja': {
+      // Salut japonais (ojigi) : s'incline doucement, se redresse, puis s'évente.
+      const cyc = t % 5;
+      const bow = cyc < 2 ? Math.sin((cyc / 2) * Math.PI) : 0;
+      r.body.rotation.x = bow * 0.32;
+      r.head.rotation.x = bow * 0.35;
+      r.armL.rotation.x = -bow * 0.25;
+      r.armR.rotation.x = -bow * 0.25;
+      if (cyc >= 2) {
+        r.armR.rotation.x = -1.1;
+        r.armR.rotation.z = 0.35 + s(t * 8) * 0.25;
+        r.head.rotation.y = s(t * 1.5) * 0.2;
+      }
       break;
     }
     case 'ln': {

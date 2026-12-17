@@ -1,14 +1,17 @@
 /**
- * Les cours de langue en 12 semaines (anglais, lingala, espagnol) partagent les mêmes écrans.
+ * Les cours de langue en 12 semaines (anglais, lingala, espagnol, japonais) partagent les mêmes écrans.
  * Chaque cours est décrit ici : données, programme, textes propres à la langue, voix et couleurs.
  * Les écrans lisent le cours courant avec useCourse() ; chaque route le fournit avec <CourseContext.Provider>.
  */
 import { createContext, useContext } from 'react';
 import enData from '../data/anglais.json';
 import esData from '../data/espagnol.json';
+import jaData from '../data/japonais.json';
+import kanaData from '../data/kana.json';
 import lnData from '../data/lingala.json';
-import { nzEn, nzEs, nzEsAcc, speakEn, speakIn, toVerb } from './anglais';
+import { hasJapanese, nzEn, nzEs, nzEsAcc, nzJa, sayJa, speakEn, speakIn, toVerb } from './anglais';
 import type { Exercise, LangData, Nz, Verb, Week } from './anglais';
+import type { Run } from './content';
 import { T } from './theme';
 
 export type CourseColors = {
@@ -24,13 +27,13 @@ export type CourseColors = {
 };
 
 export type Course = {
-  id: 'en' | 'ln' | 'es';
+  id: 'en' | 'ln' | 'es' | 'ja';
   /** « Anglais », « Lingala », « Espagnol ». */
   name: string;
   /** « anglais », « lingala » : pour « Français → anglais ». */
   lang: string;
   /** Racine des routes. */
-  base: '/anglais' | '/lingala' | '/espagnol';
+  base: '/anglais' | '/lingala' | '/espagnol' | '/japonais';
   /** Clé de sauvegarde de la progression. */
   storageKey: string;
   weeks: Week[];
@@ -68,6 +71,14 @@ export type Course = {
   nz: Nz;
   /** Si présent : même normalisation, accents gardés, pour signaler un accent oublié. */
   nzAccents?: Nz;
+  /** Si présent : normalisation des réponses du quiz de verbes (japonais : rōmaji ou kana). */
+  verbNz?: Nz;
+  /** Si présent : ce qu'il faut lire à voix haute d'un texte (japonais : les kana, sans le rōmaji). */
+  say?: (text: string) => string;
+  /** Si présent : passages des modèles de leçon à lire (par défaut, ceux en italique). */
+  speakRun?: (r: Run) => boolean;
+  /** Japonais : tableau des kana [signe, lecture en rōmaji, série] pour l'écran Kana. */
+  kana?: [string, string, string][];
   colors: CourseColors;
 };
 
@@ -328,6 +339,88 @@ export const ES: Course = {
     soft: T.raised,
     onDeep: T.soft,
     kicker: T.amber,
+  },
+};
+
+export const JA: Course = {
+  id: 'ja',
+  name: 'Japonais',
+  lang: 'japonais',
+  base: '/japonais',
+  storageKey: 'ja12',
+  ...make(jaData as unknown as LangData),
+  PHASES: {
+    1: [
+      'Les fondations',
+      'Semaines 1 à 4 : hiragana et katakana, la phrase de base, les verbes en -masu, les adjectifs, parler de soi, de sa journée et de sa famille.',
+    ],
+    2: [
+      'L’autonomie',
+      'Semaines 5 à 8 : raconter au passé, la forme en -te, les projets et les invitations, compter, comparer, commander au restaurant.',
+    ],
+    3: [
+      'La fluidité',
+      'Semaines 9 à 12 : le japonais familier, expliquer et nuancer, le keigo au travail, la grande conversation finale.',
+    ],
+  },
+  TASKS: TASKS_BASE('Écouter l’épisode ou la vidéo de la semaine, noter 3 expressions, faire 10 minutes de kana.'),
+  ROUTINE: [
+    ['10 min', 'Kana et cartes mémoire à voix haute'],
+    ['10 min', 'Grammaire : le point de la semaine, 5 phrases à toi'],
+    ['15 min', 'Écoute : podcast ou vidéo en japonais facile, puis shadowing'],
+    ['10 min', 'Oral : préparer la mission de la semaine'],
+  ],
+  FAM: {
+    1: [
+      'Fin en -u, -tsu, -ru → -tte',
+      'Groupe 1. Au, matsu, kaeru… : la forme en -te finit en -tte (katte, matte, kaette). Attention : kaeru, hairu, shiru, hashiru sont du groupe 1.',
+    ],
+    2: [
+      'Fin en -mu, -bu, -nu → -nde',
+      'Groupe 1. Nomu, asobu, shinu… : la forme en -te finit en -nde (nonde, asonde, shinde).',
+    ],
+    3: ['Fin en -ku, -gu → -ite, -ide', 'Groupe 1. Kaku → kaite, oyogu → oyoide. Exception : iku → itte (famille 6).'],
+    4: ['Fin en -su → -shite', 'Groupe 1. Hanasu → hanashite, kasu → kashite.'],
+    5: ['Groupe 2 (-eru, -iru)', 'On enlève -ru : taberu → tabemasu → tabete. Le plus facile.'],
+    6: [
+      'Irréguliers',
+      'Suru (faire), kuru (venir), iku (forme -te : itte) et les verbes en « nom + suru ». Priorité absolue.',
+    ],
+  },
+  famOrder: [6, 5, 1, 2, 3, 4],
+  famIntro:
+    'Apprends une famille à la fois : la règle d’abord, puis la liste (dictionnaire – forme en -masu – forme en -te). Ordre conseillé : famille 6, puis 5, 1, 2, 3 et 4.',
+  kicker: 'Du grand débutant au niveau JLPT N5 · 45 minutes par jour, 6 jours sur 7',
+  cube: ['こんにちは', 'ありがとう', 'すし', 'さくら', 'ともだち', 'がんばって'],
+  verbsTitle: 'Conjugaison',
+  verbsBand: 'forme du dictionnaire, forme en -masu, forme en -te, les 6 familles et un quiz.',
+  verbsIntro:
+    'verbes, avec leur forme du dictionnaire, leur forme polie en -masu, leur forme en -te et leur traduction, classés en 6 familles. Les semaines 3, 6, 7 et 9 s’appuient sur cette fiche.',
+  verbForms: ['Forme en -masu', 'Forme en -te'],
+  verbSearch: 'Chercher un verbe (rōmaji, kana ou français)',
+  verbQuizNote:
+    'Réponds en rōmaji (tabemasu) ou en kana (たべます). Les traits sur les voyelles longues sont facultatifs.',
+  verbRules: [
+    'Pièges à retenir',
+    'Kaeru, hairu, shiru, hashiru finissent en -eru / -iru mais sont du groupe 1 (kaerimasu, kaette). Iku fait itte (et pas iite). Mimasu, okimasu, imasu, abimasu, dekimasu, karimasu sont du groupe 2 malgré le son -i. On dit shitte imasu (je sais) mais shirimasen (je ne sais pas).',
+  ],
+  notesExample: '✗ tanoshii deshita → ✓ tanoshikatta desu',
+  lastWeekDone: 'Programme terminé : fais ton bilan final !',
+  speak: speakIn('ja-JP'),
+  speakLabel: '▶ Écouter le modèle en japonais',
+  nz: nzJa,
+  verbNz: nzJa,
+  say: sayJa,
+  speakRun: (r) => hasJapanese(r.s),
+  kana: kanaData as [string, string, string][],
+  colors: {
+    deep: T.headJa,
+    blue: T.indigo,
+    red: T.rose,
+    ok: T.mint,
+    soft: T.raised,
+    onDeep: T.soft,
+    kicker: T.rose,
   },
 };
 

@@ -27,6 +27,8 @@ SRC_EN = ROOT / "scripts" / "anglais"
 OUT_EN = ROOT / "src" / "data" / "anglais.json"
 SRC_ES = ROOT / "scripts" / "espagnol"
 OUT_ES = ROOT / "src" / "data" / "espagnol.json"
+SRC_JA = ROOT / "scripts" / "japonais"
+OUT_JA = ROOT / "src" / "data" / "japonais.json"
 SRC_LN = ROOT / "scripts" / "lingala"
 OUT_LN = ROOT / "src" / "data" / "lingala.json"
 
@@ -347,3 +349,8 @@ if __name__ == "__main__":
     main_en()
     main_en(SRC_LN, OUT_LN)
     main_en(SRC_ES, OUT_ES)
+    main_en(SRC_JA, OUT_JA)
+    # Japonais : le tableau des kana (signe, lecture en rōmaji, série) pour l'écran Kana.
+    kana = json.loads((SRC_JA / "kana.json").read_text("utf-8"))
+    (ROOT / "src/data/kana.json").write_text(json.dumps(kana, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    print(f"src/data/kana.json : {sum(1 for k in kana if k[0] != '-')} kana")
