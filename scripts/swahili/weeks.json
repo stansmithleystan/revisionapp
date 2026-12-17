@@ -1,0 +1,1996 @@
+{
+ "weeks": [
+  {
+   "n": 1,
+   "phase": 1,
+   "title": "Saluer, remercier, se présenter",
+   "tag": "Saluer quelqu’un à tout moment de la journée, répondre aux salutations et dire qui tu es.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Saluer quelqu’un à tout moment de la journée, répondre aux salutations et dire qui tu es.</p>"
+    },
+    {
+     "name": "Introduction",
+     "html": "<p>Ce programme t’apprend en 12 semaines le swahili parlé dans l’est de la RDC (Goma, Bukavu, Uvira, Kisangani, Lubumbashi), à raison d’environ 45 minutes par jour. À la fin, tu dois pouvoir te présenter, faire tes courses, demander ton chemin, parler de ta famille, de ton travail et tenir une conversation simple.</p>"
+    },
+    {
+     "name": "Le swahili du Congo : ce qui change",
+     "html": "<p>Le swahili congolais (souvent appelé <em>kingwana</em>, ou <em>kiswahili ya Kongo</em>) est le même swahili que celui de Tanzanie et du Kenya, avec un accent, un vocabulaire et quelques raccourcis propres. Goma et Bukavu parlent un swahili assez proche du standard ; Lubumbashi (Katanga) a la variante la plus éloignée, avec beaucoup de mots français.</p><table><thead><tr><th>Point</th><th>Swahili standard (Tanzanie)</th><th>Swahili de l’est du Congo</th></tr></thead><tbody><tr><td>Préfixe des personnes</td><td><strong>m</strong>tu, <strong>m</strong>toto</td><td><strong>mu</strong>ntu, <strong>mu</strong>toto</td></tr><tr><td>Pluriel des choses (classe 8)</td><td><strong>vi</strong>tu, <strong>vi</strong>ti</td><td><strong>bi</strong>ntu, <strong>bi</strong>ti</td></tr><tr><td>« C’est / il y a »</td><td>ni, kuna</td><td><strong>iko</strong> (très fréquent)</td></tr><tr><td>« Bon, bien »</td><td>nzuri</td><td><strong>muzuri</strong></td></tr><tr><td>« Beaucoup »</td><td>sana, nyingi</td><td><strong>mingi</strong>, sana</td></tr><tr><td>Possessif « mon » (Lubumbashi)</td><td>nyumba <strong>yangu</strong></td><td>nyumba <strong>ya mi</strong></td></tr><tr><td>Emprunts</td><td>rares</td><td>très nombreux : <em>merci, mais, parce que, voiture, bureau, sukari</em></td></tr></tbody></table><p>Dans ce programme, on apprend la forme congolaise en premier, et on note la forme standard à côté quand elle diffère. Tu seras compris partout.</p>"
+    },
+    {
+     "name": "Comment travailler (45 min/jour)",
+     "html": "<ul><li><strong>10 min</strong> : relire le vocabulaire de la semaine à voix haute.</li><li><strong>15 min</strong> : étudier ou revoir le point de grammaire.</li><li><strong>10 min</strong> : faire les exercices du jour (écrire les réponses).</li><li><strong>10 min</strong> : écouter du swahili congolais (radio Okapi en swahili, vidéos de Goma/Bukavu sur YouTube, musique) et répéter des phrases.</li></ul><p>Le dimanche : révision de la semaine, sans nouveau contenu.</p>"
+    },
+    {
+     "name": "Prononciation",
+     "html": "<p>Le swahili se lit comme il s’écrit. Pas de tons, accent toujours sur l’avant-dernière syllabe : <em>a-SA-nte</em>, <em>mu-TO-to</em>, <em>ha-BA-ri</em>.</p><table><thead><tr><th>Lettre</th><th>Se prononce</th><th>Exemple</th></tr></thead><tbody><tr><td>a, e, i, o</td><td>comme en français</td><td><strong>a</strong>sante</td></tr><tr><td>u</td><td>« ou »</td><td>m<strong>u</strong>ntu = mou-ntou</td></tr><tr><td>e</td><td>toujours « é », jamais muet</td><td>mt<strong>e</strong>ndo = m-té-ndo</td></tr><tr><td>ch</td><td>« tch »</td><td><strong>ch</strong>akula = tcha-kou-la</td></tr><tr><td>j</td><td>« dj »</td><td><strong>j</strong>ambo = djambo</td></tr><tr><td>sh</td><td>« ch »</td><td><strong>sh</strong>ule = chou-lé</td></tr><tr><td>g</td><td>toujours dur</td><td><strong>g</strong>ari = ga-ri</td></tr><tr><td>ng’</td><td>comme dans « parking »</td><td>**ng’**ombe (vache)</td></tr><tr><td>ny</td><td>comme « gn »</td><td><strong>ny</strong>umba = gnoum-ba</td></tr><tr><td>r</td><td>roulé léger</td><td>ha<strong>r</strong>aka</td></tr></tbody></table><p>Toutes les voyelles se prononcent, même côte à côte : <em>kaa</em> = ka-a, <em>mjii</em> = m-dji-i.</p><p>Si tu connais déjà un peu de lingala, tu retrouveras la logique des préfixes (mo-/ba- en lingala, mu-/wa- en swahili) et beaucoup d’emprunts français communs.</p>"
+    },
+    {
+     "name": "Vocabulaire",
+     "html": "<table><thead><tr><th>Swahili (Congo)</th><th>Français</th><th>Remarque</th></tr></thead><tbody><tr><td>Jambo</td><td>Bonjour (général)</td><td>compris partout</td></tr><tr><td>Habari ?</td><td>Quelles nouvelles ? / Ça va ?</td><td>la salutation la plus courante</td></tr><tr><td>Habari ya asubuhi ?</td><td>Bonjour (le matin)</td><td>asubuhi = matin</td></tr><tr><td>Habari ya mchana ?</td><td>Bonjour (l’après-midi)</td><td>mchana = journée</td></tr><tr><td>Habari ya jioni ?</td><td>Bonsoir</td><td>jioni = soir</td></tr><tr><td>Muzuri / Muzuri sana</td><td>Bien / Très bien</td><td>standard : nzuri</td></tr><tr><td>Sawa sawa</td><td>Ça va, d’accord</td><td>très congolais</td></tr><tr><td>Ndiyo</td><td>Oui</td><td></td></tr><tr><td>Hapana</td><td>Non</td><td></td></tr><tr><td>Asante / Merci</td><td>Merci</td><td>« merci » est très utilisé au Congo</td></tr><tr><td>Asante sana</td><td>Merci beaucoup</td><td></td></tr><tr><td>Karibu</td><td>Bienvenue / Je t’en prie</td><td>réponse à asante</td></tr><tr><td>Pole</td><td>Désolé / Courage</td><td>pour compatir</td></tr><tr><td>Pardon / Samahani</td><td>Pardon, excusez-moi</td><td></td></tr><tr><td>Kwaheri</td><td>Au revoir</td><td></td></tr><tr><td>Tutaonana</td><td>À plus tard</td><td>litt. « nous nous verrons »</td></tr><tr><td>Bwana</td><td>Monsieur</td><td></td></tr><tr><td>Mama</td><td>Madame</td><td>aussi pour toute femme adulte</td></tr><tr><td>Rafiki</td><td>Ami</td><td></td></tr><tr><td>Jina</td><td>Nom</td><td></td></tr></tbody></table>"
+    },
+    {
+     "name": "Grammaire : se présenter",
+     "html": "<p>Pour dire son nom, deux formules :</p><ul><li><strong>Jina langu ni Stan</strong> = Mon nom est Stan. (à Lubumbashi : <em>Jina ya mi ni Stan</em>)</li><li><strong>Mimi ni Stan</strong> = Je suis Stan. (forme courte : <em>Mi ni Stan</em>)</li></ul><p>Pour demander :</p><ul><li><strong>Jina lako ni nani ?</strong> = Quel est ton nom ? (Congo : <em>Jina yako ni nani ?</em>)</li><li><strong>Wewe ni nani ?</strong> = Qui es-tu ?</li></ul><p>Pour dire d’où l’on vient, on utilise le <strong>verbe</strong> <strong>kutoka</strong> (venir de) :</p><ul><li><strong>Mimi ni Mufransa</strong> = Je suis Français.</li><li><strong>Mimi ni Mukongomani</strong> = Je suis Congolais.</li><li><strong>Ninatoka Paris</strong> = Je viens de Paris.</li><li><strong>Unatoka wapi ?</strong> = D’où viens-tu ?</li></ul><p>Les nationalités prennent le préfixe des personnes <strong>mu-</strong> au Congo (standard : <em>m-</em>).</p>"
+    },
+    {
+     "name": "Dialogue",
+     "html": "<div class=\"box model\"><p><strong>A :</strong> Jambo bwana !<br><strong>B :</strong> Jambo ! Habari ?<br><strong>A :</strong> Muzuri sana. Na wewe ?<br><strong>B :</strong> Muzuri, asante. Jina yako ni nani ?<br><strong>A :</strong> Jina yangu ni Stan. Na wewe ?<br><strong>B :</strong> Mimi ni Amani. Unatoka wapi ?<br><strong>A :</strong> Ninatoka Paris. Mimi ni Mufransa.<br><strong>B :</strong> Karibu sana ! Tutaonana.<br><strong>A :</strong> Asante. Kwaheri !</p></div><p><em>Na wewe ?</em> = Et toi ? <em>Na</em> = et, avec.</p>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : prononciation (tableau de l’introduction), lire tous les mots à voix haute.</li><li><strong>Jour 2</strong> : salutations selon le moment de la journée.</li><li><strong>Jour 3</strong> : politesse (asante, karibu, pole, pardon).</li><li><strong>Jour 4</strong> : se présenter et demander le nom.</li><li><strong>Jour 5</strong> : d’où l’on vient, nationalités.</li><li><strong>Jour 6</strong> : apprendre le dialogue par cœur et le réciter.</li><li><strong>Jour 7</strong> : révision.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Traduis : « Bonsoir madame, ça va ? » → <em>Habari ya jioni mama ?</em></li><li>Traduis : « Merci beaucoup » → ?</li><li>Réponds à <em>Asante sana</em> → ?</li><li>Présente-toi en 3 phrases (nom, nationalité, ville).</li><li>Que réponds-tu à <em>Habari ya asubuhi ?</em> → ?</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "Jambo",
+     "Bonjour (général)"
+    ],
+    [
+     "Habari ?",
+     "Quelles nouvelles ? / Ça va ?"
+    ],
+    [
+     "Habari ya asubuhi ?",
+     "Bonjour (le matin)"
+    ],
+    [
+     "Habari ya mchana ?",
+     "Bonjour (l’après-midi)"
+    ],
+    [
+     "Habari ya jioni ?",
+     "Bonsoir"
+    ],
+    [
+     "Muzuri / Muzuri sana",
+     "Bien / Très bien"
+    ],
+    [
+     "Sawa sawa",
+     "Ça va, d’accord"
+    ],
+    [
+     "Ndiyo",
+     "Oui"
+    ],
+    [
+     "Hapana",
+     "Non"
+    ],
+    [
+     "Asante / Merci",
+     "Merci"
+    ],
+    [
+     "Asante sana",
+     "Merci beaucoup"
+    ],
+    [
+     "Karibu",
+     "Bienvenue / Je t’en prie"
+    ],
+    [
+     "Pole",
+     "Désolé / Courage"
+    ],
+    [
+     "Pardon / Samahani",
+     "Pardon, excusez-moi"
+    ],
+    [
+     "Kwaheri",
+     "Au revoir"
+    ],
+    [
+     "Tutaonana",
+     "À plus tard"
+    ],
+    [
+     "Bwana",
+     "Monsieur"
+    ],
+    [
+     "Mama",
+     "Madame"
+    ],
+    [
+     "Rafiki",
+     "Ami"
+    ],
+    [
+     "Jina",
+     "Nom"
+    ],
+    [
+     "Jina langu ni Stan",
+     "Mon nom est Stan."
+    ],
+    [
+     "Mimi ni Stan",
+     "Je suis Stan."
+    ],
+    [
+     "Jina lako ni nani ?",
+     "Quel est ton nom ?"
+    ],
+    [
+     "Wewe ni nani ?",
+     "Qui es-tu ?"
+    ],
+    [
+     "Mimi ni Mufransa",
+     "Je suis Français."
+    ],
+    [
+     "Mimi ni Mukongomani",
+     "Je suis Congolais."
+    ],
+    [
+     "Ninatoka Paris",
+     "Je viens de Paris."
+    ],
+    [
+     "Unatoka wapi ?",
+     "D’où viens-tu ?"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "phase": 1,
+   "title": "Pronoms, verbe « être », nombres de 1 à 20",
+   "tag": "Dire qui est qui, décrire simplement quelqu’un, compter jusqu’à 20.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Dire qui est qui, décrire simplement quelqu’un, compter jusqu’à 20.</p>"
+    },
+    {
+     "name": "Les pronoms personnels",
+     "html": "<table><thead><tr><th>Français</th><th>Standard</th><th>Congo (forme courte)</th></tr></thead><tbody><tr><td>je, moi</td><td>mimi</td><td>mi</td></tr><tr><td>tu, toi</td><td>wewe</td><td>we</td></tr><tr><td>il, elle</td><td>yeye</td><td>ye</td></tr><tr><td>nous</td><td>sisi</td><td>sisi / sie</td></tr><tr><td>vous</td><td>ninyi</td><td>nyinyi / nyie</td></tr><tr><td>ils, elles</td><td>wao</td><td>bo (Lubumbashi), wao (Goma, Bukavu)</td></tr></tbody></table><p>Il n’y a pas de genre en swahili : <em>yeye</em> veut dire « il » comme « elle ».</p>"
+    },
+    {
+     "name": "Le verbe « être » : ni et si",
+     "html": "<p><strong>Ni</strong> = est, suis, es, sont… Il ne change jamais.</p><ul><li>Mimi <strong>ni</strong> mwalimu = Je suis enseignant.</li><li>Yeye <strong>ni</strong> rafiki yangu = Il/elle est mon ami(e).</li><li>Sisi <strong>ni</strong> Wakongomani = Nous sommes Congolais.</li></ul><p><strong>Si</strong> = n’est pas, ne suis pas…</p><ul><li>Mimi <strong>si</strong> Mukongomani = Je ne suis pas Congolais.</li><li>Hii <strong>si</strong> muzuri = Ce n’est pas bien.</li></ul>"
+    },
+    {
+     "name": "Le mot « iko » (très congolais)",
+     "html": "<p>Au Congo, <strong>iko</strong> s’emploie partout pour « c’est », « il y a », « se trouve » :</p><ul><li><strong>Iko</strong> muzuri = C’est bien.</li><li><strong>Iko</strong> maji ? = Il y a de l’eau ?</li><li>Mama <strong>iko</strong> wapi ? = Où est maman ?</li><li><strong>Iko</strong> sawa = C’est bon, c’est d’accord.</li></ul><p>Négation : <strong>haiko</strong> (ou <em>hakuna</em> = il n’y a pas). <em>Hakuna maji</em> = Il n’y a pas d’eau.</p>"
+    },
+    {
+     "name": "Les nombres de 1 à 20",
+     "html": "<table><thead><tr><th>Chiffre</th><th>Swahili</th><th>Chiffre</th><th>Swahili</th></tr></thead><tbody><tr><td>1</td><td>moja</td><td>11</td><td>kumi na moja</td></tr><tr><td>2</td><td>mbili</td><td>12</td><td>kumi na mbili</td></tr><tr><td>3</td><td>tatu</td><td>13</td><td>kumi na tatu</td></tr><tr><td>4</td><td>ine (standard : nne)</td><td>14</td><td>kumi na ine</td></tr><tr><td>5</td><td>tano</td><td>15</td><td>kumi na tano</td></tr><tr><td>6</td><td>sita</td><td>16</td><td>kumi na sita</td></tr><tr><td>7</td><td>saba</td><td>17</td><td>kumi na saba</td></tr><tr><td>8</td><td>munane (standard : nane)</td><td>18</td><td>kumi na munane</td></tr><tr><td>9</td><td>tisa / kenda</td><td>19</td><td>kumi na tisa</td></tr><tr><td>10</td><td>kumi</td><td>20</td><td>makumi mbili (standard : ishirini)</td></tr></tbody></table><p>Au Congo, on entend aussi souvent les nombres en français pour les prix et l’heure (<em>cent, mille</em>). Apprends les deux.</p>"
+    },
+    {
+     "name": "Phrases utiles",
+     "html": "<ul><li>Una miaka ngapi ? = Tu as quel âge ? (miaka = années)</li><li>Niko na miaka makumi mbili na tano = J’ai 25 ans. (<em>niko na</em> = j’ai)</li><li>Iko ngapi ? = Il y en a combien ? / C’est combien ?</li></ul>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : pronoms, les réciter dans l’ordre.</li><li><strong>Jour 2</strong> : <em>ni</em> et <em>si</em>, 10 phrases sur toi et tes proches.</li><li><strong>Jour 3</strong> : <em>iko</em> et <em>haiko</em>.</li><li><strong>Jour 4</strong> : nombres 1 à 10.</li><li><strong>Jour 5</strong> : nombres 11 à 20, compter des objets autour de toi.</li><li><strong>Jour 6</strong> : âge et « combien ».</li><li><strong>Jour 7</strong> : révision semaines 1 et 2.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Traduis : « Elle est mon amie. »</li><li>Traduis : « Je ne suis pas enseignant. »</li><li>Écris en lettres : 7, 13, 18, 20.</li><li>Traduis : « Où est le monsieur ? »</li><li>Traduis : « Il n’y a pas d’eau. »</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "mimi / mi",
+     "je, moi"
+    ],
+    [
+     "wewe / we",
+     "tu, toi"
+    ],
+    [
+     "yeye / ye",
+     "il, elle"
+    ],
+    [
+     "sisi / sisi / sie",
+     "nous"
+    ],
+    [
+     "ninyi / nyinyi / nyie",
+     "vous"
+    ],
+    [
+     "wao / bo (Lubumbashi), wao (Goma, Bukavu)",
+     "ils, elles"
+    ],
+    [
+     "Mimi ni mwalimu",
+     "Je suis enseignant."
+    ],
+    [
+     "Yeye ni rafiki yangu",
+     "Il/elle est mon ami(e)."
+    ],
+    [
+     "Sisi ni Wakongomani",
+     "Nous sommes Congolais."
+    ],
+    [
+     "Mimi si Mukongomani",
+     "Je ne suis pas Congolais."
+    ],
+    [
+     "Hii si muzuri",
+     "Ce n’est pas bien."
+    ],
+    [
+     "Iko muzuri",
+     "C’est bien."
+    ],
+    [
+     "Iko maji ?",
+     "Il y a de l’eau ?"
+    ],
+    [
+     "Mama iko wapi ?",
+     "Où est maman ?"
+    ],
+    [
+     "Iko sawa",
+     "C’est bon, c’est d’accord."
+    ],
+    [
+     "moja",
+     "1"
+    ],
+    [
+     "kumi na moja",
+     "11"
+    ],
+    [
+     "mbili",
+     "2"
+    ],
+    [
+     "kumi na mbili",
+     "12"
+    ],
+    [
+     "tatu",
+     "3"
+    ],
+    [
+     "kumi na tatu",
+     "13"
+    ],
+    [
+     "ine (standard : nne)",
+     "4"
+    ],
+    [
+     "kumi na ine",
+     "14"
+    ],
+    [
+     "tano",
+     "5"
+    ],
+    [
+     "kumi na tano",
+     "15"
+    ],
+    [
+     "sita",
+     "6"
+    ],
+    [
+     "kumi na sita",
+     "16"
+    ],
+    [
+     "saba",
+     "7"
+    ],
+    [
+     "kumi na saba",
+     "17"
+    ],
+    [
+     "munane (standard : nane)",
+     "8"
+    ],
+    [
+     "kumi na munane",
+     "18"
+    ],
+    [
+     "tisa / kenda",
+     "9"
+    ],
+    [
+     "kumi na tisa",
+     "19"
+    ],
+    [
+     "kumi",
+     "10"
+    ],
+    [
+     "makumi mbili (standard : ishirini)",
+     "20"
+    ],
+    [
+     "Una miaka ngapi ?",
+     "Tu as quel âge ?"
+    ],
+    [
+     "Niko na miaka makumi mbili na tano",
+     "J’ai 25 ans."
+    ],
+    [
+     "Iko ngapi ?",
+     "Il y en a combien ? / C’est combien ?"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "phase": 1,
+   "title": "Le présent, les verbes courants, la négation",
+   "tag": "Construire tes premières phrases avec un verbe : « je mange », « tu parles », « nous ne travaillons pas ».",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Construire tes premières phrases avec un verbe : « je mange », « tu parles », « nous ne travaillons pas ».</p>"
+    },
+    {
+     "name": "Comment se construit un verbe",
+     "html": "<p>Un verbe swahili est un assemblage de morceaux : <strong>sujet + temps + racine</strong>.</p><p>L’infinitif commence par <strong>ku-</strong> : <em>kusema</em> (parler), <em>kula</em> (manger). Pour conjuguer, on retire <em>ku-</em> et on ajoute le sujet et le temps.</p><table><thead><tr><th>Sujet</th><th>Préfixe</th><th>+ na (présent) + soma (lire)</th><th>Traduction</th></tr></thead><tbody><tr><td>mimi</td><td>ni-</td><td>ni<strong>na</strong>soma</td><td>je lis</td></tr><tr><td>wewe</td><td>u-</td><td>u<strong>na</strong>soma</td><td>tu lis</td></tr><tr><td>yeye</td><td>a-</td><td>a<strong>na</strong>soma</td><td>il/elle lit</td></tr><tr><td>sisi</td><td>tu-</td><td>tu<strong>na</strong>soma</td><td>nous lisons</td></tr><tr><td>nyinyi</td><td>m- / mu-</td><td>mu<strong>na</strong>soma</td><td>vous lisez</td></tr><tr><td>wao / bo</td><td>wa- / ba-</td><td>wa<strong>na</strong>soma</td><td>ils lisent</td></tr></tbody></table><p>Au Congo, on entend aussi <em>ba-</em> pour « ils » à Lubumbashi (<em>banasoma</em>). Le pronom (mimi, wewe…) est facultatif : <em>ninasoma</em> suffit.</p>"
+    },
+    {
+     "name": "15 verbes de base",
+     "html": "<table><thead><tr><th>Infinitif</th><th>Sens</th><th>Exemple au présent</th></tr></thead><tbody><tr><td>kusema</td><td>parler, dire</td><td>ninasema Kiswahili kidogo</td></tr><tr><td>kula</td><td>manger</td><td>ninakula</td></tr><tr><td>kunywa</td><td>boire</td><td>unakunywa maji</td></tr><tr><td>kwenda</td><td>aller</td><td>ninaenda (on dit <em>naenda</em>)</td></tr><tr><td>kuja</td><td>venir</td><td>anakuja</td></tr><tr><td>kufanya</td><td>faire</td><td>unafanya nini ?</td></tr><tr><td>kupenda</td><td>aimer</td><td>ninapenda muziki</td></tr><tr><td>kutaka</td><td>vouloir</td><td>ninataka maji</td></tr><tr><td>kujua</td><td>savoir</td><td>ninajua</td></tr><tr><td>kuona</td><td>voir</td><td>ninakuona (je te vois)</td></tr><tr><td>kusikia</td><td>entendre, comprendre</td><td>ninasikia</td></tr><tr><td>kulala</td><td>dormir</td><td>analala</td></tr><tr><td>kusoma</td><td>lire, étudier</td><td>tunasoma</td></tr><tr><td>kuandika</td><td>écrire</td><td>ninaandika</td></tr><tr><td>kufanya kazi</td><td>travailler</td><td>ninafanya kazi</td></tr></tbody></table><p>Les verbes d’une seule syllabe (<em>kula, kunywa</em>) et ceux commençant par une voyelle (<em>kwenda, kuisha</em>) gardent souvent le <em>ku</em> au présent : <em>ninakula</em>, <em>ninakunywa</em>.</p>"
+    },
+    {
+     "name": "La négation au présent",
+     "html": "<p>Le sujet change de forme, <em>-na-</em> disparaît et le verbe finit en <strong>-i</strong> au lieu de <em>-a</em>.</p><table><thead><tr><th>Positif</th><th>Négatif</th><th>Sens</th></tr></thead><tbody><tr><td>ninasoma</td><td><strong>si</strong>som<strong>i</strong></td><td>je ne lis pas</td></tr><tr><td>unasoma</td><td><strong>hu</strong>som<strong>i</strong></td><td>tu ne lis pas</td></tr><tr><td>anasoma</td><td><strong>ha</strong>som<strong>i</strong></td><td>il ne lit pas</td></tr><tr><td>tunasoma</td><td><strong>hatu</strong>som<strong>i</strong></td><td>nous ne lisons pas</td></tr><tr><td>munasoma</td><td><strong>ham</strong>som<strong>i</strong></td><td>vous ne lisez pas</td></tr><tr><td>wanasoma</td><td><strong>hawa</strong>som<strong>i</strong></td><td>ils ne lisent pas</td></tr></tbody></table><p>Exemples : <em>Sijui</em> = je ne sais pas. <em>Sisikii</em> = je ne comprends pas. <em>Sitaki</em> = je ne veux pas. Ces trois-là sont à connaître par cœur.</p><p>Au Congo, dans le langage familier, beaucoup de gens disent simplement <strong>hapana</strong> + verbe : <em>Mi hapana jua</em> = je ne sais pas. C’est compris, mais la forme ci-dessus est plus correcte.</p>"
+    },
+    {
+     "name": "Phrases clés pour la survie",
+     "html": "<ul><li>Ninasema Kiswahili kidogo = Je parle un peu swahili.</li><li>Sisikii, sema pole pole = Je ne comprends pas, parle lentement.</li><li>Unasema Kifransa ? = Tu parles français ?</li><li>Unafanya nini ? = Qu’est-ce que tu fais ?</li></ul>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : la structure sujet + na + racine, conjuguer <em>kusoma</em>.</li><li><strong>Jour 2</strong> : 8 premiers verbes, une phrase pour chacun.</li><li><strong>Jour 3</strong> : 7 verbes suivants.</li><li><strong>Jour 4</strong> : la négation, conjuguer 3 verbes au négatif.</li><li><strong>Jour 5</strong> : <em>sijui, sisikii, sitaki</em>, et phrases de survie.</li><li><strong>Jour 6</strong> : décrire ta journée en 6 phrases au présent.</li><li><strong>Jour 7</strong> : révision.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Conjugue <em>kupenda</em> à toutes les personnes.</li><li>Traduis : « Nous mangeons. » / « Ils ne boivent pas. »</li><li>Mets au négatif : <em>Anakuja</em>, <em>Tunataka</em>.</li><li>Traduis : « Je ne comprends pas, parle lentement. »</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "kusema",
+     "parler, dire"
+    ],
+    [
+     "kula",
+     "manger"
+    ],
+    [
+     "kunywa",
+     "boire"
+    ],
+    [
+     "kwenda",
+     "aller"
+    ],
+    [
+     "kuja",
+     "venir"
+    ],
+    [
+     "kufanya",
+     "faire"
+    ],
+    [
+     "kupenda",
+     "aimer"
+    ],
+    [
+     "kutaka",
+     "vouloir"
+    ],
+    [
+     "kujua",
+     "savoir"
+    ],
+    [
+     "kuona",
+     "voir"
+    ],
+    [
+     "kusikia",
+     "entendre, comprendre"
+    ],
+    [
+     "kulala",
+     "dormir"
+    ],
+    [
+     "kusoma",
+     "lire, étudier"
+    ],
+    [
+     "kuandika",
+     "écrire"
+    ],
+    [
+     "kufanya kazi",
+     "travailler"
+    ],
+    [
+     "sisomi",
+     "je ne lis pas"
+    ],
+    [
+     "husomi",
+     "tu ne lis pas"
+    ],
+    [
+     "hasomi",
+     "il ne lit pas"
+    ],
+    [
+     "hatusomi",
+     "nous ne lisons pas"
+    ],
+    [
+     "hamsomi",
+     "vous ne lisez pas"
+    ],
+    [
+     "hawasomi",
+     "ils ne lisent pas"
+    ],
+    [
+     "Ninasema Kiswahili kidogo",
+     "Je parle un peu swahili."
+    ],
+    [
+     "Sisikii, sema pole pole",
+     "Je ne comprends pas, parle lentement."
+    ],
+    [
+     "Unasema Kifransa ?",
+     "Tu parles français ?"
+    ],
+    [
+     "Unafanya nini ?",
+     "Qu’est-ce que tu fais ?"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "phase": 1,
+   "title": "Les personnes (classe mu-/wa-) et la famille",
+   "tag": "Comprendre le système des classes de noms avec la plus importante, celle des personnes, et parler de ta famille.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Comprendre le système des classes de noms avec la plus importante, celle des personnes, et parler de ta famille.</p>"
+    },
+    {
+     "name": "Le principe des classes",
+     "html": "<p>En swahili, chaque nom appartient à une « classe », reconnaissable à son préfixe. Le préfixe change au pluriel, et les adjectifs et verbes s’accordent avec lui. C’est le même principe qu’en lingala (<em>moto / bato</em>).</p>"
+    },
+    {
+     "name": "Classe des personnes : mu- au singulier, wa- (ou ba-) au pluriel",
+     "html": "<table><thead><tr><th>Singulier</th><th>Pluriel</th><th>Sens</th></tr></thead><tbody><tr><td>muntu (std : mtu)</td><td>watu (Lubumbashi : bantu)</td><td>personne(s)</td></tr><tr><td>mutoto (std : mtoto)</td><td>watoto (Lubumbashi : batoto)</td><td>enfant(s)</td></tr><tr><td>mwanamume / mubaba</td><td>wanaume</td><td>homme(s)</td></tr><tr><td>mwanamuke (std : mwanamke)</td><td>wanawake</td><td>femme(s)</td></tr><tr><td>mwalimu</td><td>walimu</td><td>enseignant(s)</td></tr><tr><td>mwanafunzi</td><td>wanafunzi</td><td>élève(s)</td></tr><tr><td>mugeni (std : mgeni)</td><td>wageni</td><td>invité(s), étranger(s)</td></tr><tr><td>mupishi</td><td>wapishi</td><td>cuisinier(s)</td></tr></tbody></table><p>Devant une voyelle, <em>mu-</em> devient <strong>mw-</strong> : <em>mwalimu</em>, <em>mwana</em>.</p>"
+    },
+    {
+     "name": "L’accord du verbe",
+     "html": "<p>Le verbe prend <strong>a-</strong> au singulier et <strong>wa-</strong> au pluriel :</p><ul><li>Mutoto <strong>a</strong>nakula = L’enfant mange.</li><li>Watoto <strong>wa</strong>nakula = Les enfants mangent.</li><li>Mwalimu <strong>a</strong>nasoma = L’enseignant lit.</li></ul>"
+    },
+    {
+     "name": "La famille (familia)",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>baba</td><td>père</td></tr><tr><td>mama</td><td>mère</td></tr><tr><td>mutoto / mwana</td><td>enfant, fils/fille</td></tr><tr><td>kaka</td><td>grand frère, frère</td></tr><tr><td>dada</td><td>sœur</td></tr><tr><td>ndugu</td><td>frère/sœur, cousin, parent proche</td></tr><tr><td>bibi / nyanya</td><td>grand-mère</td></tr><tr><td>babu / guka</td><td>grand-père (guka : Kivu)</td></tr><tr><td>bwana / mume</td><td>mari</td></tr><tr><td>bibi / muke</td><td>épouse</td></tr><tr><td>shangazi</td><td>tante paternelle</td></tr><tr><td>mjomba / noko</td><td>oncle maternel</td></tr><tr><td>mujukuu</td><td>petit-enfant</td></tr><tr><td>bibi arusi / bwana arusi</td><td>mariée / marié</td></tr></tbody></table>"
+    },
+    {
+     "name": "« Avoir » : kuwa na",
+     "html": "<p>Avoir se dit <strong>être avec</strong> : sujet + <em>na</em> (ou au Congo <em>niko na</em>).</p><ul><li>Nina kaka mbili / Niko na kaka mbili = J’ai deux frères.</li><li>Una watoto ? = As-tu des enfants ?</li><li>Sina dada = Je n’ai pas de sœur. (négatif : <em>sina, huna, hana, hatuna, hamna, hawana</em>)</li></ul>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : le principe des classes, la liste mu-/wa-.</li><li><strong>Jour 2</strong> : accord du verbe singulier/pluriel, 10 phrases.</li><li><strong>Jour 3</strong> : vocabulaire de la famille (1re moitié).</li><li><strong>Jour 4</strong> : vocabulaire de la famille (2e moitié).</li><li><strong>Jour 5</strong> : <em>nina / sina</em>, dire combien de frères et sœurs tu as.</li><li><strong>Jour 6</strong> : présenter ta famille en 8 phrases à l’écrit, puis à l’oral.</li><li><strong>Jour 7</strong> : révision semaines 3 et 4.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Mets au pluriel : <em>mutoto anakula</em>, <em>mwalimu anasoma</em>.</li><li>Traduis : « J’ai une sœur et deux frères. »</li><li>Traduis : « Mon père n’a pas de voiture. » (voiture = motoka / gari)</li><li>Présente trois membres de ta famille.</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "muntu (std : mtu) / watu (Lubumbashi : bantu)",
+     "personne(s)"
+    ],
+    [
+     "mutoto (std : mtoto) / watoto (Lubumbashi : batoto)",
+     "enfant(s)"
+    ],
+    [
+     "mwanamume / mubaba / wanaume",
+     "homme(s)"
+    ],
+    [
+     "mwanamuke (std : mwanamke) / wanawake",
+     "femme(s)"
+    ],
+    [
+     "mwalimu / walimu",
+     "enseignant(s)"
+    ],
+    [
+     "mwanafunzi / wanafunzi",
+     "élève(s)"
+    ],
+    [
+     "mugeni (std : mgeni) / wageni",
+     "invité(s), étranger(s)"
+    ],
+    [
+     "mupishi / wapishi",
+     "cuisinier(s)"
+    ],
+    [
+     "Mutoto anakula",
+     "L’enfant mange."
+    ],
+    [
+     "Watoto wanakula",
+     "Les enfants mangent."
+    ],
+    [
+     "Mwalimu anasoma",
+     "L’enseignant lit."
+    ],
+    [
+     "baba",
+     "père"
+    ],
+    [
+     "mama",
+     "mère"
+    ],
+    [
+     "mutoto / mwana",
+     "enfant, fils/fille"
+    ],
+    [
+     "kaka",
+     "grand frère, frère"
+    ],
+    [
+     "dada",
+     "sœur"
+    ],
+    [
+     "ndugu",
+     "frère/sœur, cousin, parent proche"
+    ],
+    [
+     "bibi / nyanya",
+     "grand-mère"
+    ],
+    [
+     "babu / guka",
+     "grand-père (guka : Kivu)"
+    ],
+    [
+     "bwana / mume",
+     "mari"
+    ],
+    [
+     "bibi / muke",
+     "épouse"
+    ],
+    [
+     "shangazi",
+     "tante paternelle"
+    ],
+    [
+     "mjomba / noko",
+     "oncle maternel"
+    ],
+    [
+     "mujukuu",
+     "petit-enfant"
+    ],
+    [
+     "bibi arusi / bwana arusi",
+     "mariée / marié"
+    ],
+    [
+     "Nina kaka mbili / Niko na kaka mbili",
+     "J’ai deux frères."
+    ],
+    [
+     "Una watoto ?",
+     "As-tu des enfants ?"
+    ],
+    [
+     "Sina dada",
+     "Je n’ai pas de sœur."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "phase": 2,
+   "title": "Les autres classes de noms, les adjectifs, les couleurs",
+   "tag": "Reconnaître les 5 grandes classes de noms et accorder un adjectif (« un grand arbre », « de belles chaises »).",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Reconnaître les 5 grandes classes de noms et accorder un adjectif (« un grand arbre », « de belles chaises »).</p>"
+    },
+    {
+     "name": "Les 5 classes à connaître",
+     "html": "<table><thead><tr><th>Classe</th><th>Singulier → pluriel</th><th>Exemples</th><th>Contenu typique</th></tr></thead><tbody><tr><td>Personnes</td><td>mu- → wa-</td><td>muntu → watu</td><td>êtres humains</td></tr><tr><td>Arbres, objets longs</td><td>mu- → mi-</td><td>muti → miti (arbre), mukate → mikate (pain)</td><td>plantes, objets</td></tr><tr><td>Choses</td><td>ki- → bi- (std : vi-)</td><td>kiti → biti (chaise), kitabu → bitabu (livre), kintu → bintu (chose)</td><td>objets, langues</td></tr><tr><td>Fruits, mots en ji-/ma-</td><td>ji- ou rien → ma-</td><td>jicho → macho (œil), tunda → matunda (fruit), jina → majina</td><td>fruits, parties du corps, grandes choses</td></tr><tr><td>Animaux et emprunts</td><td>n- → n- (pas de changement)</td><td>nyumba (maison/maisons), ndizi (banane), motoka, simu</td><td>animaux, mots empruntés</td></tr></tbody></table><p>La classe des choses en <strong>bi-</strong> est l’une des marques du swahili congolais : <em>bintu</em> au lieu de <em>vitu</em>, <em>bitabu</em> au lieu de <em>vitabu</em>.</p><p>Les noms de langues sont en <strong>ki-</strong> : <em>Kiswahili, Kifransa, Kilingala, Kiingereza</em> (anglais).</p>"
+    },
+    {
+     "name": "Les adjectifs",
+     "html": "<p>L’adjectif se place <strong>après</strong> le nom et prend le préfixe de sa classe.</p><table><thead><tr><th>Racine</th><th>Sens</th><th>Personnes (mu/wa)</th><th>Arbres (mu/mi)</th><th>Choses (ki/bi)</th><th>Classe N</th></tr></thead><tbody><tr><td>-zuri</td><td>beau, bon</td><td>muzuri / wazuri</td><td>muzuri / mizuri</td><td>kizuri / bizuri</td><td>nzuri</td></tr><tr><td>-baya</td><td>mauvais</td><td>mubaya / wabaya</td><td>mubaya / mibaya</td><td>kibaya / bibaya</td><td>mbaya</td></tr><tr><td>-kubwa</td><td>grand</td><td>mukubwa / wakubwa</td><td>mukubwa / mikubwa</td><td>kikubwa / bikubwa</td><td>kubwa</td></tr><tr><td>-dogo</td><td>petit</td><td>mudogo / wadogo</td><td>mudogo / midogo</td><td>kidogo / bidogo</td><td>ndogo</td></tr><tr><td>-refu</td><td>long, haut</td><td>murefu / warefu</td><td>murefu / mirefu</td><td>kirefu / birefu</td><td>ndefu</td></tr><tr><td>-pya</td><td>neuf</td><td>mupya / wapya</td><td>mupya / mipya</td><td>kipya / bipya</td><td>mpya</td></tr></tbody></table><p>Exemples :</p><ul><li>mutoto mudogo = un petit enfant ; watoto wadogo = des petits enfants</li><li>muti murefu = un grand arbre ; miti mirefu = de grands arbres</li><li>kiti kizuri = une belle chaise ; biti bizuri = de belles chaises</li><li>nyumba kubwa = une grande maison / de grandes maisons</li></ul><p>Au Congo, beaucoup de gens disent simplement <em>muzuri</em> pour tout : <em>nyumba muzuri</em>. C’est compris, mais l’accord fait plus soigné.</p>"
+    },
+    {
+     "name": "Les couleurs (rangi)",
+     "html": "<table><thead><tr><th>Swahili</th><th>Couleur</th></tr></thead><tbody><tr><td>-eupe (mweupe, nyeupe)</td><td>blanc</td></tr><tr><td>-eusi (mweusi, nyeusi)</td><td>noir</td></tr><tr><td>-ekundu (mwekundu, nyekundu)</td><td>rouge</td></tr><tr><td>kijani / vert</td><td>vert</td></tr><tr><td>manjano / jaune</td><td>jaune</td></tr><tr><td>bleu / buluu</td><td>bleu</td></tr><tr><td>rangi ya machungwa</td><td>orange</td></tr></tbody></table><p>Les mots invariables (kijani, bleu) ne s’accordent pas : <em>motoka bleu</em>, <em>nguo kijani</em> (habit vert).</p>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : classes mu-/mi- et ki-/bi-.</li><li><strong>Jour 2</strong> : classes ji-/ma- et n-.</li><li><strong>Jour 3</strong> : les 6 adjectifs, accord avec les personnes et les choses.</li><li><strong>Jour 4</strong> : accord avec les autres classes.</li><li><strong>Jour 5</strong> : les couleurs.</li><li><strong>Jour 6</strong> : décrire ta chambre en 8 phrases (objets + adjectifs + couleurs).</li><li><strong>Jour 7</strong> : révision.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Mets au pluriel : <em>kiti kidogo</em>, <em>muti mukubwa</em>, <em>jicho</em>.</li><li>Traduis : « une belle maison », « de grands livres ».</li><li>Traduis : « L’enfant a un livre neuf. »</li><li>De quelle classe est <em>kikombe</em> (tasse) ? Donne son pluriel congolais.</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "-zuri",
+     "beau, bon"
+    ],
+    [
+     "-baya",
+     "mauvais"
+    ],
+    [
+     "-kubwa",
+     "grand"
+    ],
+    [
+     "-dogo",
+     "petit"
+    ],
+    [
+     "-refu",
+     "long, haut"
+    ],
+    [
+     "-pya",
+     "neuf"
+    ],
+    [
+     "mutoto mudogo",
+     "un petit enfant ; watoto wadogo = des petits enfants"
+    ],
+    [
+     "muti murefu",
+     "un grand arbre ; miti mirefu = de grands arbres"
+    ],
+    [
+     "kiti kizuri",
+     "une belle chaise ; biti bizuri = de belles chaises"
+    ],
+    [
+     "nyumba kubwa",
+     "une grande maison / de grandes maisons"
+    ],
+    [
+     "-eupe (mweupe, nyeupe)",
+     "blanc"
+    ],
+    [
+     "-eusi (mweusi, nyeusi)",
+     "noir"
+    ],
+    [
+     "-ekundu (mwekundu, nyekundu)",
+     "rouge"
+    ],
+    [
+     "kijani / vert",
+     "vert"
+    ],
+    [
+     "manjano / jaune",
+     "jaune"
+    ],
+    [
+     "bleu / buluu",
+     "bleu"
+    ],
+    [
+     "rangi ya machungwa",
+     "orange"
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "phase": 2,
+   "title": "Le passé, les jours, l’heure",
+   "tag": "Raconter ce que tu as fait hier, dire le jour et l’heure.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Raconter ce que tu as fait hier, dire le jour et l’heure.</p>"
+    },
+    {
+     "name": "Le passé : -li-",
+     "html": "<p>On remplace <em>-na-</em> par <strong>-li-</strong>.</p><table><thead><tr><th>Présent</th><th>Passé</th><th>Sens</th></tr></thead><tbody><tr><td>ninakula</td><td>ni<strong>li</strong>kula</td><td>j’ai mangé</td></tr><tr><td>unaenda</td><td>u<strong>li</strong>enda</td><td>tu es allé</td></tr><tr><td>anasoma</td><td>a<strong>li</strong>soma</td><td>il a lu</td></tr><tr><td>tunafanya kazi</td><td>tu<strong>li</strong>fanya kazi</td><td>nous avons travaillé</td></tr><tr><td>wanakuja</td><td>wa<strong>li</strong>kuja</td><td>ils sont venus</td></tr></tbody></table>"
+    },
+    {
+     "name": "Le passé négatif : -ku-",
+     "html": "<p>Préfixe négatif (si-, hu-, ha-, hatu-, ham-, hawa-) + <strong>-ku-</strong> + verbe en <strong>-a</strong> (pas en -i).</p><ul><li>Sikula = je n’ai pas mangé.</li><li>Hukuenda = tu n’es pas allé.</li><li>Hatukufanya kazi = nous n’avons pas travaillé.</li></ul>"
+    },
+    {
+     "name": "Le « déjà » : -me-",
+     "html": "<p><strong>-me-</strong> indique une action terminée dont le résultat compte maintenant.</p><ul><li>Nimeshiba = J’ai assez mangé (je suis rassasié).</li><li>Amefika = Il est arrivé (il est là).</li><li>Nimechoka = Je suis fatigué.</li></ul><p>Négation : <strong>bado</strong> (pas encore). <em>Bado sijakula</em> = Je n’ai pas encore mangé. Au Congo on dit souvent juste <em>Bado !</em></p>"
+    },
+    {
+     "name": "Les mots du temps",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>leo</td><td>aujourd’hui</td></tr><tr><td>jana</td><td>hier</td></tr><tr><td>juzi</td><td>avant-hier</td></tr><tr><td>kesho</td><td>demain</td></tr><tr><td>kesho kutwa</td><td>après-demain</td></tr><tr><td>sasa / sasa hivi</td><td>maintenant / tout de suite</td></tr><tr><td>zamani</td><td>autrefois</td></tr><tr><td>wiki</td><td>semaine</td></tr><tr><td>mwezi</td><td>mois</td></tr><tr><td>mwaka</td><td>année</td></tr></tbody></table>"
+    },
+    {
+     "name": "Les jours de la semaine",
+     "html": "<p>Les jours se comptent à partir du samedi. Au Congo on utilise aussi beaucoup les noms français (<em>lundi, mardi</em>…).</p><table><thead><tr><th>Swahili</th><th>Jour</th></tr></thead><tbody><tr><td>Jumatatu</td><td>lundi</td></tr><tr><td>Jumanne</td><td>mardi</td></tr><tr><td>Jumatano</td><td>mercredi</td></tr><tr><td>Alhamisi</td><td>jeudi</td></tr><tr><td>Ijumaa</td><td>vendredi</td></tr><tr><td>Jumamosi</td><td>samedi</td></tr><tr><td>Jumapili</td><td>dimanche</td></tr></tbody></table>"
+    },
+    {
+     "name": "L’heure",
+     "html": "<p>Au Congo, l’heure se dit le plus souvent <strong>en français</strong> : <em>Iko saa huit</em> = il est 8 h. <em>Saa ngapi ?</em> = Quelle heure est-il ?</p><p>L’heure swahilie traditionnelle (qui commence à 6 h du matin : <em>saa moja</em> = 7 h) existe surtout en Tanzanie et au Kenya. À l’est du Congo tu l’entendras parfois, mais l’heure française suffit.</p><ul><li>Saa ngapi sasa ? = Quelle heure est-il maintenant ?</li><li>Tutaonana saa kumi = On se voit à 10 h (heure française au Congo).</li></ul>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : le passé en -li-, 10 phrases sur hier.</li><li><strong>Jour 2</strong> : le passé négatif.</li><li><strong>Jour 3</strong> : -me- et bado.</li><li><strong>Jour 4</strong> : mots du temps et jours.</li><li><strong>Jour 5</strong> : l’heure.</li><li><strong>Jour 6</strong> : raconter ton week-end en 8 phrases.</li><li><strong>Jour 7</strong> : révision semaines 5 et 6.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Mets au passé : <em>ninasoma</em>, <em>wanakula</em>, <em>tunaenda</em>.</li><li>Traduis : « Hier je n’ai pas travaillé. »</li><li>Traduis : « Il est arrivé. » / « Je n’ai pas encore mangé. »</li><li>Quel jour vient après Jumatano ?</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "nilikula",
+     "j’ai mangé"
+    ],
+    [
+     "ulienda",
+     "tu es allé"
+    ],
+    [
+     "alisoma",
+     "il a lu"
+    ],
+    [
+     "tulifanya kazi",
+     "nous avons travaillé"
+    ],
+    [
+     "walikuja",
+     "ils sont venus"
+    ],
+    [
+     "Sikula",
+     "je n’ai pas mangé."
+    ],
+    [
+     "Hukuenda",
+     "tu n’es pas allé."
+    ],
+    [
+     "Hatukufanya kazi",
+     "nous n’avons pas travaillé."
+    ],
+    [
+     "Nimeshiba",
+     "J’ai assez mangé (je suis rassasié)."
+    ],
+    [
+     "Amefika",
+     "Il est arrivé (il est là)."
+    ],
+    [
+     "Nimechoka",
+     "Je suis fatigué."
+    ],
+    [
+     "leo",
+     "aujourd’hui"
+    ],
+    [
+     "jana",
+     "hier"
+    ],
+    [
+     "juzi",
+     "avant-hier"
+    ],
+    [
+     "kesho",
+     "demain"
+    ],
+    [
+     "kesho kutwa",
+     "après-demain"
+    ],
+    [
+     "sasa / sasa hivi",
+     "maintenant / tout de suite"
+    ],
+    [
+     "zamani",
+     "autrefois"
+    ],
+    [
+     "wiki",
+     "semaine"
+    ],
+    [
+     "mwezi",
+     "mois"
+    ],
+    [
+     "mwaka",
+     "année"
+    ],
+    [
+     "Jumatatu",
+     "lundi"
+    ],
+    [
+     "Jumanne",
+     "mardi"
+    ],
+    [
+     "Jumatano",
+     "mercredi"
+    ],
+    [
+     "Alhamisi",
+     "jeudi"
+    ],
+    [
+     "Ijumaa",
+     "vendredi"
+    ],
+    [
+     "Jumamosi",
+     "samedi"
+    ],
+    [
+     "Jumapili",
+     "dimanche"
+    ],
+    [
+     "Saa ngapi sasa ?",
+     "Quelle heure est-il maintenant ?"
+    ],
+    [
+     "Tutaonana saa kumi",
+     "On se voit à 10 h (heure française au Congo)."
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "phase": 2,
+   "title": "Le futur, le marché, l’argent, les grands nombres",
+   "tag": "Dire ce que tu vas faire, acheter au marché, demander et discuter un prix.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Dire ce que tu vas faire, acheter au marché, demander et discuter un prix.</p>"
+    },
+    {
+     "name": "Le futur : -ta-",
+     "html": "<p>On remplace <em>-na-</em> par <strong>-ta-</strong>.</p><ul><li>Nitakula = je mangerai, je vais manger.</li><li>Utakuja kesho ? = Tu viendras demain ?</li><li>Tutaenda sokoni = Nous irons au marché.</li></ul><p>Négation : préfixe négatif + <strong>-ta-</strong> + verbe en <em>-a</em>.</p><ul><li>Sitakuja = je ne viendrai pas.</li><li>Hatutaenda = nous n’irons pas.</li></ul><p>Récapitulatif des temps vus :</p><table><thead><tr><th>Temps</th><th>Marque</th><th>Exemple</th><th>Négatif</th></tr></thead><tbody><tr><td>Présent</td><td>-na-</td><td>ninasoma</td><td>sisomi</td></tr><tr><td>Passé</td><td>-li-</td><td>nilisoma</td><td>sikusoma</td></tr><tr><td>Déjà fait</td><td>-me-</td><td>nimesoma</td><td>sijasoma</td></tr><tr><td>Futur</td><td>-ta-</td><td>nitasoma</td><td>sitasoma</td></tr></tbody></table>"
+    },
+    {
+     "name": "Les grands nombres",
+     "html": "<table><thead><tr><th>Nombre</th><th>Swahili (Congo)</th><th>Standard</th></tr></thead><tbody><tr><td>20</td><td>makumi mbili</td><td>ishirini</td></tr><tr><td>30</td><td>makumi tatu</td><td>thelathini</td></tr><tr><td>40</td><td>makumi ine</td><td>arobaini</td></tr><tr><td>50</td><td>makumi tano</td><td>hamsini</td></tr><tr><td>100</td><td>mia moja</td><td>mia moja</td></tr><tr><td>200</td><td>mia mbili</td><td>mia mbili</td></tr><tr><td>500</td><td>mia tano</td><td>mia tano</td></tr><tr><td>1 000</td><td>elfu moja / mille</td><td>elfu moja</td></tr><tr><td>5 000</td><td>elfu tano / cinq mille</td><td>elfu tano</td></tr></tbody></table><p>Exemple : 35 = <em>makumi tatu na tano</em>. 250 = <em>mia mbili na makumi tano</em>.</p><p>Sur les marchés de Goma ou Bukavu, les prix se disent très souvent en français (<em>deux mille francs</em>) ou en dollars (<em>dolari tano</em> = 5 dollars).</p>"
+    },
+    {
+     "name": "Au marché (sokoni)",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>soko</td><td>marché</td></tr><tr><td>kununua</td><td>acheter</td></tr><tr><td>kuuza</td><td>vendre</td></tr><tr><td>bei</td><td>prix</td></tr><tr><td>pesa / makuta / franga</td><td>argent / francs</td></tr><tr><td>dolari</td><td>dollar</td></tr><tr><td>ghali / bei kali</td><td>cher</td></tr><tr><td>rahisi</td><td>bon marché</td></tr><tr><td>punguza</td><td>baisse (le prix)</td></tr><tr><td>kilo</td><td>kilo</td></tr><tr><td>ndizi</td><td>banane(s)</td></tr><tr><td>nyanya</td><td>tomate(s)</td></tr><tr><td>viazi / biazi</td><td>pommes de terre</td></tr><tr><td>mchele / muceri</td><td>riz</td></tr><tr><td>unga</td><td>farine (de maïs, de manioc)</td></tr><tr><td>samaki</td><td>poisson</td></tr><tr><td>nyama</td><td>viande</td></tr></tbody></table>"
+    },
+    {
+     "name": "Phrases pour acheter",
+     "html": "<ul><li>Hii ni bei gani ? / Iko bei gani ? = C’est combien ?</li><li>Iko ghali sana ! = C’est trop cher !</li><li>Punguza kidogo = Baisse un peu.</li><li>Nataka kilo moja ya nyanya = Je veux un kilo de tomates.</li><li>Nipe ndizi tano = Donne-moi cinq bananes.</li><li>Sina pesa ya kutosha = Je n’ai pas assez d’argent.</li><li>Ni sawa, nitanunua = D’accord, je vais acheter.</li></ul>"
+    },
+    {
+     "name": "Dialogue au marché",
+     "html": "<div class=\"box model\"><p><strong>Stan :</strong> Jambo mama ! Nyanya iko bei gani ?<br><strong>Mama :</strong> Kilo moja ni franga elfu tatu.<br><strong>Stan :</strong> Iko ghali sana ! Punguza kidogo.<br><strong>Mama :</strong> Sawa, elfu mbili na mia tano.<br><strong>Stan :</strong> Sawa. Nipe kilo mbili.<br><strong>Mama :</strong> Asante sana, karibu tena !</p></div>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : futur et futur négatif.</li><li><strong>Jour 2</strong> : récapitulatif des 4 temps, conjuguer <em>kununua</em> à chacun.</li><li><strong>Jour 3</strong> : nombres de 20 à 1 000.</li><li><strong>Jour 4</strong> : vocabulaire du marché.</li><li><strong>Jour 5</strong> : phrases pour acheter et négocier.</li><li><strong>Jour 6</strong> : jouer le dialogue, puis inventer un autre achat.</li><li><strong>Jour 7</strong> : révision.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Mets au futur : <em>ninaenda</em>, <em>wanakuja</em>.</li><li>Écris en lettres : 45, 300, 2 000.</li><li>Traduis : « C’est combien, le poisson ? C’est trop cher. »</li><li>Traduis : « Demain je n’irai pas au marché. »</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "Nitakula",
+     "je mangerai, je vais manger."
+    ],
+    [
+     "Utakuja kesho ?",
+     "Tu viendras demain ?"
+    ],
+    [
+     "Tutaenda sokoni",
+     "Nous irons au marché."
+    ],
+    [
+     "Sitakuja",
+     "je ne viendrai pas."
+    ],
+    [
+     "Hatutaenda",
+     "nous n’irons pas."
+    ],
+    [
+     "makumi mbili",
+     "20"
+    ],
+    [
+     "makumi tatu",
+     "30"
+    ],
+    [
+     "makumi ine",
+     "40"
+    ],
+    [
+     "makumi tano",
+     "50"
+    ],
+    [
+     "mia moja",
+     "100"
+    ],
+    [
+     "mia mbili",
+     "200"
+    ],
+    [
+     "mia tano",
+     "500"
+    ],
+    [
+     "elfu moja / mille",
+     "1 000"
+    ],
+    [
+     "elfu tano / cinq mille",
+     "5 000"
+    ],
+    [
+     "soko",
+     "marché"
+    ],
+    [
+     "kununua",
+     "acheter"
+    ],
+    [
+     "kuuza",
+     "vendre"
+    ],
+    [
+     "bei",
+     "prix"
+    ],
+    [
+     "pesa / makuta / franga",
+     "argent / francs"
+    ],
+    [
+     "dolari",
+     "dollar"
+    ],
+    [
+     "ghali / bei kali",
+     "cher"
+    ],
+    [
+     "rahisi",
+     "bon marché"
+    ],
+    [
+     "punguza",
+     "baisse (le prix)"
+    ],
+    [
+     "kilo",
+     "kilo"
+    ],
+    [
+     "ndizi",
+     "banane(s)"
+    ],
+    [
+     "nyanya",
+     "tomate(s)"
+    ],
+    [
+     "viazi / biazi",
+     "pommes de terre"
+    ],
+    [
+     "mchele / muceri",
+     "riz"
+    ],
+    [
+     "unga",
+     "farine (de maïs, de manioc)"
+    ],
+    [
+     "samaki",
+     "poisson"
+    ],
+    [
+     "nyama",
+     "viande"
+    ],
+    [
+     "Hii ni bei gani ? / Iko bei gani ?",
+     "C’est combien ?"
+    ],
+    [
+     "Iko ghali sana !",
+     "C’est trop cher !"
+    ],
+    [
+     "Punguza kidogo",
+     "Baisse un peu."
+    ],
+    [
+     "Nataka kilo moja ya nyanya",
+     "Je veux un kilo de tomates."
+    ],
+    [
+     "Nipe ndizi tano",
+     "Donne-moi cinq bananes."
+    ],
+    [
+     "Sina pesa ya kutosha",
+     "Je n’ai pas assez d’argent."
+    ],
+    [
+     "Ni sawa, nitanunua",
+     "D’accord, je vais acheter."
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "phase": 2,
+   "title": "Les possessifs, la maison, la nourriture",
+   "tag": "Dire « mon, ton, son… », décrire ton logement et parler de ce que tu manges.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Dire « mon, ton, son… », décrire ton logement et parler de ce que tu manges.</p>"
+    },
+    {
+     "name": "Les possessifs",
+     "html": "<p>En swahili standard, le possessif s’accorde avec la classe de l’objet possédé. Au Congo, on simplifie beaucoup.</p><table><thead><tr><th>Fr.</th><th>Racine</th><th>Avec nyumba (classe N)</th><th>Avec kitabu (classe ki)</th><th>Lubumbashi (pour tout)</th></tr></thead><tbody><tr><td>mon</td><td>-angu</td><td>nyumba yangu</td><td>kitabu changu</td><td>ya mi</td></tr><tr><td>ton</td><td>-ako</td><td>nyumba yako</td><td>kitabu chako</td><td>ya we</td></tr><tr><td>son</td><td>-ake</td><td>nyumba yake</td><td>kitabu chake</td><td>ya ye</td></tr><tr><td>notre</td><td>-etu</td><td>nyumba yetu</td><td>kitabu chetu</td><td>ya sisi</td></tr><tr><td>votre</td><td>-enu</td><td>nyumba yenu</td><td>kitabu chenu</td><td>ya nyinyi</td></tr><tr><td>leur</td><td>-ao</td><td>nyumba yao</td><td>kitabu chao</td><td>ya bo</td></tr></tbody></table><p>À Goma et Bukavu, beaucoup de gens utilisent <strong>y-</strong> pour presque tout : <em>kitabu yangu, mutoto yangu</em>. C’est la solution la plus simple pour toi : <strong>yangu, yako, yake, yetu, yenu, yao</strong> sont compris partout.</p><p>Pour les personnes, le standard dit <em>rafiki yangu, mama yangu, baba yake</em> : là, <em>y-</em> est correct aussi.</p>"
+    },
+    {
+     "name": "« De » : ya",
+     "html": "<p><strong>ya</strong> relie deux noms (comme « de ») : <em>nyumba ya Amani</em> = la maison d’Amani. <em>Chai ya maziwa</em> = thé au lait.</p>"
+    },
+    {
+     "name": "La maison (nyumba)",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>nyumba</td><td>maison</td></tr><tr><td>chumba / chambre</td><td>pièce, chambre</td></tr><tr><td>jikoni / cuisine</td><td>cuisine</td></tr><tr><td>choo / WC</td><td>toilettes</td></tr><tr><td>mlango / mulango</td><td>porte</td></tr><tr><td>dirisha</td><td>fenêtre</td></tr><tr><td>kitanda (pl. bitanda)</td><td>lit</td></tr><tr><td>meza</td><td>table</td></tr><tr><td>kiti (pl. biti)</td><td>chaise</td></tr><tr><td>umeme / courant</td><td>électricité</td></tr><tr><td>maji</td><td>eau</td></tr><tr><td>ufunguo / clé</td><td>clé</td></tr></tbody></table><ul><li>Nyumba yangu iko na chumba tatu = Ma maison a trois pièces.</li><li>Choo iko wapi ? = Où sont les toilettes ?</li><li>Umeme haiko = Il n’y a pas de courant.</li></ul>"
+    },
+    {
+     "name": "La nourriture (chakula)",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>chakula</td><td>nourriture, repas</td></tr><tr><td>bugali (std : ugali)</td><td>pâte de maïs ou de manioc</td></tr><tr><td>sombe</td><td>feuilles de manioc (pondu en lingala)</td></tr><tr><td>maharagi (std : maharage)</td><td>haricots</td></tr><tr><td>mchele / muceri ; wali</td><td>riz cru ; riz cuit</td></tr><tr><td>nyama</td><td>viande</td></tr><tr><td>kuku</td><td>poulet</td></tr><tr><td>samaki / sambaza</td><td>poisson / petits poissons du lac Kivu</td></tr><tr><td>mukate (std : mkate)</td><td>pain</td></tr><tr><td>mayai</td><td>œufs</td></tr><tr><td>matunda</td><td>fruits</td></tr><tr><td>chai</td><td>thé</td></tr><tr><td>kahawa</td><td>café</td></tr><tr><td>maziwa</td><td>lait</td></tr><tr><td>sukari</td><td>sucre</td></tr><tr><td>chumvi</td><td>sel</td></tr><tr><td>pilipili</td><td>piment</td></tr></tbody></table>"
+    },
+    {
+     "name": "Phrases au restaurant ou à table",
+     "html": "<ul><li>Niko na njaa = J’ai faim. / Niko na kiu = J’ai soif.</li><li>Nataka bugali na sombe = Je veux du bugali avec du sombe.</li><li>Chakula iko tamu sana ! = La nourriture est très bonne !</li><li>Nimeshiba, asante = J’ai assez mangé, merci.</li><li>Lete maji, tafadhali = Apporte de l’eau, s’il te plaît.</li></ul>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : les possessifs (forme simple en y-).</li><li><strong>Jour 2</strong> : <em>ya</em> entre deux noms, 10 exemples.</li><li><strong>Jour 3</strong> : vocabulaire de la maison.</li><li><strong>Jour 4</strong> : vocabulaire de la nourriture.</li><li><strong>Jour 5</strong> : phrases à table.</li><li><strong>Jour 6</strong> : décrire ton logement et ton repas préféré en 10 phrases.</li><li><strong>Jour 7</strong> : révision semaines 7 et 8.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Traduis : « ma maison », « ton ami », « leur enfant ».</li><li>Traduis : « la voiture de mon père ».</li><li>Traduis : « J’ai faim, je veux du riz et du poulet. »</li><li>Traduis : « Où est la clé ? »</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "nyumba",
+     "maison"
+    ],
+    [
+     "chumba / chambre",
+     "pièce, chambre"
+    ],
+    [
+     "jikoni / cuisine",
+     "cuisine"
+    ],
+    [
+     "choo / WC",
+     "toilettes"
+    ],
+    [
+     "mlango / mulango",
+     "porte"
+    ],
+    [
+     "dirisha",
+     "fenêtre"
+    ],
+    [
+     "kitanda (pl. bitanda)",
+     "lit"
+    ],
+    [
+     "meza",
+     "table"
+    ],
+    [
+     "kiti (pl. biti)",
+     "chaise"
+    ],
+    [
+     "umeme / courant",
+     "électricité"
+    ],
+    [
+     "maji",
+     "eau"
+    ],
+    [
+     "ufunguo / clé",
+     "clé"
+    ],
+    [
+     "Nyumba yangu iko na chumba tatu",
+     "Ma maison a trois pièces."
+    ],
+    [
+     "Choo iko wapi ?",
+     "Où sont les toilettes ?"
+    ],
+    [
+     "Umeme haiko",
+     "Il n’y a pas de courant."
+    ],
+    [
+     "chakula",
+     "nourriture, repas"
+    ],
+    [
+     "bugali (std : ugali)",
+     "pâte de maïs ou de manioc"
+    ],
+    [
+     "sombe",
+     "feuilles de manioc (pondu en lingala)"
+    ],
+    [
+     "maharagi (std : maharage)",
+     "haricots"
+    ],
+    [
+     "mchele / muceri ; wali",
+     "riz cru ; riz cuit"
+    ],
+    [
+     "nyama",
+     "viande"
+    ],
+    [
+     "kuku",
+     "poulet"
+    ],
+    [
+     "samaki / sambaza",
+     "poisson / petits poissons du lac Kivu"
+    ],
+    [
+     "mukate (std : mkate)",
+     "pain"
+    ],
+    [
+     "mayai",
+     "œufs"
+    ],
+    [
+     "matunda",
+     "fruits"
+    ],
+    [
+     "chai",
+     "thé"
+    ],
+    [
+     "kahawa",
+     "café"
+    ],
+    [
+     "maziwa",
+     "lait"
+    ],
+    [
+     "sukari",
+     "sucre"
+    ],
+    [
+     "chumvi",
+     "sel"
+    ],
+    [
+     "pilipili",
+     "piment"
+    ],
+    [
+     "Niko na njaa",
+     "J’ai faim. / Niko na kiu = J’ai soif."
+    ],
+    [
+     "Nataka bugali na sombe",
+     "Je veux du bugali avec du sombe."
+    ],
+    [
+     "Chakula iko tamu sana !",
+     "La nourriture est très bonne !"
+    ],
+    [
+     "Nimeshiba, asante",
+     "J’ai assez mangé, merci."
+    ],
+    [
+     "Lete maji, tafadhali",
+     "Apporte de l’eau, s’il te plaît."
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "phase": 3,
+   "title": "Poser des questions, se déplacer, la ville",
+   "tag": "Poser toutes les questions de base, demander ton chemin, prendre un taxi ou une moto.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Poser toutes les questions de base, demander ton chemin, prendre un taxi ou une moto.</p>"
+    },
+    {
+     "name": "Les mots interrogatifs",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th><th>Exemple</th></tr></thead><tbody><tr><td>nani ?</td><td>qui ?</td><td>Huyu ni nani ? = Qui est-ce ?</td></tr><tr><td>nini ?</td><td>quoi ?</td><td>Unataka nini ? = Que veux-tu ?</td></tr><tr><td>wapi ?</td><td>où ?</td><td>Unaenda wapi ? = Où vas-tu ?</td></tr><tr><td>lini ?</td><td>quand ?</td><td>Utakuja lini ? = Quand viendras-tu ?</td></tr><tr><td>kwa nini ?</td><td>pourquoi ?</td><td>Kwa nini unacheka ? = Pourquoi ris-tu ?</td></tr><tr><td>namna gani ? / vipi ?</td><td>comment ?</td><td>Namna gani ? = Comment ça ?</td></tr><tr><td>ngapi ?</td><td>combien ?</td><td>Watoto wangapi ? = Combien d’enfants ?</td></tr><tr><td>gani ?</td><td>quel ?</td><td>Bei gani ? = Quel prix ?</td></tr><tr><td>je ?</td><td>(question oui/non)</td><td>Je, unasema Kifransa ? = Parles-tu français ?</td></tr></tbody></table><p>Les mots interrogatifs se placent <strong>après</strong> le verbe : <em>Unaenda wapi ?</em> (litt. « tu vas où ? »). Au Congo, <em>je</em> est rare : on monte simplement la voix à la fin, comme en français oral.</p><p><em>Namna gani ?</em> est aussi une salutation très congolaise = « Comment ça va ? ».</p>"
+    },
+    {
+     "name": "Les lieux en ville",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>mji / muji</td><td>ville</td></tr><tr><td>njia / barabara</td><td>chemin / route</td></tr><tr><td>soko</td><td>marché</td></tr><tr><td>duka / boutique</td><td>magasin</td></tr><tr><td>hospitali / hôpital</td><td>hôpital</td></tr><tr><td>shule / école</td><td>école</td></tr><tr><td>kanisa / église</td><td>église</td></tr><tr><td>benki / banque</td><td>banque</td></tr><tr><td>hoteli</td><td>hôtel, restaurant</td></tr><tr><td>kituo / parking</td><td>arrêt, gare routière</td></tr><tr><td>ziwa</td><td>lac (ziwa Kivu)</td></tr><tr><td>mupaka / frontière</td><td>frontière</td></tr></tbody></table><p>Au Congo, on prend souvent un <strong>taxi-moto</strong> (<em>moto</em>) ou un <strong>bus</strong> (<em>bisi</em>). À Goma et Bukavu, <em>moto</em> est le transport le plus courant.</p>"
+    },
+    {
+     "name": "Les directions",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>kwenda moja kwa moja / tout droit</td><td>aller tout droit</td></tr><tr><td>kulia / droite</td><td>à droite</td></tr><tr><td>kushoto / gauche</td><td>à gauche</td></tr><tr><td>karibu</td><td>près</td></tr><tr><td>mbali</td><td>loin</td></tr><tr><td>mbele ya</td><td>devant</td></tr><tr><td>nyuma ya</td><td>derrière</td></tr><tr><td>kando ya / pembeni ya</td><td>à côté de</td></tr><tr><td>hapa / pale</td><td>ici / là-bas</td></tr></tbody></table>"
+    },
+    {
+     "name": "Les lieux en -ni",
+     "html": "<p>Ajouter <strong>-ni</strong> à un nom signifie « à, dans, vers » : <em>soko</em> → <strong>sokoni</strong> (au marché), <em>nyumba</em> → <strong>nyumbani</strong> (à la maison), <em>mji</em> → <strong>mjini</strong> (en ville), <em>shule</em> → <strong>shuleni</strong> (à l’école).</p>"
+    },
+    {
+     "name": "Phrases pour se déplacer",
+     "html": "<ul><li>Soko iko wapi ? = Où est le marché ?</li><li>Iko mbali ? = C’est loin ?</li><li>Nataka kwenda mjini = Je veux aller en ville.</li><li>Moto ! Nipeleke Birere, bei gani ? = Moto ! Emmène-moi à Birere, c’est combien ?</li><li>Simama hapa = Arrête-toi ici.</li><li>Nimepotea = Je suis perdu.</li></ul>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : les 9 mots interrogatifs, une question pour chacun.</li><li><strong>Jour 2</strong> : lieux de la ville.</li><li><strong>Jour 3</strong> : directions.</li><li><strong>Jour 4</strong> : la terminaison -ni.</li><li><strong>Jour 5</strong> : phrases de transport (moto, bus, taxi).</li><li><strong>Jour 6</strong> : écrire un dialogue où tu demandes ton chemin.</li><li><strong>Jour 7</strong> : révision.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Traduis : « Où vas-tu ? » / « Quand viendras-tu ? »</li><li>Traduis : « L’hôpital est loin ? Non, c’est près, à droite. »</li><li>Traduis : « Je vais à la maison. »</li><li>Pose 3 questions à quelqu’un que tu rencontres.</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "nani ?",
+     "qui ?"
+    ],
+    [
+     "nini ?",
+     "quoi ?"
+    ],
+    [
+     "wapi ?",
+     "où ?"
+    ],
+    [
+     "lini ?",
+     "quand ?"
+    ],
+    [
+     "kwa nini ?",
+     "pourquoi ?"
+    ],
+    [
+     "namna gani ? / vipi ?",
+     "comment ?"
+    ],
+    [
+     "ngapi ?",
+     "combien ?"
+    ],
+    [
+     "gani ?",
+     "quel ?"
+    ],
+    [
+     "je ?",
+     "(question oui/non)"
+    ],
+    [
+     "mji / muji",
+     "ville"
+    ],
+    [
+     "njia / barabara",
+     "chemin / route"
+    ],
+    [
+     "soko",
+     "marché"
+    ],
+    [
+     "duka / boutique",
+     "magasin"
+    ],
+    [
+     "hospitali / hôpital",
+     "hôpital"
+    ],
+    [
+     "shule / école",
+     "école"
+    ],
+    [
+     "kanisa / église",
+     "église"
+    ],
+    [
+     "benki / banque",
+     "banque"
+    ],
+    [
+     "hoteli",
+     "hôtel, restaurant"
+    ],
+    [
+     "kituo / parking",
+     "arrêt, gare routière"
+    ],
+    [
+     "ziwa",
+     "lac (ziwa Kivu)"
+    ],
+    [
+     "mupaka / frontière",
+     "frontière"
+    ],
+    [
+     "kwenda moja kwa moja / tout droit",
+     "aller tout droit"
+    ],
+    [
+     "kulia / droite",
+     "à droite"
+    ],
+    [
+     "kushoto / gauche",
+     "à gauche"
+    ],
+    [
+     "karibu",
+     "près"
+    ],
+    [
+     "mbali",
+     "loin"
+    ],
+    [
+     "mbele ya",
+     "devant"
+    ],
+    [
+     "nyuma ya",
+     "derrière"
+    ],
+    [
+     "kando ya / pembeni ya",
+     "à côté de"
+    ],
+    [
+     "hapa / pale",
+     "ici / là-bas"
+    ],
+    [
+     "Soko iko wapi ?",
+     "Où est le marché ?"
+    ],
+    [
+     "Iko mbali ?",
+     "C’est loin ?"
+    ],
+    [
+     "Nataka kwenda mjini",
+     "Je veux aller en ville."
+    ],
+    [
+     "Moto ! Nipeleke Birere, bei gani ?",
+     "Moto ! Emmène-moi à Birere, c’est combien ?"
+    ],
+    [
+     "Simama hapa",
+     "Arrête-toi ici."
+    ],
+    [
+     "Nimepotea",
+     "Je suis perdu."
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "phase": 3,
+   "title": "L’impératif, le subjonctif, demander poliment",
+   "tag": "Donner une consigne, demander un service poliment, dire ce que tu veux que quelqu’un fasse.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Donner une consigne, demander un service poliment, dire ce que tu veux que quelqu’un fasse.</p>"
+    },
+    {
+     "name": "L’impératif",
+     "html": "<p><strong>Tu</strong> : la racine seule. <strong>Vous</strong> : racine + <strong>-ni</strong>.</p><table><thead><tr><th>Infinitif</th><th>Tu</th><th>Vous</th><th>Sens</th></tr></thead><tbody><tr><td>kusema</td><td>sema</td><td>semeni</td><td>parle(z)</td></tr><tr><td>kuja</td><td>njoo</td><td>njooni</td><td>viens / venez</td></tr><tr><td>kwenda</td><td>nenda</td><td>nendeni</td><td>va / allez</td></tr><tr><td>kula</td><td>kula</td><td>kuleni</td><td>mange(z)</td></tr><tr><td>kukaa</td><td>kaa</td><td>kaeni</td><td>assieds-toi / asseyez-vous</td></tr><tr><td>kungoja</td><td>ngoja</td><td>ngojeni</td><td>attends / attendez</td></tr><tr><td>kuleta</td><td>leta</td><td>leteni</td><td>apporte(z)</td></tr><tr><td>kusikiliza</td><td>sikiliza</td><td>sikilizeni</td><td>écoute(z)</td></tr></tbody></table><p><em>Njoo</em> (viens) et <em>nenda</em> (va) sont irréguliers : à apprendre par cœur. Au Congo on entend aussi <em>kuja !</em> pour « viens ! ».</p>"
+    },
+    {
+     "name": "Le subjonctif : pour être poli",
+     "html": "<p>Le subjonctif se forme avec le préfixe du sujet + racine + <strong>-e</strong> (au lieu de -a). Il sert à :</p><ul><li>demander poliment : <em>Ukae</em> = Assieds-toi (plus doux que <em>kaa</em>).</li><li>proposer : <em>Twende !</em> = Allons-y ! <em>Tule</em> = Mangeons.</li><li>dire « que… » après <em>nataka</em> : <em>Nataka usome</em> = Je veux que tu lises.</li><li>« est-ce que je… ? » : <em>Ni-kae wapi ?</em> → <em>Nikae wapi ?</em> = Où dois-je m’asseoir ?</li></ul><table><thead><tr><th>Sujet</th><th>Kusoma au subjonctif</th></tr></thead><tbody><tr><td>mimi</td><td>nisome</td></tr><tr><td>wewe</td><td>usome</td></tr><tr><td>yeye</td><td>asome</td></tr><tr><td>sisi</td><td>tusome</td></tr><tr><td>nyinyi</td><td>musome</td></tr><tr><td>wao</td><td>wasome</td></tr></tbody></table><p>Négatif : <strong>-si-</strong> après le sujet : <em>Usiende !</em> = Ne pars pas ! <em>Usiogope</em> = N’aie pas peur.</p>"
+    },
+    {
+     "name": "Les formules de politesse",
+     "html": "<table><thead><tr><th>Swahili</th><th>Fr.</th></tr></thead><tbody><tr><td>tafadhali / s’il te plaît</td><td>s’il te plaît</td></tr><tr><td>naomba…</td><td>je demande, puis-je avoir…</td></tr><tr><td>unaweza ku-… ?</td><td>peux-tu… ?</td></tr><tr><td>nisaidie</td><td>aide-moi</td></tr><tr><td>pole pole</td><td>doucement</td></tr><tr><td>haraka</td><td>vite</td></tr><tr><td>ngoja kidogo</td><td>attends un peu</td></tr><tr><td>hakuna shida / hakuna matata</td><td>pas de problème</td></tr></tbody></table>"
+    },
+    {
+     "name": "Phrases utiles",
+     "html": "<ul><li>Naomba maji = Je voudrais de l’eau, s’il te plaît.</li><li>Unaweza kunisaidia ? = Peux-tu m’aider ?</li><li>Sema tena, pole pole = Répète, doucement.</li><li>Twende ! = On y va !</li><li>Usiwe na wasiwasi = Ne t’inquiète pas.</li><li>Ngoja nikuambie = Attends que je te dise.</li></ul>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : l’impératif singulier et pluriel.</li><li><strong>Jour 2</strong> : <em>njoo, nenda</em> et les irréguliers.</li><li><strong>Jour 3</strong> : le subjonctif, formation.</li><li><strong>Jour 4</strong> : subjonctif après <em>nataka</em>, propositions en <em>twende, tule</em>.</li><li><strong>Jour 5</strong> : impératif et subjonctif négatifs (<em>usi-</em>).</li><li><strong>Jour 6</strong> : formules de politesse, 10 demandes polies.</li><li><strong>Jour 7</strong> : révision semaines 9 et 10.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Donne l’impératif (tu / vous) de <em>kuandika</em> et <em>kusimama</em>.</li><li>Traduis : « Je veux que tu viennes demain. »</li><li>Traduis : « Ne mange pas ! » / « Allons au marché ! »</li><li>Demande poliment à quelqu’un de parler lentement.</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "sema / semeni",
+     "parle(z)"
+    ],
+    [
+     "njoo / njooni",
+     "viens / venez"
+    ],
+    [
+     "nenda / nendeni",
+     "va / allez"
+    ],
+    [
+     "kula / kuleni",
+     "mange(z)"
+    ],
+    [
+     "kaa / kaeni",
+     "assieds-toi / asseyez-vous"
+    ],
+    [
+     "ngoja / ngojeni",
+     "attends / attendez"
+    ],
+    [
+     "leta / leteni",
+     "apporte(z)"
+    ],
+    [
+     "sikiliza / sikilizeni",
+     "écoute(z)"
+    ],
+    [
+     "tafadhali / s’il te plaît",
+     "s’il te plaît"
+    ],
+    [
+     "naomba…",
+     "je demande, puis-je avoir…"
+    ],
+    [
+     "unaweza ku-… ?",
+     "peux-tu… ?"
+    ],
+    [
+     "nisaidie",
+     "aide-moi"
+    ],
+    [
+     "pole pole",
+     "doucement"
+    ],
+    [
+     "haraka",
+     "vite"
+    ],
+    [
+     "ngoja kidogo",
+     "attends un peu"
+    ],
+    [
+     "hakuna shida / hakuna matata",
+     "pas de problème"
+    ],
+    [
+     "Naomba maji",
+     "Je voudrais de l’eau, s’il te plaît."
+    ],
+    [
+     "Unaweza kunisaidia ?",
+     "Peux-tu m’aider ?"
+    ],
+    [
+     "Sema tena, pole pole",
+     "Répète, doucement."
+    ],
+    [
+     "Twende !",
+     "On y va !"
+    ],
+    [
+     "Usiwe na wasiwasi",
+     "Ne t’inquiète pas."
+    ],
+    [
+     "Ngoja nikuambie",
+     "Attends que je te dise."
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "phase": 3,
+   "title": "Le corps et la santé, le travail, parler « congolais »",
+   "tag": "Dire où tu as mal, parler de ton métier, et comprendre le swahili de la rue avec ses mélanges de français.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Dire où tu as mal, parler de ton métier, et comprendre le swahili de la rue avec ses mélanges de français.</p>"
+    },
+    {
+     "name": "Le corps et la santé",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>mwili / muili</td><td>corps</td></tr><tr><td>kichwa</td><td>tête</td></tr><tr><td>macho (sg. jicho)</td><td>yeux</td></tr><tr><td>mdomo / kinywa</td><td>bouche</td></tr><tr><td>meno (sg. jino)</td><td>dents</td></tr><tr><td>tumbo</td><td>ventre</td></tr><tr><td>mkono / mukono</td><td>main, bras</td></tr><tr><td>mguu / muguu</td><td>jambe, pied</td></tr><tr><td>mgonjwa / mugonjwa</td><td>malade</td></tr><tr><td>homa</td><td>fièvre</td></tr><tr><td>daktari / docteur</td><td>médecin</td></tr><tr><td>dawa</td><td>médicament</td></tr></tbody></table><ul><li>Ninaumwa na kichwa = J’ai mal à la tête.</li><li>Tumbo inaniuma = J’ai mal au ventre.</li><li>Niko mugonjwa = Je suis malade.</li><li>Nataka kwenda kwa daktari = Je veux aller chez le médecin.</li><li>Pole, upone haraka = Courage, guéris vite.</li></ul>"
+    },
+    {
+     "name": "Le travail (kazi)",
+     "html": "<table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>kazi</td><td>travail, emploi</td></tr><tr><td>kufanya kazi</td><td>travailler</td></tr><tr><td>mfanyakazi / mukozi</td><td>employé</td></tr><tr><td>mkubwa / chef / patron</td><td>chef</td></tr><tr><td>ofisi / bureau</td><td>bureau</td></tr><tr><td>mshahara / salaire</td><td>salaire</td></tr><tr><td>kutafuta kazi</td><td>chercher du travail</td></tr><tr><td>mkutano / réunion</td><td>réunion</td></tr><tr><td>biashara</td><td>commerce, business</td></tr><tr><td>mfanyabiashara</td><td>commerçant</td></tr></tbody></table><ul><li>Unafanya kazi gani ? = Quel travail fais-tu ?</li><li>Ninafanya kazi ku bureau = Je travaille dans un bureau.</li><li>Ninatafuta kazi = Je cherche du travail.</li><li>Mimi ni mwanafunzi wa uchumi = Je suis étudiant en économie.</li></ul>"
+    },
+    {
+     "name": "Le swahili « congolais » de tous les jours",
+     "html": "<p>Au Congo, les gens mélangent librement swahili et français dans la même phrase. Ce n’est pas une faute : c’est la façon normale de parler, surtout en ville.</p><ul><li><em>Nilienda ku bureau mais chef haikuwa</em> = Je suis allé au bureau mais le chef n’était pas là.</li><li><em>Iko normal</em> = C’est normal.</li><li><em>Parce que sina temps</em> = Parce que je n’ai pas le temps.</li></ul><p>Expressions typiques :</p><table><thead><tr><th>Expression</th><th>Sens</th></tr></thead><tbody><tr><td>Iko poa / iko fresh</td><td>C’est cool, ça va</td></tr><tr><td>Sawa sawa</td><td>D’accord, ça marche</td></tr><tr><td>Hakuna shida</td><td>Pas de souci</td></tr><tr><td>Pole sana</td><td>Toutes mes condoléances / Courage</td></tr><tr><td>Asante Mungu</td><td>Grâce à Dieu (réponse fréquente à « Habari ? »)</td></tr><tr><td>Kweli ?</td><td>Vraiment ?</td></tr><tr><td>Kabisa</td><td>Absolument, tout à fait</td></tr><tr><td>Kidogo kidogo</td><td>Petit à petit</td></tr><tr><td>Mungu akubariki</td><td>Que Dieu te bénisse</td></tr><tr><td>Shi ! / Ah bon !</td><td>Exclamations de surprise</td></tr></tbody></table><p>Les jeunes de Goma et Bukavu ont aussi leur argot, qui change vite. Le mieux est de l’apprendre en écoutant de la musique et des vidéos locales.</p>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : le corps.</li><li><strong>Jour 2</strong> : santé, dire où on a mal.</li><li><strong>Jour 3</strong> : vocabulaire du travail.</li><li><strong>Jour 4</strong> : parler de ton parcours (études, emploi recherché).</li><li><strong>Jour 5</strong> : expressions congolaises et mélange avec le français.</li><li><strong>Jour 6</strong> : écouter 20 min de radio ou vidéo en swahili du Kivu, noter 10 mots nouveaux.</li><li><strong>Jour 7</strong> : révision.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<ul><li>Traduis : « J’ai mal à la tête et j’ai de la fièvre. »</li><li>Traduis : « Je cherche du travail dans un bureau. »</li><li>Présente ton métier ou tes études en 4 phrases.</li><li>Que veut dire <em>Kidogo kidogo</em> ?</li></ul>"
+    }
+   ],
+   "cards": [
+    [
+     "mwili / muili",
+     "corps"
+    ],
+    [
+     "kichwa",
+     "tête"
+    ],
+    [
+     "macho (sg. jicho)",
+     "yeux"
+    ],
+    [
+     "mdomo / kinywa",
+     "bouche"
+    ],
+    [
+     "meno (sg. jino)",
+     "dents"
+    ],
+    [
+     "tumbo",
+     "ventre"
+    ],
+    [
+     "mkono / mukono",
+     "main, bras"
+    ],
+    [
+     "mguu / muguu",
+     "jambe, pied"
+    ],
+    [
+     "mgonjwa / mugonjwa",
+     "malade"
+    ],
+    [
+     "homa",
+     "fièvre"
+    ],
+    [
+     "daktari / docteur",
+     "médecin"
+    ],
+    [
+     "dawa",
+     "médicament"
+    ],
+    [
+     "Ninaumwa na kichwa",
+     "J’ai mal à la tête."
+    ],
+    [
+     "Tumbo inaniuma",
+     "J’ai mal au ventre."
+    ],
+    [
+     "Niko mugonjwa",
+     "Je suis malade."
+    ],
+    [
+     "Nataka kwenda kwa daktari",
+     "Je veux aller chez le médecin."
+    ],
+    [
+     "Pole, upone haraka",
+     "Courage, guéris vite."
+    ],
+    [
+     "kazi",
+     "travail, emploi"
+    ],
+    [
+     "kufanya kazi",
+     "travailler"
+    ],
+    [
+     "mfanyakazi / mukozi",
+     "employé"
+    ],
+    [
+     "mkubwa / chef / patron",
+     "chef"
+    ],
+    [
+     "ofisi / bureau",
+     "bureau"
+    ],
+    [
+     "mshahara / salaire",
+     "salaire"
+    ],
+    [
+     "kutafuta kazi",
+     "chercher du travail"
+    ],
+    [
+     "mkutano / réunion",
+     "réunion"
+    ],
+    [
+     "biashara",
+     "commerce, business"
+    ],
+    [
+     "mfanyabiashara",
+     "commerçant"
+    ],
+    [
+     "Unafanya kazi gani ?",
+     "Quel travail fais-tu ?"
+    ],
+    [
+     "Ninafanya kazi ku bureau",
+     "Je travaille dans un bureau."
+    ],
+    [
+     "Ninatafuta kazi",
+     "Je cherche du travail."
+    ],
+    [
+     "Mimi ni mwanafunzi wa uchumi",
+     "Je suis étudiant en économie."
+    ],
+    [
+     "Nilienda ku bureau mais chef haikuwa",
+     "Je suis allé au bureau mais le chef n’était pas là."
+    ],
+    [
+     "Iko normal",
+     "C’est normal."
+    ],
+    [
+     "Parce que sina temps",
+     "Parce que je n’ai pas le temps."
+    ],
+    [
+     "Iko poa / iko fresh",
+     "C’est cool, ça va"
+    ],
+    [
+     "Sawa sawa",
+     "D’accord, ça marche"
+    ],
+    [
+     "Hakuna shida",
+     "Pas de souci"
+    ],
+    [
+     "Pole sana",
+     "Toutes mes condoléances / Courage"
+    ],
+    [
+     "Asante Mungu",
+     "Grâce à Dieu (réponse fréquente à « Habari ? »)"
+    ],
+    [
+     "Kweli ?",
+     "Vraiment ?"
+    ],
+    [
+     "Kabisa",
+     "Absolument, tout à fait"
+    ],
+    [
+     "Kidogo kidogo",
+     "Petit à petit"
+    ],
+    [
+     "Mungu akubariki",
+     "Que Dieu te bénisse"
+    ],
+    [
+     "Shi ! / Ah bon !",
+     "Exclamations de surprise"
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "phase": 3,
+   "title": "Révision, conversations complètes, bilan",
+   "tag": "Tout réutiliser dans de vraies conversations et vérifier ce que tu maîtrises.",
+   "sections": [
+    {
+     "name": "Objectifs de la semaine",
+     "html": "<p>Tout réutiliser dans de vraies conversations et vérifier ce que tu maîtrises.</p>"
+    },
+    {
+     "name": "Programme jour par jour",
+     "html": "<ul><li><strong>Jour 1</strong> : réviser semaines 1 à 3 (salutations, ni/si/iko, présent et négation).</li><li><strong>Jour 2</strong> : réviser semaines 4 et 5 (classes de noms, adjectifs).</li><li><strong>Jour 3</strong> : réviser semaines 6 et 7 (les 4 temps, nombres, marché).</li><li><strong>Jour 4</strong> : réviser semaines 8 à 10 (possessifs, questions, impératif, subjonctif).</li><li><strong>Jour 5</strong> : apprendre les deux dialogues ci-dessous et les jouer à voix haute.</li><li><strong>Jour 6</strong> : faire le test final sans regarder le cours.</li><li><strong>Jour 7</strong> : corriger le test et revoir les points ratés.</li></ul>"
+    },
+    {
+     "name": "Dialogue 1 — Rencontre à Goma",
+     "html": "<div class=\"box model\"><p><strong>Amani :</strong> Habari ya asubuhi !<br><strong>Stan :</strong> Muzuri sana, asante. Na wewe ?<br><strong>Amani :</strong> Muzuri. Wewe ni mugeni hapa ?<br><strong>Stan :</strong> Ndiyo, nilifika jana. Ninatoka Ufaransa.<br><strong>Amani :</strong> Karibu Goma ! Unasema Kiswahili muzuri !<br><strong>Stan :</strong> Asante, ninasema kidogo tu. Nilisoma wiki kumi na mbili.<br><strong>Amani :</strong> Unafanya kazi gani ?<br><strong>Stan :</strong> Ninatafuta kazi ku bureau. Na wewe ?<br><strong>Amani :</strong> Mimi ni mwalimu. Unakaa wapi ?<br><strong>Stan :</strong> Ninakaa kwa rafiki yangu, karibu na ziwa.<br><strong>Amani :</strong> Sawa sawa. Kesho tutaenda sokoni pamoja ?<br><strong>Stan :</strong> Ndiyo, twende ! Saa ngapi ?<br><strong>Amani :</strong> Saa neuf. Tutaonana !<br><strong>Stan :</strong> Kwaheri, tutaonana kesho.</p></div><p><em>Ufaransa</em> = la France. <em>Kukaa</em> = habiter, rester. <em>Pamoja</em> = ensemble.</p>"
+    },
+    {
+     "name": "Dialogue 2 — Au restaurant",
+     "html": "<div class=\"box model\"><p><strong>Muhudumu :</strong> Karibu ! Unataka nini ?<br><strong>Stan :</strong> Naomba bugali na sombe, na samaki moja.<br><strong>Muhudumu :</strong> Sambaza au tilapia ?<br><strong>Stan :</strong> Sambaza. Iko bei gani ?<br><strong>Muhudumu :</strong> Franga elfu kumi.<br><strong>Stan :</strong> Sawa. Na naomba maji baridi, tafadhali.<br><strong>Muhudumu :</strong> Sawa, ngoja kidogo.<br><strong>Stan (après) :</strong> Chakula ilikuwa tamu sana ! Nimeshiba.<br><strong>Muhudumu :</strong> Asante, karibu tena !</p></div><p><em>Muhudumu</em> = serveur. <em>Baridi</em> = froid. <em>Ilikuwa</em> = c’était.</p>"
+    },
+    {
+     "name": "Et après ?",
+     "html": "<ul><li>Parler 15 minutes par semaine avec un Congolais de l’Est (communautés en France, échanges linguistiques en ligne).</li><li>Écouter Radio Okapi en swahili et de la musique de Goma/Bukavu.</li><li>Apprendre 5 mots nouveaux par jour, à partir de ce que tu entends.</li></ul>"
+    },
+    {
+     "name": "Exercices",
+     "html": "<p>Le test final, en exercices corrigés.</p>"
+    },
+    {
+     "name": "Annexe A. Les préfixes du verbe en un coup d’œil",
+     "html": "<table><thead><tr><th>Personne</th><th>Sujet</th><th>Négatif</th><th>Subjonctif</th><th>« Avoir »</th><th>« Ne pas avoir »</th></tr></thead><tbody><tr><td>je</td><td>ni-</td><td>si-</td><td>ni-…-e</td><td>nina</td><td>sina</td></tr><tr><td>tu</td><td>u-</td><td>hu-</td><td>u-…-e</td><td>una</td><td>huna</td></tr><tr><td>il/elle</td><td>a-</td><td>ha-</td><td>a-…-e</td><td>ana</td><td>hana</td></tr><tr><td>nous</td><td>tu-</td><td>hatu-</td><td>tu-…-e</td><td>tuna</td><td>hatuna</td></tr><tr><td>vous</td><td>mu- / m-</td><td>ham-</td><td>mu-…-e</td><td>muna</td><td>hamna</td></tr><tr><td>ils</td><td>wa- / ba-</td><td>hawa-</td><td>wa-…-e</td><td>wana</td><td>hawana</td></tr></tbody></table><table><thead><tr><th>Temps</th><th>Marque</th><th>Positif</th><th>Négatif</th></tr></thead><tbody><tr><td>Présent</td><td>-na-</td><td>ninasoma</td><td>sisomi</td></tr><tr><td>Passé</td><td>-li-</td><td>nilisoma</td><td>sikusoma</td></tr><tr><td>Accompli</td><td>-me-</td><td>nimesoma</td><td>sijasoma (bado)</td></tr><tr><td>Futur</td><td>-ta-</td><td>nitasoma</td><td>sitasoma</td></tr><tr><td>Impératif</td><td>—</td><td>soma / someni</td><td>usisome</td></tr></tbody></table>"
+    },
+    {
+     "name": "Annexe B. Les classes de noms",
+     "html": "<table><thead><tr><th>Classe</th><th>Sg. → Pl.</th><th>Adjectif -zuri</th><th>Accord du verbe</th></tr></thead><tbody><tr><td>Personnes</td><td>mu- → wa-</td><td>muzuri / wazuri</td><td>a- / wa-</td></tr><tr><td>Arbres, objets</td><td>mu- → mi-</td><td>muzuri / mizuri</td><td>u- / i-</td></tr><tr><td>Choses</td><td>ki- → bi-</td><td>kizuri / bizuri</td><td>ki- / bi-</td></tr><tr><td>Fruits, etc.</td><td>ji-/ø → ma-</td><td>zuri / mazuri</td><td>li- / ya-</td></tr><tr><td>Animaux, emprunts</td><td>n- → n-</td><td>nzuri / nzuri</td><td>i- / zi-</td></tr></tbody></table><p>En swahili congolais parlé, l’accord est souvent simplifié en <em>i-</em> pour presque tout (<em>iko</em>). Si tu hésites, <em>i-</em> passe partout.</p>"
+    },
+    {
+     "name": "Annexe C. 30 phrases à savoir par cœur",
+     "html": "<ul><li>Jambo / Habari ? — Bonjour / Ça va ?</li><li>Muzuri sana, asante. — Très bien, merci.</li><li>Na wewe ? — Et toi ?</li><li>Jina yangu ni Stan. — Je m’appelle Stan.</li><li>Ninatoka Ufaransa. — Je viens de France.</li><li>Ninasema Kiswahili kidogo. — Je parle un peu swahili.</li><li>Sisikii. — Je ne comprends pas.</li><li>Sema pole pole, tafadhali. — Parle lentement, s’il te plaît.</li><li>Sema tena. — Répète.</li><li>Hii ni nini ? — Qu’est-ce que c’est ?</li><li>Unasema Kifransa ? — Tu parles français ?</li><li>Sijui. — Je ne sais pas.</li><li>Iko bei gani ? — C’est combien ?</li><li>Iko ghali sana. — C’est trop cher.</li><li>Punguza kidogo. — Baisse un peu.</li><li>Nataka… — Je veux…</li><li>Naomba maji. — Je voudrais de l’eau.</li><li>Niko na njaa. — J’ai faim.</li><li>Choo iko wapi ? — Où sont les toilettes ?</li><li>… iko wapi ? — Où est… ?</li><li>Iko mbali ? — C’est loin ?</li><li>Simama hapa. — Arrête-toi ici.</li><li>Nimepotea. — Je suis perdu.</li><li>Unaweza kunisaidia ? — Peux-tu m’aider ?</li><li>Niko mugonjwa. — Je suis malade.</li><li>Saa ngapi ? — Quelle heure est-il ?</li><li>Hakuna shida. — Pas de problème.</li><li>Sawa sawa. — D’accord.</li><li>Pole. — Désolé / Courage.</li><li>Kwaheri, tutaonana ! — Au revoir, à bientôt !</li></ul>"
+    },
+    {
+     "name": "Annexe D. Ressources",
+     "html": "<ul><li><strong>Radio Okapi</strong> : programmes en swahili, l’accent de l’Est.</li><li><strong>YouTube</strong> : cherche « Kiswahili ya Goma », « Kiswahili ya Bukavu », « Kiswahili ya Lubumbashi ».</li><li><strong>Musique</strong> : artistes de Goma et Bukavu chantant en swahili.</li><li><strong>Dictionnaire</strong> : un dictionnaire swahili–français standard convient ; garde en tête les différences congolaises de l’introduction (mu-, bi-, iko).</li></ul><p>Le swahili congolais varie d’une ville à l’autre : si un Congolais te corrige, adopte sa forme, c’est celle de sa région.</p>"
+    }
+   ],
+   "cards": [
+    [
+     "Jambo / Habari ?",
+     "Bonjour / Ça va ?"
+    ],
+    [
+     "Muzuri sana, asante.",
+     "Très bien, merci."
+    ],
+    [
+     "Na wewe ?",
+     "Et toi ?"
+    ],
+    [
+     "Jina yangu ni Stan.",
+     "Je m’appelle Stan."
+    ],
+    [
+     "Ninatoka Ufaransa.",
+     "Je viens de France."
+    ],
+    [
+     "Ninasema Kiswahili kidogo.",
+     "Je parle un peu swahili."
+    ],
+    [
+     "Sisikii.",
+     "Je ne comprends pas."
+    ],
+    [
+     "Sema pole pole, tafadhali.",
+     "Parle lentement, s’il te plaît."
+    ],
+    [
+     "Sema tena.",
+     "Répète."
+    ],
+    [
+     "Hii ni nini ?",
+     "Qu’est-ce que c’est ?"
+    ],
+    [
+     "Unasema Kifransa ?",
+     "Tu parles français ?"
+    ],
+    [
+     "Sijui.",
+     "Je ne sais pas."
+    ],
+    [
+     "Iko bei gani ?",
+     "C’est combien ?"
+    ],
+    [
+     "Iko ghali sana.",
+     "C’est trop cher."
+    ],
+    [
+     "Punguza kidogo.",
+     "Baisse un peu."
+    ],
+    [
+     "Nataka…",
+     "Je veux…"
+    ],
+    [
+     "Naomba maji.",
+     "Je voudrais de l’eau."
+    ],
+    [
+     "Niko na njaa.",
+     "J’ai faim."
+    ],
+    [
+     "Choo iko wapi ?",
+     "Où sont les toilettes ?"
+    ],
+    [
+     "… iko wapi ?",
+     "Où est… ?"
+    ],
+    [
+     "Iko mbali ?",
+     "C’est loin ?"
+    ],
+    [
+     "Simama hapa.",
+     "Arrête-toi ici."
+    ],
+    [
+     "Nimepotea.",
+     "Je suis perdu."
+    ],
+    [
+     "Unaweza kunisaidia ?",
+     "Peux-tu m’aider ?"
+    ],
+    [
+     "Niko mugonjwa.",
+     "Je suis malade."
+    ],
+    [
+     "Saa ngapi ?",
+     "Quelle heure est-il ?"
+    ],
+    [
+     "Hakuna shida.",
+     "Pas de problème."
+    ],
+    [
+     "Sawa sawa.",
+     "D’accord."
+    ],
+    [
+     "Pole.",
+     "Désolé / Courage."
+    ],
+    [
+     "Kwaheri, tutaonana !",
+     "Au revoir, à bientôt !"
+    ]
+   ]
+  }
+ ]
+}

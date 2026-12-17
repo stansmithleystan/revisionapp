@@ -7,7 +7,7 @@
  */
 import * as THREE from 'three';
 
-export type CharacterKind = 'amf' | 'fr' | 've' | 'en' | 'es' | 'ln' | 'ja';
+export type CharacterKind = 'amf' | 'fr' | 've' | 'en' | 'es' | 'ln' | 'ja' | 'pl' | 'sw';
 
 type Look = {
   skin: number;
@@ -17,8 +17,8 @@ type Look = {
   top: number;
   pants: number;
   shoes: number;
-  /** Chapeau : aucun, béret ou casquette. */
-  hat?: { kind: 'beret' | 'cap'; color: number };
+  /** Chapeau : aucun, béret, casquette ou chapeau conique peul (tengaade). */
+  hat?: { kind: 'beret' | 'cap' | 'tengaade' | 'headwrap'; color: number };
 };
 
 const LOOKS: Record<CharacterKind, Look> = {
@@ -52,6 +52,26 @@ const LOOKS: Record<CharacterKind, Look> = {
   ln: { skin: 0x7a4a2c, hair: 0x120c0a, hairStyle: 'curly', top: 0x5ab0ff, pants: 0xf2f3f7, shoes: 0x120c0a },
   // Yukata indigo à ceinture rouge, chignon, éventail.
   ja: { skin: 0xf3d2b5, hair: 0x15100e, hairStyle: 'bun', top: 0x2e3a8c, pants: 0x2e3a8c, shoes: 0xf2f3f7 },
+  // Berger peul en grand boubou brodé, chapeau conique (tengaade) et bâton.
+  pl: {
+    skin: 0x6b4126,
+    hair: 0x120c0a,
+    hairStyle: 'short',
+    top: 0x2f5f9e,
+    pants: 0x2f5f9e,
+    shoes: 0x6b3a1c,
+    hat: { kind: 'tengaade', color: 0xd8b26a },
+  },
+  // Marchande de Goma en pagne imprimé et foulard, panier de bananes sur la tête.
+  sw: {
+    skin: 0x6e4228,
+    hair: 0x120c0a,
+    hairStyle: 'short',
+    top: 0x7a9a1e,
+    pants: 0x7a9a1e,
+    shoes: 0x3a2a1a,
+    hat: { kind: 'headwrap', color: 0xf2a65a },
+  },
 };
 
 /** Les pièces animées du personnage. */
@@ -187,6 +207,44 @@ export function build(kind: CharacterKind): Rig {
       body.add(collar);
     });
   }
+  if (kind === 'pl') {
+    // Grand boubou : robe ample des épaules aux mollets, broderie dorée sur la poitrine.
+    const boubou = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.62, 1.15, 28, 1, true), mat(0x2f5f9e, 0.55));
+    boubou.material.side = THREE.DoubleSide;
+    boubou.scale.z = 0.8;
+    boubou.position.y = 0.95;
+    const gold = mat(0xf5b700, 0.35);
+    const collar = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.025, 6, 20), gold);
+    collar.position.set(0, 1.66, 0.14);
+    collar.rotation.x = 1.2;
+    const band = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.5, 0.03), gold);
+    band.position.set(0, 1.36, 0.27);
+    body.add(boubou, collar, band);
+    [-1, 1].forEach((side) => {
+      const swirl = new THREE.Mesh(new THREE.TorusGeometry(0.07, 0.018, 6, 16), gold);
+      swirl.position.set(side * 0.14, 1.3, 0.26);
+      body.add(swirl);
+    });
+  }
+  if (kind === 'sw') {
+    // Pagne : robe droite jusqu'aux chevilles, bandes de motifs orange et jaunes.
+    const pagne = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.44, 1.0, 24, 1, true), mat(0x7a9a1e, 0.6));
+    pagne.material.side = THREE.DoubleSide;
+    pagne.position.y = 0.6;
+    body.add(pagne);
+    [
+      [0.32, 0xf2a65a],
+      [0.62, 0xf5d24a],
+      [0.92, 0xf2a65a],
+      [1.3, 0xf5d24a],
+    ].forEach(([y, c]) => {
+      const band = new THREE.Mesh(new THREE.TorusGeometry(y < 1.1 ? 0.41 - y * 0.05 : 0.34, 0.03, 6, 24), mat(c, 0.5));
+      band.rotation.x = Math.PI / 2;
+      band.scale.set(1, y < 1.1 ? 1 : 0.76, 1);
+      band.position.y = y;
+      body.add(band);
+    });
+  }
   if (kind === 'fr') {
     // Marinière : rayures bleues.
     [1.18, 1.32, 1.46].forEach((y) => {
@@ -240,6 +298,15 @@ export function build(kind: CharacterKind): Rig {
     rib.position.copy(fan.position);
     rib.rotation.copy(fan.rotation);
     armR.add(fan, rib);
+  }
+  if (kind === 'pl') {
+    // Bâton de berger, tenu dans la main gauche, avec une petite crosse en haut.
+    const wood = mat(0x7a4a22, 0.7);
+    const staff = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.035, 1.95, 10), wood);
+    staff.position.set(0, -0.78, 0.1);
+    const crook = new THREE.Mesh(new THREE.TorusGeometry(0.08, 0.03, 6, 12, Math.PI), wood);
+    crook.position.set(0.08, 0.19, 0.1);
+    armL.add(staff, crook);
   }
   if (kind === 'en') {
     const book = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.38, 0.08), mat(0xc8102e, 0.5));
@@ -322,6 +389,41 @@ export function build(kind: CharacterKind): Rig {
     head.add(capTop, visor);
   }
 
+  if (L.hat?.kind === 'tengaade') {
+    // Chapeau peul : large bord de paille tressée, cône pointu, sommet et lanière de cuir.
+    const straw = mat(L.hat.color, 0.8);
+    const leather = mat(0x6b3a1c, 0.5);
+    const brim = new THREE.Mesh(new THREE.CylinderGeometry(0.52, 0.55, 0.04, 28), straw);
+    brim.position.y = 0.5;
+    const cone = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.5, 24), straw);
+    cone.position.y = 0.76;
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.27, 0.03, 6, 24), leather);
+    ring.rotation.x = Math.PI / 2;
+    ring.position.y = 0.56;
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.16, 12), leather);
+    tip.position.y = 1.0;
+    head.add(brim, cone, ring, tip);
+  }
+
+  if (L.hat?.kind === 'headwrap') {
+    // Foulard noué, puis un panier rond rempli de bananes, posé sur la tête.
+    const wrap = new THREE.Mesh(new THREE.SphereGeometry(0.33, 20, 14, 0, Math.PI * 2, 0, Math.PI / 1.9), mat(L.hat.color, 0.6));
+    wrap.position.y = 0.32;
+    wrap.scale.set(1, 1.15, 1);
+    const knot = new THREE.Mesh(new THREE.SphereGeometry(0.1, 12, 10), mat(L.hat.color, 0.6));
+    knot.position.set(0, 0.62, 0.12);
+    const basket = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.26, 0.2, 20), mat(0xb98a4a, 0.8));
+    basket.position.y = 0.78;
+    head.add(wrap, knot, basket);
+    for (let k = 0; k < 7; k++) {
+      const a = (k / 7) * Math.PI * 2;
+      const banana = capsule(0.05, 0.22, mat(0xf5d24a, 0.5));
+      banana.position.set(Math.cos(a) * 0.18, 0.95, Math.sin(a) * 0.18);
+      banana.rotation.set(Math.sin(a) * 0.9, 0, Math.cos(a) * 0.9 + 1.2);
+      head.add(banana);
+    }
+  }
+
   root.position.y = -1.25;
   return { root, body, head, armL, armR, legL: legs[0], legR: legs[1] };
 }
@@ -395,6 +497,36 @@ export function pose(kind: CharacterKind, r: Rig, t: number) {
         r.armR.rotation.z = 0.35 + s(t * 8) * 0.25;
         r.head.rotation.y = s(t * 1.5) * 0.2;
       }
+      break;
+    }
+    case 'pl': {
+      // « Jam waali ! » : appuyé sur son bâton, main sur le cœur et petite inclinaison, puis salut de la main.
+      const cyc = t % 6;
+      r.armL.rotation.z = -0.22;
+      r.armL.rotation.x = -0.18;
+      if (cyc < 2.4) {
+        const k = Math.sin((Math.min(cyc, 2) / 2) * Math.PI);
+        r.armR.rotation.x = -0.95 * Math.min(1, cyc * 2);
+        r.armR.rotation.z = -0.45 * Math.min(1, cyc * 2);
+        r.head.rotation.x = k * 0.22;
+        r.body.rotation.x = k * 0.08;
+      } else {
+        r.armR.rotation.z = 2.4 + s(t * 6) * 0.3;
+        r.head.rotation.y = s(t * 1.2) * 0.25;
+        r.head.rotation.z = -0.08;
+      }
+      break;
+    }
+    case 'sw': {
+      // En route pour le marché : pas balancés, une main retient le panier, l'autre salue (« Jambo ! »).
+      r.body.position.y = Math.abs(s(t * 4)) * 0.04;
+      r.body.rotation.z = s(t * 4) * 0.05;
+      r.legL.rotation.x = s(t * 4) * 0.35;
+      r.legR.rotation.x = -s(t * 4) * 0.35;
+      r.armL.rotation.z = -2.75;
+      r.armL.rotation.x = -0.15;
+      r.armR.rotation.z = 0.25 + Math.max(0, s(t * 0.9)) * 1.9 + s(t * 7) * 0.12;
+      r.head.rotation.z = -s(t * 4) * 0.04;
       break;
     }
     case 'ln': {

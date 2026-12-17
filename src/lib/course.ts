@@ -1,5 +1,5 @@
 /**
- * Les cours de langue en 12 semaines (anglais, lingala, espagnol, japonais) partagent les mêmes écrans.
+ * Les cours de langue en 12 semaines (anglais, lingala, espagnol, japonais, pulaar, swahili) partagent les mêmes écrans.
  * Chaque cours est décrit ici : données, programme, textes propres à la langue, voix et couleurs.
  * Les écrans lisent le cours courant avec useCourse() ; chaque route le fournit avec <CourseContext.Provider>.
  */
@@ -9,7 +9,9 @@ import esData from '../data/espagnol.json';
 import jaData from '../data/japonais.json';
 import kanaData from '../data/kana.json';
 import lnData from '../data/lingala.json';
-import { hasJapanese, nzEn, nzEs, nzEsAcc, nzJa, sayJa, speakEn, speakIn, toVerb } from './anglais';
+import plData from '../data/pulaar.json';
+import swData from '../data/swahili.json';
+import { hasJapanese, nzEn, nzEs, nzEsAcc, nzJa, nzPl, nzPlVerb, nzSwVerb, sayJa, speakEn, speakIn, toVerb } from './anglais';
 import type { Exercise, LangData, Nz, Verb, Week } from './anglais';
 import type { Run } from './content';
 import { T } from './theme';
@@ -27,13 +29,13 @@ export type CourseColors = {
 };
 
 export type Course = {
-  id: 'en' | 'ln' | 'es' | 'ja';
+  id: 'en' | 'ln' | 'es' | 'ja' | 'pl' | 'sw';
   /** « Anglais », « Lingala », « Espagnol ». */
   name: string;
   /** « anglais », « lingala » : pour « Français → anglais ». */
   lang: string;
   /** Racine des routes. */
-  base: '/anglais' | '/lingala' | '/espagnol' | '/japonais';
+  base: '/anglais' | '/lingala' | '/espagnol' | '/japonais' | '/pulaar' | '/swahili';
   /** Clé de sauvegarde de la progression. */
   storageKey: string;
   weeks: Week[];
@@ -79,6 +81,8 @@ export type Course = {
   speakRun?: (r: Run) => boolean;
   /** Japonais : tableau des kana [signe, lecture en rōmaji, série] pour l'écran Kana. */
   kana?: [string, string, string][];
+  /** Si présent : lettres propres à la langue, en boutons au-dessus des exercices (pulaar : ɓ ɗ ƴ ñ ŋ). */
+  letters?: string[];
   colors: CourseColors;
 };
 
@@ -421,6 +425,166 @@ export const JA: Course = {
     soft: T.raised,
     onDeep: T.soft,
     kicker: T.rose,
+  },
+};
+
+export const PL: Course = {
+  id: 'pl',
+  name: 'Pulaar',
+  lang: 'pulaar',
+  base: '/pulaar',
+  storageKey: 'pl12',
+  ...make(plData as unknown as LangData),
+  PHASES: {
+    1: [
+      'Les fondations',
+      'Semaines 1 à 4 : prononciation, pronoms, se présenter, la famille, la journée, les classes nominales.',
+    ],
+    2: [
+      'L’autonomie',
+      'Semaines 5 à 8 : raconter au passé, se déplacer, parler de ses projets, compter et négocier au marché.',
+    ],
+    3: [
+      'La fluidité',
+      'Semaines 9 à 12 : sentiments et santé, questions et téléphone, culture haalpulaar, grande conversation en famille.',
+    ],
+  },
+  TASKS: TASKS_BASE('Écouter la chanson, la radio ou la vidéo de la semaine, noter 3 expressions.'),
+  ROUTINE: [
+    ['10 min', 'Révision : cartes mémoire à voix haute'],
+    ['10 min', 'Grammaire : le point de la semaine, 5 phrases à toi'],
+    ['15 min', 'Écoute : chanson, radio ou vidéo en pulaar, puis répétition'],
+    ['10 min', 'Oral : préparer la mission, shadowing'],
+  ],
+  FAM: {
+    1: [
+      'La journée',
+      'Les verbes de la routine. Actifs : ñaamude → ñaamii → ñaamat. Moyens : ummaade → ummiike → ummoto.',
+    ],
+    2: ['Se déplacer', 'Entrer, sortir, s’arrêter, voyager, rendre visite. Aller et venir sont dans la famille 6.'],
+    3: ['Parler et penser', 'Dire, demander, répondre, appeler, comprendre, oublier.'],
+    4: ['Maison, repas, achats', 'Acheter, vendre, payer, ouvrir, chercher. Tous actifs et réguliers.'],
+    5: [
+      'Sentiments et états',
+      'Attention : pour yiɗude, waawude, anndude et hulude, la forme en -i veut dire le présent : mi yiɗi = j’aime, mi huli = j’ai peur. Négatif en -aa : mi yiɗaa.',
+    ],
+    6: [
+      'Les plus fréquents',
+      'Aller, venir, faire, voir, avoir, obtenir, accepter : priorité absolue. Attention à yiyde → mi yi’ii.',
+    ],
+  },
+  famOrder: [6, 1, 2, 3, 4, 5],
+  famIntro:
+    'Apprends une famille à la fois : le modèle d’abord, puis la liste. Ordre conseillé : famille 6, puis 1, 2, 3, 4 et 5.',
+  kicker: 'Pulaar du Fuuta Tooro · du débutant à la conversation · 45 minutes par jour, 6 jours sur 7',
+  cube: ['Jam', 'Jaraama', 'Eey', 'Munyal', 'Pulaar', 'Ɓesngu'],
+  verbsTitle: 'Conjugaison',
+  verbsBand: 'accompli (passé) et inaccompli (futur), 6 familles par thème, et un quiz.',
+  verbsIntro:
+    'verbes, avec leur accompli (passé), leur inaccompli (habitude et futur) avec « mi » et leur traduction. Les semaines 3, 5, 7 et 12 s’appuient sur cette fiche.',
+  verbForms: ['Accompli (mi …)', 'Inaccompli (mi …)'],
+  verbSearch: 'Chercher un verbe (pulaar ou français)',
+  verbQuizNote:
+    'Écris la forme qui suit « mi » (par exemple : yahii, yahat). Tu peux aussi écrire « mi yahii ». Sans clavier pulaar, b, d, y et n sont acceptés pour ɓ, ɗ, ƴ, ñ et ŋ. Pour wiyde, deux formes sont acceptées (wiyii / wi’i) : une seule suffit.',
+  verbRules: [
+    'Règles à retenir',
+    'Verbes actifs (-ude) : accompli en -ii (mi yahii), négatif -aani (mi yahaani) ; inaccompli en -at (mi yahat), négatif -ataa (mi yahataa). Verbes moyens (-aade) : accompli en -iike (mi ummiike), négatif -aaki ; inaccompli en -oto (mi ummoto), négatif -otaako. Avec en, min, on, ɓe, la première consonne mute : ɓe njahii, ɓe ngarii, ɓe kaalii. Les verbes d’état de la famille 5 (mi yiɗi, mi waawi, mi anndi) se traduisent au présent.',
+  ],
+  notesExample: '✗ Haŋki mi yahataa luumo → ✓ Haŋki mi yahaani luumo',
+  lastWeekDone: 'Programme terminé : seeɗa seeɗa, a jaraama !',
+  // Les téléphones n'ont pas de voix pulaar : pas de lecture à voix haute pour ce cours.
+  speak: null,
+  speakLabel: '',
+  nz: nzPl,
+  verbNz: nzPlVerb,
+  letters: ['ɓ', 'ɗ', 'ƴ', 'ñ', 'ŋ'],
+  colors: {
+    deep: T.headPl,
+    blue: T.earth,
+    red: T.chili,
+    ok: T.mint,
+    soft: T.raised,
+    onDeep: T.soft,
+    kicker: T.amber,
+  },
+};
+
+export const SW: Course = {
+  id: 'sw',
+  name: 'Swahili',
+  lang: 'swahili',
+  base: '/swahili',
+  storageKey: 'sw12',
+  ...make(swData as unknown as LangData),
+  PHASES: {
+    1: [
+      'Les fondations',
+      'Semaines 1 à 4 : saluer et se présenter, ni / si / iko, les nombres, le présent et la négation, la classe des personnes et la famille.',
+    ],
+    2: [
+      'L’autonomie',
+      'Semaines 5 à 8 : les classes de noms et les adjectifs, le passé, le futur, le marché et l’argent, les possessifs, la maison et la nourriture.',
+    ],
+    3: [
+      'La fluidité',
+      'Semaines 9 à 12 : poser des questions et se déplacer, l’impératif et le subjonctif, la santé et le travail, le swahili congolais de tous les jours, le bilan.',
+    ],
+  },
+  TASKS: TASKS_BASE(
+    'Écouter Radio Okapi en swahili, une vidéo de Goma ou de Bukavu ou une chanson, noter 3 expressions.',
+  ),
+  ROUTINE: [
+    ['10 min', 'Vocabulaire de la semaine à voix haute'],
+    ['15 min', 'Grammaire : étudier ou revoir le point de la semaine'],
+    ['10 min', 'Exercices du jour'],
+    ['10 min', 'Écoute : Radio Okapi, vidéos de Goma ou Bukavu, musique, puis répétition'],
+  ],
+  FAM: {
+    1: ['La journée', 'Tous réguliers : on retire ku-, on ajoute ni- et le temps. kusoma → ninasoma, nilisoma, nitasoma.'],
+    2: ['Se déplacer', 'Venir de, arriver, attendre, voyager. Tous réguliers ; aller et venir sont dans la famille 6.'],
+    3: ['Parler et penser', 'Tous réguliers. Avec kutaka, on dit très souvent nataka (je veux).'],
+    4: ['Maison, repas, achats', 'Acheter, payer, apporter, chercher. Tous réguliers : ninanunua, nilinunua, nitanunua.'],
+    5: [
+      'Racine en voyelle',
+      'La racine commence par une voyelle : ku- tombe et ne revient pas. kuandika → ninaandika, niliandika, nitaandika.',
+    ],
+    6: [
+      'Les plus fréquents',
+      'Les verbes d’une syllabe (kula, kunywa, kuja) gardent ku- : ninakula. Kwenda : ninaenda ou naenda. Être et avoir à la congolaise : niko, nina ou niko na. Priorité absolue.',
+    ],
+  },
+  famOrder: [6, 1, 2, 3, 4, 5],
+  famIntro:
+    'Apprends une famille à la fois : la règle d’abord, puis la liste (infinitif – présent – passé – futur). Ordre conseillé : famille 6, puis 1, 2, 3, 4 et 5.',
+  kicker: 'Swahili de l’est du Congo (Goma, Bukavu, Lubumbashi) · 45 minutes par jour',
+  cube: ['Jambo', 'Asante', 'Karibu', 'Sawa sawa', 'Muzuri', 'Rafiki'],
+  verbsTitle: 'Conjugaison',
+  verbsBand: 'présent, passé et futur, 6 familles et un quiz.',
+  verbsIntro:
+    'verbes, avec leur présent, leur passé et leur futur (à la 1re personne) et leur traduction, classés en 6 familles. Les semaines 3, 6, 7 et 12 s’appuient sur cette fiche.',
+  verbForms: ['Présent (je)', 'Passé (je)', 'Futur (je)'],
+  verbSearch: 'Chercher un verbe (swahili ou français)',
+  verbQuizNote:
+    'Écris la forme avec « je » (ni-), sans mimi. Pour kwenda (ninaenda / naenda), kutaka (ninataka / nataka) et kuwa na (nina / niko na), une seule forme suffit.',
+  verbRules: [
+    'Règles à retenir',
+    'Présent : ni + na + racine (ninasoma). Passé : ni + li + racine (nilisoma). Futur : ni + ta + racine (nitasoma). Pour les autres personnes, change seulement le sujet : ni-, u-, a-, tu-, mu-, wa-. Négatif : si + racine en -i au présent (sisomi), si + ku au passé (sikusoma), si + ta au futur (sitasoma). Les verbes d’une syllabe gardent ku- : ninakula, nilikula, nitakula.',
+  ],
+  notesExample: '✗ Mi hapana jua → ✓ Sijui',
+  lastWeekDone: 'Programme terminé : kidogo kidogo, hongera !',
+  // Pas de voix swahilie fiable sur les téléphones : pas de lecture à voix haute pour ce cours.
+  speak: null,
+  speakLabel: '',
+  nz: nzEn,
+  verbNz: nzSwVerb,
+  colors: {
+    deep: T.headSw,
+    blue: T.olive,
+    red: T.coral,
+    ok: T.mint,
+    soft: T.raised,
+    onDeep: T.soft,
+    kicker: T.amber,
   },
 };
 

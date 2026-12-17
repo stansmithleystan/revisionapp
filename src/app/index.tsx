@@ -8,7 +8,7 @@ import { Character3D } from '../components/Character3D';
 import type { CharacterKind } from '../components/Character3D';
 import { themes } from '../lib/content';
 import { SECTION, T } from '../lib/theme';
-import { EN, ES, JA, LN } from '../lib/course';
+import { EN, ES, JA, LN, PL, SW } from '../lib/course';
 import { useLangProgress, weekDone } from '../lib/enProgress';
 import { lessons } from '../lib/francais';
 import { useFrProgress } from '../lib/frProgress';
@@ -17,7 +17,7 @@ import { allCards, cardState, MASTERED_BOX } from '../lib/ve';
 import { useVeProgress } from '../lib/veProgress';
 
 type Section = {
-  href: '/amf' | '/francais' | '/politique' | '/anglais' | '/lingala' | '/espagnol' | '/japonais';
+  href: '/amf' | '/francais' | '/politique' | '/anglais' | '/lingala' | '/espagnol' | '/japonais' | '/pulaar' | '/swahili';
   badge: string;
   /** Couleur vive de la section. */
   color: string;
@@ -39,6 +39,8 @@ const KIND: Record<Section['href'], CharacterKind> = {
   '/espagnol': 'es',
   '/lingala': 'ln',
   '/japonais': 'ja',
+  '/pulaar': 'pl',
+  '/swahili': 'sw',
 };
 
 /**
@@ -60,6 +62,8 @@ export default function Accueil() {
   const ln = useLangProgress('ln').state;
   const es = useLangProgress('es').state;
   const ja = useLangProgress('ja').state;
+  const pl = useLangProgress('pl').state;
+  const sw = useLangProgress('sw').state;
 
   const secAll = themes.reduce((a, t) => a + t.sections.length, 0);
   const secRead = themes.reduce((a, t) => a + t.sections.filter((_, i) => amf.read[`${t.n}:${i}`]).length, 0);
@@ -69,6 +73,8 @@ export default function Accueil() {
   const lnDone = LN.weeks.filter((w) => weekDone(ln, w.n)).length;
   const esDone = ES.weeks.filter((w) => weekDone(es, w.n)).length;
   const jaDone = JA.weeks.filter((w) => weekDone(ja, w.n)).length;
+  const plDone = PL.weeks.filter((w) => weekDone(pl, w.n)).length;
+  const swDone = SW.weeks.filter((w) => weekDone(sw, w.n)).length;
   const veDone = cards.filter((x) => cardState(ve, x.id).b >= MASTERED_BOX).length;
 
   const sections: Section[] = [
@@ -131,6 +137,26 @@ export default function Accueil() {
       desc: 'Du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
       pct: lnDone / LN.weeks.length,
       info: `${lnDone}/${LN.weeks.length} semaines terminées`,
+    },
+    {
+      href: '/swahili',
+      deep: T.headSw,
+      badge: 'Sw',
+      color: SECTION.sw,
+      title: 'Swahili en 12 semaines',
+      desc: 'Le swahili de l’est du Congo : leçons, exercices corrigés, cartes mémoire et conjugaison.',
+      pct: swDone / SW.weeks.length,
+      info: `${swDone}/${SW.weeks.length} semaines terminées`,
+    },
+    {
+      href: '/pulaar',
+      deep: T.headPl,
+      badge: 'Pl',
+      color: SECTION.pl,
+      title: 'Pulaar en 12 semaines',
+      desc: 'Pulaar du Fuuta Tooro, du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
+      pct: plDone / PL.weeks.length,
+      info: `${plDone}/${PL.weeks.length} semaines terminées`,
     },
     {
       href: '/japonais',

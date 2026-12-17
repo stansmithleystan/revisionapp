@@ -6,6 +6,10 @@
 - scripts/anglais/{weeks,verbs,ex}.json -> src/data/anglais.json (anglais en 12 semaines)
 - scripts/lingala/{weeks,verbs,ex}.json -> src/data/lingala.json (lingala en 12 semaines, même format)
 - scripts/espagnol/{weeks,verbs,ex}.json -> src/data/espagnol.json (espagnol en 12 semaines ; verbes à 3 formes)
+- scripts/japonais/{weeks,verbs,ex,kana}.json -> src/data/japonais.json et kana.json (japonais en 12 semaines)
+- scripts/pulaar/{weeks,verbs,ex}.json -> src/data/pulaar.json (pulaar en 12 semaines, même format que le lingala)
+- scripts/swahili/{weeks,verbs,ex}.json -> src/data/swahili.json (swahili de l'est du Congo ; weeks.json est produit
+  par scripts/swahili/build_weeks.py à partir du document source)
 
 Usage : python3 scripts/convert.py
 """
@@ -31,6 +35,10 @@ SRC_JA = ROOT / "scripts" / "japonais"
 OUT_JA = ROOT / "src" / "data" / "japonais.json"
 SRC_LN = ROOT / "scripts" / "lingala"
 OUT_LN = ROOT / "src" / "data" / "lingala.json"
+SRC_PL = ROOT / "scripts" / "pulaar"
+OUT_PL = ROOT / "src" / "data" / "pulaar.json"
+SRC_SW = ROOT / "scripts" / "swahili"
+OUT_SW = ROOT / "src" / "data" / "swahili.json"
 
 
 # ---------- Formules LaTeX -> morceaux affichables ----------
@@ -350,6 +358,8 @@ if __name__ == "__main__":
     main_en(SRC_LN, OUT_LN)
     main_en(SRC_ES, OUT_ES)
     main_en(SRC_JA, OUT_JA)
+    main_en(SRC_PL, OUT_PL)
+    main_en(SRC_SW, OUT_SW)
     # Japonais : le tableau des kana (signe, lecture en rōmaji, série) pour l'écran Kana.
     kana = json.loads((SRC_JA / "kana.json").read_text("utf-8"))
     (ROOT / "src/data/kana.json").write_text(json.dumps(kana, ensure_ascii=False, separators=(",", ":")), "utf-8")

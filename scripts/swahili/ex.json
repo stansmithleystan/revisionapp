@@ -1,0 +1,235 @@
+{
+  "1": [
+    {"t": "Traduis en swahili (forme congolaise).", "items": [
+      {"k": "s", "p": "Bonsoir madame, ça va ?", "a": ["Habari ya jioni mama ?", "Habari ya jioni, mama ?", "Jambo mama, habari ya jioni ?"]},
+      {"k": "s", "p": "Merci beaucoup.", "a": ["Asante sana"]},
+      {"k": "s", "p": "Quel est ton nom ?", "a": ["Jina yako ni nani ?", "Jina lako ni nani ?"]},
+      {"k": "s", "p": "Je viens de Paris.", "a": ["Ninatoka Paris"]},
+      {"k": "s", "p": "D’où viens-tu ?", "a": ["Unatoka wapi ?"]}
+    ]},
+    {"t": "Que réponds-tu ?", "items": [
+      {"k": "s", "p": "Asante sana !", "a": ["Karibu", "Karibu sana"]},
+      {"k": "s", "p": "Habari ya asubuhi ?", "a": ["Muzuri", "Muzuri sana", "Muzuri, asante", "Muzuri sana, asante", "Nzuri", "Nzuri sana"]},
+      {"k": "s", "p": "Pour prendre congé : au revoir, à plus tard.", "a": ["Kwaheri, tutaonana", "Kwaheri tutaonana", "Kwaheri", "Tutaonana"]}
+    ]},
+    {"t": "Présente-toi en 3 phrases : nom, nationalité, ville (modèle : Jina yangu ni Stan. Mimi ni Mufransa. Ninatoka Paris.). Pas de correction automatique.", "free": true, "items": [
+      {"k": "free", "p": "Ma présentation"}
+    ]}
+  ],
+  "2": [
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "Elle est mon amie.", "a": ["Yeye ni rafiki yangu", "Ye ni rafiki yangu"]},
+      {"k": "s", "p": "Je ne suis pas enseignant.", "a": ["Mimi si mwalimu", "Mi si mwalimu"]},
+      {"k": "s", "p": "Je suis Congolais.", "a": ["Mimi ni Mukongomani", "Mi ni Mukongomani"]},
+      {"k": "s", "p": "Où est le monsieur ?", "a": ["Bwana iko wapi ?"]},
+      {"k": "s", "p": "Il n’y a pas d’eau.", "a": ["Hakuna maji", "Maji haiko"]}
+    ]},
+    {"t": "Complète avec ni (est, suis…) ou si (n’est pas, ne suis pas…).", "items": [
+      {"k": "f", "p": "Sisi ___ Wakongomani. (nous sommes)", "a": ["ni"]},
+      {"k": "f", "p": "Hii ___ muzuri. (ce n’est pas)", "a": ["si"]},
+      {"k": "f", "p": "Yeye ___ mwalimu. (il est)", "a": ["ni"]},
+      {"k": "f", "p": "Mimi ___ Mukongomani. (je ne suis pas)", "a": ["si"]}
+    ]},
+    {"t": "Écris le nombre en lettres (forme congolaise ou standard).", "items": [
+      {"k": "f", "p": "7 = ___", "a": ["saba"]},
+      {"k": "f", "p": "13 = ___", "a": ["kumi na tatu"]},
+      {"k": "f", "p": "18 = ___", "a": ["kumi na munane|kumi na nane"]},
+      {"k": "f", "p": "20 = ___", "a": ["makumi mbili|ishirini"]},
+      {"k": "f", "p": "4 = ___", "a": ["ine|nne"]},
+      {"k": "f", "p": "9 = ___", "a": ["tisa|kenda"]}
+    ]}
+  ],
+  "3": [
+    {"t": "Conjugue kupenda (aimer) au présent.", "items": [
+      {"k": "f", "p": "mimi ___", "a": ["ninapenda"]},
+      {"k": "f", "p": "wewe ___", "a": ["unapenda"]},
+      {"k": "f", "p": "yeye ___", "a": ["anapenda"]},
+      {"k": "f", "p": "sisi ___", "a": ["tunapenda"]},
+      {"k": "f", "p": "nyinyi ___", "a": ["munapenda|mnapenda"]},
+      {"k": "f", "p": "wao ___", "a": ["wanapenda|banapenda"]}
+    ]},
+    {"t": "Mets au négatif.", "items": [
+      {"k": "f", "p": "Anakuja → ___", "a": ["Haji"]},
+      {"k": "f", "p": "Tunataka → ___", "a": ["Hatutaki"]},
+      {"k": "f", "p": "Ninasoma → ___", "a": ["Sisomi"]},
+      {"k": "f", "p": "Wanasema → ___", "a": ["Hawasemi"]}
+    ]},
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "Nous mangeons.", "a": ["Tunakula"]},
+      {"k": "s", "p": "Ils ne boivent pas.", "a": ["Hawanywi"]},
+      {"k": "s", "p": "Je ne sais pas.", "a": ["Sijui"]},
+      {"k": "s", "p": "Je ne comprends pas, parle lentement.", "a": ["Sisikii, sema pole pole"]},
+      {"k": "s", "p": "Je parle un peu swahili.", "a": ["Ninasema Kiswahili kidogo"]}
+    ]}
+  ],
+  "4": [
+    {"t": "Mets au pluriel.", "items": [
+      {"k": "f", "p": "mutoto anakula → ___", "a": ["watoto wanakula|batoto banakula"]},
+      {"k": "f", "p": "mwalimu anasoma → ___", "a": ["walimu wanasoma"]},
+      {"k": "f", "p": "mugeni anakuja → ___", "a": ["wageni wanakuja"]}
+    ]},
+    {"t": "Traduis en swahili (voiture = motoka ou gari).", "items": [
+      {"k": "s", "p": "J’ai une sœur et deux frères.", "a": ["Nina dada moja na kaka mbili", "Niko na dada moja na kaka mbili"]},
+      {"k": "s", "p": "Mon père n’a pas de voiture.", "a": ["Baba yangu hana motoka", "Baba yangu hana gari"]},
+      {"k": "s", "p": "As-tu des enfants ?", "a": ["Una watoto ?", "Uko na watoto ?"]},
+      {"k": "s", "p": "Je n’ai pas de sœur.", "a": ["Sina dada"]}
+    ]},
+    {"t": "Présente trois membres de ta famille (nom, lien, ce qu’ils font). Pas de correction automatique.", "free": true, "items": [
+      {"k": "free", "p": "Ma famille"}
+    ]}
+  ],
+  "5": [
+    {"t": "Mets au pluriel (forme congolaise en bi- ou standard en vi-).", "items": [
+      {"k": "f", "p": "kiti kidogo → ___", "a": ["biti bidogo|viti vidogo"]},
+      {"k": "f", "p": "muti mukubwa → ___", "a": ["miti mikubwa"]},
+      {"k": "f", "p": "jicho → ___", "a": ["macho"]},
+      {"k": "f", "p": "kikombe → ___", "a": ["bikombe|vikombe"]},
+      {"k": "f", "p": "mutoto mudogo → ___", "a": ["watoto wadogo"]}
+    ]},
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "une belle maison", "a": ["nyumba nzuri", "nyumba muzuri"]},
+      {"k": "s", "p": "de grands livres", "a": ["bitabu bikubwa", "vitabu vikubwa"]},
+      {"k": "s", "p": "une belle chaise", "a": ["kiti kizuri"]},
+      {"k": "s", "p": "L’enfant a un livre neuf.", "a": ["Mutoto ana kitabu kipya", "Mutoto iko na kitabu kipya"]}
+    ]}
+  ],
+  "6": [
+    {"t": "Mets au passé.", "items": [
+      {"k": "f", "p": "ninasoma → ___", "a": ["nilisoma"]},
+      {"k": "f", "p": "wanakula → ___", "a": ["walikula"]},
+      {"k": "f", "p": "tunaenda → ___", "a": ["tulienda|tulikwenda"]},
+      {"k": "f", "p": "anafanya kazi → ___", "a": ["alifanya kazi"]}
+    ]},
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "Hier je n’ai pas travaillé.", "a": ["Jana sikufanya kazi"]},
+      {"k": "s", "p": "Il est arrivé.", "a": ["Amefika"]},
+      {"k": "s", "p": "Je n’ai pas encore mangé.", "a": ["Bado sijakula"]},
+      {"k": "s", "p": "Je suis fatigué.", "a": ["Nimechoka"]}
+    ]},
+    {"t": "Les jours et le temps.", "items": [
+      {"k": "f", "p": "Le jour après Jumatano : ___", "a": ["Alhamisi"]},
+      {"k": "f", "p": "Le jour après Ijumaa : ___", "a": ["Jumamosi"]},
+      {"k": "f", "p": "dimanche = ___", "a": ["Jumapili"]},
+      {"k": "f", "p": "hier = ___", "a": ["jana"]},
+      {"k": "f", "p": "demain = ___", "a": ["kesho"]}
+    ]}
+  ],
+  "7": [
+    {"t": "Mets au futur.", "items": [
+      {"k": "f", "p": "ninaenda → ___", "a": ["nitaenda|nitakwenda"]},
+      {"k": "f", "p": "wanakuja → ___", "a": ["watakuja"]},
+      {"k": "f", "p": "tunanunua → ___", "a": ["tutanunua"]},
+      {"k": "f", "p": "anakula → ___", "a": ["atakula"]}
+    ]},
+    {"t": "Écris le nombre en lettres (forme congolaise ou standard).", "items": [
+      {"k": "f", "p": "45 = ___", "a": ["makumi ine na tano|arobaini na tano"]},
+      {"k": "f", "p": "35 = ___", "a": ["makumi tatu na tano|thelathini na tano"]},
+      {"k": "f", "p": "300 = ___", "a": ["mia tatu"]},
+      {"k": "f", "p": "250 = ___", "a": ["mia mbili na makumi tano|mia mbili na hamsini"]},
+      {"k": "f", "p": "2 000 = ___", "a": ["elfu mbili"]}
+    ]},
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "C’est combien, le poisson ? C’est trop cher.", "a": ["Samaki iko bei gani ? Iko ghali sana", "Samaki ni bei gani ? Iko ghali sana"]},
+      {"k": "s", "p": "Baisse un peu.", "a": ["Punguza kidogo"]},
+      {"k": "s", "p": "Donne-moi cinq bananes.", "a": ["Nipe ndizi tano"]},
+      {"k": "s", "p": "Demain je n’irai pas au marché.", "a": ["Kesho sitaenda sokoni"]}
+    ]}
+  ],
+  "8": [
+    {"t": "Traduis en swahili (possessifs en y-).", "items": [
+      {"k": "s", "p": "ma maison", "a": ["nyumba yangu"]},
+      {"k": "s", "p": "ton ami", "a": ["rafiki yako"]},
+      {"k": "s", "p": "leur enfant", "a": ["mutoto yao", "mutoto wao"]},
+      {"k": "s", "p": "la voiture de mon père", "a": ["motoka ya baba yangu", "gari ya baba yangu"]}
+    ]},
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "J’ai faim, je veux du riz et du poulet.", "a": ["Niko na njaa, nataka wali na kuku", "Niko na njaa, ninataka wali na kuku", "Nina njaa, nataka wali na kuku"]},
+      {"k": "s", "p": "Où est la clé ?", "a": ["Ufunguo iko wapi ?"]},
+      {"k": "s", "p": "Où sont les toilettes ?", "a": ["Choo iko wapi ?"]},
+      {"k": "s", "p": "J’ai assez mangé, merci.", "a": ["Nimeshiba, asante"]}
+    ]}
+  ],
+  "9": [
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "Où vas-tu ?", "a": ["Unaenda wapi ?"]},
+      {"k": "s", "p": "Quand viendras-tu ?", "a": ["Utakuja lini ?"]},
+      {"k": "s", "p": "L’hôpital est loin ? Non, c’est près, à droite.", "a": ["Hospitali iko mbali ? Hapana, iko karibu, kulia"]},
+      {"k": "s", "p": "Je vais à la maison.", "a": ["Ninaenda nyumbani", "Naenda nyumbani"]},
+      {"k": "s", "p": "Je suis perdu.", "a": ["Nimepotea"]}
+    ]},
+    {"t": "Ajoute -ni pour dire « à, dans, vers ».", "items": [
+      {"k": "f", "p": "soko → ___ (au marché)", "a": ["sokoni"]},
+      {"k": "f", "p": "nyumba → ___ (à la maison)", "a": ["nyumbani"]},
+      {"k": "f", "p": "mji → ___ (en ville)", "a": ["mjini|mujini"]},
+      {"k": "f", "p": "shule → ___ (à l’école)", "a": ["shuleni"]}
+    ]},
+    {"t": "Écris 3 questions à poser à quelqu’un que tu rencontres. Pas de correction automatique.", "free": true, "items": [
+      {"k": "free", "p": "Mes 3 questions"}
+    ]}
+  ],
+  "10": [
+    {"t": "Donne l’impératif : tu, puis vous.", "items": [
+      {"k": "f", "p": "kuandika : ___ / ___", "a": ["andika", "andikeni"]},
+      {"k": "f", "p": "kusimama : ___ / ___", "a": ["simama", "simameni"]},
+      {"k": "f", "p": "kuja : ___ / ___", "a": ["njoo|kuja", "njooni"]},
+      {"k": "f", "p": "kwenda : ___ / ___", "a": ["nenda", "nendeni"]}
+    ]},
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "Je veux que tu viennes demain.", "a": ["Nataka uje kesho", "Ninataka uje kesho"]},
+      {"k": "s", "p": "Ne mange pas !", "a": ["Usile !"]},
+      {"k": "s", "p": "Allons au marché !", "a": ["Twende sokoni !"]},
+      {"k": "s", "p": "S’il te plaît, parle lentement.", "a": ["Tafadhali, sema pole pole", "Sema pole pole, tafadhali"]},
+      {"k": "s", "p": "Peux-tu m’aider ?", "a": ["Unaweza kunisaidia ?"]}
+    ]}
+  ],
+  "11": [
+    {"t": "Traduis en swahili.", "items": [
+      {"k": "s", "p": "J’ai mal à la tête et j’ai de la fièvre.", "a": ["Ninaumwa na kichwa, na niko na homa", "Ninaumwa na kichwa, niko na homa"]},
+      {"k": "s", "p": "Je suis malade.", "a": ["Niko mugonjwa", "Niko mgonjwa"]},
+      {"k": "s", "p": "Je cherche du travail dans un bureau.", "a": ["Ninatafuta kazi ku bureau"]},
+      {"k": "s", "p": "Quel travail fais-tu ?", "a": ["Unafanya kazi gani ?"]}
+    ]},
+    {"t": "Que veut dire… ? Réponds en français.", "items": [
+      {"k": "s", "p": "Kidogo kidogo", "a": ["Petit à petit"]},
+      {"k": "s", "p": "Kabisa", "a": ["Absolument", "Tout à fait"]},
+      {"k": "s", "p": "Hakuna shida", "a": ["Pas de souci", "Pas de problème"]},
+      {"k": "s", "p": "Kweli ?", "a": ["Vraiment ?"]}
+    ]},
+    {"t": "Présente ton métier ou tes études en 4 phrases. Pas de correction automatique.", "free": true, "items": [
+      {"k": "free", "p": "Mon travail"}
+    ]}
+  ],
+  "12": [
+    {"t": "Test final : traduis en swahili.", "items": [
+      {"k": "s", "p": "Salue quelqu’un le soir et demande-lui comment il va.", "a": ["Habari ya jioni ?"]},
+      {"k": "s", "p": "Où est l’hôpital ? C’est loin ?", "a": ["Hospitali iko wapi ? Iko mbali ?"]},
+      {"k": "s", "p": "Je veux que tu viennes demain au marché.", "a": ["Nataka uje kesho sokoni", "Ninataka uje kesho sokoni"]},
+      {"k": "s", "p": "Ma mère a trois enfants.", "a": ["Mama yangu ana watoto watatu", "Mama yangu iko na watoto watatu", "Mama yangu ana watoto tatu"]}
+    ]},
+    {"t": "Test final : conjugue kununua (acheter) à la 1re personne.", "items": [
+      {"k": "f", "p": "Présent : ___", "a": ["ninanunua"]},
+      {"k": "f", "p": "Passé : ___", "a": ["nilinunua"]},
+      {"k": "f", "p": "Futur : ___", "a": ["nitanunua"]},
+      {"k": "f", "p": "Présent négatif : ___", "a": ["sinunui"]},
+      {"k": "f", "p": "Passé négatif : ___", "a": ["sikununua"]},
+      {"k": "f", "p": "Futur négatif : ___", "a": ["sitanunua"]}
+    ]},
+    {"t": "Test final : pluriels et nombres.", "items": [
+      {"k": "f", "p": "mutoto mudogo → ___", "a": ["watoto wadogo"]},
+      {"k": "f", "p": "kiti kizuri → ___", "a": ["biti bizuri|viti vizuri"]},
+      {"k": "f", "p": "muti murefu → ___", "a": ["miti mirefu"]},
+      {"k": "f", "p": "15 = ___", "a": ["kumi na tano"]},
+      {"k": "f", "p": "48 = ___", "a": ["makumi ine na munane|arobaini na nane"]},
+      {"k": "f", "p": "700 = ___", "a": ["mia saba"]}
+    ]},
+    {"t": "Test final : que veulent dire ces mots ? Réponds en français.", "items": [
+      {"k": "s", "p": "bado", "a": ["pas encore"]},
+      {"k": "s", "p": "kabisa", "a": ["absolument", "tout à fait"]},
+      {"k": "s", "p": "pole pole", "a": ["doucement", "lentement"]}
+    ]},
+    {"t": "Test final, à l’écrit : présente-toi (nom, nationalité, âge, ville), puis négocie un prix en 3 répliques. Pas de correction automatique.", "free": true, "items": [
+      {"k": "free", "p": "Ma présentation"},
+      {"k": "free", "p": "Ma négociation au marché"}
+    ]}
+  ]
+}

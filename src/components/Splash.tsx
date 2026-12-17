@@ -14,6 +14,8 @@ const CHIPS = [
   { label: 'Anglais', color: SECTION.en },
   { label: 'Espagnol', color: SECTION.es },
   { label: 'Lingala', color: SECTION.ln },
+  { label: 'Pulaar', color: SECTION.pl },
+  { label: 'Swahili', color: SECTION.sw },
   { label: 'Japonais', color: SECTION.ja },
 ];
 /** Faces du prisme 3D : une par section. */
@@ -24,6 +26,8 @@ const FACES = [
   ['En', SECTION.en],
   ['Es', SECTION.es],
   ['Ln', SECTION.ln],
+  ['Pl', SECTION.pl],
+  ['Sw', SECTION.sw],
   ['日本', SECTION.ja],
 ] as const;
 

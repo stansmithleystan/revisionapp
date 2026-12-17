@@ -5,7 +5,7 @@ import { IntroDone, Screen3D } from '../components/anim';
 import { Splash } from '../components/Splash';
 import { StatusBar } from 'expo-status-bar';
 import { useColors } from '../lib/colors';
-import { EN, ES, JA, LN } from '../lib/course';
+import { EN, ES, JA, LN, PL, SW } from '../lib/course';
 import { LangProgressProvider } from '../lib/enProgress';
 import { FrProgressProvider } from '../lib/frProgress';
 import { VeProgressProvider } from '../lib/veProgress';
@@ -60,6 +60,16 @@ export default function RootLayout() {
     headerTintColor: T.ink,
     headerShadowVisible: false,
   };
+  const plHeader = {
+    headerStyle: { backgroundColor: T.headPl },
+    headerTintColor: T.ink,
+    headerShadowVisible: false,
+  };
+  const swHeader = {
+    headerStyle: { backgroundColor: T.headSw },
+    headerTintColor: T.ink,
+    headerShadowVisible: false,
+  };
   const veHeader = {
     headerStyle: { backgroundColor: T.headVe },
     headerTintColor: T.ink,
@@ -73,6 +83,8 @@ export default function RootLayout() {
             <LangProgressProvider course={LN}>
               <LangProgressProvider course={ES}>
                 <LangProgressProvider course={JA}>
+                  <LangProgressProvider course={PL}>
+                    <LangProgressProvider course={SW}>
                   <IntroDone.Provider value={!loading}>
                     {/* Sur le web, l'app tient dans une colonne de téléphone centrée ; sur mobile, elle prend tout l'écran. */}
                     <View style={web ? webFrame : { flex: 1 }}>
@@ -99,6 +111,8 @@ export default function RootLayout() {
                         <Stack.Screen name="espagnol" options={{ headerShown: false, title: 'Espagnol' }} />
                         <Stack.Screen name="japonais" options={{ headerShown: false, title: 'Japonais' }} />
                         <Stack.Screen name="lingala" options={{ headerShown: false, title: 'Lingala' }} />
+                        <Stack.Screen name="pulaar" options={{ headerShown: false, title: 'Pulaar' }} />
+                        <Stack.Screen name="swahili" options={{ headerShown: false, title: 'Swahili' }} />
                         {/* Certification AMF */}
                         <Stack.Screen name="parcours" options={{ title: 'Parcours' }} />
                         <Stack.Screen name="examen" options={{ title: 'Examen blanc' }} />
@@ -128,10 +142,20 @@ export default function RootLayout() {
                         <Stack.Screen name="japonais/verbes" options={{ title: 'Conjugaison', ...jaHeader }} />
                         <Stack.Screen name="japonais/revision" options={{ title: 'Révision', ...jaHeader }} />
                         <Stack.Screen name="japonais/kana" options={{ title: 'Kana', ...jaHeader }} />
+                        {/* Pulaar en 12 semaines */}
+                        <Stack.Screen name="pulaar/semaine/[n]" options={{ title: 'Semaine', ...plHeader }} />
+                        <Stack.Screen name="pulaar/verbes" options={{ title: 'Conjugaison', ...plHeader }} />
+                        <Stack.Screen name="pulaar/revision" options={{ title: 'Révision', ...plHeader }} />
+                        {/* Swahili en 12 semaines */}
+                        <Stack.Screen name="swahili/semaine/[n]" options={{ title: 'Semaine', ...swHeader }} />
+                        <Stack.Screen name="swahili/verbes" options={{ title: 'Conjugaison', ...swHeader }} />
+                        <Stack.Screen name="swahili/revision" options={{ title: 'Révision', ...swHeader }} />
                       </Stack>
                       {loading && <Splash onDone={done} />}
                     </View>
                   </IntroDone.Provider>
+                    </LangProgressProvider>
+                  </LangProgressProvider>
                 </LangProgressProvider>
               </LangProgressProvider>
             </LangProgressProvider>

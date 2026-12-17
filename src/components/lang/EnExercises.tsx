@@ -24,6 +24,9 @@ export function EnExercises({ n }: { n: number }) {
     <View>
       <Text style={[styles.intro, { color: c.mute }]}>
         Tape tes réponses directement ici, puis touche « Vérifier ». Tes réponses sont enregistrées.
+        {C.letters
+          ? ` Pas de clavier ${C.lang} ? Touche les lettres au-dessus des cases, ou tape la lettre simple (b pour ɓ, n pour ñ…) : la correction l’accepte.`
+          : ''}
         {sc.need ? ` Exercices vérifiés : ${sc.done} / ${sc.need}.` : ''}
       </Text>
       {X.map((e, ei) => (
@@ -39,7 +42,23 @@ function Ex({ n, ei, e, st }: { n: number; ei: number; e: Exercise; st?: ExState
   const { setExValue, checkEx, resetEx, selfOk } = useEnProgress();
   // Champs dans l'ordre d'affichage, pour passer au suivant avec la touche « Suivant ».
   const refs = useRef<(TextInputInstance | null)[]>([]);
+  // Dernière case touchée et position du curseur, pour y insérer les lettres spéciales (pulaar).
+  const focused = useRef<{ k: number; ii: number; bi: number; start: number; end: number } | null>(null);
+  const { letters } = useCourse();
   let fieldNo = 0;
+
+  const insert = (ch: string) => {
+    const f = focused.current;
+    if (!f) return;
+    const cur = st?.v[f.ii]?.[f.bi] ?? '';
+    const start = Math.min(f.start, cur.length);
+    const end = Math.min(Math.max(f.end, start), cur.length);
+    setExValue(n, ei, f.ii, f.bi, cur.slice(0, start) + ch + cur.slice(end));
+    focused.current = { ...f, start: start + ch.length, end: start + ch.length };
+    const input = refs.current[f.k];
+    input?.focus();
+    setTimeout(() => input?.setSelection(start + ch.length, start + ch.length), 0);
+  };
   const done = !!st?.done;
   const ok = done ? (st?.r ?? []).filter(Boolean).length : 0;
 
@@ -54,6 +73,15 @@ function Ex({ n, ei, e, st }: { n: number; ei: number; e: Exercise; st?: ExState
         }}
         value={st?.v[ii]?.[bi] ?? ''}
         onChangeText={(t) => setExValue(n, ei, ii, bi, t)}
+        onFocus={() => {
+          const len = (st?.v[ii]?.[bi] ?? '').length;
+          if (focused.current?.k !== k) focused.current = { k, ii, bi, start: len, end: len };
+        }}
+        onSelectionChange={(ev) => {
+          const { start, end } = ev.nativeEvent.selection;
+          if (focused.current?.k === k) focused.current = { ...focused.current, start, end };
+          else focused.current = { k, ii, bi, start, end };
+        }}
         returnKeyType={e.free ? 'default' : 'next'}
         submitBehavior={e.free ? 'newline' : 'submit'}
         onSubmitEditing={() => {
@@ -77,6 +105,24 @@ function Ex({ n, ei, e, st }: { n: number; ei: number; e: Exercise; st?: ExState
     <View style={[styles.ex, { backgroundColor: en.soft }]}>
       <Text style={[styles.exTitle, { color: en.red }]}>Exercice {ei + 1}</Text>
       <Text style={[styles.exInstr, { color: c.ink }]}>{e.t}</Text>
+      {letters && (
+        <View style={styles.letters} accessibilityLabel="Lettres spéciales">
+          {letters.map((ch) => (
+            <Pressable
+              key={ch}
+              onPress={() => insert(ch)}
+              accessibilityRole="button"
+              accessibilityLabel={`Insérer ${ch}`}
+              style={({ pressed }) => [
+                styles.letter,
+                { backgroundColor: pressed ? c.line : c.bg, borderColor: c.line },
+              ]}
+            >
+              <Text style={[styles.letterText, { color: c.ink }]}>{ch}</Text>
+            </Pressable>
+          ))}
+        </View>
+      )}
       {e.order && (
         <View style={[styles.order, { backgroundColor: c.bg }]}>
           {e.order.map((l, k) => (
@@ -216,6 +262,17 @@ const styles = StyleSheet.create({
   ex: { borderRadius: 18, padding: 16, marginVertical: 10 },
   exTitle: { fontSize: 20, fontFamily: 'Georgia' },
   exInstr: { fontWeight: '600', fontSize: 15.5, lineHeight: 22, marginTop: 4, marginBottom: 8 },
+  letters: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 8 },
+  letter: {
+    minWidth: 48,
+    minHeight: 44,
+    borderRadius: 12,
+    borderWidth: 2,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 8,
+  },
+  letterText: { fontSize: 20, fontWeight: '700' },
   order: { borderRadius: 12, padding: 12, marginBottom: 8, gap: 4 },
   orderLine: { fontStyle: 'italic', fontSize: 15, lineHeight: 21 },
   item: { flexDirection: 'row', gap: 8, paddingVertical: 10 },

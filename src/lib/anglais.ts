@@ -100,6 +100,35 @@ export function nzEsAcc(x: string | undefined) {
 /** Espagnol, pour corriger les exercices : un accent oublié est toléré (et signalé). */
 export const nzEs: Nz = (x) => noAcc(nzEsAcc(x));
 
+// ---------- Pulaar ----------
+/** Lettres propres au pulaar, ramenées à la lettre simple : on peut répondre sans clavier pulaar (ɓ → b, ñ → n…). */
+export const foldPl = (x: string) =>
+  x
+    .toLowerCase()
+    .replace(/ɓ/g, 'b')
+    .replace(/ɗ/g, 'd')
+    .replace(/ƴ/g, 'y')
+    .replace(/[ŋñ]/g, 'n');
+/** Pulaar, pour corriger les exercices : lettres spéciales facultatives, ponctuation retirée. */
+export const nzPl: Nz = (x) => nzEn(foldPl(x || ''));
+/** Pulaar, quiz de verbes : on peut écrire « yahii » ou « mi yahii ». */
+export const nzPlVerb: Nz = (x) =>
+  foldPl(x || '')
+    .replace(/[’‘`´]/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^mi /, '');
+
+// ---------- Swahili ----------
+/** Swahili, quiz de verbes : on peut écrire « ninasoma » ou « mimi ninasoma ». */
+export const nzSwVerb: Nz = (x) =>
+  (x || '')
+    .toLowerCase()
+    .replace(/[’‘`´]/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^(mimi|mi) /, '');
+
 // ---------- Japonais ----------
 /** Lecture en rōmaji de chaque hiragana (les katakana sont d'abord ramenés aux hiragana). */
 const KR: Record<string, string> = {

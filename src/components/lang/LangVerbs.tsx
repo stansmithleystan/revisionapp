@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { FlatList, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import type { TextInputInstance } from 'react-native';
 import { depth, FadeIn, PressScale, Reaction, Sway3D } from '../anim';
-import { noAcc, norm, okVerb, randomOf, stopSpeech } from '../../lib/anglais';
+import { foldPl, noAcc, norm, okVerb, randomOf, stopSpeech } from '../../lib/anglais';
 import { useCourse, useEnColors } from '../../lib/course';
 import type { Verb } from '../../lib/anglais';
 import { useColors } from '../../lib/colors';
@@ -85,10 +85,10 @@ function Table({ head }: { head: React.ReactElement }) {
   const { verbs, verbSearch, speak, say = (x: string) => x } = useCourse();
   const [q, setQ] = useState('');
   const [fam, setFam] = useState(0);
-  const nq = norm(q);
-  const rows = verbs.filter(
-    (v) => (!fam || v.fam === fam) && (!nq || noAcc(norm([v.inf, ...v.forms, v.fr].join(' '))).includes(noAcc(nq))),
-  );
+  // Recherche sans accents ni lettres spéciales du pulaar (« bornaade » trouve « ɓornaade »).
+  const plain = (x: string) => noAcc(foldPl(norm(x)));
+  const nq = plain(q);
+  const rows = verbs.filter((v) => (!fam || v.fam === fam) && (!nq || plain([v.inf, ...v.forms, v.fr].join(' ')).includes(nq)));
   return (
     <FlatList
       data={rows}
