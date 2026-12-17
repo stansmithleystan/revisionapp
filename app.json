@@ -1,25 +1,40 @@
 {
   "expo": {
-    "name": "ligne-amf",
+    "name": "Ligne AMF",
     "slug": "ligne-amf",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ligneamf.app"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#F7F5F0",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ligneamf.app"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro",
+      "name": "Ligne AMF",
+      "shortName": "Ligne AMF",
+      "themeColor": "#F7F5F0",
+      "backgroundColor": "#F7F5F0"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "ligneamf",
+    "experiments": {
+      "baseUrl": "/revisionapp"
     }
   }
 }

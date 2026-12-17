@@ -1,0 +1,3139 @@
+{
+ "CH": [
+  {
+   "id": "c1",
+   "t": "1958-1969",
+   "n": "De Gaulle fonde la Ve République",
+   "who": "Président : Charles de Gaulle",
+   "fiche": [
+    "13 mai 1958 : émeute à Alger et comité de salut public avec le général Massu. Le 15 mai, le général Salan lance « Vive de Gaulle ! » ; le 24 mai, des parachutistes prennent la Corse.",
+    "29 mai : le président Coty appelle de Gaulle, investi le 1er juin par 329 voix contre 224, avec les pleins pouvoirs pour six mois.",
+    "La Constitution, préparée par Michel Debré, est adoptée le 28 septembre 1958 (79 % de oui) et promulguée le 4 octobre. Seule la Guinée vote non et devient indépendante.",
+    "Novembre 1958 : triomphe des gaullistes de l'UNR, le PCF tombe à 10 députés. Le 21 décembre, de Gaulle est élu par environ 80 000 grands électeurs ; Debré est Premier ministre (1959-1962).",
+    "Articles clés : 5 (arbitrage), 8 (nomination du Premier ministre), 11 (référendum), 12 (dissolution), 16 (pleins pouvoirs, utilisé en 1961), 23 (un ministre ne peut rester député), 49 (49.3), 61 (Conseil constitutionnel).",
+    "1er janvier 1960 : le nouveau franc vaut 100 anciens francs (plan Pinay-Rueff).",
+    "Algérie : « Je vous ai compris ! » (4 juin 1958), autodétermination (16 septembre 1959), semaine des barricades (janvier 1960), référendum du 8 janvier 1961 (75 % de oui).",
+    "Avril 1961 : putsch de quatre généraux, un « quarteron de généraux en retraite » ; l'article 16 est appliqué. Puis attentats de l'OAS, répression du 17 octobre 1961, 9 morts à Charonne (8 février 1962).",
+    "18 mars 1962 : accords d'Évian, approuvés le 8 avril par 90 % des votants. Environ 800 000 pieds-noirs quittent l'Algérie ; une partie des harkis est abandonnée et massacrée.",
+    "1962 : Pompidou Premier ministre (avril), attentat du Petit-Clamart (22 août), censure du gouvernement le 5 octobre (seule jusqu'en 2024), dissolution, référendum du 28 octobre (62 %) sur l'élection du président au suffrage direct.",
+    "Grandeur : bombe atomique à Reggane (1960), traité de l'Élysée (1963), veto à l'entrée du Royaume-Uni (1963, 1967), reconnaissance de la Chine (1964), sortie du commandement intégré de l'OTAN (1966), « Vive le Québec libre ! » (1967).",
+    "1965 : de Gaulle 44,6 % au premier tour, puis 55,2 % face à Mitterrand (44,8 %) ; Lecanuet 15,6 %.",
+    "Mai 68 : Sorbonne évacuée (3 mai), nuit des barricades (10-11 mai), manifestation du 13 mai, environ 7 millions de grévistes, accords de Grenelle (SMIG +35 %, salaires +10 %).",
+    "29 mai 1968 : de Gaulle à Baden-Baden auprès de Massu ; 30 mai : dissolution. Juin : l'UDR obtient seule 293 sièges sur 487. Couve de Murville remplace Pompidou.",
+    "27 avril 1969 : le non l'emporte (52,4 %) ; de Gaulle démissionne, Alain Poher assure l'intérim. De Gaulle meurt à Colombey le 9 novembre 1970."
+   ],
+   "qa": [
+    [
+     "Quand est adoptée la Constitution de la Ve République ?",
+     "Le 4 octobre 1958",
+     [
+      "Le 13 mai 1958",
+      "Le 1er juin 1958",
+      "Le 28 octobre 1962"
+     ]
+    ],
+    [
+     "Quel pourcentage de oui obtient la Constitution de 1958 ?",
+     "79 %",
+     [
+      "62 %",
+      "55 %",
+      "51 %"
+     ]
+    ],
+    [
+     "Quel événement du 13 mai 1958 ramène de Gaulle au pouvoir ?",
+     "Une émeute à Alger avec un comité de salut public",
+     [
+      "Une grève générale à Paris",
+      "La défaite de Diên Biên Phu",
+      "Le putsch des généraux"
+     ]
+    ],
+    [
+     "Que permet l'article 49.3 ?",
+     "Faire adopter un texte sans vote, sauf si une motion de censure est votée",
+     [
+      "Dissoudre l'Assemblée nationale",
+      "Organiser un référendum",
+      "Donner les pleins pouvoirs au président"
+     ]
+    ],
+    [
+     "Quel article permet au président de dissoudre l'Assemblée ?",
+     "L'article 12",
+     [
+      "L'article 16",
+      "L'article 11",
+      "L'article 89"
+     ]
+    ],
+    [
+     "Que prévoit l'article 16 ?",
+     "Les pleins pouvoirs au président en cas de crise grave",
+     [
+      "Le référendum",
+      "La motion de censure",
+      "Le contrôle des lois"
+     ]
+    ],
+    [
+     "Quels accords mettent fin à la guerre d'Algérie ?",
+     "Les accords d'Évian (mars 1962)",
+     [
+      "Les accords de Genève (1954)",
+      "Les accords de Grenelle (1968)",
+      "Les accords Matignon (1936)"
+     ]
+    ],
+    [
+     "Que change le référendum de 1962 ?",
+     "Le président est élu au suffrage universel direct",
+     [
+      "Le mandat passe à cinq ans",
+      "Les femmes obtiennent le droit de vote",
+      "Les régions sont créées"
+     ]
+    ],
+    [
+     "Qui met de Gaulle en ballottage en 1965 ?",
+     "François Mitterrand",
+     [
+      "Georges Pompidou",
+      "Pierre Mendès France",
+      "Jacques Chaban-Delmas"
+     ]
+    ],
+    [
+     "Que décide la France en 1966 ?",
+     "Elle quitte le commandement intégré de l'OTAN",
+     [
+      "Elle entre dans la CEE",
+      "Elle teste sa première bombe atomique",
+      "Elle quitte l'ONU"
+     ]
+    ],
+    [
+     "Combien de grévistes environ en mai 1968 ?",
+     "Près de 7 millions",
+     [
+      "Environ 500 000",
+      "Près de 2 millions",
+      "Plus de 15 millions"
+     ]
+    ],
+    [
+     "Quels accords sont signés pendant Mai 68 ?",
+     "Les accords de Grenelle",
+     [
+      "Les accords d'Évian",
+      "Les accords Matignon",
+      "Le Programme commun"
+     ]
+    ],
+    [
+     "Pourquoi de Gaulle démissionne-t-il en 1969 ?",
+     "Il perd le référendum sur la régionalisation et le Sénat",
+     [
+      "Il est renversé par une motion de censure",
+      "Il perd les législatives",
+      "Pour raisons de santé"
+     ]
+    ],
+    [
+     "Quel organe contrôle la conformité des lois à la Constitution ?",
+     "Le Conseil constitutionnel",
+     [
+      "Le Conseil d'État",
+      "La Cour de cassation",
+      "Le Sénat"
+     ]
+    ],
+    [
+     "Qui prépare la Constitution de 1958 ?",
+     "Michel Debré",
+     [
+      "Georges Pompidou",
+      "René Coty",
+      "Pierre Pflimlin"
+     ]
+    ],
+    [
+     "Par combien de voix de Gaulle est-il investi le 1er juin 1958 ?",
+     "329 contre 224",
+     [
+      "569 contre 80",
+      "289 contre 288",
+      "400 contre 150"
+     ]
+    ],
+    [
+     "Quel territoire vote non en 1958 et devient indépendant ?",
+     "La Guinée",
+     [
+      "Le Sénégal",
+      "Madagascar",
+      "La Tunisie"
+     ]
+    ],
+    [
+     "Qui élit de Gaulle président en décembre 1958 ?",
+     "Un collège d'environ 80 000 grands électeurs",
+     [
+      "Tous les citoyens au suffrage direct",
+      "L'Assemblée nationale seule",
+      "Le Sénat seul"
+     ]
+    ],
+    [
+     "Que se passe-t-il le 1er janvier 1960 ?",
+     "Le nouveau franc remplace l'ancien (1 pour 100)",
+     [
+      "L'euro est créé",
+      "Le SMIG est créé",
+      "La TVA est inventée"
+     ]
+    ],
+    [
+     "Où a lieu le premier essai nucléaire français (1960) ?",
+     "À Reggane, dans le Sahara",
+     [
+      "À Mururoa",
+      "En Bretagne",
+      "En Nouvelle-Calédonie"
+     ]
+    ],
+    [
+     "Quelle formule de Gaulle lance-t-il à Alger le 4 juin 1958 ?",
+     "« Je vous ai compris ! »",
+     [
+      "« Vive le Québec libre ! »",
+      "« Paris libéré ! »",
+      "« Dix ans, ça suffit ! »"
+     ]
+    ],
+    [
+     "Comment de Gaulle qualifie-t-il les auteurs du putsch d'avril 1961 ?",
+     "Un « quarteron de généraux en retraite »",
+     [
+      "Des « factieux de l'OAS »",
+      "Des « soldats perdus »",
+      "Un « comité de salut public »"
+     ]
+    ],
+    [
+     "Que se passe-t-il au métro Charonne le 8 février 1962 ?",
+     "Une manifestation contre l'OAS fait 9 morts",
+     [
+      "Un attentat contre de Gaulle",
+      "La signature des accords d'Évian",
+      "Le début de Mai 68"
+     ]
+    ],
+    [
+     "Combien de pieds-noirs quittent l'Algérie en 1962, environ ?",
+     "800 000",
+     [
+      "50 000",
+      "200 000",
+      "2 millions"
+     ]
+    ],
+    [
+     "Quel attentat de Gaulle évite-t-il le 22 août 1962 ?",
+     "Celui de l'OAS au Petit-Clamart",
+     [
+      "Celui de la rue de Rivoli",
+      "Celui de Charonne",
+      "Celui de Colombey"
+     ]
+    ],
+    [
+     "Quelle est la seule motion de censure adoptée avant 2024 ?",
+     "Celle contre le gouvernement Pompidou, le 5 octobre 1962",
+     [
+      "Celle contre Rocard en 1990",
+      "Celle contre Chirac en 1987",
+      "Celle contre Borne en 2023"
+     ]
+    ],
+    [
+     "Quel traité scelle la réconciliation franco-allemande en 1963 ?",
+     "Le traité de l'Élysée",
+     [
+      "Le traité de Rome",
+      "Le traité de Maastricht",
+      "Le traité de Versailles"
+     ]
+    ],
+    [
+     "Que lance de Gaulle à Montréal en 1967 ?",
+     "« Vive le Québec libre ! »",
+     [
+      "« Je vous ai compris ! »",
+      "« Vive la France libre ! »",
+      "« L'Amérique aux Américains ! »"
+     ]
+    ],
+    [
+     "Où de Gaulle se rend-il en secret le 29 mai 1968 ?",
+     "À Baden-Baden, auprès du général Massu",
+     [
+      "À Colombey",
+      "À Londres",
+      "À Alger"
+     ]
+    ],
+    [
+     "Combien de sièges l'UDR obtient-elle seule en juin 1968 ?",
+     "293 sur 487",
+     [
+      "150 sur 487",
+      "245 sur 577",
+      "350 sur 577"
+     ]
+    ],
+    [
+     "De combien les accords de Grenelle augmentent-ils le SMIG ?",
+     "35 %",
+     [
+      "7 %",
+      "10 %",
+      "50 %"
+     ]
+    ],
+    [
+     "Quel score de Gaulle obtient-il au premier tour de 1965 ?",
+     "44,6 %",
+     [
+      "55,2 %",
+      "31,7 %",
+      "62 %"
+     ]
+    ],
+    [
+     "Qui assure l'intérim après le départ de de Gaulle ?",
+     "Alain Poher, président du Sénat",
+     [
+      "Georges Pompidou",
+      "Maurice Couve de Murville",
+      "Jacques Chaban-Delmas"
+     ]
+    ],
+    [
+     "Quand meurt de Gaulle ?",
+     "Le 9 novembre 1970, à Colombey",
+     [
+      "Le 27 avril 1969",
+      "Le 2 avril 1974",
+      "Le 30 mai 1968"
+     ]
+    ]
+   ],
+   "ev": [
+    [
+     1958,
+     "Adoption de la Constitution de la Ve République"
+    ],
+    [
+     1961,
+     "Putsch des généraux à Alger"
+    ],
+    [
+     1962,
+     "Accords d'Évian"
+    ],
+    [
+     1965,
+     "Première présidentielle au suffrage universel direct"
+    ],
+    [
+     1966,
+     "Sortie du commandement intégré de l'OTAN"
+    ],
+    [
+     1968,
+     "Mai 68 et accords de Grenelle"
+    ],
+    [
+     1969,
+     "Démission de de Gaulle après un référendum perdu"
+    ],
+    [
+     1959,
+     "De Gaulle entre à l'Élysée et nomme Debré"
+    ],
+    [
+     1960,
+     "Nouveau franc et premier essai nucléaire"
+    ],
+    [
+     1963,
+     "Traité de l'Élysée"
+    ],
+    [
+     1964,
+     "Reconnaissance de la Chine populaire"
+    ],
+    [
+     1967,
+     "« Vive le Québec libre ! »"
+    ],
+    [
+     1970,
+     "Mort du général de Gaulle"
+    ]
+   ],
+   "pairs": [
+    [
+     "Article 12",
+     "Dissolution"
+    ],
+    [
+     "Article 16",
+     "Pleins pouvoirs"
+    ],
+    [
+     "Article 11",
+     "Référendum"
+    ],
+    [
+     "Article 49.3",
+     "Adoption sans vote"
+    ],
+    [
+     "Conseil constitutionnel",
+     "Contrôle des lois"
+    ],
+    [
+     "Accords d'Évian",
+     "Fin de la guerre d'Algérie"
+    ],
+    [
+     "Michel Debré",
+     "Rédige la Constitution"
+    ],
+    [
+     "Gaston Monnerville",
+     "Dénonce une « forfaiture »"
+    ],
+    [
+     "Général Massu",
+     "Reçoit de Gaulle à Baden-Baden"
+    ],
+    [
+     "Alain Poher",
+     "Intérim en 1969"
+    ],
+    [
+     "Jean Lecanuet",
+     "Centriste en 1965"
+    ],
+    [
+     "Couve de Murville",
+     "Premier ministre en 1968"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "t": "1969-1981",
+   "n": "Pompidou et Giscard",
+   "who": "Présidents : Georges Pompidou, Valéry Giscard d'Estaing",
+   "fiche": [
+    "Juin 1969 : Pompidou 44,5 % puis 58,2 % face à Alain Poher. La gauche est éliminée au premier tour ; le PCF parle de « bonnet blanc et blanc bonnet ».",
+    "La « Nouvelle Société » de Chaban-Delmas, conseillé par Jacques Delors : création du SMIC (1970), formation continue (1971), mensualisation, négociation sociale.",
+    "Juillet 1972 : Pompidou remplace Chaban par Pierre Messmer. Le plan Messmer (1974) lance le nucléaire civil.",
+    "Avril 1972 : référendum sur l'élargissement de la CEE (68 % de oui, 40 % d'abstention). Royaume-Uni, Irlande et Danemark entrent en 1973.",
+    "Juin 1971 : congrès d'Épinay, Mitterrand prend le PS. Juin 1972 : Programme commun PS-PCF-radicaux de gauche. Octobre 1972 : Le Pen fonde le FN.",
+    "2 avril 1974 : Pompidou meurt en fonctions.",
+    "Mai 1974 : Giscard 32,6 % puis 50,8 % face à Mitterrand (43,2 % puis 49,2 %). Chaban, lâché par « l'appel des 43 » de Chirac, fait 15,1 %. Débat : « Vous n'avez pas le monopole du cœur ».",
+    "Arlette Laguiller est la première femme candidate, René Dumont le premier écologiste.",
+    "Réformes : majorité à 18 ans (1974), saisine du Conseil constitutionnel par 60 parlementaires (1974), éclatement de l'ORTF (1974), loi Veil (janvier 1975), collège unique (loi Haby, 1975), divorce par consentement mutuel (1975), maire élu à Paris (1977).",
+    "Août 1976 : Chirac démissionne ; décembre 1976 : il fonde le RPR ; mars 1977 : il devient maire de Paris. Février 1978 : naissance de l'UDF.",
+    "Raymond Barre (1976-1981) mène une politique d'austérité. Les chocs pétroliers (1973, 1979) font passer le chômage d'environ 500 000 à 1,5 million de personnes.",
+    "Septembre 1977 : le PCF rompt l'union de la gauche ; la droite gagne les législatives de 1978.",
+    "Avec Helmut Schmidt : Conseil européen (1974), Système monétaire européen (1979). Simone Veil préside le premier Parlement européen élu (1979).",
+    "1979 : affaire des diamants de Bokassa révélée par Le Canard enchaîné.",
+    "1981 : Giscard 28,3 %, Mitterrand 25,8 %, Chirac 18 %, Marchais 15,3 % au premier tour ; Mitterrand gagne le 10 mai."
+   ],
+   "qa": [
+    [
+     "Quel Premier ministre propose la « Nouvelle Société » ?",
+     "Jacques Chaban-Delmas",
+     [
+      "Pierre Messmer",
+      "Raymond Barre",
+      "Michel Debré"
+     ]
+    ],
+    [
+     "Que se passe-t-il au congrès d'Épinay (1971) ?",
+     "Mitterrand prend la tête du nouveau Parti socialiste",
+     [
+      "Le PCF quitte l'Union de la gauche",
+      "Le RPR est fondé",
+      "Giscard lance l'UDF"
+     ]
+    ],
+    [
+     "Quel accord lie le PS et le PCF en 1972 ?",
+     "Le Programme commun",
+     [
+      "Le pacte de Tours",
+      "Le Front populaire",
+      "La gauche plurielle"
+     ]
+    ],
+    [
+     "Qui fonde le Front national en 1972 ?",
+     "Jean-Marie Le Pen",
+     [
+      "Marine Le Pen",
+      "Pierre Poujade",
+      "Bruno Mégret"
+     ]
+    ],
+    [
+     "Comment se termine la présidence de Pompidou ?",
+     "Il meurt en fonctions le 2 avril 1974",
+     [
+      "Il démissionne",
+      "Il perd la présidentielle",
+      "Il est censuré"
+     ]
+    ],
+    [
+     "Avec quel score Giscard est-il élu en 1974 ?",
+     "50,8 %",
+     [
+      "54 %",
+      "58,5 %",
+      "66 %"
+     ]
+    ],
+    [
+     "Quelle réforme de 1974 concerne les jeunes ?",
+     "La majorité passe à 18 ans",
+     [
+      "Le service militaire est supprimé",
+      "Le droit de vote des femmes",
+      "Le baccalauréat pour tous"
+     ]
+    ],
+    [
+     "Quelle loi de 1975 porte le nom d'une ministre ?",
+     "La loi Veil sur l'IVG",
+     [
+      "La loi Badinter",
+      "La loi Debré",
+      "La loi Pleven"
+     ]
+    ],
+    [
+     "Qui peut saisir le Conseil constitutionnel depuis 1974 ?",
+     "60 députés ou 60 sénateurs",
+     [
+      "Tout citoyen",
+      "Seulement le président",
+      "Les maires"
+     ]
+    ],
+    [
+     "Quelle crise met fin aux Trente Glorieuses ?",
+     "Les chocs pétroliers de 1973 et 1979",
+     [
+      "Le krach de 1929",
+      "Mai 68",
+      "La crise de 2008"
+     ]
+    ],
+    [
+     "Qui mène le plan d'austérité de 1976 ?",
+     "Raymond Barre",
+     [
+      "Jacques Chirac",
+      "Pierre Mauroy",
+      "Laurent Fabius"
+     ]
+    ],
+    [
+     "Quel parti Chirac fonde-t-il en 1976 ?",
+     "Le RPR",
+     [
+      "L'UDF",
+      "L'UMP",
+      "Les Républicains"
+     ]
+    ],
+    [
+     "Que se passe-t-il en 1979 en Europe ?",
+     "Première élection du Parlement européen au suffrage universel",
+     [
+      "Création de l'euro",
+      "Traité de Maastricht",
+      "Entrée de l'Espagne dans la CEE"
+     ]
+    ],
+    [
+     "Qui arrive deuxième au premier tour de 1969 ?",
+     "Alain Poher (23,3 %)",
+     [
+      "Jacques Duclos",
+      "Gaston Defferre",
+      "Michel Rocard"
+     ]
+    ],
+    [
+     "Comment le PCF juge-t-il les deux finalistes de 1969 ?",
+     "« Bonnet blanc et blanc bonnet »",
+     [
+      "« Les deux font la paire »",
+      "« Tous pourris »",
+      "« Ni Dieu ni maître »"
+     ]
+    ],
+    [
+     "Quel score Pompidou obtient-il au second tour de 1969 ?",
+     "58,2 %",
+     [
+      "50,8 %",
+      "44,5 %",
+      "66,1 %"
+     ]
+    ],
+    [
+     "Quel salaire minimum est créé en 1970 ?",
+     "Le SMIC",
+     [
+      "Le SMIG",
+      "Le RMI",
+      "Le RSA"
+     ]
+    ],
+    [
+     "Qui conseille Chaban-Delmas pour la Nouvelle Société ?",
+     "Jacques Delors",
+     [
+      "Michel Rocard",
+      "Raymond Barre",
+      "Simone Veil"
+     ]
+    ],
+    [
+     "Qui remplace Chaban-Delmas en 1972 ?",
+     "Pierre Messmer",
+     [
+      "Raymond Barre",
+      "Jacques Chirac",
+      "Michel Debré"
+     ]
+    ],
+    [
+     "Sur quoi porte le référendum d'avril 1972 ?",
+     "L'élargissement de la CEE (68 % de oui)",
+     [
+      "La régionalisation",
+      "Le quinquennat",
+      "L'élection directe du président"
+     ]
+    ],
+    [
+     "Qu'est-ce que « l'appel des 43 » en 1974 ?",
+     "43 élus emmenés par Chirac soutiennent Giscard plutôt que Chaban",
+     [
+      "43 députés votent la censure",
+      "43 intellectuels soutiennent Mitterrand",
+      "43 généraux menacent un putsch"
+     ]
+    ],
+    [
+     "Quelle phrase Giscard lance-t-il à Mitterrand en 1974 ?",
+     "« Vous n'avez pas le monopole du cœur »",
+     [
+      "« Au revoir »",
+      "« Moi, président de la République »",
+      "« Je vous ai compris »"
+     ]
+    ],
+    [
+     "Qui est la première femme candidate à une présidentielle ?",
+     "Arlette Laguiller (1974)",
+     [
+      "Simone Veil",
+      "Ségolène Royal",
+      "Édith Cresson"
+     ]
+    ],
+    [
+     "Quand Chirac quitte-t-il Matignon sous Giscard ?",
+     "En août 1976",
+     [
+      "En mai 1974",
+      "En mars 1978",
+      "En mai 1981"
+     ]
+    ],
+    [
+     "Quand Chirac devient-il maire de Paris ?",
+     "En mars 1977",
+     [
+      "En 1971",
+      "En 1981",
+      "En 1995"
+     ]
+    ],
+    [
+     "Que décide le PCF en septembre 1977 ?",
+     "Il rompt l'union de la gauche",
+     [
+      "Il entre au gouvernement",
+      "Il soutient Giscard",
+      "Il fusionne avec le PS"
+     ]
+    ],
+    [
+     "Qui préside le premier Parlement européen élu (1979) ?",
+     "Simone Veil",
+     [
+      "Jacques Delors",
+      "Valéry Giscard d'Estaing",
+      "François Mitterrand"
+     ]
+    ],
+    [
+     "Qu'est-ce que l'affaire des diamants ?",
+     "Des cadeaux de l'empereur Bokassa à Giscard révélés en 1979",
+     [
+      "Un vol au Louvre",
+      "Une fraude fiscale de Chirac",
+      "Le financement occulte du PS"
+     ]
+    ],
+    [
+     "Quel score Giscard obtient-il au premier tour de 1981 ?",
+     "28,3 %",
+     [
+      "32,6 %",
+      "25,8 %",
+      "18 %"
+     ]
+    ],
+    [
+     "Que crée la loi Haby (1975) ?",
+     "Le collège unique",
+     [
+      "Le baccalauréat professionnel",
+      "L'école maternelle",
+      "Les classes préparatoires"
+     ]
+    ],
+    [
+     "Avec qui Giscard crée-t-il le Système monétaire européen ?",
+     "Le chancelier allemand Helmut Schmidt",
+     [
+      "Konrad Adenauer",
+      "Helmut Kohl",
+      "Willy Brandt"
+     ]
+    ],
+    [
+     "Que devient l'ORTF en 1974 ?",
+     "Elle est divisée en sept sociétés",
+     [
+      "Elle est privatisée",
+      "Elle devient TF1 seule",
+      "Elle est supprimée sans remplacement"
+     ]
+    ],
+    [
+     "Comment évolue le chômage sous Giscard ?",
+     "D'environ 500 000 à 1,5 million de chômeurs",
+     [
+      "Il disparaît presque",
+      "Il reste stable à 1 million",
+      "Il dépasse 3 millions"
+     ]
+    ]
+   ],
+   "ev": [
+    [
+     1969,
+     "Élection de Georges Pompidou"
+    ],
+    [
+     1971,
+     "Congrès d'Épinay"
+    ],
+    [
+     1972,
+     "Programme commun PS-PCF"
+    ],
+    [
+     1974,
+     "Élection de Valéry Giscard d'Estaing"
+    ],
+    [
+     1975,
+     "Loi Veil sur l'IVG"
+    ],
+    [
+     1976,
+     "Plan Barre et fondation du RPR"
+    ],
+    [
+     1978,
+     "Création de l'UDF"
+    ],
+    [
+     1979,
+     "Premières élections européennes au suffrage universel"
+    ],
+    [
+     1970,
+     "Création du SMIC"
+    ],
+    [
+     1973,
+     "Premier choc pétrolier et entrée du Royaume-Uni dans la CEE"
+    ],
+    [
+     1977,
+     "Chirac élu maire de Paris"
+    ],
+    [
+     1981,
+     "Giscard battu par Mitterrand"
+    ]
+   ],
+   "pairs": [
+    [
+     "Chaban-Delmas",
+     "Nouvelle Société"
+    ],
+    [
+     "Simone Veil",
+     "Loi sur l'IVG"
+    ],
+    [
+     "Raymond Barre",
+     "Plan d'austérité"
+    ],
+    [
+     "Jacques Chirac",
+     "Fondation du RPR"
+    ],
+    [
+     "Jean-Marie Le Pen",
+     "Fondation du FN"
+    ],
+    [
+     "Mitterrand",
+     "Congrès d'Épinay"
+    ],
+    [
+     "Jacques Delors",
+     "Conseiller de la Nouvelle Société"
+    ],
+    [
+     "Pierre Messmer",
+     "Programme nucléaire civil"
+    ],
+    [
+     "Arlette Laguiller",
+     "Première femme candidate"
+    ],
+    [
+     "René Haby",
+     "Collège unique"
+    ],
+    [
+     "Helmut Schmidt",
+     "Système monétaire européen"
+    ],
+    [
+     "Alain Poher",
+     "Battu en 1969"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "t": "1981-1995",
+   "n": "Mitterrand, alternance et cohabitations",
+   "who": "Président : François Mitterrand",
+   "fiche": [
+    "10 mai 1981 : Mitterrand élu avec 51,8 %. Fête à la Bastille, visite au Panthéon une rose à la main (21 mai). Dissolution : en juin, le PS a seul la majorité absolue.",
+    "Gouvernement Mauroy avec quatre ministres communistes, une première depuis 1947.",
+    "Réformes : abolition de la peine de mort (Badinter, 1981), radios libres, 39 heures et cinquième semaine (1982), nationalisations (cinq groupes, 36 banques, 1982), impôt sur les grandes fortunes, lois Defferre de décentralisation, lois Auroux, dépénalisation de l'homosexualité, retraite à 60 ans (1983).",
+    "Jack Lang crée la Fête de la musique (1982).",
+    "Trois dévaluations (1981, 1982, 1983) ; mars 1983 : tournant de la rigueur défendu par Jacques Delors, la France reste dans le SME.",
+    "24 juin 1984 : environ un million de manifestants pour l'école privée ; le projet Savary est retiré, Mauroy démissionne. Fabius, 37 ans, lui succède ; les communistes partent.",
+    "Le FN perce : Dreux (1983), 11 % aux européennes (1984), 35 députés grâce à la proportionnelle (1986). Marche pour l'égalité (1983), SOS Racisme (1984).",
+    "Juillet 1985 : les services secrets coulent le Rainbow Warrior de Greenpeace ; Charles Hernu démissionne.",
+    "1986-1988 : cohabitation avec Chirac. Privatisations (dont TF1), suppression de l'IGF, lois Pasqua. Décembre 1986 : mort de Malik Oussekine, retrait de la loi Devaquet.",
+    "1988 : Mitterrand 34,1 % puis 54 % face à Chirac. « Lettre à tous les Français ». Majorité relative pour le PS.",
+    "Rocard (1988-1991) : ouverture, RMI (1988), CSG (1990), accords de Matignon sur la Nouvelle-Calédonie (1988), nombreux 49.3.",
+    "Cresson (1991-1992), première femme Premier ministre ; Bérégovoy (1992-1993) et le franc fort.",
+    "20 septembre 1992 : Maastricht adopté avec 51 %, Séguin et Pasqua menant le non à droite.",
+    "Affaires (Urba, sang contaminé) ; suicide de Bérégovoy le 1er mai 1993. Mars 1993 : déroute du PS (environ 60 députés), cohabitation avec Balladur, retraites du privé à 40 annuités, CIP retiré (1994).",
+    "1994 : révélations sur la jeunesse de Mitterrand, la francisque de Vichy, son amitié avec René Bousquet, et sa fille Mazarine. Il meurt le 8 janvier 1996."
+   ],
+   "qa": [
+    [
+     "Avec quel score Mitterrand est-il élu en 1981 ?",
+     "51,8 %",
+     [
+      "50,8 %",
+      "54 %",
+      "58,5 %"
+     ]
+    ],
+    [
+     "Qui fait abolir la peine de mort en 1981 ?",
+     "Robert Badinter",
+     [
+      "Simone Veil",
+      "Michel Rocard",
+      "Pierre Mauroy"
+     ]
+    ],
+    [
+     "Qu'est-ce que le « tournant de la rigueur » ?",
+     "Le virage vers l'austérité de 1983 pour rester dans le Système monétaire européen",
+     [
+      "La réforme des retraites de 2023",
+      "Le plan Barre de 1976",
+      "La politique de l'offre de Hollande"
+     ]
+    ],
+    [
+     "Qui remplace Mauroy à Matignon en 1984 ?",
+     "Laurent Fabius",
+     [
+      "Michel Rocard",
+      "Édith Cresson",
+      "Pierre Bérégovoy"
+     ]
+    ],
+    [
+     "Qui est Premier ministre lors de la première cohabitation ?",
+     "Jacques Chirac (1986-1988)",
+     [
+      "Édouard Balladur",
+      "Lionel Jospin",
+      "Raymond Barre"
+     ]
+    ],
+    [
+     "Qui est Premier ministre lors de la deuxième cohabitation ?",
+     "Édouard Balladur (1993-1995)",
+     [
+      "Jacques Chirac",
+      "Alain Juppé",
+      "Michel Rocard"
+     ]
+    ],
+    [
+     "Que reste-t-il au président en cohabitation ?",
+     "Son « domaine réservé » : défense et affaires étrangères",
+     [
+      "Le vote du budget",
+      "La nomination des préfets",
+      "Rien du tout"
+     ]
+    ],
+    [
+     "Quelle aide crée Michel Rocard en 1988 ?",
+     "Le RMI",
+     [
+      "La CMU",
+      "Le RSA",
+      "Les allocations familiales"
+     ]
+    ],
+    [
+     "Qui est la première femme Premier ministre ?",
+     "Édith Cresson (1991)",
+     [
+      "Élisabeth Borne",
+      "Simone Veil",
+      "Ségolène Royal"
+     ]
+    ],
+    [
+     "Quel traité est ratifié de justesse en 1992 ?",
+     "Le traité de Maastricht (51 % de oui)",
+     [
+      "Le traité de Rome",
+      "Le traité constitutionnel européen",
+      "Le traité de Lisbonne"
+     ]
+    ],
+    [
+     "Quel score le FN fait-il aux européennes de 1984 ?",
+     "Environ 11 %",
+     [
+      "Environ 3 %",
+      "Environ 25 %",
+      "Environ 31 %"
+     ]
+    ],
+    [
+     "Quelles lois de 1982 donnent des pouvoirs aux collectivités ?",
+     "Les lois de décentralisation",
+     [
+      "Les lois Auroux",
+      "Les lois Ferry",
+      "La loi Veil"
+     ]
+    ],
+    [
+     "Où Mitterrand se rend-il seul le 21 mai 1981 ?",
+     "Au Panthéon, une rose à la main",
+     [
+      "À la Bastille",
+      "À Jarnac",
+      "À Colombey"
+     ]
+    ],
+    [
+     "Combien de ministres communistes compte le gouvernement Mauroy ?",
+     "Quatre",
+     [
+      "Aucun",
+      "Un seul",
+      "Dix"
+     ]
+    ],
+    [
+     "Que nationalise la gauche en 1982 ?",
+     "Cinq grands groupes industriels, 36 banques et deux compagnies financières",
+     [
+      "Uniquement Renault",
+      "Toute l'agriculture",
+      "Les écoles privées"
+     ]
+    ],
+    [
+     "Quelles lois de 1982 donnent de nouveaux droits aux salariés ?",
+     "Les lois Auroux",
+     [
+      "Les lois Pasqua",
+      "Les lois Aubry",
+      "Les lois Defferre"
+     ]
+    ],
+    [
+     "Qui crée la Fête de la musique en 1982 ?",
+     "Jack Lang",
+     [
+      "Robert Badinter",
+      "Pierre Mauroy",
+      "François Mitterrand"
+     ]
+    ],
+    [
+     "Combien de fois le franc est-il dévalué entre 1981 et 1983 ?",
+     "Trois fois",
+     [
+      "Jamais",
+      "Une fois",
+      "Six fois"
+     ]
+    ],
+    [
+     "Quel ministre défend le tournant de la rigueur ?",
+     "Jacques Delors",
+     [
+      "Laurent Fabius",
+      "Michel Rocard",
+      "Pierre Bérégovoy"
+     ]
+    ],
+    [
+     "Pourquoi Mauroy démissionne-t-il en 1984 ?",
+     "Après le retrait du projet Savary sur l'école privée",
+     [
+      "Après une motion de censure",
+      "Après la défaite aux législatives",
+      "Pour devenir président de l'Assemblée"
+     ]
+    ],
+    [
+     "Quel âge a Laurent Fabius quand il devient Premier ministre ?",
+     "37 ans",
+     [
+      "34 ans",
+      "45 ans",
+      "52 ans"
+     ]
+    ],
+    [
+     "Combien de députés FN sont élus en 1986 ?",
+     "35",
+     [
+      "89",
+      "8",
+      "0"
+     ]
+    ],
+    [
+     "Qu'est-ce que l'affaire du Rainbow Warrior (1985) ?",
+     "Les services secrets coulent un navire de Greenpeace en Nouvelle-Zélande",
+     [
+      "Un naufrage dans la Manche",
+      "Un scandale de financement du PS",
+      "Une prise d'otages au Liban"
+     ]
+    ],
+    [
+     "Qui meurt en décembre 1986 lors des manifestations contre la loi Devaquet ?",
+     "Malik Oussekine",
+     [
+      "Pierre Overney",
+      "Rémi Fraisse",
+      "Nahel"
+     ]
+    ],
+    [
+     "Quel score Mitterrand obtient-il au premier tour de 1988 ?",
+     "34,1 %",
+     [
+      "25,8 %",
+      "51,8 %",
+      "19,9 %"
+     ]
+    ],
+    [
+     "Que permettent les accords de Matignon de 1988 ?",
+     "Le retour de la paix en Nouvelle-Calédonie",
+     [
+      "La fin des grèves de 1988",
+      "Le passage aux 35 heures",
+      "L'indépendance de la Polynésie"
+     ]
+    ],
+    [
+     "Que crée Michel Rocard en 1990 ?",
+     "La CSG",
+     [
+      "La TVA",
+      "L'ISF",
+      "La CMU"
+     ]
+    ],
+    [
+     "Qui mène le non à Maastricht à droite en 1992 ?",
+     "Philippe Séguin et Charles Pasqua",
+     [
+      "Jacques Chirac et Alain Juppé",
+      "Édouard Balladur et François Léotard",
+      "Valéry Giscard d'Estaing et Raymond Barre"
+     ]
+    ],
+    [
+     "Quand Pierre Bérégovoy se suicide-t-il ?",
+     "Le 1er mai 1993",
+     [
+      "Le 10 mai 1981",
+      "Le 8 janvier 1996",
+      "Le 20 septembre 1992"
+     ]
+    ],
+    [
+     "Combien de députés le PS garde-t-il environ après mars 1993 ?",
+     "Environ 60",
+     [
+      "Environ 150",
+      "Environ 280",
+      "Aucun"
+     ]
+    ],
+    [
+     "Quelle mesure Balladur retire-t-il en 1994 ?",
+     "Le contrat d'insertion professionnelle (CIP)",
+     [
+      "Le CPE",
+      "La loi Devaquet",
+      "La réforme des retraites"
+     ]
+    ],
+    [
+     "Qu'est-ce que la francisque reçue par Mitterrand ?",
+     "Une décoration du régime de Vichy",
+     [
+      "Une médaille de la Résistance",
+      "Un prix littéraire",
+      "Une décoration militaire de 1918"
+     ]
+    ],
+    [
+     "Quand meurt François Mitterrand ?",
+     "Le 8 janvier 1996",
+     [
+      "Le 7 mai 1995",
+      "Le 1er mai 1993",
+      "Le 9 novembre 1970"
+     ]
+    ]
+   ],
+   "ev": [
+    [
+     1981,
+     "Élection de Mitterrand et abolition de la peine de mort"
+    ],
+    [
+     1982,
+     "Lois de décentralisation"
+    ],
+    [
+     1983,
+     "Tournant de la rigueur"
+    ],
+    [
+     1986,
+     "Première cohabitation avec Chirac"
+    ],
+    [
+     1988,
+     "Réélection de Mitterrand et création du RMI"
+    ],
+    [
+     1991,
+     "Édith Cresson Première ministre"
+    ],
+    [
+     1992,
+     "Référendum sur Maastricht"
+    ],
+    [
+     1993,
+     "Deuxième cohabitation avec Balladur"
+    ],
+    [
+     1984,
+     "Manifestation pour l'école privée et gouvernement Fabius"
+    ],
+    [
+     1985,
+     "Affaire du Rainbow Warrior"
+    ],
+    [
+     1990,
+     "Création de la CSG"
+    ],
+    [
+     1994,
+     "Révélations sur le passé de Mitterrand"
+    ]
+   ],
+   "pairs": [
+    [
+     "Robert Badinter",
+     "Abolition de la peine de mort"
+    ],
+    [
+     "Michel Rocard",
+     "RMI"
+    ],
+    [
+     "Édith Cresson",
+     "Première femme Première ministre"
+    ],
+    [
+     "Édouard Balladur",
+     "Deuxième cohabitation"
+    ],
+    [
+     "Pierre Mauroy",
+     "Gouvernement avec des communistes"
+    ],
+    [
+     "Laurent Fabius",
+     "Premier ministre en 1984"
+    ],
+    [
+     "Jack Lang",
+     "Fête de la musique"
+    ],
+    [
+     "Alain Savary",
+     "Projet sur l'école privée"
+    ],
+    [
+     "Jacques Delors",
+     "Tournant de la rigueur"
+    ],
+    [
+     "Charles Hernu",
+     "Rainbow Warrior"
+    ],
+    [
+     "Malik Oussekine",
+     "Loi Devaquet"
+    ],
+    [
+     "Philippe Séguin",
+     "Non à Maastricht"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "t": "1995-2012",
+   "n": "Chirac, Sarkozy et le choc de 2002",
+   "who": "Présidents : Jacques Chirac, Nicolas Sarkozy",
+   "fiche": [
+    "1995 : Jospin en tête au premier tour (23,3 %) ; Chirac (20,8 %) devance Balladur (18,6 %) grâce à la « fracture sociale », puis gagne avec 52,6 %.",
+    "16 juillet 1995 : Chirac reconnaît la responsabilité de l'État dans la rafle du Vél d'Hiv. Reprise des essais nucléaires (1995-1996). Fin annoncée du service militaire (1996).",
+    "Novembre-décembre 1995 : grèves massives contre le plan Juppé.",
+    "Avril 1997 : dissolution manquée. Jospin gouverne cinq ans avec la gauche plurielle (PS, PCF, Verts, radicaux de gauche, MDC).",
+    "Réformes Jospin : emplois-jeunes (1997), 35 heures (1998, 2000), CMU (1999), PACS (1999), parité (1999-2000), quinquennat (2000, 73 % de oui, 70 % d'abstention), inversion du calendrier (2001).",
+    "Euro créé en 1999, pièces et billets le 1er janvier 2002.",
+    "21 avril 2002 : 16 candidats ; Chirac 19,9 %, Le Pen 16,9 %, Jospin 16,2 %. Manifestations, front républicain, Chirac réélu avec 82,2 %.",
+    "2002 : création de l'UMP. Raffarin (2002-2005) : retraites Fillon (2003), décentralisation, Charte de l'environnement ; canicule de 2003 (environ 15 000 morts).",
+    "Février 2003 : Villepin s'oppose à la guerre en Irak à l'ONU.",
+    "29 mai 2005 : non au traité constitutionnel européen (54,7 %).",
+    "Villepin (2005-2007) : émeutes de l'automne 2005 et état d'urgence ; retrait du CPE (2006).",
+    "2007 : Sarkozy 31,2 % puis 53,1 % face à Royal, première femme au second tour. Participation supérieure à 83 %.",
+    "Sarkozy : Fillon Premier ministre tout le quinquennat, ouverture (Kouchner), loi TEPA, autonomie des universités, service minimum, Grenelle de l'environnement, Pôle emploi, RSA (2009), retraite à 62 ans (2010).",
+    "Révision de juillet 2008, adoptée à une voix près : deux mandats maximum, 49.3 limité, QPC.",
+    "Crise de 2008 ; traité de Lisbonne ratifié sans référendum ; retour dans l'OTAN (2009) ; Libye (2011). Marine Le Pen prend le FN (2011) ; Hollande gagne la primaire PS (2011)."
+   ],
+   "qa": [
+    [
+     "Sur quel thème Chirac est-il élu en 1995 ?",
+     "La « fracture sociale »",
+     [
+      "La « rupture »",
+      "Le « changement »",
+      "La « société libérale avancée »"
+     ]
+    ],
+    [
+     "Quel plan provoque les grèves de décembre 1995 ?",
+     "Le plan Juppé sur la Sécurité sociale",
+     [
+      "Le plan Barre",
+      "La loi Travail",
+      "Le CPE"
+     ]
+    ],
+    [
+     "Qui est Premier ministre de la troisième cohabitation ?",
+     "Lionel Jospin (1997-2002)",
+     [
+      "Alain Juppé",
+      "Édouard Balladur",
+      "Dominique de Villepin"
+     ]
+    ],
+    [
+     "Quelle réforme de la gauche plurielle réduit le temps de travail ?",
+     "Les 35 heures",
+     [
+      "Les 39 heures",
+      "La retraite à 60 ans",
+      "La cinquième semaine de congés"
+     ]
+    ],
+    [
+     "En quelle année le PACS est-il créé ?",
+     "1999",
+     [
+      "1981",
+      "2005",
+      "2013"
+     ]
+    ],
+    [
+     "Que décide le référendum de 2000 ?",
+     "Le passage au quinquennat",
+     [
+      "L'abolition de la peine de mort",
+      "La ratification de Maastricht",
+      "L'élection directe du président"
+     ]
+    ],
+    [
+     "Que se passe-t-il le 21 avril 2002 ?",
+     "Jean-Marie Le Pen se qualifie pour le second tour devant Jospin",
+     [
+      "Chirac est battu",
+      "Le non l'emporte sur l'Europe",
+      "L'UMP est dissoute"
+     ]
+    ],
+    [
+     "Avec quel score Chirac est-il réélu en 2002 ?",
+     "82 %",
+     [
+      "53 %",
+      "58,5 %",
+      "66 %"
+     ]
+    ],
+    [
+     "Quel est le résultat du référendum de 2005 ?",
+     "Le non l'emporte (55 %) contre le traité constitutionnel européen",
+     [
+      "Le oui l'emporte à 51 %",
+      "Le quinquennat est adopté",
+      "La participation est de 30 %"
+     ]
+    ],
+    [
+     "Qui affronte Sarkozy au second tour de 2007 ?",
+     "Ségolène Royal",
+     [
+      "Lionel Jospin",
+      "François Hollande",
+      "François Bayrou"
+     ]
+    ],
+    [
+     "Qui est Premier ministre pendant tout le quinquennat Sarkozy ?",
+     "François Fillon",
+     [
+      "Dominique de Villepin",
+      "Jean-Pierre Raffarin",
+      "Alain Juppé"
+     ]
+    ],
+    [
+     "Que crée la révision constitutionnelle de 2008 ?",
+     "La QPC et la limite de deux mandats consécutifs",
+     [
+      "Le quinquennat",
+      "Le 49.3",
+      "L'élection directe du président"
+     ]
+    ],
+    [
+     "À quel âge Sarkozy porte-t-il la retraite en 2010 ?",
+     "62 ans",
+     [
+      "60 ans",
+      "64 ans",
+      "65 ans"
+     ]
+    ],
+    [
+     "Quand Marine Le Pen prend-elle la tête du FN ?",
+     "En 2011",
+     [
+      "En 2002",
+      "En 2007",
+      "En 2018"
+     ]
+    ],
+    [
+     "Qui arrive en tête au premier tour de 1995 ?",
+     "Lionel Jospin (23,3 %)",
+     [
+      "Jacques Chirac",
+      "Édouard Balladur",
+      "Jean-Marie Le Pen"
+     ]
+    ],
+    [
+     "Quel score Chirac obtient-il au second tour de 1995 ?",
+     "52,6 %",
+     [
+      "82,2 %",
+      "50,8 %",
+      "58,5 %"
+     ]
+    ],
+    [
+     "Que reconnaît Chirac le 16 juillet 1995 ?",
+     "La responsabilité de l'État français dans la rafle du Vél d'Hiv",
+     [
+      "L'indépendance de la Nouvelle-Calédonie",
+      "Sa défaite face à Jospin",
+      "La fin de la guerre d'Algérie"
+     ]
+    ],
+    [
+     "Que reprend Chirac dans le Pacifique en 1995 ?",
+     "Les essais nucléaires",
+     [
+      "La guerre d'Indochine",
+      "La pêche à la baleine",
+      "Les bases militaires de l'OTAN"
+     ]
+    ],
+    [
+     "Qu'annonce Chirac en 1996 sur l'armée ?",
+     "La fin du service militaire obligatoire",
+     [
+      "Le retour dans l'OTAN",
+      "Le doublement des effectifs",
+      "La fin de la dissuasion nucléaire"
+     ]
+    ],
+    [
+     "Quels partis forment la gauche plurielle ?",
+     "PS, PCF, Verts, radicaux de gauche et MDC",
+     [
+      "PS et MoDem",
+      "PS et LFI",
+      "PCF et extrême gauche seulement"
+     ]
+    ],
+    [
+     "Quand sont créés les emplois-jeunes ?",
+     "En 1997",
+     [
+      "En 1981",
+      "En 2005",
+      "En 2012"
+     ]
+    ],
+    [
+     "Que garantit la CMU créée en 1999 ?",
+     "Une couverture santé gratuite pour les plus pauvres",
+     [
+      "Un revenu minimum",
+      "Une retraite à 60 ans",
+      "La gratuité des transports"
+     ]
+    ],
+    [
+     "Combien d'électeurs s'abstiennent au référendum de 2000 ?",
+     "Près de 70 %",
+     [
+      "Environ 10 %",
+      "Environ 30 %",
+      "Environ 50 %"
+     ]
+    ],
+    [
+     "Combien de candidats se présentent en 2002 ?",
+     "16, un record",
+     [
+      "8",
+      "10",
+      "12"
+     ]
+    ],
+    [
+     "Quel score Jean-Marie Le Pen obtient-il au premier tour de 2002 ?",
+     "16,9 %",
+     [
+      "10,4 %",
+      "23,2 %",
+      "31 %"
+     ]
+    ],
+    [
+     "Combien de morts fait la canicule de 2003 ?",
+     "Environ 15 000",
+     [
+      "Environ 500",
+      "Environ 2 000",
+      "Environ 100 000"
+     ]
+    ],
+    [
+     "Qui s'oppose à la guerre en Irak à l'ONU en 2003 ?",
+     "Dominique de Villepin",
+     [
+      "Nicolas Sarkozy",
+      "Alain Juppé",
+      "Bernard Kouchner"
+     ]
+    ],
+    [
+     "Qui porte la réforme des retraites de 2003 ?",
+     "François Fillon",
+     [
+      "Alain Juppé",
+      "Martine Aubry",
+      "Édouard Philippe"
+     ]
+    ],
+    [
+     "Que provoque la mort de deux adolescents à Clichy-sous-Bois en 2005 ?",
+     "Trois semaines d'émeutes et l'état d'urgence",
+     [
+      "Le retrait du CPE",
+      "Une dissolution",
+      "Un référendum"
+     ]
+    ],
+    [
+     "Qu'est-ce que le CPE de 2006 ?",
+     "Un contrat facilitant le licenciement des jeunes, retiré après des manifestations",
+     [
+      "Un plan pour l'environnement",
+      "Une réforme des collèges",
+      "Un impôt sur les entreprises"
+     ]
+    ],
+    [
+     "Quel score Sarkozy obtient-il au premier tour de 2007 ?",
+     "31,2 %",
+     [
+      "25,9 %",
+      "18,6 %",
+      "53,1 %"
+     ]
+    ],
+    [
+     "Que prévoit la loi TEPA (2007) ?",
+     "Heures supplémentaires défiscalisées et bouclier fiscal",
+     [
+      "Les 35 heures",
+      "La retraite à 62 ans",
+      "Le mariage pour tous"
+     ]
+    ],
+    [
+     "Quel revenu remplace le RMI en 2009 ?",
+     "Le RSA",
+     [
+      "La CSG",
+      "La CMU",
+      "Le SMIC"
+     ]
+    ],
+    [
+     "Avec quelle marge la révision de 2008 est-elle adoptée ?",
+     "Une seule voix",
+     [
+      "Plus de 300 voix",
+      "La moitié des voix",
+      "Par référendum"
+     ]
+    ],
+    [
+     "Quel traité est ratifié sans référendum en 2008 ?",
+     "Le traité de Lisbonne",
+     [
+      "Le traité de Maastricht",
+      "Le traité constitutionnel européen",
+      "Le traité de Rome"
+     ]
+    ],
+    [
+     "Qui gagne la primaire socialiste de 2011 ?",
+     "François Hollande",
+     [
+      "Martine Aubry",
+      "Ségolène Royal",
+      "Manuel Valls"
+     ]
+    ]
+   ],
+   "ev": [
+    [
+     1995,
+     "Élection de Chirac et grèves contre le plan Juppé"
+    ],
+    [
+     1997,
+     "Dissolution manquée et cohabitation Jospin"
+    ],
+    [
+     1999,
+     "Création du PACS"
+    ],
+    [
+     2000,
+     "Référendum sur le quinquennat"
+    ],
+    [
+     2002,
+     "Le Pen au second tour de la présidentielle"
+    ],
+    [
+     2005,
+     "Non au traité constitutionnel européen"
+    ],
+    [
+     2007,
+     "Élection de Nicolas Sarkozy"
+    ],
+    [
+     2008,
+     "Révision constitutionnelle et QPC"
+    ],
+    [
+     2010,
+     "Retraite portée à 62 ans"
+    ],
+    [
+     1996,
+     "Fin annoncée du service militaire obligatoire"
+    ],
+    [
+     2003,
+     "Canicule et refus de la guerre en Irak"
+    ],
+    [
+     2006,
+     "Retrait du CPE"
+    ],
+    [
+     2009,
+     "Retour dans le commandement intégré de l'OTAN"
+    ],
+    [
+     2011,
+     "Marine Le Pen à la tête du FN"
+    ]
+   ],
+   "pairs": [
+    [
+     "Alain Juppé",
+     "Grèves de 1995"
+    ],
+    [
+     "Lionel Jospin",
+     "35 heures"
+    ],
+    [
+     "Jean-Marie Le Pen",
+     "21 avril 2002"
+    ],
+    [
+     "Ségolène Royal",
+     "Second tour 2007"
+    ],
+    [
+     "François Fillon",
+     "Matignon 2007-2012"
+    ],
+    [
+     "Marine Le Pen",
+     "Présidente du FN en 2011"
+    ],
+    [
+     "Dominique de Villepin",
+     "Discours à l'ONU contre la guerre en Irak"
+    ],
+    [
+     "Martine Aubry",
+     "Lois sur les 35 heures"
+    ],
+    [
+     "Bernard Kouchner",
+     "Ouverture à gauche de Sarkozy"
+    ],
+    [
+     "Jean-Pierre Raffarin",
+     "Premier ministre en 2002"
+    ],
+    [
+     "UMP",
+     "Fondée en 2002"
+    ],
+    [
+     "RSA",
+     "Remplace le RMI"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "t": "2012-2024",
+   "n": "Hollande, Macron et la recomposition",
+   "who": "Présidents : François Hollande, Emmanuel Macron",
+   "fiche": [
+    "2012 : Hollande 28,6 % puis 51,6 % face à Sarkozy ; Le Pen 17,9 %, Mélenchon 11,1 %. « Moi, président de la République… ». Le PS a seul la majorité absolue.",
+    "Premiers ministres : Ayrault (2012-2014), Valls (2014-2016), Cazeneuve (2016-2017).",
+    "Réformes : CICE (2012), mariage pour tous (2013), Haute Autorité pour la transparence après l'affaire Cahuzac (2013), pacte de responsabilité et non-cumul des mandats (2014), 13 régions (2015), loi Travail par 49.3 (2016).",
+    "Les « frondeurs » contestent la politique de l'offre ; Nuit debout (2016). PS battu aux municipales de 2014, FN en tête aux européennes de 2014.",
+    "Intervention au Mali (2013) ; accord de Paris sur le climat (COP21, 2015).",
+    "Attentats : Charlie Hebdo et Hyper Cacher (janvier 2015, 4 millions de manifestants le 11 janvier), 13 novembre 2015 (130 morts), Nice (14 juillet 2016, 86 morts). État d'urgence 2015-2017 ; déchéance de nationalité abandonnée, Taubira démissionne.",
+    "1er décembre 2016 : Hollande renonce à se représenter.",
+    "2017 : primaires (Fillon à droite, Hamon au PS), affaire Fillon. Macron 24 % puis 66,1 % ; Le Pen 21,3 %, Fillon 20 %, Mélenchon 19,6 %, Hamon 6,4 %. LREM et MoDem : environ 350 sièges.",
+    "Philippe (2017-2020) puis Castex (2020-2022). Ordonnances travail, IFI et flat tax, taxe d'habitation, réforme SNCF, Parcoursup.",
+    "Affaire Benalla (2018). Gilets jaunes à partir du 17 novembre 2018, 10 milliards de mesures, grand débat (2019). Grève contre la retraite à points (2019-2020).",
+    "Covid-19 : confinement du 17 mars au 11 mai 2020, « quoi qu'il en coûte », passe sanitaire (2021) puis vaccinal (2022). FN devenu RN (2018), en tête aux européennes de 2019.",
+    "2022 : Macron 27,8 % puis 58,5 % ; Le Pen 23,2 %, Mélenchon 22 %, Zemmour 7,1 %. Législatives : Ensemble 245 sièges, NUPES, RN 89 députés.",
+    "Borne (2022-2024) : 23 fois le 49.3. Retraite à 64 ans (49.3 du 16 mars 2023, censure ratée de 9 voix). Émeutes après la mort de Nahel (juin 2023). Loi immigration (décembre 2023).",
+    "Janvier 2024 : Attal, 34 ans. 4 mars 2024 : l'IVG inscrite dans la Constitution."
+   ],
+   "qa": [
+    [
+     "Comment Hollande se définit-il en 2012 ?",
+     "Comme un « président normal »",
+     [
+      "Comme un « hyperprésident »",
+      "Comme un « président Jupiter »",
+      "Comme le « Général Revanche »"
+     ]
+    ],
+    [
+     "Quelle loi de 2013 marque le quinquennat Hollande ?",
+     "Le mariage pour tous",
+     [
+      "Le PACS",
+      "La loi Travail",
+      "La parité"
+     ]
+    ],
+    [
+     "Quelle loi de 2016 divise la gauche ?",
+     "La loi Travail",
+     [
+      "Le mariage pour tous",
+      "Le CPE",
+      "La réforme des retraites"
+     ]
+    ],
+    [
+     "Quelle première historique fait Hollande en décembre 2016 ?",
+     "Il renonce à se représenter",
+     [
+      "Il dissout l'Assemblée",
+      "Il démissionne",
+      "Il organise un référendum"
+     ]
+    ],
+    [
+     "Avec quel mouvement Macron est-il élu en 2017 ?",
+     "En Marche, créé en 2016",
+     [
+      "Le Parti socialiste",
+      "L'UMP",
+      "Le MoDem"
+     ]
+    ],
+    [
+     "Quel âge a Macron lors de sa première élection ?",
+     "39 ans",
+     [
+      "34 ans",
+      "43 ans",
+      "49 ans"
+     ]
+    ],
+    [
+     "Par quoi l'ISF est-il remplacé ?",
+     "L'IFI, impôt sur la fortune immobilière",
+     [
+      "La CSG",
+      "La flat tax sur tout",
+      "Rien"
+     ]
+    ],
+    [
+     "Quel mouvement social éclate fin 2018 ?",
+     "Les gilets jaunes",
+     [
+      "Les bonnets rouges",
+      "Nuit debout",
+      "La Manif pour tous"
+     ]
+    ],
+    [
+     "Quand le FN devient-il Rassemblement national ?",
+     "En 2018",
+     [
+      "En 2011",
+      "En 2015",
+      "En 2022"
+     ]
+    ],
+    [
+     "Que se passe-t-il aux législatives de 2022 ?",
+     "Macron n'a qu'une majorité relative, le RN obtient 89 députés",
+     [
+      "Macron obtient une majorité absolue",
+      "La gauche gagne la majorité",
+      "Le RN devient premier groupe"
+     ]
+    ],
+    [
+     "Quelle alliance de gauche se forme en 2022 ?",
+     "La NUPES",
+     [
+      "Le Nouveau Front populaire",
+      "La gauche plurielle",
+      "Le Cartel des gauches"
+     ]
+    ],
+    [
+     "Quel âge de départ fixe la réforme des retraites de 2023 ?",
+     "64 ans",
+     [
+      "62 ans",
+      "60 ans",
+      "65 ans"
+     ]
+    ],
+    [
+     "Qui devient le plus jeune Premier ministre en janvier 2024 ?",
+     "Gabriel Attal, 34 ans",
+     [
+      "Édouard Philippe",
+      "Laurent Fabius",
+      "Sébastien Lecornu"
+     ]
+    ],
+    [
+     "Quel score Hollande obtient-il au premier tour de 2012 ?",
+     "28,6 %",
+     [
+      "51,6 %",
+      "27,2 %",
+      "24 %"
+     ]
+    ],
+    [
+     "Quelle formule Hollande répète-t-il au débat de 2012 ?",
+     "« Moi, président de la République… »",
+     [
+      "« Vous n'avez pas le monopole du cœur »",
+      "« Ensemble, tout devient possible »",
+      "« Le changement, c'est maintenant »"
+     ]
+    ],
+    [
+     "Qui sont les trois Premiers ministres de Hollande ?",
+     "Ayrault, Valls et Cazeneuve",
+     [
+      "Fillon, Ayrault et Valls",
+      "Valls, Philippe et Castex",
+      "Jospin, Ayrault et Valls"
+     ]
+    ],
+    [
+     "Quelle autorité est créée après l'affaire Cahuzac ?",
+     "La Haute Autorité pour la transparence de la vie publique",
+     [
+      "Le Conseil constitutionnel",
+      "La Cour des comptes",
+      "Le Défenseur des droits"
+     ]
+    ],
+    [
+     "Combien de régions métropolitaines depuis 2015 ?",
+     "13",
+     [
+      "18",
+      "22",
+      "27"
+     ]
+    ],
+    [
+     "Où la France intervient-elle en janvier 2013 ?",
+     "Au Mali",
+     [
+      "En Libye",
+      "En Syrie",
+      "En Afghanistan"
+     ]
+    ],
+    [
+     "Quel accord est conclu en décembre 2015 ?",
+     "L'accord de Paris sur le climat",
+     [
+      "Le traité de Lisbonne",
+      "Le pacte de responsabilité",
+      "L'accord de Matignon"
+     ]
+    ],
+    [
+     "Combien de morts font les attentats du 13 novembre 2015 ?",
+     "130",
+     [
+      "12",
+      "86",
+      "250"
+     ]
+    ],
+    [
+     "Combien de personnes défilent le 11 janvier 2015 ?",
+     "Environ 4 millions",
+     [
+      "Environ 100 000",
+      "Environ 1 million",
+      "Environ 10 millions"
+     ]
+    ],
+    [
+     "Qui démissionne en 2016 contre la déchéance de nationalité ?",
+     "Christiane Taubira",
+     [
+      "Manuel Valls",
+      "Emmanuel Macron",
+      "Najat Vallaud-Belkacem"
+     ]
+    ],
+    [
+     "Qui gagne la primaire de la droite fin 2016 ?",
+     "François Fillon",
+     [
+      "Alain Juppé",
+      "Nicolas Sarkozy",
+      "Bruno Le Maire"
+     ]
+    ],
+    [
+     "Qui gagne la primaire du PS en janvier 2017 ?",
+     "Benoît Hamon",
+     [
+      "Manuel Valls",
+      "Arnaud Montebourg",
+      "Vincent Peillon"
+     ]
+    ],
+    [
+     "Quel score Macron obtient-il au second tour de 2017 ?",
+     "66,1 %",
+     [
+      "58,5 %",
+      "51,6 %",
+      "82,2 %"
+     ]
+    ],
+    [
+     "Combien de sièges LREM et le MoDem obtiennent-ils en 2017 ?",
+     "Environ 350",
+     [
+      "245",
+      "289",
+      "500"
+     ]
+    ],
+    [
+     "Qu'est-ce que l'affaire Benalla (2018) ?",
+     "Un collaborateur de l'Élysée filmé en train de frapper des manifestants",
+     [
+      "Des emplois fictifs à l'Assemblée",
+      "Un compte caché en Suisse",
+      "Un financement libyen"
+     ]
+    ],
+    [
+     "Quand commence le mouvement des gilets jaunes ?",
+     "Le 17 novembre 2018",
+     [
+      "Le 1er mai 2017",
+      "Le 17 mars 2020",
+      "Le 16 mars 2023"
+     ]
+    ],
+    [
+     "Qu'est-ce que Parcoursup (2018) ?",
+     "La plateforme d'entrée dans l'enseignement supérieur",
+     [
+      "Une aide aux chômeurs",
+      "Un service civique",
+      "Une réforme du bac pro"
+     ]
+    ],
+    [
+     "Combien de sièges Ensemble obtient-il en 2022 ?",
+     "245",
+     [
+      "350",
+      "289",
+      "150"
+     ]
+    ],
+    [
+     "Combien de fois Élisabeth Borne utilise-t-elle le 49.3 ?",
+     "23 fois",
+     [
+      "3 fois",
+      "10 fois",
+      "50 fois"
+     ]
+    ],
+    [
+     "De combien de voix la motion de censure de mars 2023 échoue-t-elle ?",
+     "9 voix",
+     [
+      "1 voix",
+      "50 voix",
+      "150 voix"
+     ]
+    ],
+    [
+     "Que se passe-t-il le 4 mars 2024 ?",
+     "La liberté de recourir à l'IVG entre dans la Constitution",
+     [
+      "Gabriel Attal est nommé",
+      "L'Assemblée est dissoute",
+      "La retraite passe à 64 ans"
+     ]
+    ],
+    [
+     "Quel score Mélenchon obtient-il au premier tour de 2022 ?",
+     "22 %",
+     [
+      "11,1 %",
+      "19,6 %",
+      "27,8 %"
+     ]
+    ]
+   ],
+   "ev": [
+    [
+     2012,
+     "Élection de François Hollande"
+    ],
+    [
+     2013,
+     "Mariage pour tous"
+    ],
+    [
+     2015,
+     "Attentats de Charlie Hebdo et du 13 novembre"
+    ],
+    [
+     2016,
+     "Loi Travail et renoncement de Hollande"
+    ],
+    [
+     2017,
+     "Élection d'Emmanuel Macron"
+    ],
+    [
+     2018,
+     "Début des gilets jaunes"
+    ],
+    [
+     2020,
+     "Crise du Covid-19"
+    ],
+    [
+     2022,
+     "Réélection de Macron et majorité relative"
+    ],
+    [
+     2023,
+     "Retraite à 64 ans par 49.3"
+    ],
+    [
+     2014,
+     "Défaite du PS aux municipales, FN en tête aux européennes"
+    ],
+    [
+     2019,
+     "Grand débat national"
+    ],
+    [
+     2021,
+     "Passe sanitaire"
+    ],
+    [
+     2024,
+     "L'IVG inscrite dans la Constitution"
+    ]
+   ],
+   "pairs": [
+    [
+     "Édouard Philippe",
+     "Premier ministre en 2017"
+    ],
+    [
+     "Jean Castex",
+     "Premier ministre du Covid"
+    ],
+    [
+     "Élisabeth Borne",
+     "Réforme des retraites 2023"
+    ],
+    [
+     "Gabriel Attal",
+     "Plus jeune Premier ministre"
+    ],
+    [
+     "NUPES",
+     "Union de la gauche en 2022"
+    ],
+    [
+     "CICE",
+     "Politique de l'offre"
+    ],
+    [
+     "Jérôme Cahuzac",
+     "Compte caché en Suisse"
+    ],
+    [
+     "Christiane Taubira",
+     "Mariage pour tous"
+    ],
+    [
+     "Benoît Hamon",
+     "Candidat PS en 2017"
+    ],
+    [
+     "François Fillon",
+     "Primaire de la droite 2016"
+    ],
+    [
+     "Manuel Valls",
+     "Premier ministre 2014-2016"
+    ],
+    [
+     "Alexandre Benalla",
+     "Affaire de l'Élysée en 2018"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "t": "2024-2026",
+   "n": "Une Assemblée sans majorité",
+   "who": "Président : Emmanuel Macron",
+   "fiche": [
+    "9 juin 2024 : la liste RN de Jordan Bardella fait environ 31 % aux européennes ; Macron dissout le soir même. Éric Ciotti (LR) s'allie au RN, la gauche s'unit dans le NFP.",
+    "Le RN arrive en tête au premier tour ; plus de 200 désistements pour faire barrage. 7 juillet : NFP environ 178 sièges, Ensemble environ 150, RN et alliés environ 142. Majorité absolue : 289.",
+    "Pendant les JO, Attal expédie les affaires courantes ; Macron refuse de nommer Lucie Castets, proposée par le NFP.",
+    "Barnier (5 septembre 2024) : 49.3 sur le budget de la Sécurité sociale, censuré le 4 décembre par 331 députés, première censure depuis 1962. Une loi spéciale fait fonctionner l'État.",
+    "Bayrou (13 décembre 2024) : budget 2025 adopté en février 2025 grâce à l'abstention du PS ; plan d'environ 44 milliards d'économies ; renversé le 8 septembre 2025 par 364 voix contre 194, premier chef de gouvernement à tomber sur un vote de confiance.",
+    "Lecornu, ministre des Armées, nommé le 9 septembre 2025 ; gouvernement annoncé le 5 octobre, démission 14 heures plus tard ; renommé le 10 octobre, sans LR.",
+    "Pour la non-censure du PS : suspension de la réforme des retraites jusqu'à la présidentielle et promesse de renoncer au 49.3.",
+    "Décembre 2025 : budget de la Sécurité sociale 2026 adopté de justesse sans 49.3, loi spéciale pour l'État. Janvier-février 2026 : trois 49.3, budget adopté le 2 février ; LFI rompt avec le PS.",
+    "26 février 2026 : remaniement partiel avant les municipales (départ de Rachida Dati).",
+    "Municipales des 15 et 22 mars 2026 : la gauche garde Paris, Lyon et Marseille. Emmanuel Grégoire (près de 38 % au premier tour) bat Rachida Dati à Paris. Le RN garde Perpignan et gagne des villes moyennes ; LR reste la première force locale.",
+    "Avril 2026 : LR désigne Bruno Retailleau pour 2027. 7 juillet 2026 : en appel, Marine Le Pen reçoit 45 mois d'inéligibilité dont 30 avec sursis, elle reste éligible ; pourvoi en cassation.",
+    "Décembre 2026 : 49.3 sur le budget de la Sécurité sociale 2027 le 8 décembre, échec de la commission mixte paritaire sur le budget de l'État le 9, motions de censure rejetées le 11.",
+    "Présidentielle : premier tour le 18 avril 2027, second tour le 2 mai, sans Macron (deux mandats consécutifs maximum)."
+   ],
+   "qa": [
+    [
+     "Qu'est-ce qui pousse Macron à dissoudre en juin 2024 ?",
+     "La victoire du RN aux européennes (environ 31 %)",
+     [
+      "Une motion de censure",
+      "Un référendum perdu",
+      "La démission d'Attal"
+     ]
+    ],
+    [
+     "Qui arrive en tête en sièges aux législatives de 2024 ?",
+     "Le Nouveau Front populaire",
+     [
+      "Le RN",
+      "Le camp présidentiel",
+      "Les Républicains"
+     ]
+    ],
+    [
+     "Combien de sièges faut-il pour la majorité absolue à l'Assemblée ?",
+     "289",
+     [
+      "250",
+      "300",
+      "577"
+     ]
+    ],
+    [
+     "Comment tombe le gouvernement Barnier ?",
+     "Censuré le 4 décembre 2024, une première depuis 1962",
+     [
+      "Démission volontaire",
+      "Refus de la confiance",
+      "Dissolution"
+     ]
+    ],
+    [
+     "Comment tombe François Bayrou ?",
+     "Il est renversé le 8 septembre 2025 après avoir demandé la confiance",
+     [
+      "Il est censuré sur le budget",
+      "Il démissionne pour les municipales",
+      "Il est remplacé par un remaniement"
+     ]
+    ],
+    [
+     "Quel record établit Lecornu le 6 octobre 2025 ?",
+     "Le gouvernement le plus court de la Ve République",
+     [
+      "Le plus jeune Premier ministre",
+      "Le plus grand nombre de 49.3",
+      "La plus longue négociation"
+     ]
+    ],
+    [
+     "Quelle concession Lecornu fait-il au PS ?",
+     "La suspension de la réforme des retraites jusqu'à la présidentielle",
+     [
+      "L'abandon du 49.3 pour toujours",
+      "La dissolution de l'Assemblée",
+      "Un référendum sur le budget"
+     ]
+    ],
+    [
+     "Quand le budget 2026 est-il définitivement adopté ?",
+     "Le 2 février 2026, après trois 49.3",
+     [
+      "Le 31 décembre 2025",
+      "Le 26 février 2026",
+      "Il n'a jamais été adopté"
+     ]
+    ],
+    [
+     "Qui devient maire de Paris en mars 2026 ?",
+     "Emmanuel Grégoire (PS)",
+     [
+      "Rachida Dati",
+      "Anne Hidalgo",
+      "Sophia Chikirou"
+     ]
+    ],
+    [
+     "Quelle est la décision en appel pour Marine Le Pen (7 juillet 2026) ?",
+     "45 mois d'inéligibilité dont 30 avec sursis : elle reste éligible en 2027",
+     [
+      "Relaxe totale",
+      "5 ans d'inéligibilité ferme",
+      "Aucune peine d'inéligibilité"
+     ]
+    ],
+    [
+     "Que se passe-t-il le 11 décembre 2026 ?",
+     "Les motions de censure de la gauche contre Lecornu sont rejetées",
+     [
+      "Lecornu est censuré",
+      "Macron dissout l'Assemblée",
+      "Le budget 2027 est rejeté"
+     ]
+    ],
+    [
+     "Pourquoi Macron ne peut-il pas se représenter en 2027 ?",
+     "La Constitution limite à deux mandats consécutifs",
+     [
+      "Il a renoncé",
+      "Il est inéligible",
+      "Le quinquennat est supprimé"
+     ]
+    ],
+    [
+     "Quel score la liste RN obtient-elle aux européennes de 2024 ?",
+     "Environ 31 %",
+     [
+      "Environ 15 %",
+      "Environ 23 %",
+      "Environ 45 %"
+     ]
+    ],
+    [
+     "Combien de sièges le NFP obtient-il environ en 2024 ?",
+     "Environ 178",
+     [
+      "Environ 142",
+      "Environ 150",
+      "Environ 289"
+     ]
+    ],
+    [
+     "Combien de sièges le RN et ses alliés obtiennent-ils environ en 2024 ?",
+     "Environ 142",
+     [
+      "Environ 89",
+      "Environ 178",
+      "Environ 250"
+     ]
+    ],
+    [
+     "Quel président de LR s'allie au RN en 2024 ?",
+     "Éric Ciotti",
+     [
+      "Bruno Retailleau",
+      "Laurent Wauquiez",
+      "Xavier Bertrand"
+     ]
+    ],
+    [
+     "Qui le NFP propose-t-il pour Matignon en 2024 ?",
+     "Lucie Castets",
+     [
+      "Marine Tondelier",
+      "Olivier Faure",
+      "Raphaël Glucksmann"
+     ]
+    ],
+    [
+     "Combien de députés votent la censure de Barnier ?",
+     "331",
+     [
+      "289",
+      "194",
+      "364"
+     ]
+    ],
+    [
+     "Que vote-t-on quand le budget n'est pas prêt au 31 décembre ?",
+     "Une loi spéciale",
+     [
+      "Une dissolution",
+      "Un référendum",
+      "L'article 16"
+     ]
+    ],
+    [
+     "Quel est le résultat du vote de confiance de Bayrou ?",
+     "364 contre, 194 pour",
+     [
+      "331 contre, 240 pour",
+      "289 contre, 288 pour",
+      "194 contre, 364 pour"
+     ]
+    ],
+    [
+     "Quelle est la particularité de la chute de Bayrou ?",
+     "Premier chef de gouvernement de la Ve République à tomber sur un vote de confiance",
+     [
+      "Premier à être censuré depuis 1962",
+      "Gouvernement le plus court",
+      "Il a démissionné seul"
+     ]
+    ],
+    [
+     "Quel ministère occupait Lecornu avant Matignon ?",
+     "Les Armées",
+     [
+      "L'Intérieur",
+      "L'Économie",
+      "L'Éducation"
+     ]
+    ],
+    [
+     "Quel parti refuse d'entrer dans le deuxième gouvernement Lecornu ?",
+     "Les Républicains",
+     [
+      "Le MoDem",
+      "Horizons",
+      "Renaissance"
+     ]
+    ],
+    [
+     "Que promet aussi Lecornu en octobre 2025 ?",
+     "De renoncer au 49.3, promesse ensuite abandonnée",
+     [
+      "De dissoudre l'Assemblée",
+      "D'organiser un référendum",
+      "De démissionner en 2026"
+     ]
+    ],
+    [
+     "Combien de 49.3 faut-il pour le budget 2026 ?",
+     "Trois",
+     [
+      "Aucun",
+      "Un",
+      "Dix"
+     ]
+    ],
+    [
+     "Comment est adopté le budget de la Sécurité sociale pour 2026 ?",
+     "De justesse, sans 49.3, en décembre 2025",
+     [
+      "Par 49.3 en novembre 2025",
+      "Par référendum",
+      "Il n'a jamais été adopté"
+     ]
+    ],
+    [
+     "Quel score Emmanuel Grégoire obtient-il au premier tour à Paris ?",
+     "Près de 38 %",
+     [
+      "Près de 20 %",
+      "Près de 51 %",
+      "Près de 60 %"
+     ]
+    ],
+    [
+     "Qui Emmanuel Grégoire bat-il à Paris en 2026 ?",
+     "Rachida Dati",
+     [
+      "Anne Hidalgo",
+      "Sophia Chikirou",
+      "Pierre-Yves Bournazel"
+     ]
+    ],
+    [
+     "Quelle ville le RN conserve-t-il dès le premier tour en 2026 ?",
+     "Perpignan",
+     [
+      "Marseille",
+      "Nice",
+      "Lyon"
+     ]
+    ],
+    [
+     "Quand ont lieu les deux tours de la présidentielle de 2027 ?",
+     "Le 18 avril et le 2 mai 2027",
+     [
+      "Le 10 et le 24 avril 2027",
+      "Le 7 et le 21 mai 2027",
+      "Le 1er et le 15 juin 2027"
+     ]
+    ],
+    [
+     "Qui LR désigne-t-il pour 2027 en avril 2026 ?",
+     "Bruno Retailleau",
+     [
+      "Laurent Wauquiez",
+      "Xavier Bertrand",
+      "Éric Ciotti"
+     ]
+    ],
+    [
+     "Que se passe-t-il le 9 décembre 2026 ?",
+     "Députés et sénateurs ne s'entendent pas sur le budget de l'État 2027",
+     [
+      "Lecornu est censuré",
+      "Macron dissout l'Assemblée",
+      "Le budget est adopté à l'unanimité"
+     ]
+    ]
+   ],
+   "ev": [
+    [
+     2024,
+     "Dissolution de l'Assemblée et législatives anticipées"
+    ],
+    [
+     2025,
+     "Chute de Bayrou et nomination de Lecornu"
+    ],
+    [
+     2026,
+     "Municipales : la gauche garde Paris, Lyon et Marseille"
+    ]
+   ],
+   "evx": [
+    [
+     "juin 2024",
+     "Dissolution après les européennes",
+     1
+    ],
+    [
+     "déc. 2024",
+     "Censure de Michel Barnier",
+     2
+    ],
+    [
+     "sept. 2025",
+     "Bayrou renversé, Lecornu nommé",
+     3
+    ],
+    [
+     "oct. 2025",
+     "Démission puis retour de Lecornu",
+     4
+    ],
+    [
+     "févr. 2026",
+     "Budget 2026 adopté après trois 49.3",
+     5
+    ],
+    [
+     "mars 2026",
+     "Municipales à Paris, Lyon, Marseille",
+     6
+    ],
+    [
+     "juil. 2026",
+     "Décision en appel pour Marine Le Pen",
+     7
+    ],
+    [
+     "déc. 2026",
+     "Motions de censure rejetées sur le budget 2027",
+     8
+    ],
+    [
+     "juil. 2024",
+     "Le NFP en tête des législatives",
+     1.5
+    ],
+    [
+     "sept. 2024",
+     "Michel Barnier nommé Premier ministre",
+     1.7
+    ],
+    [
+     "déc. 2024",
+     "François Bayrou nommé Premier ministre",
+     2.5
+    ],
+    [
+     "févr. 2025",
+     "Budget 2025 adopté grâce à l'abstention du PS",
+     2.7
+    ],
+    [
+     "déc. 2025",
+     "Budget de la Sécurité sociale 2026 adopté sans 49.3",
+     4.5
+    ],
+    [
+     "avril 2026",
+     "Retailleau désigné candidat LR",
+     6.5
+    ]
+   ],
+   "pairs": [
+    [
+     "Michel Barnier",
+     "Censuré en décembre 2024"
+    ],
+    [
+     "François Bayrou",
+     "Vote de confiance perdu"
+    ],
+    [
+     "Sébastien Lecornu",
+     "Suspension de la réforme des retraites"
+    ],
+    [
+     "Emmanuel Grégoire",
+     "Maire de Paris"
+    ],
+    [
+     "Nouveau Front populaire",
+     "En tête des législatives 2024"
+    ],
+    [
+     "289",
+     "Majorité absolue"
+    ],
+    [
+     "Éric Ciotti",
+     "Alliance avec le RN"
+    ],
+    [
+     "Lucie Castets",
+     "Candidate du NFP pour Matignon"
+    ],
+    [
+     "Bruno Retailleau",
+     "Candidat LR pour 2027"
+    ],
+    [
+     "Jordan Bardella",
+     "Tête de liste RN aux européennes 2024"
+    ],
+    [
+     "Perpignan",
+     "Ville conservée par le RN"
+    ],
+    [
+     "Loi spéciale",
+     "Faute de budget voté à temps"
+    ]
+   ]
+  }
+ ],
+ "COURS": {
+  "c1": [
+   {
+    "h": "L'essentiel",
+    "p": "En onze ans, de Gaulle installe des institutions qui durent encore, met fin à la guerre d'Algérie et mène une politique d'indépendance nationale. Mais la société change plus vite que le régime : Mai 68 ébranle le pouvoir, et le général part en 1969 après un référendum perdu."
+   },
+   {
+    "h": "Mai 1958 : le retour de de Gaulle",
+    "p": "Au printemps 1958, la IVe République est à bout de souffle. La guerre d'Algérie dure depuis quatre ans, le gouvernement Gaillard est tombé en avril et la France reste un mois sans gouvernement. Les Européens d'Algérie et une partie de l'armée craignent que Paris négocie avec le FLN et « abandonne » l'Algérie.",
+    "li": [
+     "13 mai 1958|ce jour-là, l'Assemblée doit investir Pierre Pflimlin, un démocrate-chrétien soupçonné de vouloir discuter avec le FLN. À Alger, une manifestation en hommage à trois soldats exécutés par le FLN tourne à l'émeute : des étudiants menés par Pierre Lagaillarde prennent d'assaut le bâtiment du Gouvernement général. Un « comité de salut public » se forme, présidé par le général Massu, chef des parachutistes. Il exige un « gouvernement de salut public » à Paris. Pflimlin est quand même investi dans la nuit, mais son autorité est nulle à Alger.",
+     "15 mai|le général Salan, commandant en chef en Algérie, termine un discours au balcon par « Vive de Gaulle ! ». De Gaulle, retiré à Colombey depuis 1953, publie le jour même un communiqué : il se dit « prêt à assumer les pouvoirs de la République ». Le 19 mai, lors d'une conférence de presse, il rassure ceux qui craignent un dictateur : « Croit-on qu'à 67 ans je vais commencer une carrière de dictateur ? »",
+     "24 mai|des parachutistes venus d'Alger débarquent en Corse et en prennent le contrôle sans combat. Les militaires préparent l'« opération Résurrection » : un parachutage sur Paris pour imposer de Gaulle. La menace d'une guerre civile devient réelle, et une partie des responsables politiques de la IVe République se résigne à appeler le général.",
+     "29 mai|le président René Coty adresse un message au Parlement : il menace de démissionner si l'on refuse d'investir « le plus illustre des Français ». Le 1er juin, de Gaulle est investi président du Conseil par 329 voix contre 224 ; les communistes, une partie des socialistes et Pierre Mendès France votent contre. Les 2 et 3 juin, il obtient les pleins pouvoirs pour six mois et le droit de faire rédiger une nouvelle Constitution, à condition de respecter quelques principes (suffrage universel, séparation des pouvoirs, responsabilité du gouvernement devant le Parlement)."
+    ]
+   },
+   {
+    "h": "La Constitution de 1958",
+    "p": "La Constitution est écrite en trois mois, sous la direction de Michel Debré, garde des Sceaux et fidèle du général. Elle reprend les idées du discours de Bayeux (1946) : un exécutif fort, un président arbitre au-dessus des partis et un Parlement encadré pour éviter l'instabilité de la IVe République, qui a connu 24 gouvernements en 12 ans.",
+    "li": [
+     "L'adoption|un comité consultatif présidé par Paul Reynaud et le Conseil d'État examinent le projet. Le 28 septembre 1958, il est approuvé par référendum avec environ 79 % de oui et une forte participation. La Constitution est promulguée le 4 octobre 1958, date de naissance officielle de la Ve République. Dans les colonies d'Afrique, le vote vaut adhésion à une « Communauté » avec la France : seule la Guinée de Sékou Touré vote non et devient aussitôt indépendante.",
+     "Les premières élections|en novembre 1958, les législatives se font au scrutin majoritaire uninominal à deux tours, qui favorise les grands rassemblements. Le parti gaulliste, l'Union pour la nouvelle République (UNR), triomphe. Le PCF, premier parti de France en voix sous la IVe République, tombe à 10 députés seulement. Beaucoup de figures de la IVe République sont battues.",
+     "L'élection du président|le 21 décembre 1958, de Gaulle est élu président de la République par un collège d'environ 80 000 grands électeurs (parlementaires, conseillers généraux, délégués des conseils municipaux). Il entre à l'Élysée le 8 janvier 1959 et nomme Michel Debré Premier ministre (1959-1962).",
+     "Article 5|il fait du président le gardien de la Constitution et l'« arbitre » qui assure le fonctionnement régulier des pouvoirs publics et la continuité de l'État. Il garantit aussi l'indépendance nationale et le respect des traités. De Gaulle en fait une lecture très large : le président fixe les grandes orientations, le gouvernement les applique.",
+     "Article 8|le président nomme le Premier ministre. Le texte ne dit pas qu'il peut le renvoyer, mais en pratique, hors cohabitation, les Premiers ministres démissionnent quand le président le leur demande (Debré en 1962, Pompidou en 1968).",
+     "Article 11|le président peut soumettre un projet de loi au référendum, sur proposition du gouvernement. De Gaulle s'en sert pour s'adresser directement au peuple : sur l'Algérie (1961, 1962), sur l'élection du président (1962) et sur les régions et le Sénat (1969). Chaque référendum est pour lui un vote de confiance personnel.",
+     "Article 12|le président peut dissoudre l'Assemblée nationale, sans contreseing, après avoir consulté le Premier ministre et les présidents des assemblées, mais pas plus d'une fois par an. Il y a eu six dissolutions sous la Ve République : 1962, 1968, 1981, 1988, 1997 et 2024.",
+     "Article 16|en cas de menace grave et immédiate contre les institutions, l'indépendance du pays ou l'intégrité du territoire, le président peut prendre toutes les mesures exigées par les circonstances. Il n'a été utilisé qu'une fois, du 23 avril au 29 septembre 1961, après le putsch des généraux à Alger. Ses critiques y voyaient une possible porte ouverte à la dictature.",
+     "Article 23|un ministre ne peut pas rester député ou sénateur : son suppléant le remplace au Parlement. Le but est de couper le lien entre ministres et partis, et d'éviter que les députés renversent un gouvernement pour devenir eux-mêmes ministres, comme sous la IVe République.",
+     "Articles 34 et 37|la loi, votée par le Parlement, ne peut traiter que des domaines énumérés à l'article 34 (droits fondamentaux, impôts, défense, enseignement…). Tout le reste relève du « pouvoir réglementaire » du gouvernement, qui agit par décrets. C'est une révolution : le Parlement perd la possibilité de tout régler par la loi.",
+     "Article 49|le gouvernement est responsable devant l'Assemblée. Une motion de censure doit être signée par un dixième des députés et votée par la majorité absolue de l'Assemblée : les abstentions comptent donc en faveur du gouvernement. L'alinéa 3, le célèbre 49.3, permet au gouvernement d'engager sa responsabilité sur un texte : celui-ci est adopté sans vote, sauf si une motion de censure est votée dans les 24 heures. Michel Rocard l'a utilisé 28 fois, Élisabeth Borne 23 fois.",
+     "Article 61|le Conseil constitutionnel contrôle la conformité des lois à la Constitution avant leur promulgation. Il compte neuf membres nommés pour neuf ans (trois par le président de la République, trois par le président de l'Assemblée, trois par le président du Sénat), plus les anciens présidents de la République. D'abord pensé pour protéger le gouvernement contre le Parlement, il devient en 1971 le défenseur des libertés en censurant une loi au nom de la liberté d'association.",
+     "Le parlementarisme rationalisé|c'est le nom donné à cet ensemble de règles : le gouvernement maîtrise l'ordre du jour, peut imposer un vote unique sur un texte (le « vote bloqué ») et dispose du 49.3. Le Parlement existe toujours, mais il ne peut plus renverser les gouvernements à volonté. Jacques Chaban-Delmas, président de l'Assemblée, invente en 1959 l'expression de « domaine réservé » : la défense et les affaires étrangères relèvent en pratique du président."
+    ]
+   },
+   {
+    "h": "Redresser l'économie",
+    "p": "À son arrivée, de Gaulle trouve des finances publiques en déficit, une forte inflation et des réserves de devises presque épuisées. En décembre 1958, le plan préparé par l'économiste Jacques Rueff et le ministre des Finances Antoine Pinay dévalue le franc de 17,5 %, réduit les dépenses, augmente certains impôts et libère les échanges pour préparer l'entrée dans le Marché commun. Le 1er janvier 1960, le « nouveau franc » remplace l'ancien : 100 anciens francs deviennent 1 nouveau franc, une mesure surtout psychologique pour affirmer une monnaie forte. Pendant les années 1960, la croissance dépasse 5 % par an : ce sont les Trente Glorieuses, avec l'arrivée massive de la télévision, de l'automobile et des grands ensembles."
+   },
+   {
+    "h": "La fin de la guerre d'Algérie (1958-1962)",
+    "p": "De Gaulle arrive au pouvoir grâce aux partisans de l'Algérie française, mais il comprend peu à peu que la guerre ne peut pas être gagnée politiquement et qu'elle isole la France dans le monde. En quatre ans, il passe d'une formule ambiguë à l'indépendance, au prix de deux soulèvements et d'une vague de terrorisme.",
+    "li": [
+     "4 juin 1958|devant une foule immense au Forum d'Alger, de Gaulle lance : « Je vous ai compris ! ». Chacun entend ce qu'il veut : les partisans de l'Algérie française croient qu'il va la garder, les autres qu'il va réformer. Il annonce que les musulmans voteront dans un collège unique avec les Européens. En octobre, il lance le plan de Constantine (logements, écoles, industrialisation) et propose au FLN la « paix des braves », que celui-ci refuse.",
+     "16 septembre 1959|dans un discours télévisé, de Gaulle reconnaît aux Algériens le droit à l'autodétermination : ils choisiront entre la sécession, la « francisation » complète et l'association avec la France. Pour les partisans de l'Algérie française, c'est une trahison.",
+     "Janvier 1960|la mutation en métropole du général Massu, qui avait critiqué la politique du président, déclenche la « semaine des barricades » à Alger. Le 24 janvier, des activistes ouvrent le feu sur des gendarmes : 14 gendarmes et 8 manifestants sont tués. L'armée, hésitante, finit par rester loyale, et les insurgés se rendent au bout d'une semaine.",
+     "8 janvier 1961|par référendum, environ 75 % des votants approuvent la politique d'autodétermination. Des négociations secrètes puis officielles commencent avec le Gouvernement provisoire de la République algérienne (GPRA), l'organe politique du FLN.",
+     "21-25 avril 1961|quatre généraux en retraite, Challe, Salan, Jouhaud et Zeller, prennent le pouvoir à Alger avec des régiments de parachutistes et de la Légion étrangère. Le 23 avril, de Gaulle apparaît à la télévision en uniforme, dénonce un « quarteron de généraux en retraite » et ordonne de leur barrer la route « par tous les moyens ». Il déclenche l'article 16. Les soldats du contingent, qui ont écouté le discours sur leurs transistors, refusent de suivre les putschistes. Le putsch s'effondre en quatre jours ; Challe et Zeller se rendent, Salan et Jouhaud entrent dans la clandestinité.",
+     "L'OAS et la violence|l'Organisation armée secrète, créée début 1961 par des partisans de l'Algérie française, multiplie les attentats en Algérie et en métropole : plastiquages, assassinats, politique de la « terre brûlée ». Le 17 octobre 1961, à Paris, la police du préfet Maurice Papon réprime une manifestation pacifique d'Algériens contre le couvre-feu qui les vise : des dizaines de morts au moins, dont certains jetés dans la Seine, un massacre longtemps passé sous silence. Le 8 février 1962, une manifestation contre l'OAS est chargée par la police au métro Charonne : 9 morts.",
+     "18 mars 1962|les accords d'Évian sont signés entre le gouvernement français et le GPRA ; le cessez-le-feu entre en vigueur le 19 mars. Ils prévoient un référendum d'autodétermination et des garanties pour les Européens. Le 8 avril, en métropole, environ 90 % des votants les approuvent. Le 1er juillet, les Algériens votent massivement pour l'indépendance, proclamée début juillet 1962.",
+     "Les conséquences humaines|environ 800 000 pieds-noirs quittent l'Algérie en quelques mois, souvent dans la précipitation, avec une valise, sous la menace de l'OAS et des violences de la fin de guerre. Les harkis, Algériens qui avaient combattu dans l'armée française, sont en grande partie abandonnés : des dizaines de milliers sont massacrés après l'indépendance, et ceux qui gagnent la France sont longtemps relégués dans des camps. La guerre a fait plusieurs centaines de milliers de morts algériens et environ 25 000 soldats français tués."
+    ]
+   },
+   {
+    "h": "1962, année charnière",
+    "p": "Une fois la guerre d'Algérie terminée, les partis qui avaient accepté de Gaulle pour régler la crise veulent revenir à un régime plus parlementaire. De Gaulle, lui, veut au contraire renforcer la présidence. 1962 tranche ce conflit en sa faveur.",
+    "li": [
+     "Avril 1962|de Gaulle remplace Michel Debré par Georges Pompidou, ancien professeur et directeur de la banque Rothschild, qui n'a jamais été élu. Ce choix montre que le Premier ministre dépend du président, pas des députés.",
+     "22 août 1962|au Petit-Clamart, près de Paris, un commando de l'OAS dirigé par le colonel Jean Bastien-Thiry mitraille la voiture du général : de Gaulle et son épouse en sortent indemnes. Bastien-Thiry sera fusillé en mars 1963. De Gaulle en tire une leçon : son successeur n'aura pas son prestige historique, il lui faudra la légitimité du suffrage universel.",
+     "Le projet de réforme|de Gaulle propose que le président soit élu au suffrage universel direct, et choisit de passer par le référendum de l'article 11 au lieu de la procédure de révision de l'article 89, qui exigeait l'accord du Parlement. Presque tous les partis, de la gauche aux modérés, dénoncent une violation de la Constitution. Le président du Sénat, Gaston Monnerville, parle de « forfaiture ».",
+     "5 octobre 1962|l'Assemblée vote une motion de censure contre le gouvernement Pompidou, par 280 voix : c'est la seule censure adoptée sous la Ve République jusqu'en décembre 2024. De Gaulle maintient Pompidou et dissout l'Assemblée.",
+     "28 octobre 1962|le oui l'emporte avec environ 62 % des voix. En novembre, les législatives donnent la majorité absolue aux gaullistes de l'UNR et à leurs alliés républicains indépendants, menés par le jeune Valéry Giscard d'Estaing. C'est la naissance du « fait majoritaire » : une majorité stable et fidèle au président, qui fait fonctionner les institutions comme de Gaulle les a pensées. Les partis traditionnels, battus, devront se reconstruire."
+    ]
+   },
+   {
+    "h": "Une politique de grandeur",
+    "p": "Pour de Gaulle, la France doit retrouver son « rang » de grande puissance et rester indépendante des deux blocs de la guerre froide, même en restant dans le camp occidental.",
+    "li": [
+     "13 février 1960|la France fait exploser sa première bombe atomique, « Gerboise bleue », à Reggane, dans le Sahara algérien. De Gaulle développe une « force de frappe » nucléaire nationale : bombardiers Mirage IV à partir de 1964, puis missiles et sous-marins. La dissuasion nucléaire reste depuis le pilier de la défense française.",
+     "Le couple franco-allemand|le 22 janvier 1963, de Gaulle et le chancelier Konrad Adenauer signent le traité de l'Élysée : consultations régulières entre les gouvernements et création de l'Office franco-allemand pour la jeunesse. C'est le symbole de la réconciliation entre deux pays ennemis pendant trois guerres. Une semaine plus tôt, de Gaulle avait opposé son veto à l'entrée du Royaume-Uni dans la Communauté économique européenne, jugé trop proche des États-Unis ; il recommence en 1967.",
+     "1964-1966|la France reconnaît la Chine communiste en janvier 1964, contre l'avis de Washington. En 1965, pour s'opposer au renforcement des pouvoirs de la Commission européenne et défendre la politique agricole commune, elle pratique la « politique de la chaise vide » : ses ministres ne siègent plus à Bruxelles pendant six mois. Le « compromis de Luxembourg » (janvier 1966) permet à un pays de bloquer une décision qui touche ses intérêts vitaux.",
+     "Mars 1966|dans une lettre au président américain Johnson, de Gaulle annonce que la France quitte le commandement militaire intégré de l'OTAN, tout en restant dans l'Alliance atlantique. Les bases américaines et le quartier général de l'OTAN doivent quitter la France ; ils partent en Belgique en 1967.",
+     "Les discours retentissants|le 1er septembre 1966, à Phnom Penh au Cambodge, de Gaulle condamne la guerre menée par les États-Unis au Vietnam. Le 24 juillet 1967, au balcon de l'hôtel de ville de Montréal, il lance « Vive le Québec libre ! », ce qui provoque une grave crise avec le gouvernement canadien et l'oblige à écourter son voyage."
+    ]
+   },
+   {
+    "h": "La présidentielle de 1965",
+    "p": "C'est la première élection du président au suffrage universel direct depuis celle de Louis-Napoléon Bonaparte en 1848. C'est aussi la première campagne où la télévision joue un rôle central : chaque candidat dispose d'un temps d'antenne, et les Français découvrent des visages nouveaux.",
+    "li": [
+     "Charles de Gaulle|il annonce sa candidature tardivement et refuse d'abord de faire campagne, estimant que son bilan parle pour lui. Il obtient 44,6 % au premier tour (5 décembre) : mis en ballottage, il est humilié. Il se lance alors dans une série d'entretiens télévisés avec le journaliste Michel Droit et l'emporte au second tour (19 décembre) avec 55,2 %.",
+     "François Mitterrand|ancien ministre de la IVe République, opposant résolu à de Gaulle (il a écrit Le Coup d'État permanent en 1964), il est le candidat unique de la gauche, soutenu par les socialistes, les radicaux et les communistes. Il obtient 31,7 % puis 44,8 %. Cette élection fait de lui le chef de l'opposition.",
+     "Jean Lecanuet|sénateur centriste de 45 ans, il mène une campagne à l'américaine, jeune et souriante, sur le thème de l'Europe. Ses 15,6 % contribuent à mettre de Gaulle en ballottage.",
+     "Les suites|aux législatives de mars 1967, la majorité gaulliste ne conserve la majorité absolue qu'avec une poignée de sièges. Le régime semble usé, alors que la société, plus jeune et plus urbaine, change très vite."
+    ]
+   },
+   {
+    "h": "Mai 68",
+    "p": "Mai 68 commence comme une révolte étudiante contre l'autorité et le conservatisme de la société, puis se transforme en la plus grande grève de l'histoire de France. Pendant quelques jours, le pouvoir semble vaciller.",
+    "li": [
+     "Les origines|la France compte de plus en plus d'étudiants dans des universités surpeuplées et mal adaptées. Le 22 mars 1968, à l'université de Nanterre, des étudiants menés notamment par Daniel Cohn-Bendit occupent une salle pour protester contre l'arrestation de militants opposés à la guerre du Vietnam. La faculté de Nanterre est fermée début mai.",
+     "3-11 mai|le 3 mai, la police évacue la Sorbonne, où des étudiants se sont réunis : les affrontements commencent au Quartier latin. Dans la nuit du 10 au 11 mai, des barricades sont dressées rue Gay-Lussac ; la police charge, des centaines de personnes sont blessées. La violence de la répression choque l'opinion. Rentré d'un voyage en Afghanistan, Pompidou fait rouvrir la Sorbonne, que les étudiants occupent aussitôt.",
+     "13 mai|les syndicats appellent à une grève générale et à une immense manifestation à Paris, avec pour slogan « Dix ans, ça suffit ! », en référence au 13 mai 1958. Dès le lendemain, les ouvriers de Sud-Aviation près de Nantes occupent leur usine, puis ceux de Renault. La grève s'étend à tout le pays : environ 7 millions de grévistes, des usines occupées, des transports et des services publics arrêtés.",
+     "25-27 mai|Pompidou réunit syndicats et patronat au ministère du Travail, rue de Grenelle. Les accords de Grenelle augmentent le salaire minimum (le SMIG) de 35 % et les salaires d'environ 10 %, réduisent le temps de travail et reconnaissent la section syndicale d'entreprise. Mais les ouvriers de Renault-Billancourt huent le secrétaire général de la CGT venu présenter l'accord, et la grève continue.",
+     "27-29 mai|le 27 mai, un grand meeting au stade Charléty, en présence de Pierre Mendès France, réclame un changement de pouvoir. Le 28, François Mitterrand annonce qu'il est prêt à former un gouvernement provisoire et à être candidat si l'élysée devient vacant. Le 29 mai, de Gaulle disparaît plusieurs heures sans prévenir son Premier ministre : il s'est envolé pour Baden-Baden, en Allemagne, auprès du général Massu, commandant des forces françaises, pour s'assurer du soutien de l'armée et reprendre ses esprits.",
+     "30 mai|dans un discours radiodiffusé très ferme, de Gaulle annonce qu'il reste, qu'il garde Pompidou et qu'il dissout l'Assemblée. Le soir même, plusieurs centaines de milliers de ses partisans défilent sur les Champs-Élysées. Le travail reprend progressivement au cours du mois de juin.",
+     "Juin 1968 et après|les législatives des 23 et 30 juin tournent au raz-de-marée : le parti gaulliste, rebaptisé UDR, obtient à lui seul 293 sièges sur 487, la majorité absolue. Pourtant, de Gaulle remplace Pompidou, jugé trop populaire et trop indépendant, par Maurice Couve de Murville. La loi Edgar Faure (novembre 1968) réforme les universités : autonomie, participation des étudiants et des enseignants à leur gestion, pluridisciplinarité. Mai 68 change durablement les mœurs, la place de la jeunesse et le rapport à l'autorité."
+    ]
+   },
+   {
+    "h": "Le départ (1969)",
+    "li": [
+     "Le référendum|pour retrouver une légitimité populaire après Mai 68, de Gaulle propose un référendum sur deux réformes : la création de régions dotées de conseils élus et la transformation du Sénat en chambre consultative fusionnée avec le Conseil économique et social. Il annonce qu'il quittera le pouvoir en cas de victoire du non. Georges Pompidou, qui a fait savoir en janvier à Rome qu'il serait candidat « le moment venu », apparaît comme un successeur possible : voter non n'est plus un saut dans l'inconnu.",
+     "27 avril 1969|le non l'emporte avec 52,4 % des voix. Peu après minuit, un communiqué de deux phrases tombe depuis Colombey : « Je cesse d'exercer mes fonctions de président de la République. Cette décision prend effet aujourd'hui à midi. » Le président du Sénat, Alain Poher, assure l'intérim jusqu'à la nouvelle élection.",
+     "La fin|de Gaulle se retire à Colombey-les-Deux-Églises pour écrire ses Mémoires d'espoir et ne participe plus à la vie politique. Il meurt le 9 novembre 1970. Pompidou annonce sa mort par ces mots : « La France est veuve. » Selon sa volonté, il est enterré simplement à Colombey, sans funérailles nationales."
+    ]
+   }
+  ],
+  "c2": [
+   {
+    "h": "L'essentiel",
+    "p": "La droite garde l'Élysée pendant douze ans après le départ de de Gaulle, en modernisant le pays et les mœurs. Mais la fin des Trente Glorieuses, les rivalités à droite et la reconstruction de la gauche autour de François Mitterrand préparent l'alternance de 1981."
+   },
+   {
+    "h": "L'élection de Pompidou (juin 1969)",
+    "p": "Après le départ de de Gaulle, une élection anticipée a lieu en juin 1969. Georges Pompidou, Premier ministre de 1962 à 1968, se présente comme l'héritier du gaullisme, avec pour slogan « le changement dans la continuité ».",
+    "li": [
+     "Georges Pompidou, gaulliste|il obtient 44,5 % au premier tour (1er juin) et 58,2 % au second (15 juin). Il rassemble les gaullistes, mais aussi une partie des centristes à qui il promet l'ouverture européenne que de Gaulle refusait.",
+     "Alain Poher, centriste|président du Sénat et président de la République par intérim, il incarne l'opposition modérée à de Gaulle. Avec 23,3 % au premier tour, il se qualifie pour le second tour, où il obtient 41,8 %.",
+     "Jacques Duclos, communiste|vieux dirigeant du PCF, il fait une campagne populaire et obtient 21,3 %, manquant de peu le second tour.",
+     "La gauche non communiste effondrée|le socialiste Gaston Defferre, maire de Marseille, ne fait que 5 %, et Michel Rocard, du petit Parti socialiste unifié (PSU), 3,6 %. La SFIO est au plus bas, ce qui pousse à sa refondation.",
+     "Le second tour|aucun candidat de gauche n'étant qualifié, le PCF appelle à l'abstention en expliquant que Pompidou et Poher, c'est « bonnet blanc et blanc bonnet ». L'abstention atteint environ 31 %."
+    ]
+   },
+   {
+    "h": "Georges Pompidou (1969-1974)",
+    "li": [
+     "La « Nouvelle Société »|le 16 septembre 1969, le Premier ministre Jacques Chaban-Delmas, héros de la Résistance et maire de Bordeaux, prononce devant l'Assemblée un discours inspiré du sociologue Michel Crozier : la France est une « société bloquée », trop centralisée et conflictuelle. Conseillé par Jacques Delors, il veut développer le dialogue social. Concrètement : le SMIC remplace le SMIG en 1970 et suit désormais la croissance et pas seulement les prix ; les ouvriers passent progressivement au salaire mensuel comme les employés ; la loi de 1971 crée le droit à la formation professionnelle continue, financée par les entreprises ; des « contrats de progrès » sont signés dans les entreprises publiques ; le ministère de l'Information, symbole du contrôle de la télévision, est supprimé.",
+     "Le renvoi de Chaban|Pompidou, plus conservateur, trouve ce réformisme trop audacieux et se méfie de la popularité de son Premier ministre. En 1972, Le Canard enchaîné révèle que Chaban n'a presque pas payé d'impôts pendant plusieurs années grâce à un mécanisme légal, l'avoir fiscal : le scandale l'affaiblit. Bien qu'il ait obtenu la confiance de l'Assemblée en mai, Pompidou le remplace en juillet 1972 par Pierre Messmer, un gaulliste fidèle et discret.",
+     "La modernisation industrielle|Pompidou, ancien banquier, fait de l'« impératif industriel » sa priorité : soutien aux grands groupes nationaux, développement de l'aéronautique (premier vol du Concorde en 1969, création d'Airbus en 1970), des autoroutes, de l'automobile et de l'urbanisme (voies express, tours de la Défense). Après le premier choc pétrolier de l'automne 1973, le plan Messmer de mars 1974 lance la construction massive de centrales nucléaires pour assurer l'indépendance énergétique. Amateur d'art moderne, Pompidou lance aussi le Centre d'art contemporain de Beaubourg, inauguré en 1977 sous le nom de Centre Pompidou.",
+     "L'Europe|rompant avec de Gaulle, Pompidou lève le veto contre le Royaume-Uni lors du sommet de La Haye (1969). Il fait approuver l'élargissement de la CEE par référendum le 23 avril 1972 : 68 % de oui, mais près de 40 % d'abstention, un échec relatif. Le Royaume-Uni, l'Irlande et le Danemark entrent dans la CEE le 1er janvier 1973.",
+     "La fin|atteint d'une maladie du sang (la maladie de Waldenström), Pompidou cache la gravité de son état malgré des signes visibles de fatigue. Il meurt en fonctions le 2 avril 1974, le seul président de la Ve République dans ce cas. Alain Poher assure de nouveau l'intérim."
+    ]
+   },
+   {
+    "h": "La gauche se reconstruit",
+    "li": [
+     "Le congrès d'Épinay (juin 1971)|la vieille SFIO, devenue Parti socialiste en 1969, est en déclin. Au congrès d'Épinay-sur-Seine, du 11 au 13 juin 1971, François Mitterrand, qui dirige un petit parti (la Convention des institutions républicaines) et n'a jamais été membre de la SFIO, adhère et prend la tête du nouveau PS grâce à une alliance habile avec l'aile gauche (le CERES de Jean-Pierre Chevènement) et les fédérations du Nord et des Bouches-du-Rhône (Pierre Mauroy, Gaston Defferre). Sa stratégie : faire l'union avec le PCF pour gagner, tout en faisant du PS le premier parti de gauche.",
+     "Le Programme commun (juin 1972)|le 27 juin 1972, PS et PCF signent un « programme commun de gouvernement », rejoint en juillet par les radicaux de gauche (MRG). Il prévoit des nationalisations de grands groupes et de banques, la hausse du salaire minimum, la retraite à 60 ans, la semaine de 40 heures, de nouveaux droits pour les salariés. Aux législatives de 1973, la gauche progresse nettement, sans gagner.",
+     "L'extrême droite|le 5 octobre 1972, le groupe Ordre nouveau fonde le Front national pour rassembler les différentes familles de l'extrême droite, et en confie la présidence à Jean-Marie Le Pen, ancien député poujadiste. Le FN reste marginal pendant dix ans : Le Pen n'obtient que 0,75 % à la présidentielle de 1974."
+    ]
+   },
+   {
+    "h": "L'élection de Giscard (mai 1974)",
+    "p": "La mort de Pompidou provoque une élection surprise. Douze candidats se présentent. La participation au second tour atteint environ 87 %, un record pour une présidentielle.",
+    "li": [
+     "Valéry Giscard d'Estaing, républicain indépendant|ministre des Finances de Pompidou, brillant et moderne, il a 48 ans. Il obtient 32,6 % au premier tour (5 mai) et l'emporte au second (19 mai) avec 50,8 %, soit environ 425 000 voix d'avance : l'une des élections les plus serrées de l'histoire.",
+     "François Mitterrand, union de la gauche|candidat unique de la gauche soutenu par le PCF, il arrive largement en tête du premier tour avec 43,2 %, puis obtient 49,2 % au second.",
+     "Jacques Chaban-Delmas, gaulliste|candidat officiel de l'UDR, il s'effondre à 15,1 %. Une partie de son camp l'a lâché : le 13 avril, 43 personnalités gaullistes emmenées par le jeune ministre Jacques Chirac publient « l'appel des 43 » en faveur de Giscard. Chirac en est récompensé en devenant Premier ministre.",
+     "Le débat|le 10 mai 1974 a lieu le premier débat télévisé d'entre-deux-tours de l'histoire. Quand Mitterrand se pose en défenseur des plus modestes, Giscard lui répond : « Vous n'avez pas le monopole du cœur ». La formule marque les esprits et contribue à sa victoire.",
+     "Des premières|Arlette Laguiller (Lutte ouvrière, 2,3 %) est la première femme candidate à une présidentielle, et l'agronome René Dumont (1,3 %) le premier candidat écologiste."
+    ]
+   },
+   {
+    "h": "Valéry Giscard d'Estaing (1974-1981) : les réformes",
+    "p": "Giscard veut une « société libérale avancée » et décrisper la vie politique. Il change le style présidentiel : il remonte les Champs-Élysées à pied le jour de son investiture, joue de l'accordéon, s'invite à dîner chez des Français ordinaires et reçoit des éboueurs à l'Élysée. Les deux premières années, il mène une série de réformes de société, souvent avec les voix de la gauche contre une partie de sa majorité.",
+    "li": [
+     "Majorité à 18 ans (juillet 1974)|la loi du 5 juillet 1974 abaisse de 21 à 18 ans l'âge de la majorité civile et du droit de vote. Environ 2,5 millions de jeunes deviennent électeurs. C'est une reconnaissance de la place de la jeunesse après Mai 68.",
+     "Saisine du Conseil constitutionnel (octobre 1974)|jusque-là, seuls le président de la République, le Premier ministre et les présidents des deux assemblées pouvaient saisir le Conseil constitutionnel. La révision du 29 octobre 1974 permet à 60 députés ou 60 sénateurs de le faire. L'opposition peut désormais contester une loi avant sa promulgation : le Conseil devient un véritable contre-pouvoir, et presque toutes les grandes lois lui sont ensuite déférées.",
+     "Éclatement de l'ORTF (1974)|l'Office de radiodiffusion-télévision française, très contrôlé par le pouvoir, est supprimé par la loi du 7 août 1974 et divisé en sept sociétés : trois chaînes de télévision (TF1, Antenne 2, FR3), Radio France, l'Institut national de l'audiovisuel (INA), Télédiffusion de France (TDF) et la Société française de production (SFP). L'objectif est de rendre l'audiovisuel public plus indépendant et plus concurrentiel.",
+     "Loi Veil sur l'IVG (janvier 1975)|à l'époque, l'avortement est un délit et des centaines de milliers de femmes avortent clandestinement chaque année, parfois au péril de leur vie ; le procès de Bobigny (1972) et le manifeste des 343 (1971) ont lancé le débat. La ministre de la Santé, Simone Veil, rescapée d'Auschwitz, défend le projet devant l'Assemblée en novembre 1974, sous des insultes très violentes d'une partie de la droite. La loi est votée grâce aux voix de la gauche, une majorité des députés de la majorité votant contre. Promulguée le 17 janvier 1975, elle autorise l'interruption volontaire de grossesse jusqu'à dix semaines, pour cinq ans à titre d'essai ; elle est confirmée en 1979.",
+     "Collège unique (loi Haby, juillet 1975)|le ministre de l'Éducation René Haby supprime les différentes filières du collège : tous les élèves de 11 à 15 ans suivent désormais le même enseignement. L'objectif est l'égalité des chances, mais la réforme reste discutée sur la difficulté de gérer des élèves de niveaux très différents.",
+     "Divorce par consentement mutuel (juillet 1975)|jusqu'alors, on ne pouvait divorcer qu'en prouvant une faute de l'autre (adultère, violences…). La loi du 11 juillet 1975 permet le divorce par consentement mutuel et pour rupture de la vie commune. Elle accompagne la transformation de la famille et l'émancipation des femmes, que suit aussi le secrétariat d'État à la Condition féminine confié à Françoise Giroud.",
+     "Maire de Paris (1977)|depuis la Commune de 1871, Paris n'avait plus de maire élu : la capitale était dirigée par des préfets. La loi de décembre 1975 rétablit un maire, élu pour la première fois en mars 1977. Giscard pense faire élire un proche, mais c'est Jacques Chirac qui l'emporte, ce qui lui donne une puissante base politique."
+    ]
+   },
+   {
+    "h": "Giscard face aux crises",
+    "li": [
+     "Les rivalités à droite|Chirac, Premier ministre, se sent tenu à l'écart des décisions et désapprouve les réformes de société. Le 25 août 1976, il démissionne en déclarant ne pas disposer des moyens nécessaires pour gouverner, un cas rare sous la Ve République. En décembre 1976, il transforme l'UDR en Rassemblement pour la République (RPR), un parti à sa main. En mars 1977, il gagne la mairie de Paris contre le candidat soutenu par Giscard. Pour lui faire contrepoids, les giscardiens, les centristes et les radicaux s'unissent en février 1978 dans l'Union pour la démocratie française (UDF). La droite est désormais divisée en deux forces rivales. En décembre 1978, dans l'« appel de Cochin », Chirac dénonce même la politique européenne de Giscard comme celle du « parti de l'étranger ».",
+     "La crise économique|le premier choc pétrolier (1973) multiplie par quatre le prix du pétrole, et le second (1979) le double encore. La croissance ralentit, l'inflation dépasse souvent 10 % par an et le chômage s'installe. Raymond Barre, professeur d'économie présenté par Giscard comme « le meilleur économiste de France », devient Premier ministre en août 1976. Son plan d'austérité gèle les prix pendant trois mois, freine les salaires et cherche à rétablir l'équilibre budgétaire et un franc fort. Le nombre de chômeurs passe d'environ 500 000 en 1974 à plus de 1,5 million en 1981, et Barre devient très impopulaire.",
+     "La gauche désunie|aux municipales de 1977, l'union de la gauche gagne de nombreuses grandes villes, et sa victoire aux législatives de 1978 paraît probable. Mais en septembre 1977, la négociation pour « actualiser » le Programme commun échoue : le PCF, inquiet de voir le PS le dépasser, exige plus de nationalisations et rompt. Divisée, la gauche perd contre toute attente les législatives de mars 1978.",
+     "L'Europe|Giscard entretient une relation étroite avec le chancelier ouest-allemand Helmut Schmidt. En décembre 1974, ils créent le Conseil européen, qui réunit régulièrement les chefs d'État et de gouvernement. En mars 1979 naît le Système monétaire européen (SME), qui limite les variations entre les monnaies, ancêtre de l'euro. Le 10 juin 1979, le Parlement européen est élu pour la première fois au suffrage universel direct, et Simone Veil en devient la présidente.",
+     "La fin de septennat|en octobre 1979, Le Canard enchaîné révèle que Giscard a reçu des diamants de l'empereur Bokassa, dictateur de Centrafrique, lorsqu'il était ministre. Giscard tarde à s'expliquer et l'affaire abîme son image. Le même mois, le ministre du Travail Robert Boulin, mis en cause dans une affaire immobilière, est retrouvé mort dans un étang de la forêt de Rambouillet ; la thèse du suicide est toujours contestée par sa famille."
+    ]
+   },
+   {
+    "h": "L'élection de 1981",
+    "p": "Au premier tour (26 avril 1981), Giscard obtient 28,3 %, Mitterrand 25,8 %, Chirac 18 % et le communiste Georges Marchais 15,3 %. Chirac déclare qu'à titre personnel il votera Giscard, sans appeler clairement à le faire, et une partie de ses électeurs s'abstient ou vote Mitterrand. Lors du débat télévisé, Mitterrand prend sa revanche de 1974 en traitant Giscard d'« homme du passif ». Le 10 mai 1981, Mitterrand l'emporte avec 51,8 %. Quelques jours plus tard, Giscard fait ses adieux à la télévision par un « Au revoir », puis se lève et quitte le champ de la caméra, laissant une chaise vide à l'écran : une image restée célèbre."
+   }
+  ],
+  "c3": [
+   {
+    "h": "L'essentiel",
+    "p": "Le 10 mai 1981, François Mitterrand est élu avec 51,8 % des voix : c'est la première alternance de la Ve République, qui prouve que les institutions gaulliennes peuvent servir la gauche. En quatorze ans, la gauche passe des grandes réformes à la rigueur, et la France découvre la cohabitation entre un président et une majorité opposée."
+   },
+   {
+    "h": "L'arrivée au pouvoir (mai-juin 1981)",
+    "li": [
+     "La victoire|le soir du 10 mai, une fête spontanée réunit des dizaines de milliers de personnes place de la Bastille, sous la pluie. Pour la gauche, c'est un moment historique : elle n'avait plus gouverné depuis 1958, et jamais sous la Ve République. Le 21 mai, jour de son investiture, Mitterrand se rend seul au Panthéon, une rose à la main, pour fleurir les tombes de Jean Jaurès, Victor Schœlcher et Jean Moulin.",
+     "La dissolution|Mitterrand dissout aussitôt l'Assemblée, élue en 1978 avec une majorité de droite. Aux législatives de juin 1981, la « vague rose » donne au Parti socialiste seul la majorité absolue des sièges, ce qu'aucun parti de gauche n'avait jamais obtenu. Le PCF, qui a perdu beaucoup de voix, est affaibli.",
+     "Le gouvernement Mauroy|Pierre Mauroy, maire de Lille, devient Premier ministre. Son gouvernement compte quatre ministres communistes, dont Charles Fiterman aux Transports : c'est une première depuis 1947. L'arrivée de communistes au gouvernement inquiète les États-Unis et provoque une fuite de capitaux à l'étranger."
+    ]
+   },
+   {
+    "h": "Les grandes réformes (1981-1983)",
+    "p": "En deux ans, la gauche applique une grande partie du programme de Mitterrand, les « 110 propositions ». Ces réformes changent durablement la société française, même quand la politique économique doit ensuite être corrigée.",
+    "li": [
+     "Abolition de la peine de mort (octobre 1981)|la France est alors l'un des derniers pays d'Europe occidentale à exécuter des condamnés par la guillotine ; la dernière exécution a eu lieu en 1977. Mitterrand s'était engagé à l'abolir alors qu'une majorité de Français, environ six sur dix selon les sondages, y restait favorable. Le garde des Sceaux Robert Badinter, avocat qui avait sauvé de nombreux accusés de la peine capitale, défend le projet le 17 septembre 1981 dans un discours resté célèbre devant l'Assemblée. Le texte est adopté le 18 septembre par 363 voix contre 117 ; une partie de la droite, dont Jacques Chirac et Philippe Séguin, vote pour. La loi est promulguée le 9 octobre 1981. L'abolition est inscrite dans la Constitution en 2007, ce qui interdit tout retour en arrière.",
+     "Libération des ondes (1981-1982)|jusqu'en 1981, l'État a le monopole de la radio et de la télévision : les « radios pirates » qui émettent sans autorisation sont saisies par la police. La loi du 9 novembre 1981 autorise les radios locales privées, d'abord sans publicité. Des centaines de radios libres apparaissent (associatives, musicales, communautaires) ; à partir de 1984, la publicité est autorisée, ce qui permet la naissance de grands réseaux comme NRJ. La loi du 29 juillet 1982 crée la Haute Autorité de la communication audiovisuelle, chargée de nommer les présidents des chaînes publiques pour les protéger du pouvoir. Ce mouvement aboutit ensuite à la création de Canal+ (1984) et des premières chaînes privées.",
+     "39 heures et cinquième semaine de congés (janvier 1982)|par une ordonnance du 16 janvier 1982, la durée légale du travail passe de 40 à 39 heures par semaine. Mitterrand impose, contre l'avis de certains ministres, qu'elle se fasse sans baisse de salaire. La même ordonnance accorde une cinquième semaine de congés payés à tous les salariés, alors qu'ils en avaient quatre depuis 1969. L'objectif est double : améliorer la vie des salariés et partager le travail pour réduire le chômage, un effet qui reste limité.",
+     "Nationalisations (février 1982)|appliquant le Programme commun, la loi du 13 février 1982 nationalise cinq grands groupes industriels (Compagnie générale d'électricité, Pechiney-Ugine-Kuhlmann, Rhône-Poulenc, Saint-Gobain et Thomson-Brandt), 36 banques et deux grandes compagnies financières (Paribas et Suez). L'État prend aussi le contrôle des sidérurgistes Usinor et Sacilor et une participation dans Dassault et Matra. Saisi par l'opposition, le Conseil constitutionnel a d'abord exigé une indemnisation plus juste des actionnaires, ce qui a renchéri l'opération. L'idée est de faire de ces entreprises les fers de lance d'une politique industrielle et de l'emploi. La plupart seront privatisées à partir de 1986.",
+     "Impôt sur les grandes fortunes (1982)|la loi de finances pour 1982 crée l'impôt sur les grandes fortunes (IGF), payé chaque année par les ménages dont le patrimoine dépasse un certain seuil (environ 3 millions de francs de l'époque). Les biens professionnels et les œuvres d'art en sont exclus. Il est supprimé par Jacques Chirac en 1986, puis recréé en 1988-1989 par Michel Rocard sous le nom d'impôt de solidarité sur la fortune (ISF), pour financer le RMI. En 2018, Emmanuel Macron le remplace par l'impôt sur la fortune immobilière (IFI).",
+     "Décentralisation (lois Defferre, mars 1982)|la France est un pays très centralisé depuis Napoléon : le préfet, nommé par Paris, dirige l'administration des départements et contrôle à l'avance toutes les décisions des communes. La loi du 2 mars 1982, portée par Gaston Defferre, ministre de l'Intérieur et de la Décentralisation, change tout. Le pouvoir exécutif du département passe du préfet au président du conseil général, élu. La « tutelle » a priori disparaît : les décisions des collectivités s'appliquent directement et ne sont contrôlées qu'après coup par le juge administratif et par de nouvelles chambres régionales des comptes. Les régions deviennent de vraies collectivités, dont les conseils seront élus au suffrage universel pour la première fois en 1986. Les lois suivantes (1983) répartissent les compétences : par exemple les collèges aux départements, les lycées aux régions.",
+     "Lois Auroux (1982)|le ministre du Travail Jean Auroux fait voter quatre lois qui veulent que les salariés soient « citoyens dans l'entreprise ». Elles créent un droit d'expression directe des salariés sur leurs conditions de travail ; une obligation pour les entreprises de négocier chaque année avec les syndicats sur les salaires et le temps de travail ; les comités d'hygiène, de sécurité et des conditions de travail (CHSCT) ; un droit de retrait, qui permet à un salarié de quitter son poste face à un danger grave. Elles encadrent aussi le règlement intérieur et les sanctions disciplinaires.",
+     "Dépénalisation de l'homosexualité (1982)|depuis 1942, sous Vichy, puis après la guerre, le Code pénal punissait plus sévèrement les relations homosexuelles avec un mineur de moins de 21 ans (puis 18 ans) que les relations hétérosexuelles, dont la majorité sexuelle était fixée à 15 ans. La loi du 4 août 1982, défendue par Robert Badinter et la députée Gisèle Halimi, supprime cette discrimination : la majorité sexuelle devient la même pour tous. Dès 1981, le gouvernement avait aussi mis fin au fichage policier des homosexuels.",
+     "Retraite à 60 ans (avril 1983)|promesse phare de la gauche, l'ordonnance du 26 mars 1982 permet de partir à la retraite à taux plein à 60 ans, au lieu de 65 ans, pour les salariés ayant cotisé 37,5 ans (150 trimestres). Elle s'applique à partir du 1er avril 1983. Elle répond à une revendication ancienne des syndicats et vise aussi à libérer des emplois pour les jeunes. L'âge légal sera ensuite relevé à 62 ans en 2010, puis à 64 ans en 2023.",
+     "Le pouvoir d'achat et la culture|dès juin 1981, le SMIC est augmenté d'environ 10 %, les allocations familiales et les allocations logement d'environ 25 %, le minimum vieillesse d'environ 20 %. Des dizaines de milliers d'emplois publics sont créés. Le ministre de la Culture Jack Lang obtient un doublement de son budget. Il lance le 21 juin 1982 la première Fête de la musique, sur une idée du directeur de la musique Maurice Fleuret : tout le monde est invité à jouer dans la rue le jour du solstice d'été. L'événement est aujourd'hui repris dans plus d'une centaine de pays."
+    ]
+   },
+   {
+    "h": "Le tournant de la rigueur (1982-1984)",
+    "li": [
+     "L'échec de la relance|la gauche mise sur la relance par la consommation : augmenter les revenus pour faire repartir la production et l'emploi. Mais au même moment, les autres grands pays (États-Unis, Royaume-Uni, Allemagne) mènent des politiques de rigueur. L'argent distribué sert en grande partie à acheter des produits importés : le déficit commercial se creuse, l'inflation reste autour de 14 % et le chômage continue d'augmenter. Le franc est attaqué sur les marchés et doit être dévalué trois fois (octobre 1981, juin 1982, mars 1983). En juin 1982, les prix et les salaires sont bloqués pendant quatre mois.",
+     "Mars 1983, le choix décisif|après la défaite de la gauche aux municipales de mars 1983, Mitterrand hésite pendant dix jours entre deux voies : sortir du Système monétaire européen pour continuer la relance avec un franc dévalué, comme le souhaitent certains proches, ou rester dans le SME et adopter une politique d'austérité. Il choisit l'Europe, sur les conseils de Pierre Mauroy et du ministre des Finances Jacques Delors. C'est le « tournant de la rigueur » : hausse des impôts, freinage des dépenses, fin de l'indexation des salaires sur les prix. La gauche de gouvernement se convertit durablement à l'économie de marché et à la construction européenne ; Delors devient en 1985 président de la Commission européenne.",
+     "La querelle scolaire (1984)|le ministre de l'Éducation Alain Savary prépare une loi pour intégrer les écoles privées, surtout catholiques, dans un « grand service public unifié et laïque de l'éducation », une vieille promesse de la gauche. Les défenseurs de l'école libre y voient une atteinte à la liberté de choisir l'école de ses enfants. Le 24 juin 1984, une manifestation réunit environ un million de personnes à Paris, l'une des plus grandes de l'histoire de France. Le 12 juillet, Mitterrand annonce le retrait du projet ; Savary, puis Mauroy démissionnent.",
+     "Juillet 1984|Laurent Fabius, 37 ans, devient le plus jeune Premier ministre de la République à l'époque. Il promet de « moderniser et rassembler ». Les ministres communistes refusent de participer à son gouvernement et quittent le pouvoir : l'union de la gauche au gouvernement est terminée."
+    ]
+   },
+   {
+    "h": "Une société en mouvement",
+    "li": [
+     "La percée du FN|en 1983, lors d'une élection municipale partielle à Dreux, une liste RPR s'allie au second tour avec des candidats du Front national, qui entre pour la première fois dans une mairie. Aux européennes de juin 1984, la liste de Jean-Marie Le Pen obtient environ 11 % des voix, sur les thèmes de l'immigration et de l'insécurité. Pour les législatives de 1986, Mitterrand fait adopter la proportionnelle, qui limite la défaite annoncée de la gauche mais permet au FN d'obtenir 35 députés.",
+     "L'antiracisme|en réaction aux violences racistes, des jeunes issus de l'immigration organisent fin 1983 la Marche pour l'égalité et contre le racisme, de Marseille à Paris : elle est accueillie par environ 100 000 personnes et reçue à l'Élysée. En 1984 naît l'association SOS Racisme et son badge en forme de main jaune, « Touche pas à mon pote », très populaire chez les jeunes. Son grand concert de la Concorde en 1985 rassemble des centaines de milliers de personnes.",
+     "L'affaire du Rainbow Warrior (juillet 1985)|le 10 juillet 1985, dans le port d'Auckland en Nouvelle-Zélande, deux bombes posées par des agents de la DGSE, les services secrets français, coulent le Rainbow Warrior, navire de l'association écologiste Greenpeace qui s'apprêtait à protester contre les essais nucléaires français dans le Pacifique. Un photographe, Fernando Pereira, est tué. Deux agents sont arrêtés par la police néo-zélandaise. Après des semaines de démentis, le gouvernement doit reconnaître la responsabilité de l'État : le ministre de la Défense Charles Hernu démissionne et le chef de la DGSE est limogé."
+    ]
+   },
+   {
+    "h": "Les cohabitations",
+    "p": "La cohabitation désigne la situation où le président et la majorité de l'Assemblée sont de camps opposés. La Constitution ne l'avait pas vraiment prévue. Mitterrand choisit de rester en fonctions et de nommer un Premier ministre issu de la nouvelle majorité, ce qui fixe la règle pour l'avenir.",
+    "li": [
+     "1986-1988, Jacques Chirac (RPR)|en mars 1986, la droite RPR-UDF gagne de justesse les législatives. Chirac devient Premier ministre et mène une politique libérale. Le ministre de l'Économie Édouard Balladur privatise de grands groupes (Saint-Gobain, Paribas, la Société générale, TF1…) en vendant des actions au public. L'impôt sur les grandes fortunes est supprimé. Le ministre de l'Intérieur Charles Pasqua fait voter des lois plus restrictives sur l'entrée et le séjour des étrangers. Le krach boursier d'octobre 1987 freine les privatisations.",
+     "1993-1995, Édouard Balladur (RPR)|en mars 1993, la gauche, usée par les affaires et le chômage, subit une déroute historique : le PS ne garde qu'environ 60 députés, et la droite RPR-UDF obtient plus de 480 sièges sur 577. Chirac, qui vise la présidentielle de 1995, laisse Matignon à son ami Édouard Balladur. Celui-ci reprend les privatisations et réforme les retraites du secteur privé : la durée de cotisation passe progressivement de 37,5 à 40 années, et la pension est calculée sur les 25 meilleures années au lieu des 10 meilleures.",
+     "Le partage des pouvoirs|en cohabitation, le Premier ministre « détermine et conduit la politique de la nation » (article 20), tandis que le président garde son « domaine réservé », la défense et les affaires étrangères, et sa capacité d'arbitre. En juillet 1986, Mitterrand refuse de signer des ordonnances sur les privatisations et le découpage électoral, obligeant le gouvernement à passer par des lois votées au Parlement. Les deux têtes de l'exécutif se retrouvent ensemble dans les sommets internationaux.",
+     "Décembre 1986|le projet de loi du ministre Alain Devaquet sur les universités, qui prévoit la sélection à l'entrée et la hausse des droits d'inscription, provoque d'immenses manifestations lycéennes et étudiantes. Dans la nuit du 5 au 6 décembre, un étudiant de 22 ans, Malik Oussekine, meurt sous les coups de policiers à moto à Paris. L'émotion est immense : le projet est retiré et Devaquet démissionne.",
+     "1994|Balladur doit à son tour reculer face à la jeunesse : le « contrat d'insertion professionnelle » (CIP), qui permettait de payer les jeunes diplômés en dessous du SMIC, surnommé « SMIC jeunes », est retiré après plusieurs semaines de manifestations."
+    ]
+   },
+   {
+    "h": "La réélection de 1988",
+    "li": [
+     "François Mitterrand|après deux ans de cohabitation, il s'est posé en arbitre au-dessus des partis et sa popularité est remontée. Il annonce tardivement sa candidature et publie une Lettre à tous les Français sur le thème de la « France unie ». Il obtient 34,1 % au premier tour (24 avril) et 54 % au second (8 mai).",
+     "Jacques Chirac|Premier ministre sortant, il obtient 19,9 % au premier tour puis 46 %. Le débat d'entre-deux-tours reste célèbre pour un échange tendu : à Chirac qui lui dit qu'ils ne sont pas Premier ministre et président mais deux candidats à égalité, Mitterrand répond « Vous avez tout à fait raison, Monsieur le Premier ministre ».",
+     "Les autres|Raymond Barre, soutenu par l'UDF, obtient 16,5 %, et Jean-Marie Le Pen 14,4 %, un score qui confirme l'installation du FN.",
+     "Les législatives|Mitterrand dissout de nouveau l'Assemblée, mais le PS n'obtient qu'une majorité relative : il lui manque une quinzaine de sièges, ce qui oblige ses gouvernements à chercher des alliés au centre ou à utiliser le 49.3."
+    ]
+   },
+   {
+    "h": "Le second septennat (1988-1995)",
+    "li": [
+     "Michel Rocard (1988-1991)|rival historique de Mitterrand au sein du PS, Rocard pratique l'« ouverture » vers les centristes et des personnalités de la société civile. Il crée le revenu minimum d'insertion (RMI) en décembre 1988, une allocation pour les personnes sans ressources, financée en partie par le rétablissement de l'impôt sur la fortune (ISF). Il crée en 1990 la contribution sociale généralisée (CSG), un prélèvement sur tous les revenus qui finance la Sécurité sociale et deviendra l'un des principaux impôts du pays. En juin 1988, après le drame de la grotte d'Ouvéa en Nouvelle-Calédonie (une prise d'otages de gendarmes par des indépendantistes kanaks qui se termine par un assaut meurtrier), il négocie les accords de Matignon entre indépendantistes et loyalistes, qui ramènent la paix. Faute de majorité absolue, il utilise 28 fois le 49.3, un record.",
+     "Édith Cresson et Pierre Bérégovoy|en mai 1991, Mitterrand remplace Rocard par Édith Cresson, première femme Premier ministre de l'histoire de France. Ses déclarations maladroites et le mauvais climat économique la rendent très vite impopulaire, et elle est remplacée en avril 1992 par Pierre Bérégovoy, ancien ouvrier devenu ministre des Finances, défenseur du « franc fort » et de la lutte contre l'inflation.",
+     "L'Europe et le monde|la chute du mur de Berlin (novembre 1989) et la réunification allemande (1990) bouleversent l'Europe ; la France participe à la guerre du Golfe contre l'Irak (1991). Le traité de Maastricht, signé en février 1992, crée l'Union européenne et prévoit la monnaie unique. Mitterrand le soumet au référendum le 20 septembre 1992. À droite, Philippe Séguin et Charles Pasqua mènent la campagne du non au nom de la souveraineté nationale. Le oui ne l'emporte qu'avec 51 %, ce qui révèle une France coupée en deux sur l'Europe.",
+     "Les affaires|plusieurs scandales ternissent la fin du second septennat : l'affaire Urba, un système de fausses factures qui finançait le PS ; le scandale du sang contaminé, des produits sanguins infectés par le virus du sida distribués à des hémophiles en 1985, qui conduit à juger d'anciens ministres. Bérégovoy, qui avait promis de lutter contre la corruption, est mis en cause pour un prêt sans intérêt accordé par un homme d'affaires proche de Mitterrand. Très affecté par la défaite de mars 1993, il se suicide le 1er mai 1993 à Nevers.",
+     "La fin de règne|Mitterrand, opéré d'un cancer de la prostate dès 1981 mais qui l'avait caché, est de plus en plus malade. En 1994, le livre du journaliste Pierre Péan révèle un passé longtemps caché : sa jeunesse proche de l'extrême droite, son passage par Vichy, où il a reçu la francisque, une décoration du régime, avant d'entrer dans la Résistance, et son amitié prolongée avec René Bousquet, ancien chef de la police de Vichy qui avait organisé la rafle du Vél d'Hiv. La même année, Paris Match révèle l'existence de sa fille cachée, Mazarine. Mitterrand quitte l'Élysée en mai 1995 et meurt le 8 janvier 1996."
+    ]
+   }
+  ],
+  "c4": [
+   {
+    "h": "L'essentiel",
+    "p": "De 1995 à 2012, la droite garde l'Élysée avec Jacques Chirac puis Nicolas Sarkozy, mais la période connaît la plus longue cohabitation (1997-2002), le passage au quinquennat et le choc du 21 avril 2002, quand l'extrême droite accède pour la première fois au second tour d'une présidentielle. Les grandes réformes se heurtent souvent à la rue, et l'Europe devient une ligne de fracture qui traverse la droite comme la gauche."
+   },
+   {
+    "h": "L'élection de 1995",
+    "p": "Pendant la cohabitation de 1993-1995, Jacques Chirac a laissé Matignon à Édouard Balladur, son « ami de trente ans », en pensant que celui-ci ne se présenterait pas. Mais Balladur, très populaire dans les sondages, se déclare candidat en janvier 1995 avec le soutien d'une grande partie du RPR, dont Nicolas Sarkozy et Charles Pasqua. La droite part divisée en deux candidats.",
+    "li": [
+     "Jacques Chirac, RPR|distancé pendant des mois, il mène une campagne de terrain sur le thème de la « fracture sociale » : le fossé entre les Français intégrés et ceux qui sont exclus par le chômage. Il se présente comme plus social que Balladur et promet de s'attaquer au chômage. Il obtient 20,8 % au premier tour (23 avril) et 52,6 % au second (7 mai).",
+     "Lionel Jospin, PS|ancien ministre de l'Éducation de Mitterrand, il est désigné par un vote des adhérents socialistes en février 1995 après le renoncement de Jacques Delors. Alors qu'on prédisait la gauche laminée, il arrive en tête du premier tour avec 23,3 %, puis obtient un honorable 47,4 %. Ce résultat fait de lui le chef de l'opposition.",
+     "Édouard Balladur, RPR|Premier ministre sortant, longtemps favori, il obtient 18,6 % et est éliminé. Ses soutiens, dont Sarkozy, sont durablement tenus à l'écart par Chirac. Jean-Marie Le Pen (FN) atteint 15 %, son meilleur score jusque-là.",
+     "Les autres|le communiste Robert Hue obtient 8,6 %, Arlette Laguiller (Lutte ouvrière) 5,3 %, Philippe de Villiers (souverainiste) 4,7 % et l'écologiste Dominique Voynet 3,3 %. Chirac devient le cinquième président de la Ve République et succède à Mitterrand après quatorze ans de présidence socialiste."
+    ]
+   },
+   {
+    "h": "Le gouvernement Juppé (1995-1997)",
+    "p": "Chirac nomme Premier ministre Alain Juppé, son fidèle bras droit au RPR, réputé brillant mais jugé froid et cassant. Très vite, la priorité passe de la « fracture sociale » à la réduction des déficits, pour respecter les critères de Maastricht et préparer l'euro.",
+    "li": [
+     "Les essais nucléaires|en juin 1995, Chirac annonce une dernière série d'essais nucléaires en Polynésie, à Mururoa et Fangataufa, pour valider la simulation informatique avant l'arrêt définitif. Six essais ont lieu entre septembre 1995 et janvier 1996, malgré de fortes protestations dans le Pacifique, en Australie et au Japon. En septembre 1996, la France signe le traité d'interdiction complète des essais nucléaires et démantèle son centre d'essais.",
+     "Le discours du Vél d'Hiv (16 juillet 1995)|lors de la commémoration de la rafle des 16 et 17 juillet 1942, au cours de laquelle plus de 13 000 Juifs avaient été arrêtés à Paris par la police française, Chirac reconnaît que « la France, ce jour-là, accomplissait l'irréparable ». Il rompt avec la position de ses prédécesseurs, dont de Gaulle et Mitterrand, pour qui Vichy n'était pas la République et la France n'avait donc pas à s'excuser. Ce discours ouvre la voie à des indemnisations des victimes de spoliations.",
+     "Le plan Juppé (15 novembre 1995)|pour réduire le « trou de la Sécurité sociale », Juppé présente un plan qui crée un nouvel impôt, la CRDS (contribution pour le remboursement de la dette sociale), renforce le contrôle des dépenses de santé et prévoit d'aligner les régimes spéciaux de retraite (cheminots, RATP, fonctionnaires) sur le privé, en passant de 37,5 à 40 années de cotisation. Juppé se dit alors « droit dans ses bottes ».",
+     "Les grèves de novembre-décembre 1995|les cheminots de la SNCF et les agents de la RATP lancent une grève qui paralyse les transports pendant trois semaines, surtout en région parisienne : les Franciliens marchent, font du vélo, du covoiturage. Les fonctionnaires, enseignants et postiers se joignent au mouvement, qui reste soutenu par une partie importante de l'opinion. Le gouvernement doit retirer la réforme des régimes spéciaux et le contrat de plan de la SNCF.",
+     "Ce qui reste du plan|une révision constitutionnelle de février 1996 crée les lois de financement de la Sécurité sociale : chaque année, le Parlement vote désormais les grandes orientations et un objectif de dépenses de santé (l'ONDAM). Les ordonnances Juppé de 1996 réorganisent l'hôpital et l'assurance maladie. La CRDS, qui devait être temporaire, est toujours prélevée.",
+     "La fin du service militaire (1996)|le 22 février 1996, Chirac annonce la professionnalisation des armées. La loi d'octobre 1997 suspend le service national obligatoire, qui existait depuis 1905 : les jeunes hommes nés après 1978 n'y sont plus soumis, et les derniers appelés quittent l'armée en 2001. Il est remplacé par une Journée d'appel de préparation à la défense, pour les garçons comme pour les filles.",
+     "La dissolution manquée (avril 1997)|alors que les législatives sont prévues en mars 1998, Chirac dissout l'Assemblée le 21 avril 1997, sur le conseil notamment du secrétaire général de l'Élysée, Dominique de Villepin. Il espère gagner avant qu'une politique d'austérité impopulaire soit nécessaire pour entrer dans l'euro. C'est un fiasco : la gauche, rassemblée, gagne les élections de mai-juin 1997, avec environ 320 sièges. Chirac a perdu sa majorité : il doit nommer Lionel Jospin à Matignon. C'est la troisième cohabitation, et la seule où le président a lui-même provoqué sa défaite."
+    ]
+   },
+   {
+    "h": "La cohabitation Jospin et la « gauche plurielle » (1997-2002)",
+    "p": "Lionel Jospin gouverne cinq ans, jusqu'en 2002 : c'est la plus longue cohabitation. Sa majorité, la « gauche plurielle », réunit le PS, le PCF, les Verts, les radicaux de gauche et le Mouvement des citoyens de Jean-Pierre Chevènement. Martine Aubry dirige un grand ministère de l'Emploi et de la Solidarité, Dominique Strauss-Kahn l'Économie, Chevènement l'Intérieur, l'écologiste Dominique Voynet l'Environnement et le communiste Jean-Claude Gayssot les Transports. Jospin promet un gouvernement « exemplaire » et une méthode : « Je dis ce que je fais et je fais ce que je dis. »",
+    "li": [
+     "Emplois-jeunes (octobre 1997)|la loi crée des contrats de cinq ans, payés au moins au SMIC et financés à 80 % par l'État, pour des jeunes recrutés par les collectivités, les associations, l'Éducation nationale ou la police. L'objectif est de créer environ 350 000 emplois dans des activités nouvelles (aides-éducateurs, médiateurs, agents d'ambiance). Le dispositif permet à des centaines de milliers de jeunes d'obtenir une première expérience, mais beaucoup d'emplois disparaissent après 2002, quand la droite l'arrête.",
+     "35 heures (lois Aubry, 1998 et 2000)|la première loi (juin 1998) encourage les entreprises, par des aides, à réduire le temps de travail. La seconde (janvier 2000) fixe la durée légale à 35 heures par semaine, sans baisse de salaire, à partir de 2000 pour les entreprises de plus de 20 salariés et de 2002 pour les autres. En échange, les entreprises obtiennent des baisses de cotisations et plus de souplesse : annualisation du temps de travail, jours de RTT. L'objectif est de partager le travail pour réduire le chômage. Le bilan reste très débattu : des centaines de milliers d'emplois créés selon ses défenseurs, une hausse du coût du travail et une désorganisation de l'hôpital selon ses critiques. La droite assouplira ensuite les 35 heures sans les supprimer.",
+     "Couverture maladie universelle (juillet 1999)|jusque-là, des centaines de milliers de personnes n'avaient aucune assurance maladie, et des millions n'avaient pas de complémentaire santé (mutuelle). La CMU, en vigueur le 1er janvier 2000, garantit à toute personne résidant en France une assurance maladie de base, et la CMU complémentaire offre gratuitement une mutuelle aux plus pauvres, environ cinq millions de personnes.",
+     "PACS (novembre 1999)|le pacte civil de solidarité est un contrat qui organise la vie commune de deux personnes, de sexe différent ou de même sexe : impôts communs, droits sociaux, logement. C'est la première reconnaissance juridique des couples homosexuels. Les débats sont violents : en octobre 1998, le texte est d'abord rejeté parce que trop peu de députés de gauche sont présents ; en novembre, la députée Christine Boutin parle plus de cinq heures contre le projet, une Bible à la main ; des manifestations hostiles ont lieu. La loi est promulguée le 15 novembre 1999. Le PACS devient vite très populaire, surtout auprès des couples hétérosexuels.",
+     "Parité (1999-2000)|en 1997, les femmes ne représentent qu'environ 11 % des députés, l'un des taux les plus bas d'Europe. La révision constitutionnelle du 8 juillet 1999 prévoit que la loi « favorise l'égal accès des femmes et des hommes aux mandats électoraux ». La loi du 6 juin 2000 oblige les partis à présenter autant de femmes que d'hommes aux élections au scrutin de liste (municipales, régionales, européennes) ; pour les législatives, les partis qui ne respectent pas la parité perdent une partie de leur financement public, et beaucoup préfèrent payer.",
+     "Quinquennat (septembre 2000)|depuis 1873, le président était élu pour sept ans. L'idée de passer à cinq ans, déjà proposée par Pompidou en 1973, est relancée par l'ancien président Giscard. Chirac, d'abord réticent, finit par l'accepter, et Jospin la soutient. Le référendum du 24 septembre 2000 approuve le quinquennat avec environ 73 % de oui, mais l'abstention atteint près de 70 %, un record, signe du désintérêt des électeurs. Le quinquennat s'applique à partir de 2002 ; il rapproche les durées des mandats présidentiel et législatif et rend la cohabitation moins probable.",
+     "Inversion du calendrier (2001)|en 2002, les législatives devaient avoir lieu en mars, avant la présidentielle d'avril. Une loi organique de mai 2001 prolonge l'Assemblée de quelques semaines pour que les législatives suivent la présidentielle. Jospin défend l'idée que le président doit d'abord être élu, puis recevoir une majorité. Depuis, les législatives confirment presque toujours le vote présidentiel, ce qui renforce le président.",
+     "L'économie et l'euro|la croissance est forte (plus de 3 % par an de 1998 à 2000) et le chômage recule d'environ trois points. Paradoxalement, le gouvernement Jospin privatise plus que les gouvernements de droite précédents (ouverture du capital de France Télécom, Air France, Crédit lyonnais…). En 1999, Jospin déclare à propos de licenciements chez Michelin que « l'État ne peut pas tout », une phrase qui lui sera reprochée à gauche. L'euro naît le 1er janvier 1999 pour les marchés financiers, et les pièces et billets remplacent le franc le 1er janvier 2002.",
+     "Les difficultés|en février 1998, le préfet de Corse Claude Érignac est assassiné à Ajaccio par des nationalistes. Le « processus de Matignon », qui envisage plus d'autonomie pour la Corse, provoque la démission de Chevènement en août 2000. Les relations entre Chirac et Jospin se tendent ; chaque 14 juillet, Chirac critique la politique du gouvernement à la télévision. Chirac est lui-même rattrapé par des affaires liées à la mairie de Paris, mais protégé par son immunité de président."
+    ]
+   },
+   {
+    "h": "Le séisme du 21 avril 2002",
+    "p": "Tout le monde prévoit un second tour Chirac-Jospin. Mais le premier tour produit le plus grand choc politique de la Ve République.",
+    "li": [
+     "Une gauche dispersée|seize candidats se présentent, un record. À gauche, outre Jospin, il y a Jean-Pierre Chevènement (5,3 %), le Vert Noël Mamère (5,3 %), le communiste Robert Hue (3,4 %), la radicale de gauche Christiane Taubira (2,3 %) et trois trotskistes : Arlette Laguiller (5,7 %), Olivier Besancenot (4,3 %) et Daniel Gluckstein. Les voix de gauche sont éparpillées.",
+     "La campagne|Jospin mène une campagne terne et commet des erreurs : il dit que son projet « n'est pas socialiste » et traite Chirac de « vieilli, usé, fatigué ». L'insécurité domine les médias, notamment après l'agression d'un vieil homme, Paul Voise, à Orléans quelques jours avant le vote : un thème favorable à la droite et à l'extrême droite. L'abstention atteint environ 28 %, un record pour un premier tour présidentiel à l'époque.",
+     "Le résultat|Chirac obtient 19,9 %, le plus faible score d'un président sortant ; Jean-Marie Le Pen 16,9 % ; Jospin 16,2 %. Le Pen devance Jospin d'environ 200 000 voix. Le soir même, Jospin annonce qu'il assume « pleinement la responsabilité de cet échec » et qu'il se retire de la vie politique.",
+     "Le sursaut|dès le 21 avril au soir, des manifestations spontanées éclatent, notamment de lycéens. Le 1er mai 2002, plus d'un million de personnes défilent dans toute la France contre l'extrême droite. La gauche appelle à voter Chirac pour faire barrage à Le Pen, parfois avec des formules comme « votez escroc, pas facho ». Chirac refuse de débattre avec Le Pen à la télévision, au nom du refus de banaliser l'extrême droite.",
+     "Second tour (5 mai)|Chirac est réélu avec 82,2 %, le score le plus élevé de l'histoire d'une présidentielle au suffrage universel direct. Mais ce score ne traduit pas une adhésion à son programme. Aux législatives de juin, la droite, rassemblée, obtient une très large majorité. Le 21 avril reste un traumatisme pour la gauche et l'origine de la crainte de l'éparpillement des voix."
+    ]
+   },
+   {
+    "h": "Le second mandat de Chirac (2002-2007)",
+    "li": [
+     "L'UMP|dès avril 2002, la droite se rassemble dans l'Union pour la majorité présidentielle, qui devient en novembre l'Union pour un mouvement populaire (UMP). Elle fusionne le RPR, la majeure partie de l'UDF et Démocratie libérale ; seul François Bayrou maintient une UDF indépendante. Alain Juppé en est le premier président. Condamné en 2004 dans l'affaire des emplois fictifs du RPR, il doit démissionner, et Nicolas Sarkozy prend la tête du parti en novembre 2004.",
+     "Jean-Pierre Raffarin (2002-2005)|ancien président de la région Poitou-Charentes, il incarne la « France d'en bas ». Sarkozy, ministre de l'Intérieur, mène une politique de sécurité très médiatisée.",
+     "La réforme Fillon des retraites (2003)|la loi d'août 2003 allonge la durée de cotisation des fonctionnaires de 37,5 à 40 ans d'ici 2008, pour l'aligner sur le privé, puis prévoit une hausse progressive pour tous avec l'allongement de l'espérance de vie. En contrepartie, elle permet aux salariés ayant commencé à travailler très jeunes (« carrières longues ») de partir avant 60 ans. Malgré de grandes grèves, surtout d'enseignants, le gouvernement tient bon.",
+     "La décentralisation (2003-2004)|la révision constitutionnelle de mars 2003 inscrit à l'article 1er que l'organisation de la République « est décentralisée ». Elle permet aux collectivités d'expérimenter, de tenir des référendums locaux, et leur garantit des ressources. Les lois de 2004 leur transfèrent de nouvelles compétences : routes nationales, personnels techniques des collèges et lycées, RMI aux départements.",
+     "La canicule de l'été 2003|pendant la première quinzaine d'août, des températures exceptionnelles provoquent environ 15 000 morts supplémentaires, surtout des personnes âgées isolées. Le gouvernement, en vacances, réagit tardivement ; le directeur général de la Santé démissionne. Pour financer l'aide aux personnes âgées, le gouvernement crée en 2004 une « journée de solidarité » : un jour travaillé sans être payé, d'abord le lundi de Pentecôte.",
+     "La laïcité et l'environnement|après le rapport de la commission Stasi, la loi du 15 mars 2004 interdit les signes religieux ostensibles (voile islamique, kippa, grande croix) à l'école publique. La Charte de l'environnement, adoptée par le Parlement réuni en Congrès en février 2005, entre dans la Constitution : elle reconnaît le droit de vivre dans un environnement sain et le principe de précaution.",
+     "La guerre d'Irak (2003)|les États-Unis de George W. Bush veulent renverser Saddam Hussein en l'accusant de posséder des armes de destruction massive. Le 14 février 2003, au Conseil de sécurité de l'ONU, le ministre des Affaires étrangères Dominique de Villepin prononce un discours contre la guerre, applaudi dans la salle, ce qui est exceptionnel. La France menace d'utiliser son veto. Les États-Unis interviennent sans mandat de l'ONU en mars 2003. Les relations franco-américaines se dégradent, mais l'absence d'armes de destruction massive donne ensuite raison à Paris aux yeux d'une grande partie de l'opinion.",
+     "Le non au référendum de 2005|le traité établissant une Constitution pour l'Europe doit être ratifié par chaque pays. Chirac choisit le référendum. Le PS, la droite et la plupart des médias défendent le oui ; une partie de la gauche (Laurent Fabius, les communistes, l'extrême gauche), les souverainistes et le FN défendent le non, en dénonçant une Europe trop libérale ou une perte de souveraineté. Le 29 mai 2005, le non l'emporte avec 54,7 % et une participation de près de 70 %. Les Pays-Bas votent aussi non trois jours plus tard. Le résultat révèle une fracture entre les catégories populaires, majoritairement pour le non, et les cadres et diplômés, majoritairement pour le oui. Raffarin est remplacé par Dominique de Villepin.",
+     "Les émeutes de 2005|le 27 octobre 2005, à Clichy-sous-Bois, deux adolescents, Zyed Benna et Bouna Traoré, poursuivis par la police, meurent électrocutés dans un transformateur où ils s'étaient cachés. Des émeutes éclatent, puis s'étendent à des centaines de quartiers dans toute la France : des milliers de voitures et de bâtiments publics sont incendiés. Le 8 novembre, le gouvernement décrète l'état d'urgence, une première en métropole depuis la guerre d'Algérie. Les propos de Sarkozy, qui avait parlé de nettoyer un quartier « au Kärcher » et traité des jeunes de « racaille », sont accusés d'avoir attisé la colère.",
+     "Le CPE (2006)|pour lutter contre le chômage des jeunes, Villepin crée le contrat première embauche : pour les moins de 26 ans, une période d'essai de deux ans pendant laquelle le salarié peut être licencié sans motif. Adopté avec le 49.3, il provoque de février à avril 2006 des manifestations massives de lycéens, d'étudiants et de syndicats, et le blocage de nombreuses universités. Chirac promulgue la loi tout en demandant qu'elle ne soit pas appliquée, puis le CPE est remplacé le 10 avril 2006 : un échec majeur pour Villepin, qui est aussi affaibli par l'affaire Clearstream, où il est soupçonné d'avoir voulu nuire à Sarkozy."
+    ]
+   },
+   {
+    "h": "L'élection de 2007",
+    "p": "Chirac, à 74 ans, ne se représente pas. La campagne oppose une nouvelle génération et suscite un fort engouement : la participation dépasse 83 % aux deux tours, l'une des plus élevées de la Ve République.",
+    "li": [
+     "Nicolas Sarkozy, UMP|ministre de l'Intérieur presque sans interruption depuis 2002 et président de l'UMP, il promet la « rupture » : « travailler plus pour gagner plus », baisse des impôts, fermeté sur la sécurité et l'immigration, avec la proposition d'un ministère de « l'Immigration et de l'Identité nationale ». Il réussit à attirer une partie des électeurs du FN. Il obtient 31,2 % au premier tour (22 avril) et 53,1 % au second (6 mai).",
+     "Ségolène Royal, PS|présidente de la région Poitou-Charentes, elle est désignée en novembre 2006 par les adhérents socialistes avec environ 60 % des voix, contre Dominique Strauss-Kahn et Laurent Fabius. Elle mène une campagne personnelle, parfois en décalage avec son parti, sur la « démocratie participative » et l'« ordre juste ». C'est la première femme à se qualifier pour le second tour d'une présidentielle. Elle obtient 25,9 % puis 46,9 %.",
+     "François Bayrou, UDF|il se présente comme le candidat du centre, ni de droite ni de gauche, contre le « système » UMP-PS. Il crée la surprise avec 18,6 %, mais refuse de choisir entre les deux finalistes. Il fonde ensuite le MoDem.",
+     "Jean-Marie Le Pen|il recule fortement à 10,4 %, une partie de ses électeurs ayant voté Sarkozy. Le débat d'entre-deux-tours du 2 mai est marqué par une passe d'armes sur la scolarisation des enfants handicapés, où Royal assume une « saine colère »."
+    ]
+   },
+   {
+    "h": "Nicolas Sarkozy (2007-2012)",
+    "li": [
+     "Le style|le soir de son élection, Sarkozy fête sa victoire au Fouquet's, un restaurant de luxe des Champs-Élysées, avec des patrons et des célébrités, puis part se reposer sur le yacht de l'homme d'affaires Vincent Bolloré. On le surnomme le « président bling-bling », puis l'« hyperprésident », car il intervient sur tous les sujets et réduit le Premier ministre, François Fillon, au rôle de « collaborateur ». Fillon reste toutefois à Matignon les cinq années, un record. Sarkozy pratique l'« ouverture » en nommant des personnalités de gauche, comme Bernard Kouchner aux Affaires étrangères, Éric Besson ou Fadela Amara, et nomme Rachida Dati garde des Sceaux.",
+     "Loi TEPA (août 2007)|la loi « en faveur du travail, de l'emploi et du pouvoir d'achat » exonère d'impôt et de cotisations les heures supplémentaires, crée un crédit d'impôt sur les intérêts des emprunts immobiliers, supprime presque totalement les droits de succession et renforce le « bouclier fiscal » : aucun contribuable ne peut payer plus de 50 % de ses revenus en impôts. Ce bouclier, qui profite surtout aux plus riches, devient le symbole d'un président accusé de favoriser les privilégiés ; il est supprimé en 2011.",
+     "Autonomie des universités (loi LRU, août 2007)|portée par la ministre Valérie Pécresse, elle donne aux universités la gestion de leur budget et de leurs personnels, renforce le pouvoir des présidents et réduit la taille des conseils. Elle provoque des mouvements étudiants en 2007 puis une longue grève des enseignants-chercheurs en 2009.",
+     "Service minimum et Grenelle (2007)|la loi d'août 2007 oblige les salariés des transports à déclarer 48 heures à l'avance s'ils font grève, pour que l'entreprise organise un service minimum ; elle est étendue aux écoles primaires en 2008. Le Grenelle de l'environnement réunit État, ONG, syndicats et patronat à l'automne 2007 et débouche sur des lois en faveur des économies d'énergie et des énergies renouvelables. En novembre 2007, une réforme des régimes spéciaux de retraite est imposée malgré une grève dans les transports.",
+     "Pôle emploi et RSA|en 2008, l'ANPE, qui accompagnait les chômeurs, et les Assedic, qui les indemnisaient, fusionnent dans Pôle emploi (devenu France Travail en 2024). En juin 2009, le revenu de solidarité active (RSA), conçu par Martin Hirsch, remplace le RMI : il garantit un revenu minimum et ajoute un complément à ceux qui reprennent un emploi peu payé, pour que le travail rapporte toujours plus que l'assistance.",
+     "Retraite à 62 ans (novembre 2010)|la réforme portée par le ministre Éric Woerth relève progressivement l'âge légal de départ de 60 à 62 ans, et l'âge de la retraite sans décote de 65 à 67 ans. Elle met fin à la mesure symbolique de 1982. Malgré des journées de grève et de manifestations réunissant plusieurs millions de personnes à l'automne 2010 et des blocages de raffineries, elle est adoptée et promulguée le 9 novembre 2010.",
+     "La révision constitutionnelle de juillet 2008|c'est la plus importante réforme de la Constitution depuis 1958. Adoptée le 21 juillet 2008 par le Congrès à une seule voix au-delà de la majorité requise des trois cinquièmes (539 voix pour 538 nécessaires), elle limite le président à deux mandats consécutifs et lui permet de s'exprimer devant le Parlement réuni en Congrès. Elle renforce le Parlement : il fixe la moitié de son ordre du jour, les débats portent sur le texte adopté en commission, le 49.3 est limité aux textes budgétaires et à un autre texte par session, et certaines nominations du président peuvent être bloquées par les commissions. Elle crée le Défenseur des droits et surtout la question prioritaire de constitutionnalité (QPC) : depuis 2010, tout justiciable peut, au cours d'un procès, contester une loi déjà en vigueur qui porte atteinte à ses droits.",
+     "Les crises|en septembre 2008, la faillite de la banque américaine Lehman Brothers déclenche une crise financière mondiale. L'État garantit les prêts aux banques et lance un plan de relance d'environ 26 milliards d'euros. La France entre en récession en 2009 : le chômage dépasse 9 % et la dette publique bondit, passant d'environ 65 % à environ 90 % du PIB en cinq ans. À partir de 2010, la crise de la dette en Grèce menace la zone euro ; Sarkozy et la chancelière Angela Merkel multiplient les sommets de crise (« Merkozy »). En janvier 2012, l'agence Standard & Poor's retire à la France sa note maximale, le « triple A ».",
+     "La politique étrangère|le traité de Lisbonne, signé en décembre 2007, reprend l'essentiel du traité constitutionnel rejeté en 2005, sous une forme différente. Sarkozy le fait ratifier par le Parlement en février 2008, sans référendum, ce que beaucoup de partisans du non vivent comme un déni de démocratie. Pendant la présidence française de l'Union européenne (second semestre 2008), il négocie le cessez-le-feu de la guerre entre la Russie et la Géorgie. En 2009, la France réintègre le commandement intégré de l'OTAN, qu'elle avait quitté en 1966. En 2011, elle prend la tête, avec le Royaume-Uni, d'une intervention aérienne en Libye, autorisée par l'ONU, qui aboutit à la chute du dictateur Kadhafi.",
+     "Les débats identitaires|Sarkozy lance en 2009 un « grand débat sur l'identité nationale », très critiqué. La loi d'octobre 2010 interdit la dissimulation du visage dans l'espace public, visant le voile intégral. En juillet 2010, le discours de Grenoble associe immigration et délinquance et annonce le démantèlement de camps de Roms, ce qui suscite des critiques jusqu'à la Commission européenne.",
+     "Les recompositions|en janvier 2011, au congrès de Tours, Marine Le Pen succède à son père à la tête du FN et engage sa « dédiabolisation » : elle met en avant les questions sociales, la défense des services publics et la laïcité, et écarte les provocations antisémites. À gauche, Dominique Strauss-Kahn, directeur du FMI et grand favori des sondages, est arrêté à New York le 14 mai 2011 pour une accusation d'agression sexuelle, ce qui met fin à sa carrière politique. En octobre 2011, la première primaire ouverte de la gauche, à laquelle participent près de 3 millions d'électeurs, désigne François Hollande contre Martine Aubry. En septembre 2011, la gauche gagne pour la première fois la majorité au Sénat."
+    ]
+   }
+  ],
+  "c5": [
+   {
+    "h": "L'essentiel",
+    "p": "De 2012 à 2024, le duel entre la gauche et la droite de gouvernement, qui structurait la Ve République depuis 1958, laisse place à trois blocs : un centre libéral rassemblé autour d'Emmanuel Macron, une gauche dominée par La France insoumise et une extrême droite en forte progression. Le Parti socialiste et la droite classique, qui avaient alterné au pouvoir pendant quarante ans, s'effondrent. La période est aussi marquée par les attentats, les gilets jaunes, la pandémie et de grandes batailles sur les retraites."
+   },
+   {
+    "h": "L'élection de 2012",
+    "p": "Après cinq ans de crise économique, Nicolas Sarkozy est très impopulaire. Le PS, qui a désigné son candidat par une primaire ouverte, part favori.",
+    "li": [
+     "François Hollande, PS|ancien premier secrétaire du PS, il se présente comme un « président normal », à l'opposé du style de Sarkozy. Au Bourget, en janvier 2012, il déclare que son « véritable adversaire » est « le monde de la finance ». Il promet une taxe de 75 % sur les revenus supérieurs à un million d'euros, 60 000 postes dans l'Éducation nationale et la renégociation du pacte budgétaire européen. Il obtient 28,6 % au premier tour (22 avril) et 51,6 % au second (6 mai).",
+     "Nicolas Sarkozy, UMP|il se déclare tardivement, en février, et mène une campagne très à droite sur les frontières et l'immigration, conseillée par Patrick Buisson. Il obtient 27,2 % puis 48,4 %. C'est le deuxième président sortant battu après Giscard en 1981.",
+     "Les autres|Marine Le Pen (FN) obtient 17,9 %, le meilleur score de son parti à une présidentielle jusque-là. Jean-Luc Mélenchon (Front de gauche), qui a rempli des places publiques pendant la campagne, fait 11,1 %. Le centriste François Bayrou (MoDem), 9,1 %, annonce qu'il votera Hollande à titre personnel.",
+     "Le débat|lors du débat d'entre-deux-tours du 2 mai, Hollande répète une quinzaine de fois « Moi, président de la République… » suivi d'un engagement (« je ne serai pas le chef de la majorité », « je ne traiterai pas mon Premier ministre de collaborateur »…). Cette anaphore reste célèbre.",
+     "Les législatives|en juin 2012, le PS et ses alliés proches obtiennent la majorité absolue ; le groupe socialiste compte près de 300 députés. La gauche contrôle alors l'Élysée, l'Assemblée, le Sénat, presque toutes les régions et la plupart des grandes villes : elle n'a jamais eu autant de pouvoirs."
+    ]
+   },
+   {
+    "h": "François Hollande (2012-2017) : les réformes",
+    "p": "Hollande gouverne avec trois Premiers ministres : Jean-Marc Ayrault (2012-2014), maire de Nantes, réputé discret ; Manuel Valls (2014-2016), représentant de l'aile droite du PS ; et Bernard Cazeneuve (2016-2017). Après une première année consacrée aux promesses de campagne, il oriente sa politique vers la compétitivité des entreprises, ce qui divise profondément la gauche.",
+    "li": [
+     "Les premières mesures (2012)|un décret de juillet 2012 rétablit la retraite à 60 ans pour ceux qui ont commencé à travailler très jeunes. Le gouvernement crée les « emplois d'avenir » pour les jeunes peu qualifiés et les « contrats de génération ». La taxe à 75 % est censurée par le Conseil constitutionnel en décembre 2012, puis remplacée par une taxe payée par les entreprises sur les très hauts salaires, appliquée deux ans seulement.",
+     "CICE (fin 2012)|après le rapport de Louis Gallois sur le décrochage de l'industrie française, le gouvernement crée le crédit d'impôt pour la compétitivité et l'emploi : les entreprises reçoivent un crédit d'impôt égal à un pourcentage (4 %, puis 6 %) des salaires jusqu'à 2,5 fois le SMIC. Il coûte environ 20 milliards d'euros par an. Ses défenseurs y voient une façon de restaurer les marges des entreprises ; ses critiques, un cadeau sans contreparties. Il est transformé en baisse définitive de cotisations en 2019.",
+     "Mariage pour tous (loi Taubira, mai 2013)|la loi du 17 mai 2013, défendue par la garde des Sceaux Christiane Taubira, ouvre le mariage et l'adoption aux couples de même sexe. Elle provoque une très forte mobilisation de ses opposants, réunis dans La Manif pour tous, avec des cortèges de centaines de milliers de personnes à Paris en janvier et mars 2013. Le Conseil constitutionnel la valide, et le premier mariage est célébré à Montpellier le 29 mai 2013. Depuis, aucun gouvernement n'est revenu dessus.",
+     "L'affaire Cahuzac et la transparence (2013)|en décembre 2012, le site Mediapart révèle que le ministre du Budget, Jérôme Cahuzac, chargé de lutter contre la fraude fiscale, a détenu un compte caché en Suisse. Il dément « les yeux dans les yeux » devant l'Assemblée, puis démissionne en mars et avoue en avril 2013. En réaction, les lois d'octobre 2013 créent la Haute Autorité pour la transparence de la vie publique, à laquelle ministres, parlementaires et grands élus doivent déclarer leur patrimoine et leurs intérêts. Un parquet national financier, spécialisé dans la corruption et la grande fraude, est créé en décembre 2013.",
+     "Pacte de responsabilité (2014)|en janvier 2014, Hollande se présente comme « social-démocrate » et annonce un pacte avec les entreprises : environ 40 milliards d'euros de baisses de cotisations et d'impôts d'ici 2017, en échange d'engagements d'embauche, financés par des économies sur les dépenses publiques. Ce tournant libéral provoque la colère de l'aile gauche du PS.",
+     "Non-cumul des mandats (2014)|la loi organique de février 2014 interdit aux députés, sénateurs et députés européens d'être aussi maires, présidents de département ou de région, ou adjoints. Elle s'applique à partir de 2017. Avant elle, une majorité de parlementaires étaient aussi chefs d'un exécutif local, ce qui était critiqué pour l'absentéisme au Parlement.",
+     "La réforme territoriale (2015)|la loi de janvier 2015 réduit le nombre de régions métropolitaines de 22 à 13 à partir du 1er janvier 2016, par fusions (par exemple Aquitaine, Limousin et Poitou-Charentes forment la Nouvelle-Aquitaine ; l'Alsace, la Lorraine et Champagne-Ardenne forment le Grand Est). La loi NOTRe d'août 2015 renforce les compétences économiques des régions et la taille minimale des intercommunalités.",
+     "Loi Macron (2015)|portée par le ministre de l'Économie Emmanuel Macron, elle libéralise le transport par autocar (les « cars Macron »), élargit le travail le dimanche et ouvre certaines professions réglementées. Faute de majorité sûre à cause des frondeurs, elle est adoptée avec le 49.3.",
+     "Loi Travail (El Khomri, 2016)|défendue par la ministre du Travail Myriam El Khomri, elle donne la priorité aux accords d'entreprise sur les accords de branche pour l'organisation du temps de travail, précise les motifs de licenciement économique et crée le compte personnel d'activité. Les syndicats contestataires, les étudiants et une partie de la gauche y voient une remise en cause des protections des salariés. De mars à juin 2016, des manifestations et des grèves ont lieu chaque semaine, avec des violences. Le gouvernement recourt trois fois au 49.3, et la loi est promulguée en août 2016."
+    ]
+   },
+   {
+    "h": "Hollande face aux crises",
+    "li": [
+     "La gauche se déchire|aux municipales de mars 2014, le PS perd plus de 150 villes de plus de 9 000 habitants ; Ayrault est remplacé par Manuel Valls. Aux européennes de mai 2014, le FN arrive en tête avec environ 25 %, une première pour lui à une élection nationale. En août 2014, les ministres Arnaud Montebourg et Benoît Hamon, qui critiquent la politique économique, sont écartés du gouvernement ; Emmanuel Macron, ancien banquier, devient ministre de l'Économie. Une quarantaine de députés socialistes, les « frondeurs », s'opposent régulièrement aux textes du gouvernement. Au printemps 2016, le mouvement Nuit debout occupe la place de la République à Paris chaque soir pendant des semaines pour débattre.",
+     "À l'étranger|en janvier 2013, la France lance l'opération Serval au Mali pour stopper l'avancée de groupes djihadistes vers Bamako, puis l'opération Barkhane dans tout le Sahel (2014-2022). Elle intervient aussi en Centrafrique et participe aux frappes contre l'État islamique en Irak et en Syrie. En décembre 2015, la France accueille au Bourget la COP21 : l'accord de Paris, signé par 195 pays, vise à limiter le réchauffement climatique bien en dessous de 2 °C, si possible à 1,5 °C.",
+     "Les attentats de janvier 2015|le 7 janvier, les frères Kouachi, se réclamant d'Al-Qaïda, attaquent la rédaction de Charlie Hebdo, journal satirique qui avait publié des caricatures de Mahomet : 12 morts, dont les dessinateurs Cabu, Charb, Wolinski et Tignous. Le 8 janvier, Amedy Coulibaly tue une policière municipale à Montrouge, puis le 9 janvier quatre otages juifs à l'Hyper Cacher de la porte de Vincennes. Le 11 janvier, environ 4 millions de personnes défilent dans toute la France, dont plus d'un million à Paris aux côtés d'une cinquantaine de chefs d'État et de gouvernement, sous le slogan « Je suis Charlie ».",
+     "Le 13 novembre 2015|un commando de l'État islamique attaque le Stade de France à Saint-Denis pendant un match France-Allemagne, des terrasses de cafés et restaurants des 10e et 11e arrondissements de Paris, et la salle de concert du Bataclan, où 90 personnes sont tuées. Au total, 130 personnes meurent et plus de 400 sont blessées : c'est l'attentat le plus meurtrier de l'histoire de France. Le procès, en 2021-2022, est le plus grand procès criminel jamais organisé en France.",
+     "Nice et Saint-Étienne-du-Rouvray (2016)|le 14 juillet 2016, sur la promenade des Anglais à Nice, un homme fonce avec un camion sur la foule venue voir le feu d'artifice : 86 morts. Le 26 juillet, le prêtre Jacques Hamel est assassiné dans son église à Saint-Étienne-du-Rouvray.",
+     "L'état d'urgence et la déchéance|l'état d'urgence, déclaré dans la nuit du 13 novembre 2015, permet des perquisitions et des assignations à résidence sans juge. Prolongé six fois, il dure jusqu'au 1er novembre 2017, quand une loi intègre certaines de ses mesures dans le droit commun. Le 16 novembre 2015, devant le Congrès à Versailles, Hollande propose d'inscrire dans la Constitution la déchéance de nationalité pour les binationaux condamnés pour terrorisme, une idée venue de la droite. La gauche se déchire, Christiane Taubira démissionne en janvier 2016 et le projet est abandonné en mars 2016, faute d'accord entre les deux assemblées.",
+     "Le renoncement (1er décembre 2016)|affaibli par sa politique contestée, la publication d'un livre de confidences à des journalistes (Un président ne devrait pas dire ça…) et des sondages historiquement bas, Hollande annonce à la télévision qu'il ne se représente pas. C'est la première fois sous la Ve République qu'un président en fin de premier mandat renonce à briguer un second."
+    ]
+   },
+   {
+    "h": "L'élection de 2017",
+    "p": "Cette élection fait exploser le paysage politique. Pour la première fois, aucun des deux grands partis de gouvernement n'est présent au second tour.",
+    "li": [
+     "Les primaires|à droite, la primaire de novembre 2016 élimine Nicolas Sarkozy dès le premier tour, puis désigne François Fillon contre Alain Juppé, avec un programme libéral (suppression de 500 000 postes de fonctionnaires) et conservateur. À gauche, la primaire de janvier 2017 désigne Benoît Hamon, frondeur partisan du revenu universel, contre Manuel Valls ; une partie de l'aile droite du PS se tourne alors vers Macron.",
+     "L'affaire Fillon|le 25 janvier 2017, Le Canard enchaîné révèle que l'épouse de Fillon, Penelope, a été rémunérée pendant des années comme assistante parlementaire, pour un travail dont la réalité est contestée. Mis en examen en mars, Fillon refuse de se retirer, malgré la défection d'une partie de son camp, et organise un rassemblement au Trocadéro. Le favori de la campagne chute dans les sondages. Il sera condamné définitivement dans cette affaire.",
+     "Emmanuel Macron|secrétaire général adjoint de l'Élysée puis ministre de l'Économie de Hollande, il fonde son mouvement En Marche ! en avril 2016 à Amiens, quitte le gouvernement en août et se déclare candidat en novembre. Il dit dépasser le clivage gauche-droite (« et de droite et de gauche »), défend l'Europe, la libéralisation de l'économie et la protection sociale. Le ralliement de François Bayrou, en février 2017, renforce sa candidature.",
+     "Les résultats|au premier tour (23 avril), Macron obtient 24 %, Marine Le Pen (FN) 21,3 %, Fillon (LR) 20 %, Jean-Luc Mélenchon (La France insoumise) 19,6 % et Benoît Hamon (PS) seulement 6,4 %, le pire score du PS depuis 1969. Au second tour (7 mai), Macron l'emporte avec 66,1 % contre 33,9 %. Le débat du 3 mai, où Marine Le Pen paraît mal préparée et agressive, lui a nui. Les votes blancs et nuls atteignent un record (environ 11 % des votants).",
+     "Un bouleversement|à 39 ans, Macron devient le plus jeune chef de l'État de l'histoire de France. Le soir de sa victoire, il traverse seul la cour du Louvre au son de l'Hymne à la joie. Aux législatives de juin, La République en marche et le MoDem obtiennent environ 350 sièges sur 577. Environ trois quarts des députés sont nouveaux, et l'Assemblée compte un nombre record de femmes (près de 39 %). Le PS tombe à une trentaine de députés."
+    ]
+   },
+   {
+    "h": "Le premier quinquennat Macron (2017-2022)",
+    "li": [
+     "Premiers ministres|Édouard Philippe (2017-2020), maire LR du Havre, incarne l'élargissement vers la droite. Après les municipales de 2020, il est remplacé par Jean Castex (2020-2022), haut fonctionnaire chargé du déconfinement.",
+     "Les ordonnances travail (septembre 2017)|elles fixent un barème obligatoire des indemnités que les prud'hommes peuvent accorder en cas de licenciement abusif, fusionnent les instances représentatives du personnel (délégués du personnel, comité d'entreprise, CHSCT) dans un comité social et économique (CSE) et élargissent la place des accords d'entreprise. Les syndicats protestent, mais la mobilisation reste limitée.",
+     "La fiscalité (2018)|l'impôt de solidarité sur la fortune (ISF) est remplacé par l'impôt sur la fortune immobilière (IFI) : les placements financiers ne sont plus taxés, pour encourager l'investissement dans les entreprises. Les revenus du capital sont soumis à un « prélèvement forfaitaire unique » de 30 % (la « flat tax »). Ces mesures valent à Macron le surnom de « président des riches ». En même temps, la taxe d'habitation est progressivement supprimée pour tous les ménages, une baisse d'impôt très large.",
+     "SNCF et Parcoursup (2018)|la réforme ferroviaire met fin au recrutement sous statut de cheminot pour les nouvelles embauches à partir de 2020 et prépare l'ouverture du rail à la concurrence ; les cheminots font grève deux jours sur cinq d'avril à juin 2018, sans obtenir son retrait. La plateforme Parcoursup remplace APB pour l'entrée dans l'enseignement supérieur : les formations classent les candidats sur dossier, au lieu du tirage au sort pratiqué dans les filières saturées.",
+     "L'affaire Benalla (juillet 2018)|Le Monde révèle qu'Alexandre Benalla, chargé de mission à l'Élysée, a été filmé en train de frapper des manifestants le 1er mai 2018 à Paris, en portant des équipements de policier, et n'a été que légèrement sanctionné. Des commissions d'enquête parlementaires sont créées. Macron déclare qu'il est le seul responsable : « qu'ils viennent me chercher ». L'affaire révèle les fragilités du pouvoir ; à la rentrée, le ministre de l'Écologie Nicolas Hulot démissionne en direct à la radio, puis le ministre de l'Intérieur Gérard Collomb quitte le gouvernement.",
+     "Les gilets jaunes (2018-2019)|le mouvement naît sur les réseaux sociaux contre la hausse de la taxe sur les carburants, prévue pour financer la transition écologique. Le 17 novembre 2018, environ 280 000 personnes vêtues du gilet jaune de sécurité bloquent des ronds-points et des routes dans toute la France. Ce sont surtout des actifs modestes, des retraités, des habitants des petites villes et des zones rurales qui dépendent de la voiture. Chaque samedi, des manifestations ont lieu ; le 1er décembre, l'Arc de Triomphe est saccagé à Paris. Le mouvement réclame plus de pouvoir d'achat et de démocratie directe (le « référendum d'initiative citoyenne »). Le gouvernement annule la hausse de taxe, puis le 10 décembre Macron annonce environ 10 milliards d'euros de mesures : hausse de la prime d'activité pour les salariés au SMIC, heures supplémentaires sans impôt, annulation de la hausse de la CSG pour une partie des retraités. De janvier à mars 2019, il lance un « grand débat national » avec des réunions dans toute la France et des cahiers de doléances. La répression, avec de nombreux blessés par des tirs de LBD, est critiquée.",
+     "La retraite à points (2019-2020)|le projet veut remplacer les 42 régimes de retraite par un système universel par points. À partir du 5 décembre 2019, une grève de plusieurs semaines paralyse la SNCF et la RATP, la plus longue depuis des décennies. Le gouvernement engage le 49.3 fin février 2020, puis suspend la réforme le 16 mars à cause de la pandémie ; elle est ensuite abandonnée.",
+     "Le Covid-19 (2020-2022)|le 16 mars 2020, Macron annonce un confinement général qui commence le lendemain : « Nous sommes en guerre ». Les Français ne peuvent sortir qu'avec une attestation. Le premier confinement dure jusqu'au 11 mai 2020, suivi d'un deuxième à l'automne 2020 et d'un troisième au printemps 2021. Pour éviter les faillites, l'État finance le chômage partiel et garantit des prêts aux entreprises, « quoi qu'il en coûte », ce qui alourdit fortement la dette. À l'été 2021, le passe sanitaire impose un test ou une vaccination pour accéder aux restaurants, cinémas et trains ; il devient passe vaccinal en janvier 2022. Des manifestations ont lieu chaque samedi contre ces mesures.",
+     "Les recompositions|le Front national devient Rassemblement national en juin 2018. Aux européennes de 2019, le RN arrive de nouveau en tête avec 23,3 %, devant la liste macroniste, et les écologistes font une percée à 13,5 %. Aux municipales de 2020, dont le second tour est repoussé à juin par la pandémie, les écologistes gagnent Lyon, Bordeaux, Strasbourg et d'autres grandes villes, et la gauche prend Marseille."
+    ]
+   },
+   {
+    "h": "L'élection de 2022",
+    "li": [
+     "Le contexte|la campagne est écrasée par la pandémie puis par l'invasion de l'Ukraine par la Russie, le 24 février 2022. Macron annonce sa candidature par une simple lettre le 3 mars et fait très peu campagne. Le polémiste Éric Zemmour, avec son parti Reconquête, fait concurrence à Marine Le Pen sur un discours plus radical sur l'immigration.",
+     "Les résultats|au premier tour (10 avril), Macron obtient 27,8 %, Marine Le Pen (RN) 23,2 %, Jean-Luc Mélenchon (LFI) 22 %, à environ 420 000 voix du second tour, Éric Zemmour 7,1 %, Valérie Pécresse (LR) 4,8 % et Anne Hidalgo (PS) 1,7 %. Les deux partis qui ont gouverné la France pendant quarante ans totalisent moins de 7 %. Au second tour (24 avril), Macron l'emporte avec 58,5 % contre 41,5 % : un écart plus faible qu'en 2017, et le meilleur score de l'extrême droite à une présidentielle.",
+     "Une réélection rare|Macron est le premier président réélu sans sortir d'une cohabitation depuis de Gaulle en 1965. Mitterrand en 1988 et Chirac en 2002 avaient été réélus après une cohabitation.",
+     "Les législatives de juin 2022|la gauche s'unit dans la Nouvelle Union populaire écologique et sociale (NUPES), autour de LFI. Le camp présidentiel (Ensemble) n'obtient que 245 sièges, loin des 289 nécessaires pour la majorité absolue : c'est la première fois depuis 1988 qu'un président n'a pas de majorité absolue. La NUPES obtient environ 130 sièges, et le RN 89 députés, son meilleur résultat, alors qu'il en avait 8 en 2017. L'abstention dépasse 53 %. Yaël Braun-Pivet devient la première femme présidente de l'Assemblée nationale."
+    ]
+   },
+   {
+    "h": "Gouverner sans majorité absolue (2022-2024)",
+    "li": [
+     "Élisabeth Borne|ancienne ministre du Travail, elle devient en mai 2022 la deuxième femme Première ministre, après Édith Cresson. Sans majorité absolue, elle doit chercher des voix texte par texte, souvent chez LR, et recourt 23 fois au 49.3, surtout pour les budgets.",
+     "La réforme des retraites de 2023|elle repousse progressivement l'âge légal de départ de 62 à 64 ans et accélère l'allongement de la durée de cotisation à 43 ans. Elle ferme aussi la plupart des régimes spéciaux aux nouveaux embauchés. Pour la première fois depuis 2010, tous les syndicats s'unissent contre la réforme (l'« intersyndicale ») : de janvier à juin 2023, ils organisent quatorze journées de manifestations, parmi les plus importantes depuis des décennies. Faute d'être sûre d'avoir la majorité, Borne engage le 49.3 le 16 mars 2023, ce qui provoque des manifestations spontanées. Le 20 mars, une motion de censure transpartisane déposée par le petit groupe centriste LIOT échoue à seulement 9 voix. Le 14 avril, le Conseil constitutionnel valide l'essentiel du texte et rejette la demande de référendum d'initiative partagée. La loi est promulguée dans la nuit.",
+     "Les émeutes de juin 2023|le 27 juin 2023, à Nanterre, Nahel Merzouk, 17 ans, est tué par un policier lors d'un contrôle routier ; une vidéo contredit la première version policière. Pendant environ une semaine, des émeutes touchent des centaines de villes : bâtiments publics, mairies et commerces sont attaqués, et des milliers de personnes sont interpellées.",
+     "La loi immigration (décembre 2023)|le projet de Gérald Darmanin est durci au Sénat par la droite. Il est finalement adopté le 19 décembre 2023 avec les voix du RN, qui revendique une « victoire idéologique », ce qui provoque une crise dans la majorité : le ministre de la Santé démissionne. En janvier 2024, le Conseil constitutionnel en censure environ un tiers, notamment les mesures ajoutées sans lien avec le texte initial.",
+     "Gabriel Attal|le 9 janvier 2024, Macron nomme Premier ministre Gabriel Attal, 34 ans, ministre de l'Éducation très populaire : c'est le plus jeune Premier ministre de la Ve République. Il doit relancer le quinquennat avant les européennes de juin.",
+     "L'IVG dans la Constitution (4 mars 2024)|après le vote des deux assemblées, le Parlement réuni en Congrès à Versailles adopte la révision par 780 voix contre 72. L'article 34 précise désormais que la loi détermine les conditions dans lesquelles s'exerce « la liberté garantie à la femme » de recourir à une interruption volontaire de grossesse. La France devient le premier pays au monde à inscrire explicitement cette liberté dans sa Constitution, en réaction notamment à la remise en cause du droit à l'avortement aux États-Unis en 2022."
+    ]
+   }
+  ],
+  "c6": [
+   {
+    "h": "L'essentiel",
+    "p": "Depuis la dissolution de juin 2024, aucun bloc n'a de majorité à l'Assemblée nationale : la gauche, le centre macroniste et l'extrême droite sont chacun trop faibles pour gouverner seuls, et refusent pour la plupart de gouverner ensemble. Les gouvernements tombent ou survivent au gré des abstentions du PS ou du RN, et le vote du budget devient chaque automne l'épreuve décisive. C'est la plus forte instabilité gouvernementale de la Ve République, un régime pourtant conçu en 1958 pour l'éviter."
+   },
+   {
+    "h": "La dissolution de 2024",
+    "li": [
+     "9 juin 2024|aux élections européennes, la liste du Rassemblement national menée par Jordan Bardella obtient environ 31 %, plus du double de la liste du camp présidentiel menée par Valérie Hayer (environ 15 %). Le soir même, Emmanuel Macron annonce à la télévision la dissolution de l'Assemblée nationale, avec des élections trois semaines plus tard. La décision surprend tout le monde, y compris son Premier ministre Gabriel Attal, qui n'avait pas été associé. Macron veut une « clarification » face à la poussée de l'extrême droite.",
+     "Les alliances|en quatre jours, la gauche, divisée pendant la campagne européenne, s'unit dans le Nouveau Front populaire (NFP), qui rassemble LFI, le PS, les écologistes et le PCF autour d'un programme commun et de candidatures uniques. À droite, le président des Républicains, Éric Ciotti, annonce le 11 juin une alliance avec le RN sans consulter son parti : LR tente de l'exclure et se divise, une partie des députés suivant Ciotti dans un nouveau groupe allié au RN.",
+     "Le premier tour (30 juin)|la participation atteint environ 67 %, la plus forte à des législatives depuis 1997. Le RN et ses alliés arrivent nettement en tête avec environ un tiers des voix, devant le NFP et le camp présidentiel. Beaucoup de sondages prédisent alors une majorité, au moins relative, pour le RN, et Jordan Bardella se prépare à Matignon.",
+     "Le « front républicain »|entre les deux tours, dans les circonscriptions où trois candidats sont qualifiés, plus de 200 candidats de gauche et du centre se retirent pour éviter de diviser les voix face au RN. Ce mécanisme rappelle le barrage de 2002, mais il réunit cette fois des forces qui s'affrontaient durement.",
+     "Le second tour (7 juillet)|contre tous les sondages, le NFP arrive en tête en sièges, avec environ 180 députés (dont environ 71 LFI, 64 PS, 33 écologistes et 9 communistes). Ensemble, le camp présidentiel, en obtient environ 150, le RN et les alliés de Ciotti environ 142, LR et divers droite une soixantaine. Le RN a gagné beaucoup de sièges, mais il est le grand perdant de la soirée par rapport à ses espoirs. Aucun bloc n'approche les 289 sièges de la majorité absolue : l'Assemblée est coupée en trois.",
+     "L'été 2024|le gouvernement Attal démissionne mais reste en place pour expédier les affaires courantes pendant près de deux mois, un record, alors que Paris accueille les Jeux olympiques. Le NFP propose comme Première ministre Lucie Castets, une haute fonctionnaire inconnue du grand public. Macron refuse de la nommer, en estimant qu'un gouvernement NFP serait immédiatement renversé par les autres groupes. La gauche l'accuse de ne pas respecter le résultat des urnes."
+    ]
+   },
+   {
+    "h": "Michel Barnier (septembre-décembre 2024)",
+    "li": [
+     "La nomination|le 5 septembre 2024, Macron nomme Michel Barnier, 73 ans, figure de LR, ancien ministre et ancien commissaire européen connu pour avoir négocié le Brexit au nom de l'Union. Il forme un gouvernement fondé sur le « socle commun », une alliance entre les macronistes et LR, qui ne dispose que d'environ 210 députés. Il ne survit donc que si le RN ou la gauche ne votent pas ensemble une censure.",
+     "Le budget|Barnier hérite de finances publiques très dégradées : le déficit dépasse 6 % du PIB en 2024, bien plus que prévu. Il présente un budget pour 2025 avec environ 60 milliards d'euros d'efforts, combinant économies et hausses d'impôts temporaires sur les grandes entreprises et les plus hauts revenus. Le RN pose des conditions, notamment sur l'indexation des pensions de retraite et la taxe sur l'électricité.",
+     "La censure (4 décembre 2024)|le 2 décembre, Barnier engage le 49.3 sur le budget de la Sécurité sociale. La gauche dépose une motion de censure que le RN décide de voter. Le 4 décembre, elle est adoptée par 331 voix, bien au-delà des 288 nécessaires. C'est la première censure d'un gouvernement depuis celle de Georges Pompidou en 1962, et le gouvernement Barnier, resté environ trois mois, est alors le plus court de la Ve République.",
+     "La loi spéciale|faute de budget voté au 31 décembre, le Parlement adopte en décembre une « loi spéciale », prévue par la Constitution et les lois de finances : elle autorise l'État à continuer à lever les impôts et à payer les dépenses indispensables (salaires des fonctionnaires, pensions) en reconduisant le budget de l'année précédente, en attendant un vrai budget. Aucune mesure nouvelle ne peut être prise."
+    ]
+   },
+   {
+    "h": "François Bayrou (décembre 2024 - septembre 2025)",
+    "li": [
+     "La nomination|le 13 décembre 2024, Macron nomme François Bayrou, 73 ans, président du MoDem et maire de Pau, allié du président depuis 2017. Bayrou avait insisté pour obtenir le poste. Le lendemain, le cyclone Chido dévaste Mayotte, et le nouveau Premier ministre est critiqué pour avoir assisté au conseil municipal de Pau au lieu de suivre la crise.",
+     "Le budget 2025|en cherchant un accord avec le PS, Bayrou fait adopter le budget 2025 au début de février 2025 grâce au 49.3 : les socialistes ne votent pas la censure, ce qui marque leur prise de distance avec LFI. La France a enfin un budget, avec plus d'un mois de retard.",
+     "Le « conclave » sur les retraites|en échange de la non-censure des socialistes, Bayrou ouvre une concertation entre syndicats et patronat pour revoir la réforme de 2023. Elle se termine par un échec en juin 2025, sans accord sur l'âge de départ.",
+     "Le plan d'économies|le 15 juillet 2025, Bayrou présente un plan d'environ 44 milliards d'euros d'économies pour 2026, comprenant un gel des prestations sociales et des pensions et la proposition de supprimer deux jours fériés. Ces annonces suscitent une forte opposition, et un mouvement appelle à « bloquer » le pays à la rentrée.",
+     "La chute (8 septembre 2025)|au lieu d'attendre une censure, Bayrou décide d'engager la responsabilité de son gouvernement sur une déclaration de politique générale consacrée à l'état des finances publiques (article 49, alinéa 1). Il est renversé par 364 voix contre 194 : c'est le premier chef de gouvernement de la Ve République à tomber sur un vote de confiance qu'il a lui-même demandé. Il démissionne le lendemain."
+    ]
+   },
+   {
+    "h": "Sébastien Lecornu (depuis septembre 2025)",
+    "li": [
+     "Un départ express|ministre des Armées depuis 2022 et très proche de Macron, Sébastien Lecornu est nommé le 9 septembre 2025. Il met trois semaines à former son gouvernement, annoncé le 5 octobre. Les Républicains jugent l'équipe trop proche de la précédente et menacent de la quitter. Le lendemain matin, environ 14 heures après la présentation de son équipe, Lecornu démissionne : c'est le gouvernement le plus court de l'histoire de la Ve République.",
+     "Le retour|après quelques jours de consultations, Macron le renomme le 10 octobre. LR refuse d'entrer au gouvernement, qui compte surtout des macronistes et des personnalités de la société civile. Pour obtenir que les socialistes ne le censurent pas, Lecornu fait deux concessions majeures : il annonce la suspension de la réforme des retraites de 2023 jusqu'à la prochaine présidentielle, et promet de renoncer au 49.3 pour laisser le Parlement débattre et voter réellement les textes.",
+     "Décembre 2025|le budget de la Sécurité sociale pour 2026, qui contient la suspension de la réforme des retraites, est adopté de justesse sans 49.3, grâce à des compromis avec le PS. Le budget de l'État, lui, n'est pas prêt au 31 décembre : une nouvelle loi spéciale est votée, comme un an plus tôt.",
+     "Janvier-février 2026|faute de majorité sur le budget de l'État, Lecornu revient sur sa promesse et utilise trois fois le 49.3. Le budget pour 2026 est définitivement adopté le 2 février après le rejet des motions de censure, grâce à un accord de non-censure avec le PS. LFI y voit une trahison et annonce la fin de son alliance avec les socialistes, ce qui fragilise l'union de la gauche née en 2024.",
+     "26 février 2026|un remaniement partiel remplace des ministres partis notamment pour se présenter aux municipales, comme Rachida Dati, ministre de la Culture, candidate à Paris.",
+     "Décembre 2026|Lecornu veut faire adopter les budgets pour 2027 avant Noël, quelques mois avant la présidentielle. Il engage le 49.3 sur le budget de la Sécurité sociale le 8 décembre ; les deux motions de censure de la gauche sont rejetées le 11 décembre. Pour le budget de l'État, députés et sénateurs réunis en commission mixte paritaire ont échoué à s'entendre le 9 décembre : d'autres recours au 49.3 sont attendus."
+    ]
+   },
+   {
+    "h": "Les municipales de mars 2026",
+    "p": "Les 15 et 22 mars 2026, les Français élisent leurs conseils municipaux, qui désignent ensuite les maires. Ces élections locales sont aussi un test national à un an de la présidentielle.",
+    "li": [
+     "Les grandes villes|la gauche conserve les trois plus grandes villes du pays : Paris, Marseille et Lyon.",
+     "Paris|après le départ d'Anne Hidalgo, maire depuis 2014, qui ne se représentait pas, le socialiste Emmanuel Grégoire, son ancien premier adjoint, arrive en tête au premier tour avec près de 38 % et bat au second tour Rachida Dati, candidate de la droite. La capitale reste à gauche, comme depuis 2001.",
+     "La gauche|les alliances locales entre LFI et le PS échouent presque partout, conséquence de la rupture au niveau national. Les deux partis s'affrontent dans de nombreuses villes.",
+     "La droite et le RN|le RN, qui conserve Perpignan dès le premier tour avec son maire Louis Aliot, gagne de nombreuses villes moyennes et s'implante localement, ce qui lui manquait. LR reste la première force locale grâce à ses nombreux maires, malgré des revers dans les très grandes villes.",
+     "La participation|elle reste bien inférieure à la moyenne historique des municipales, qui étaient autrefois parmi les élections les plus suivies par les Français."
+    ]
+   },
+   {
+    "h": "Vers la présidentielle de 2027",
+    "li": [
+     "Les dates|le premier tour est fixé au 18 avril 2027 et le second au 2 mai. Emmanuel Macron ne peut pas se représenter, car la révision de 2008 limite le président à deux mandats consécutifs. Pour la première fois depuis 2012, l'élection se jouera donc sans président sortant, ce qui ouvre la compétition dans tous les camps.",
+     "Marine Le Pen|en mars 2025, le tribunal de Paris l'a condamnée dans l'affaire des assistants parlementaires européens du FN, pour avoir payé avec l'argent du Parlement européen des personnes qui travaillaient en réalité pour le parti. Sa peine comprenait une inéligibilité avec exécution immédiate, qui l'empêchait de se présenter en 2027 même en cas d'appel. Le 7 juillet 2026, la cour d'appel réduit sa peine à 45 mois d'inéligibilité dont 30 avec sursis, ce qui la rend éligible en 2027. Elle s'est pourvue en cassation. Si elle ne pouvait pas se présenter, Jordan Bardella, président du RN, serait le candidat de son camp.",
+     "Les candidatures|elles se multiplient : on recensait au printemps 2026 plus d'une trentaine de prétendants, déclarés ou potentiels. Les Républicains ont désigné Bruno Retailleau, ancien ministre de l'Intérieur, en avril 2026, et une primaire sociale-démocrate est organisée à l'automne 2026. L'éclatement de chaque camp fait craindre, comme en 2002, que la dispersion des voix au premier tour change la nature du second."
+    ]
+   }
+  ]
+ }
+}

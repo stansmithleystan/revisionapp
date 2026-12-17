@@ -1,0 +1,1790 @@
+{
+ "lessons": [
+  {
+   "id": 0,
+   "title": "Comment progresser vraiment",
+   "html": "<p>La plupart des fautes ne viennent pas d'un manque de connaissances, mais d'<strong>automatismes non vérifiés</strong>. Bonne nouvelle : un petit nombre de règles explique la grande majorité des erreurs. Ce cours se concentre sur elles, avec pour chacune une <strong>astuce de vérification</strong> rapide.</p>\n<blockquote>\n<p><strong>La méthode en quatre temps.</strong> 1. Lisez une fiche et apprenez l'astuce. 2. Faites les exercices sans regarder le corrigé. 3. Notez vos erreurs dans un carnet de fautes personnel. 4. Relisez chaque texte que vous écrivez en vous concentrant sur <strong>un seul type d'erreur à la fois</strong> (d'abord les homophones, puis les accords, puis les verbes). Relire « en général » ne détecte presque rien.</p>\n</blockquote>\n<h3>La relecture efficace</h3>\n<ul>\n<li>Relisez <strong>une phrase à la fois</strong>, en repérant le verbe et son sujet.</li>\n<li>Pour chaque participe passé, posez-vous la question de l'accord.</li>\n<li>Pour chaque mot terminé par <em>-é / -er / -ez</em>, faites le test du verbe <em>vendre</em> (voir fiche 3).</li>\n<li>Lisez à voix basse : l'oreille repère les phrases bancales.</li>\n<li>Laissez reposer le texte quelques minutes avant de relire, ou lisez-le à l'envers, phrase par phrase, pour casser le sens et voir la forme.</li>\n</ul>"
+  },
+  {
+   "id": 1,
+   "title": "Les homophones grammaticaux",
+   "html": "<p>Les homophones sont des mots qui se prononcent de la même façon mais s'écrivent différemment. Ce sont les fautes les plus fréquentes, et les plus faciles à éliminer.</p>\n<h3>1.1 a / à</h3>\n<ul>\n<li><strong>a</strong> est le verbe <em>avoir</em> (il a). On peut le remplacer par <strong>avait</strong>.</li>\n<li><strong>à</strong> est une préposition. On ne peut pas la remplacer par <em>avait</em>.</li>\n</ul>\n<blockquote>\n<p>Il <strong>a</strong> (avait) donné son livre <strong>à</strong> (<del>avait</del>) sa sœur.</p>\n</blockquote>\n<h3>1.2 et / est</h3>\n<ul>\n<li><strong>est</strong> : verbe <em>être</em>, remplaçable par <strong>était</strong>.</li>\n<li><strong>et</strong> : conjonction de coordination, remplaçable par <strong>et puis</strong>.</li>\n</ul>\n<blockquote>\n<p>Le ciel <strong>est</strong> (était) gris <strong>et</strong> (et puis) froid.</p>\n</blockquote>\n<h3>1.3 son / sont</h3>\n<ul>\n<li><strong>sont</strong> : verbe <em>être</em>, remplaçable par <strong>étaient</strong>.</li>\n<li><strong>son</strong> : déterminant possessif, remplaçable par <strong>mon</strong> ou <strong>ton</strong>.</li>\n</ul>\n<blockquote>\n<p>Ils <strong>sont</strong> (étaient) venus avec <strong>son</strong> (mon) frère.</p>\n</blockquote>\n<h3>1.4 on / on n' / ont</h3>\n<ul>\n<li><strong>ont</strong> : verbe <em>avoir</em>, remplaçable par <strong>avaient</strong>.</li>\n<li><strong>on</strong> : pronom, remplaçable par <strong>il</strong>.</li>\n<li>Piège de la négation : après <em>on</em>, devant une voyelle, il faut <strong>on n'</strong> si la phrase est négative. Remplacez <em>on</em> par <em>il</em> : « <strong>On n'</strong>a rien vu » → « Il n'a rien vu ». Si vous entendez « n' » avec <em>il</em>, il le faut avec <em>on</em>.</li>\n</ul>\n<blockquote>\n<p><strong>On</strong> (il) pense qu'ils <strong>ont</strong> (avaient) raison. <strong>On n'</strong>a pas (il n'a pas) le temps.</p>\n</blockquote>\n<h3>1.5 ce / se</h3>\n<ul>\n<li><strong>se</strong> est un pronom placé devant un verbe, remplaçable par <strong>me</strong> ou <strong>te</strong> en changeant de personne : il <strong>se</strong> lave → je <strong>me</strong> lave.</li>\n<li><strong>ce</strong> est un déterminant (devant un nom : <em>ce livre</em>) ou un pronom (<em>ce que, ce qui, c'est</em>) ; on peut souvent le remplacer par <strong>cela</strong> ou <strong>ceci</strong>.</li>\n</ul>\n<h3>1.6 ces / ses / c'est / s'est / sais / sait</h3>\n<table>\n<thead>\n<tr>\n<th>Forme</th>\n<th>Nature</th>\n<th>Astuce</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>ces</strong></td>\n<td>Démonstratif pluriel</td>\n<td>Remplaçable par <strong>ce, cette</strong> au singulier : <em>ces livres → ce livre</em></td>\n</tr>\n<tr>\n<td><strong>ses</strong></td>\n<td>Possessif pluriel</td>\n<td>Remplaçable par <strong>mes, tes</strong> : <em>ses livres → mes livres</em></td>\n</tr>\n<tr>\n<td><strong>c'est</strong></td>\n<td>Cela est</td>\n<td>Remplaçable par <strong>cela est</strong></td>\n</tr>\n<tr>\n<td><strong>s'est</strong></td>\n<td><em>se</em> + être (verbe pronominal)</td>\n<td>Remplaçable par <strong>je me suis</strong> en changeant de personne : <em>il s'est trompé → je me suis trompé</em></td>\n</tr>\n<tr>\n<td><strong>sais / sait</strong></td>\n<td>Verbe <em>savoir</em></td>\n<td>Remplaçable par <strong>savait</strong></td>\n</tr>\n</tbody>\n</table>\n<h3>1.7 leur / leurs</h3>\n<ul>\n<li><strong>leur</strong> devant un verbe est un pronom : il est <strong>invariable</strong>. Remplaçable par <strong>lui</strong> : je <strong>leur</strong> parle → je <strong>lui</strong> parle.</li>\n<li><strong>leur / leurs</strong> devant un nom est un déterminant possessif : il s'accorde avec le nom. <em>Leur maison</em> (une maison pour eux), <em>leurs enfants</em> (plusieurs enfants).</li>\n</ul>\n<h3>1.8 ou / où</h3>\n<ul>\n<li><strong>ou</strong> (sans accent) : choix, remplaçable par <strong>ou bien</strong>.</li>\n<li><strong>où</strong> (avec accent) : lieu ou temps (<em>là où, le jour où</em>).</li>\n</ul>\n<h3>1.9 la / là / l'a / l'as</h3>\n<ul>\n<li><strong>la</strong> : article ou pronom, remplaçable par <strong>le</strong> au masculin.</li>\n<li><strong>là</strong> : lieu, remplaçable par <strong>ici</strong>.</li>\n<li><strong>l'a / l'as</strong> : pronom + <em>avoir</em>, remplaçable par <strong>l'avait / l'avais</strong>.</li>\n</ul>\n<h3>1.10 peu / peut / peux</h3>\n<ul>\n<li><strong>peut / peux</strong> : verbe <em>pouvoir</em>, remplaçable par <strong>pouvait / pouvais</strong>.</li>\n<li><strong>peu</strong> : adverbe de quantité, contraire de <em>beaucoup</em>.</li>\n</ul>\n<h3>1.11 quel(le)(s) / qu'elle(s)</h3>\n<ul>\n<li><strong>qu'elle</strong> peut être remplacé par <strong>qu'il</strong> : <em>je pense qu'elle viendra → qu'il viendra</em>.</li>\n<li>Sinon, c'est <strong>quel</strong>, qui s'accorde avec le nom : <em>quelle journée, quels efforts, quelles idées</em>.</li>\n</ul>\n<h3>1.12 quand / quant / qu'en</h3>\n<ul>\n<li><strong>quand</strong> : moment, remplaçable par <strong>lorsque</strong>.</li>\n<li><strong>quant à</strong> : « en ce qui concerne » (<em>quant à moi</em>).</li>\n<li><strong>qu'en</strong> : <em>que</em> + <em>en</em> (<em>qu'en penses-tu ?</em>).</li>\n</ul>\n<h3>1.13 sans / s'en / c'en / sens / sent / cent / sang</h3>\n<ul>\n<li><strong>sans</strong> : contraire de <em>avec</em>.</li>\n<li><strong>s'en</strong> : <em>se</em> + <em>en</em>, devant un verbe : <em>il s'en va</em> (→ <em>je m'en vais</em>).</li>\n<li><strong>c'en</strong> : <em>cela en</em> : <em>c'en est trop</em>.</li>\n</ul>\n<h3>1.14 ni / n'y</h3>\n<ul>\n<li><strong>n'y</strong> : négation + <em>y</em> (<em>il n'y a pas</em>, <em>je n'y vais pas</em>).</li>\n<li><strong>ni</strong> : coordination négative (<em>ni l'un ni l'autre</em>).</li>\n</ul>\n<h3>1.15 si / s'y / ci</h3>\n<ul>\n<li><strong>s'y</strong> : <em>se</em> + <em>y</em> (<em>il s'y rend</em> → <em>je m'y rends</em>).</li>\n<li><strong>si</strong> : condition ou intensité (<em>si tu veux</em>, <em>si grand</em>).</li>\n</ul>\n<h3>1.16 davantage / d'avantage(s)</h3>\n<ul>\n<li><strong>davantage</strong> (en un mot) = <strong>plus</strong> : <em>je veux davantage de temps</em>.</li>\n<li><strong>d'avantage(s)</strong> = <em>de bénéfice(s)</em> : <em>il n'a tiré aucun d'avantage</em> (plus naturel : <em>aucun avantage</em>) ; <em>bénéficier d'avantages fiscaux</em>.</li>\n</ul>\n<h3>1.17 plutôt / plus tôt</h3>\n<ul>\n<li><strong>plutôt</strong> : de préférence (<em>plutôt du thé</em>).</li>\n<li><strong>plus tôt</strong> : contraire de <em>plus tard</em>.</li>\n</ul>\n<h3>1.18 quoique / quoi que</h3>\n<ul>\n<li><strong>quoique</strong> = <strong>bien que</strong> : <em>quoiqu'il soit fatigué</em>.</li>\n<li><strong>quoi que</strong> = <strong>quelle que soit la chose que</strong> : <em>quoi que tu dises</em>.</li>\n</ul>\n<h3>1.19 D'autres homophones fréquents</h3>\n<h4>cet / cette / sept / set</h4>\n<ul>\n<li><strong>cet</strong> : démonstratif masculin devant une voyelle ou un <em>h</em> muet : <em>cet homme, cet arbre</em>.</li>\n<li><strong>cette</strong> : démonstratif féminin : <em>cette femme</em>.</li>\n<li><strong>sept</strong> : le nombre 7.</li>\n</ul>\n<h4>mais / mes / met / mets</h4>\n<ul>\n<li><strong>mais</strong> : conjonction d'opposition, remplaçable par <strong>cependant</strong>.</li>\n<li><strong>mes</strong> : possessif pluriel, remplaçable par <strong>tes</strong>.</li>\n<li><strong>met / mets</strong> : verbe <em>mettre</em>, remplaçable par <strong>mettait</strong>.</li>\n<li><strong>un mets</strong> : un plat cuisiné.</li>\n</ul>\n<h4>dans / d'en</h4>\n<ul>\n<li><strong>dans</strong> : préposition de lieu ou de temps (<em>dans la maison, dans une heure</em>).</li>\n<li><strong>d'en</strong> : <em>de</em> + <em>en</em> : <em>il vient d'en parler</em> (il vient de parler de cela).</li>\n</ul>\n<h4>voir / voire</h4>\n<ul>\n<li><strong>voir</strong> : verbe, percevoir par les yeux.</li>\n<li><strong>voire</strong> : adverbe signifiant « et même » : <em>c'est difficile, voire impossible</em>. L'expression « voire même » est un pléonasme à éviter.</li>\n</ul>\n<h4>près / prêt</h4>\n<ul>\n<li><strong>près</strong> : adverbe, contraire de <em>loin</em> : <em>près de la gare</em>. <em>Il est près de partir</em> = sur le point de partir.</li>\n<li><strong>prêt</strong> : adjectif, <em>préparé</em>, qui s'accorde : <em>elles sont prêtes à partir</em>. Ou nom : <em>un prêt bancaire</em>.</li>\n</ul>\n<h4>tant / temps / t'en / tend / taon</h4>\n<ul>\n<li><strong>tant</strong> : adverbe de quantité ou d'intensité (<em>tant de travail, il a tant ri</em>).</li>\n<li><strong>temps</strong> : la durée ou la météo.</li>\n<li><strong>t'en</strong> : <em>te</em> + <em>en</em> : <em>va-t'en, je t'en prie</em>.</li>\n<li><strong>tend</strong> : verbe <em>tendre</em>.</li>\n</ul>\n<h4>ça / çà / sa</h4>\n<ul>\n<li><strong>ça</strong> : pronom démonstratif, contraction familière de <em>cela</em> : remplaçable par <strong>cela</strong>.</li>\n<li><strong>sa</strong> : possessif féminin, remplaçable par <strong>ma</strong>.</li>\n<li><strong>çà</strong> (avec accent) : adverbe de lieu dans l'expression <em>çà et là</em> (ici et là).</li>\n</ul>\n<h4>censé / sensé</h4>\n<ul>\n<li><strong>censé</strong> : supposé : <em>nul n'est censé ignorer la loi ; il est censé arriver à 8 heures</em>.</li>\n<li><strong>sensé</strong> : qui a du bon sens : <em>une remarque sensée</em>.</li>\n</ul>\n<h4>quelquefois / quelques fois</h4>\n<ul>\n<li><strong>quelquefois</strong> (en un mot) = <strong>parfois</strong>.</li>\n<li><strong>quelques fois</strong> (en deux mots) = <strong>un petit nombre de fois</strong> : <em>je l'ai vu quelques fois cette année</em>.</li>\n</ul>\n<h4>parce que / par ce que</h4>\n<ul>\n<li><strong>parce que</strong> : cause, remplaçable par <strong>car</strong>.</li>\n<li><strong>par ce que</strong> : <em>par</em> + <em>ce que</em> = <em>par la chose que</em> : <em>je suis surpris par ce que tu dis</em>.</li>\n</ul>\n<h4>aussitôt / aussi tôt, bientôt / bien tôt, sitôt / si tôt</h4>\n<ul>\n<li><strong>aussitôt</strong> = immédiatement ; <strong>aussi tôt</strong> = contraire de <em>aussi tard</em>.</li>\n<li><strong>bientôt</strong> = dans peu de temps ; <strong>bien tôt</strong> = très tôt.</li>\n<li><strong>sitôt</strong> = dès que ; <strong>si tôt</strong> = de si bonne heure.</li>\n</ul>"
+  },
+  {
+   "id": 2,
+   "title": "L'accord sujet-verbe",
+   "html": "<h3>2.1 La règle</h3>\n<p>Le verbe s'accorde en <strong>personne</strong> et en <strong>nombre</strong> avec son sujet. Pour trouver le sujet, posez la question <strong>« Qui est-ce qui ? »</strong> ou <strong>« Qu'est-ce qui ? »</strong> devant le verbe.</p>\n<h3>2.2 Les pièges</h3>\n<ul>\n<li><strong>Sujet éloigné du verbe</strong> : <em>Les résultats de l'enquête menée par les étudiants <strong>montrent</strong>…</em> (ce sont les résultats qui montrent).</li>\n<li><strong>Sujet inversé</strong> (placé après le verbe) : <em>Dans la salle <strong>entrent</strong> les invités. Que <strong>disent</strong> les experts ?</em> (ce sont les invités qui entrent, les experts qui disent).</li>\n<li><strong>Pronom relatif <em>qui</em></strong> : le verbe s'accorde avec l'antécédent. <em>C'est <strong>moi</strong> qui <strong>suis</strong> venu. C'est <strong>toi</strong> qui <strong>as</strong> raison. C'est <strong>nous</strong> qui <strong>avons</strong> gagné.</em></li>\n<li><strong>Pronom complément entre le sujet et le verbe</strong> : <em>Je <strong>les</strong> <strong>vois</strong></em> (et non « je les voient ») : <em>les</em> n'est pas le sujet.</li>\n<li><strong>Plusieurs sujets</strong> : verbe au pluriel. <em>Pierre et Marie <strong>partent</strong>.</em> Avec des personnes différentes, la 1re l'emporte sur la 2e, qui l'emporte sur la 3e : <em>Toi et moi <strong>sommes</strong> prêts. Toi et lui <strong>êtes</strong> prêts.</em></li>\n<li><strong>Collectifs</strong> (<em>la plupart, la majorité, une foule de, beaucoup de</em>) : <em>La plupart des gens <strong>pensent</strong></em> (pluriel). <em>La majorité des électeurs <strong>a</strong> voté / <strong>ont</strong> voté</em> (les deux sont admis, selon qu'on insiste sur le groupe ou sur les individus).</li>\n<li><strong><em>On</em></strong> : verbe toujours au singulier (<em>on <strong>est</strong></em>), même si <em>on</em> signifie « nous ». Le participe ou l'adjectif peut s'accorder au sens : <em>On est <strong>arrivés</strong> en retard</em> (nous).</li>\n</ul>"
+  },
+  {
+   "id": 3,
+   "title": "Les terminaisons en -é, -er, -ez, -ait, -ais",
+   "html": "<p>C'est la source de fautes numéro un après les homophones.</p>\n<h3>3.1 Infinitif (-er) ou participe passé (-é) ?</h3>\n<blockquote>\n<p><strong>Astuce du verbe <em>vendre</em> (ou <em>prendre</em>, <em>mordre</em>).</strong> Remplacez le verbe par <em>vendre</em>. Si vous dites <strong>vendre</strong>, écrivez <strong>-er</strong>. Si vous dites <strong>vendu</strong>, écrivez <strong>-é</strong>.</p>\n</blockquote>\n<ul>\n<li><em>Il faut (manger / mangé) → il faut vendre</em> → <strong>manger</strong>.</li>\n<li><em>Il a (manger / mangé) → il a vendu</em> → <strong>mangé</strong>.</li>\n<li><em>Je vais (travailler / travaillé) → je vais vendre</em> → <strong>travailler</strong>.</li>\n<li><em>C'est (terminer / terminé) → c'est vendu</em> → <strong>terminé</strong>.</li>\n<li><strong>Après une préposition</strong> (<em>à, de, pour, sans, par</em>), on a toujours l'infinitif : <em>pour <strong>manger</strong>, sans <strong>parler</strong></em>.</li>\n<li><strong>Après un autre verbe conjugué</strong> (sauf <em>avoir</em> et <em>être</em>) : infinitif : <em>je dois <strong>partir</strong>, il veut <strong>chanter</strong></em>.</li>\n</ul>\n<h3>3.2 -ez</h3>\n<p><strong>-ez</strong> est la terminaison de la 2e personne du pluriel (<em>vous</em>) : <em>vous <strong>mangez</strong></em>. Vérifiez qu'il y a bien <em>vous</em> comme sujet. Attention : <em>Vous avez <strong>mangé</strong></em> (participe, test <em>vendu</em>), <em>Vous allez <strong>manger</strong></em> (infinitif, test <em>vendre</em>).</p>\n<h3>3.3 -ais, -ait, -aient (imparfait) ou -é ?</h3>\n<p>Remplacez par un verbe du 3e groupe à l'imparfait : <em>je vend<strong>ais</strong></em>. <em>Hier, je (marchais / marché) → je vendais</em> → <strong>marchais</strong>.</p>\n<h3>3.4 Le participe présent et l'adjectif verbal</h3>\n<p>La forme en <em>-ant</em> peut être un <strong>participe présent</strong> (forme verbale, invariable, qui exprime une action) ou un <strong>adjectif verbal</strong> (qui exprime un état ou une qualité, et s'accorde).</p>\n<ul>\n<li>Participe présent : il est souvent suivi d'un complément, peut être précédé de <em>ne… pas</em>, et se remplace par <em>qui</em> + verbe conjugué. <em>Des enfants <strong>obéissant</strong> à leurs parents</em> (qui obéissent).</li>\n<li>Adjectif verbal : il qualifie un nom et s'accorde. <em>Des enfants <strong>obéissants</strong></em> (sages).</li>\n</ul>\n<p>Certains adjectifs verbaux ont une orthographe différente du participe présent. C'est une source fréquente de fautes :</p>\n<table>\n<thead>\n<tr>\n<th>Participe présent (action, invariable)</th>\n<th>Adjectif verbal (qualité, accordé)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>fatiguant</td>\n<td>fatigant</td>\n</tr>\n<tr>\n<td>convainquant</td>\n<td>convaincant</td>\n</tr>\n<tr>\n<td>provoquant</td>\n<td>provocant</td>\n</tr>\n<tr>\n<td>suffoquant</td>\n<td>suffocant</td>\n</tr>\n<tr>\n<td>communiquant</td>\n<td>communicant</td>\n</tr>\n<tr>\n<td>naviguant</td>\n<td>navigant (personnel navigant)</td>\n</tr>\n<tr>\n<td>négligeant</td>\n<td>négligent</td>\n</tr>\n<tr>\n<td>différant</td>\n<td>différent</td>\n</tr>\n<tr>\n<td>précédant</td>\n<td>précédent</td>\n</tr>\n<tr>\n<td>équivalant</td>\n<td>équivalent</td>\n</tr>\n<tr>\n<td>excellant</td>\n<td>excellent</td>\n</tr>\n<tr>\n<td>influant</td>\n<td>influent</td>\n</tr>\n<tr>\n<td>adhérant</td>\n<td>adhérent</td>\n</tr>\n</tbody>\n</table>\n<p>Exemples : <em>En <strong>fatiguant</strong> les joueurs, l'entraîneur a pris un risque</em> (action). <em>Ce travail est <strong>fatigant</strong></em> (qualité). <em>Les jours <strong>précédant</strong> l'examen</em> (qui précèdent). <em>Le jour <strong>précédent</strong></em> (adjectif).</p>\n<p>Le <strong>gérondif</strong> est le participe présent précédé de <em>en</em> : <em>Il travaille <strong>en écoutant</strong> de la musique</em>. Attention : le sujet du gérondif doit être le même que celui du verbe principal. « En attendant votre réponse, veuillez agréer… » est incorrect, car ce n'est pas le destinataire qui attend : écrivez « Dans l'attente de votre réponse, je vous prie d'agréer… ».</p>"
+  },
+  {
+   "id": 4,
+   "title": "Le participe passé : les règles d'accord",
+   "html": "<h3>4.1 Employé seul (sans auxiliaire)</h3>\n<p>Il s'accorde comme un adjectif avec le nom qu'il qualifie : <em>des fenêtres <strong>fermées</strong>, une lettre <strong>écrite</strong></em>.</p>\n<h3>4.2 Avec l'auxiliaire <em>être</em></h3>\n<p>Il s'accorde avec le <strong>sujet</strong> : <em>Elle est <strong>partie</strong>. Ils sont <strong>arrivés</strong>. Les portes ont été <strong>fermées</strong>.</em></p>\n<h3>4.3 Avec l'auxiliaire <em>avoir</em></h3>\n<blockquote>\n<p><strong>La règle.</strong> Avec <em>avoir</em>, le participe passé ne s'accorde <strong>jamais avec le sujet</strong>. Il s'accorde avec le <strong>complément d'objet direct (COD)</strong> seulement si ce COD est placé <strong>avant</strong> le verbe.</p>\n</blockquote>\n<p>Méthode : posez la question <strong>« quoi ? »</strong> ou <strong>« qui ? »</strong> après le participe.</p>\n<ul>\n<li><em>Elle a <strong>mangé</strong> une pomme.</em> → A mangé quoi ? <em>une pomme</em>, placée <strong>après</strong> → pas d'accord.</li>\n<li><em>La pomme qu'elle a <strong>mangée</strong>.</em> → A mangé quoi ? <em>qu'</em> (= la pomme), placé <strong>avant</strong> → accord au féminin.</li>\n<li><em>Ces lettres, je les ai <strong>écrites</strong>.</em> → COD <em>les</em> (= les lettres) placé avant → accord.</li>\n<li><em>Elles ont <strong>chanté</strong>.</em> → Pas de COD → pas d'accord.</li>\n</ul>\n<p>Le COD est placé avant dans trois cas principaux : les pronoms <strong>le, la, les, l', me, te, nous, vous</strong> ; le pronom relatif <strong>que</strong> ; les phrases interrogatives ou exclamatives (<em>Quelles fautes as-tu <strong>faites</strong> ?</em>).</p>\n<p>Cas particuliers :</p>\n<ul>\n<li>Avec <strong>en</strong>, pas d'accord : <em>Des pommes, j'en ai <strong>mangé</strong>.</em></li>\n<li><em>Les efforts qu'il a <strong>fallu</strong></em> : les verbes impersonnels ne s'accordent pas.</li>\n<li><em>Les heures qu'il a <strong>dormi</strong></em> : avec les verbes comme <em>dormir, coûter, valoir, durer, marcher, vivre</em>, le complément de mesure n'est pas un COD → pas d'accord.</li>\n</ul>\n<h3>4.4 Les verbes pronominaux</h3>\n<p>Ils se conjuguent avec <em>être</em> mais, pour la plupart, ils suivent en réalité la règle de <em>avoir</em>. Méthode : remplacez <em>être</em> par <em>avoir</em> pour analyser.</p>\n<ul>\n<li><em>Elle s'est <strong>lavée</strong>.</em> → Elle a lavé qui ? <em>se</em> (elle-même), placé avant → accord.</li>\n<li><em>Elle s'est <strong>lavé</strong> les mains.</em> → Elle a lavé quoi ? <em>les mains</em>, placé après → pas d'accord.</li>\n<li><em>Ils se sont <strong>parlé</strong>.</em> → Ils ont parlé <strong>à</strong> qui ? <em>se</em> est complément indirect → pas d'accord.</li>\n<li><em>Elles se sont <strong>souri</strong>, <strong>plu</strong>, <strong>succédé</strong>, <strong>nui</strong></em> : pas d'accord (on sourit <em>à</em> quelqu'un).</li>\n<li>Les verbes <strong>essentiellement pronominaux</strong> (qui n'existent qu'à la forme pronominale : <em>s'évanouir, se souvenir, s'enfuir, s'absenter</em>) s'accordent avec le sujet : <em>Elles se sont <strong>enfuies</strong>.</em></li>\n</ul>\n<h3>4.5 Cas particuliers du participe passé</h3>\n<h4>Le participe passé suivi d'un infinitif</h4>\n<p>Avec <em>avoir</em>, quand le participe est suivi d'un infinitif, on se demande si le COD placé avant fait l'action exprimée par l'infinitif.</p>\n<ul>\n<li><em>Les musiciens que j'ai <strong>entendus</strong> jouer.</em> → Ce sont les musiciens qui jouent : accord.</li>\n<li><em>Les morceaux que j'ai <strong>entendu</strong> jouer.</em> → Ce ne sont pas les morceaux qui jouent (ils sont joués) : pas d'accord.</li>\n<li>Le participe <strong>fait</strong> suivi d'un infinitif est toujours invariable : <em>Les robes qu'elle a <strong>fait</strong> faire.</em> Depuis la réforme de 1990, <strong>laissé</strong> suivi d'un infinitif peut aussi rester invariable : <em>Elle s'est <strong>laissé</strong> convaincre.</em></li>\n</ul>\n<h4>Les participes devenus prépositions</h4>\n<p>Placés avant le nom, <em>vu</em>, <em>excepté</em>, <em>compris</em>, <em>étant donné</em>, <em>ci-joint</em>, <em>ci-inclus</em> sont invariables : <strong><em>Vu</em></strong><em> les circonstances… <strong>Excepté</strong> les enfants… <strong>Ci-joint</strong> les documents demandés.</em> Placés après le nom, ils s'accordent : <em>les enfants <strong>exceptés</strong>, les documents <strong>ci-joints</strong></em>.</p>\n<h4>Le participe passé avec <em>le</em> (mis pour une proposition)</h4>\n<p>Quand le COD est le pronom <em>l'</em> qui reprend toute une idée (une proposition), il est neutre et le participe ne s'accorde pas : <em>La situation était plus grave que je ne l'avais <strong>pensé</strong></em> (= que je n'avais pensé cela).</p>\n<h4>Tableau récapitulatif</h4>\n<table>\n<thead>\n<tr>\n<th>Situation</th>\n<th>Règle</th>\n<th>Exemple</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Participe employé seul</td>\n<td>Accord avec le nom</td>\n<td><em>Les portes <strong>fermées</strong></em></td>\n</tr>\n<tr>\n<td>Auxiliaire être</td>\n<td>Accord avec le sujet</td>\n<td><em>Elles sont <strong>venues</strong></em></td>\n</tr>\n<tr>\n<td>Auxiliaire avoir, pas de COD</td>\n<td>Invariable</td>\n<td><em>Elles ont <strong>dormi</strong></em></td>\n</tr>\n<tr>\n<td>Auxiliaire avoir, COD après</td>\n<td>Invariable</td>\n<td><em>Elle a <strong>écrit</strong> des lettres</em></td>\n</tr>\n<tr>\n<td>Auxiliaire avoir, COD avant</td>\n<td>Accord avec le COD</td>\n<td><em>Les lettres qu'elle a <strong>écrites</strong></em></td>\n</tr>\n<tr>\n<td>COD = <em>en</em></td>\n<td>Invariable</td>\n<td><em>Des lettres, elle en a <strong>écrit</strong></em></td>\n</tr>\n<tr>\n<td>Pronominal, <em>se</em> = COD</td>\n<td>Accord avec <em>se</em></td>\n<td><em>Elle s'est <strong>blessée</strong></em></td>\n</tr>\n<tr>\n<td>Pronominal, <em>se</em> = COI</td>\n<td>Invariable</td>\n<td><em>Elles se sont <strong>parlé</strong></em></td>\n</tr>\n<tr>\n<td>Pronominal, COD après</td>\n<td>Invariable</td>\n<td><em>Elle s'est <strong>lavé</strong> les mains</em></td>\n</tr>\n<tr>\n<td>Essentiellement pronominal</td>\n<td>Accord avec le sujet</td>\n<td><em>Elles se sont <strong>souvenues</strong></em></td>\n</tr>\n<tr>\n<td>Verbe impersonnel</td>\n<td>Invariable</td>\n<td><em>Les chaleurs qu'il a <strong>fait</strong></em></td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "id": 5,
+   "title": "Les accords dans le groupe nominal",
+   "html": "<h3>5.1 Le pluriel des noms</h3>\n<ul>\n<li>Règle générale : on ajoute <strong>-s</strong> (<em>un livre, des livres</em>).</li>\n<li>Les noms en <strong>-s, -x, -z</strong> ne changent pas (<em>un nez, des nez</em>).</li>\n<li>Les noms en <strong>-au, -eau, -eu</strong> prennent <strong>-x</strong> (<em>des bateaux, des jeux</em>), sauf <em>landaus, sarraus, bleus, pneus, émeus</em>.</li>\n<li>Les noms en <strong>-al</strong> font <strong>-aux</strong> (<em>des chevaux</em>), sauf <em>bals, carnavals, chacals, festivals, récitals, régals</em>.</li>\n<li>Sept noms en <strong>-ou</strong> prennent <strong>-x</strong> : <em>bijoux, cailloux, choux, genoux, hiboux, joujoux, poux</em>. Les autres prennent -s (<em>des trous, des fous</em>).</li>\n<li>Quelques noms en <strong>-ail</strong> font <strong>-aux</strong> : <em>travaux, vitraux, coraux, émaux, baux, soupiraux, vantaux</em>. Les autres prennent -s (<em>des détails, des rails</em>).</li>\n</ul>\n<h3>5.2 L'accord de l'adjectif</h3>\n<p>L'adjectif s'accorde en genre et en nombre avec le nom qu'il qualifie. Pour un adjectif qui qualifie plusieurs noms de genres différents, le masculin l'emporte (règle traditionnelle) : <em>un garçon et une fille <strong>gentils</strong></em>.</p>\n<h3>5.3 Les adjectifs de couleur</h3>\n<ul>\n<li>Un adjectif de couleur simple s'accorde : <em>des robes <strong>vertes</strong></em>.</li>\n<li>Un <strong>nom</strong> employé comme couleur reste <strong>invariable</strong> : <em>des chemises <strong>orange</strong>, des yeux <strong>marron</strong>, des vestes <strong>cerise</strong></em> (exceptions qui s'accordent : <em>rose, mauve, pourpre, fauve, écarlate, incarnat</em>).</li>\n<li>Une couleur <strong>composée</strong> reste invariable : <em>des yeux <strong>bleu clair</strong>, des pulls <strong>vert foncé</strong>, des drapeaux <strong>bleu, blanc, rouge</strong></em>.</li>\n</ul>\n<h3>5.4 Les nombres</h3>\n<ul>\n<li><strong>Vingt</strong> et <strong>cent</strong> prennent un <strong>-s</strong> quand ils sont multipliés et <strong>non suivis</strong> d'un autre nombre : <em>quatre-vingt<strong>s</strong></em>, <em>deux cent<strong>s</strong></em>, mais <em>quatre-vingt-trois</em>, <em>deux cent dix</em>.</li>\n<li><strong>Mille</strong> est toujours invariable : <em>trois <strong>mille</strong> euros</em>.</li>\n<li><strong>Million</strong>, <strong>milliard</strong> sont des noms, ils s'accordent : <em>deux <strong>millions</strong></em>.</li>\n<li>Depuis la réforme de 1990, on peut mettre des <strong>traits d'union</strong> entre tous les éléments d'un nombre : <em>deux-cent-vingt-et-un</em> (l'ancienne règle, encore très courante, ne lie par un trait d'union que les nombres inférieurs à cent : <em>deux cent vingt et un</em>).</li>\n</ul>\n<h3>5.5 <em>Tout</em></h3>\n<ul>\n<li>Devant un nom ou un pronom, c'est un déterminant qui s'accorde : <em>tout le monde, toute la journée, tous les jours, toutes les fois</em>.</li>\n<li>Employé comme adverbe (= <em>tout à fait, entièrement</em>), devant un adjectif, il est <strong>invariable</strong> : <em>ils sont <strong>tout</strong> contents</em>… sauf devant un adjectif féminin commençant par une consonne ou un <em>h</em> aspiré, pour des raisons de prononciation : <em>elle est <strong>toute</strong> contente, elles sont <strong>toutes</strong> honteuses</em>, mais <em>elle est <strong>tout</strong> étonnée</em>.</li>\n</ul>\n<h3>5.6 <em>Même</em></h3>\n<ul>\n<li>Placé après un pronom, il s'accorde et se lie par un trait d'union : <em>eux-<strong>mêmes</strong>, nous-<strong>mêmes</strong></em>.</li>\n<li>Adjectif (= identique), il s'accorde : <em>les <strong>mêmes</strong> erreurs</em>.</li>\n<li>Adverbe (= aussi, y compris), il est invariable : <strong><em>même</em></strong><em> les enfants le savent</em>.</li>\n</ul>\n<h3>5.7 <em>Quelque</em></h3>\n<ul>\n<li>Devant un nom, il s'accorde : <strong><em>quelques</em></strong><em> amis</em>.</li>\n<li>Devant un nombre (= environ), il est invariable : <em>il y a <strong>quelque</strong> cent ans</em>.</li>\n<li><strong>Quel que</strong> (en deux mots) devant un verbe <em>être</em> : <strong><em>quelle que</em></strong><em> soit la solution, <strong>quels que</strong> soient les résultats</em>.</li>\n</ul>\n<h3>5.8 Le pluriel des noms composés</h3>\n<p>C'est l'un des points les plus difficiles. La règle de base : seuls les <strong>noms</strong> et les <strong>adjectifs</strong> peuvent prendre la marque du pluriel ; les <strong>verbes</strong>, les <strong>adverbes</strong> et les <strong>prépositions</strong> restent invariables. Mais il faut aussi réfléchir au <strong>sens</strong>.</p>\n<ul>\n<li>Nom + nom : les deux s'accordent si ce sont deux éléments sur le même plan : <em>des choux-fleurs, des wagons-lits</em>. Si le second complète le premier, seul le premier s'accorde : <em>des timbres-poste</em> (des timbres pour la poste).</li>\n<li>Nom + adjectif ou adjectif + nom : les deux s'accordent : <em>des coffres-forts, des grands-pères, des basses-cours</em>.</li>\n<li>Verbe + nom : le verbe reste invariable ; le nom s'accorde selon le sens : <em>des tire-bouchons, des ouvre-boîtes</em>. Depuis la réforme de 1990, on peut toujours mettre le nom au pluriel quand le mot composé est au pluriel : <em>des compte-gouttes</em>, <em>des sèche-cheveux</em>, <em>des après-midis</em>.</li>\n<li>Adverbe ou préposition + nom : seul le nom s'accorde : <em>des arrière-pensées, des avant-postes, des sous-sols</em>.</li>\n<li>Les mots composés avec <strong>demi</strong> et <strong>semi</strong> placés avant le nom : <em>demi</em> reste invariable et prend un trait d'union : <em>deux demi-heures</em>. Placé après le nom, <em>demi</em> s'accorde en genre seulement : <em>deux heures et <strong>demie</strong></em>.</li>\n<li><strong>Nu</strong> devant un nom est invariable et lié par un trait d'union : <em>nu-pieds</em> ; après, il s'accorde : <em>pieds <strong>nus</strong></em>.</li>\n</ul>\n<h3>5.9 Le genre des noms : les pièges les plus courants</h3>\n<p>Beaucoup de fautes d'accord viennent d'une erreur sur le genre du nom.</p>\n<table>\n<thead>\n<tr>\n<th>Masculins souvent pris pour des féminins</th>\n<th>Féminins souvent pris pour des masculins</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>un <strong>pétale</strong></td>\n<td>une <strong>oasis</strong></td>\n</tr>\n<tr>\n<td>un <strong>tentacule</strong></td>\n<td>une <strong>espèce</strong></td>\n</tr>\n<tr>\n<td>un <strong>astérisque</strong></td>\n<td>une <strong>écritoire</strong></td>\n</tr>\n<tr>\n<td>un <strong>hémisphère</strong></td>\n<td>une <strong>icône</strong></td>\n</tr>\n<tr>\n<td>un <strong>ovule</strong></td>\n<td>une <strong>épithète</strong></td>\n</tr>\n<tr>\n<td>un <strong>haltère</strong></td>\n<td>une <strong>orbite</strong></td>\n</tr>\n<tr>\n<td>un <strong>interstice</strong></td>\n<td>une <strong>apothéose</strong></td>\n</tr>\n<tr>\n<td>un <strong>pore</strong></td>\n<td>une <strong>acné</strong></td>\n</tr>\n<tr>\n<td>un <strong>effluve</strong></td>\n<td>une <strong>algèbre</strong></td>\n</tr>\n<tr>\n<td>un <strong>éloge</strong></td>\n<td>une <strong>atmosphère</strong></td>\n</tr>\n<tr>\n<td>un <strong>emblème</strong></td>\n<td>une <strong>azalée</strong></td>\n</tr>\n<tr>\n<td>un <strong>antidote</strong></td>\n<td>une <strong>ecchymose</strong></td>\n</tr>\n<tr>\n<td>un <strong>armistice</strong></td>\n<td>une <strong>primeur</strong></td>\n</tr>\n<tr>\n<td>un <strong>amalgame</strong></td>\n<td>une <strong>anagramme</strong></td>\n</tr>\n<tr>\n<td>un <strong>en-tête</strong></td>\n<td>une <strong>paroi</strong></td>\n</tr>\n<tr>\n<td>un <strong>appendice</strong></td>\n<td>une <strong>urticaire</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Certains noms changent de sens selon leur genre : <em>un livre / une livre</em> ; <em>un poste / la poste</em> ; <em>un tour / une tour</em> ; <em>un mode (manière) / la mode</em> ; <em>un voile / une voile</em> ; <em>un manche / une manche</em> ; <em>un mémoire (travail universitaire) / la mémoire</em>. <strong>Amour</strong>, <strong>délice</strong> et <strong>orgue</strong> sont masculins au singulier et souvent féminins au pluriel dans la langue soutenue : <em>un amour passionné, des amours passionnées</em>.</p>\n<h3>5.10 Les mots invariables à connaître</h3>\n<p>Beaucoup de fautes viennent d'un <em>s</em> ajouté ou oublié à des mots invariables. Mots qui se terminent toujours par <strong>-s</strong> : <em>alors, après, auparavant, autrefois, d'ailleurs, dans, dès, désormais, dessous, dessus, jadis, jamais, lors, mais, néanmoins, parfois, plus, puis, sans, sous, toujours, très, volontiers, moins, longtemps, tandis que, ailleurs</em>. Mots qui ne prennent <strong>jamais de -s</strong> : <em>parmi, hormis, malgré, presque, quasi, voici, voilà, selon</em>.</p>\n<p>Écrivez aussi correctement : <em>au fur et à mesure, d'emblée, de prime abord, tout à fait, tout à coup, à l'envi</em> (à qui mieux mieux, sans <em>e</em>), <em>d'ores et déjà, a priori, a fortiori</em>.</p>"
+  },
+  {
+   "id": 6,
+   "title": "La conjugaison : les points à maîtriser",
+   "html": "<h3>6.1 Le présent de l'indicatif : les terminaisons</h3>\n<table>\n<thead>\n<tr>\n<th>Groupe</th>\n<th>je</th>\n<th>tu</th>\n<th>il / elle</th>\n<th>nous</th>\n<th>vous</th>\n<th>ils / elles</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1er (chanter)</td>\n<td>chante</td>\n<td>chantes</td>\n<td>chante</td>\n<td>chantons</td>\n<td>chantez</td>\n<td>chantent</td>\n</tr>\n<tr>\n<td>2e (finir)</td>\n<td>finis</td>\n<td>finis</td>\n<td>finit</td>\n<td>finissons</td>\n<td>finissez</td>\n<td>finissent</td>\n</tr>\n<tr>\n<td>3e (prendre)</td>\n<td>prends</td>\n<td>prends</td>\n<td>prend</td>\n<td>prenons</td>\n<td>prenez</td>\n<td>prennent</td>\n</tr>\n<tr>\n<td>3e (voir)</td>\n<td>vois</td>\n<td>vois</td>\n<td>voit</td>\n<td>voyons</td>\n<td>voyez</td>\n<td>voient</td>\n</tr>\n</tbody>\n</table>\n<p>Pièges : <em>je <strong>peux</strong>, tu <strong>peux</strong>, il <strong>peut</strong></em> ; <em>je <strong>veux</strong></em>; <em>il <strong>vainc</strong>, il <strong>convainc</strong></em> ; <em>il <strong>résout</strong></em>. <em>Vous <strong>faites</strong>, vous <strong>dites</strong></em> (et non « faisez », « disez »), mais <em>vous <strong>contredisez</strong>, vous <strong>interdisez</strong></em>.</p>\n<h3>6.2 Futur (-rai) ou conditionnel (-rais) ?</h3>\n<blockquote>\n<p><strong>Astuce.</strong> Remplacez par la 3e personne (<em>il</em>). Si on dit <strong>il sera</strong>, c'est le futur : <em>je serai</em>. Si on dit <strong>il serait</strong>, c'est le conditionnel : <em>je serais</em>.</p>\n</blockquote>\n<ul>\n<li><em>Demain, je (viendrai / viendrais) → il viendra</em> → <strong>viendrai</strong> (futur).</li>\n<li><em>Si j'avais le temps, je (viendrai / viendrais) → il viendrait</em> → <strong>viendrais</strong> (conditionnel).</li>\n<li>Règle d'or : <strong>si + imparfait → conditionnel</strong> dans la principale. <em>Si j'<strong>avais</strong> de l'argent, j'<strong>achèterais</strong> une voiture.</em> Jamais de conditionnel après <em>si</em> (« si j'aurais » est une faute).</li>\n</ul>\n<h3>6.3 Passé simple ou imparfait à la 1re personne ?</h3>\n<p>Pour les verbes en -er : <em>je mangeai</em> (passé simple) / <em>je mangeais</em> (imparfait). Remplacez par <em>il</em> : <em>il mangea</em> → passé simple ; <em>il mangeait</em> → imparfait. L'imparfait décrit une action en cours ou habituelle ; le passé simple, une action ponctuelle et achevée.</p>\n<h3>6.4 Les verbes en <em>-cer</em>, <em>-ger</em>, <em>-yer</em>, <em>-eler</em>, <em>-eter</em></h3>\n<ul>\n<li><em>-cer</em> : <em>nous commen<strong>ç</strong>ons</em> (cédille devant <em>a, o</em>).</li>\n<li><em>-ger</em> : <em>nous man<strong>ge</strong>ons</em> (e devant <em>a, o</em>).</li>\n<li><em>-yer</em> : le <em>y</em> devient <em>i</em> devant un <em>e</em> muet : <em>il envo<strong>i</strong>e, il netto<strong>i</strong>e</em>.</li>\n<li><em>-eler, -eter</em> : <em>j'appe<strong>ll</strong>e, je je<strong>tt</strong>e</em>, mais <em>j'achète, je pèle</em> (et depuis 1990 on peut écrire <em>il épelle</em> ou <em>il épèle</em> pour beaucoup d'entre eux).</li>\n</ul>\n<h3>6.5 Le subjonctif</h3>\n<p>Il s'emploie après des verbes ou expressions de volonté, de souhait, de doute, de sentiment, de nécessité : <em>il faut que, je veux que, bien que, avant que, pour que, afin que, à condition que, sans que</em>.</p>\n<ul>\n<li><em>Il faut que tu <strong>sois</strong> là, que tu <strong>aies</strong> le temps, que tu <strong>fasses</strong> attention, que tu <strong>ailles</strong> le voir.</em></li>\n<li><strong>Après que</strong> est suivi de l'<strong>indicatif</strong> (l'action est réalisée) : <em>après qu'il <strong>est</strong> parti</em>. À l'inverse, <strong>avant que</strong> prend le subjonctif : <em>avant qu'il <strong>parte</strong></em>.</li>\n<li><em>Bien que</em> + subjonctif : <em>bien qu'il <strong>soit</strong> tard</em>.</li>\n</ul>\n<h3>6.6 L'impératif</h3>\n<ul>\n<li>Les verbes du 1er groupe n'ont <strong>pas de -s</strong> à la 2e personne du singulier : <strong><em>mange</em></strong><em>, <strong>parle</strong>, <strong>va</strong></em>.</li>\n<li>Mais on ajoute un <em>-s</em> devant <em>en</em> et <em>y</em> pour la prononciation : <strong><em>manges</em></strong><em>-en, <strong>vas</strong>-y</em>.</li>\n<li>Les autres verbes gardent le -s : <strong><em>finis</em></strong><em>, <strong>prends</strong>, <strong>fais</strong></em>.</li>\n</ul>\n<h3>6.7 Les tableaux de conjugaison essentiels</h3>\n<h4>Le passé simple</h4>\n<p>Le passé simple est le temps du récit écrit. Ses terminaisons dépendent du groupe et du verbe.</p>\n<table>\n<thead>\n<tr>\n<th>Type</th>\n<th>Exemple</th>\n<th>je</th>\n<th>tu</th>\n<th>il</th>\n<th>nous</th>\n<th>vous</th>\n<th>ils</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Verbes en -er</td>\n<td>chanter</td>\n<td>chantai</td>\n<td>chantas</td>\n<td>chanta</td>\n<td>chantâmes</td>\n<td>chantâtes</td>\n<td>chantèrent</td>\n</tr>\n<tr>\n<td>En -i</td>\n<td>finir, prendre</td>\n<td>finis</td>\n<td>finis</td>\n<td>finit</td>\n<td>finîmes</td>\n<td>finîtes</td>\n<td>finirent</td>\n</tr>\n<tr>\n<td>En -u</td>\n<td>courir, vouloir</td>\n<td>courus</td>\n<td>courus</td>\n<td>courut</td>\n<td>courûmes</td>\n<td>courûtes</td>\n<td>coururent</td>\n</tr>\n<tr>\n<td>En -in</td>\n<td>venir, tenir</td>\n<td>vins</td>\n<td>vins</td>\n<td>vint</td>\n<td>vînmes</td>\n<td>vîntes</td>\n<td>vinrent</td>\n</tr>\n</tbody>\n</table>\n<p>Remarquez l'accent circonflexe aux 1re et 2e personnes du pluriel (<em>nous chantâmes, vous chantâtes</em>). Le passé simple des verbes du 1er groupe ne prend jamais de -s à la 1re personne du singulier (<em>je chantai</em>, et non « je chantais », qui est l'imparfait).</p>\n<p>Attention à ne pas confondre le passé simple et le participe passé :</p>\n<ul>\n<li><em>il <strong>prit</strong></em> (passé simple) / <em>il a <strong>pris</strong></em> (participe) ;</li>\n<li><em>il <strong>fit</strong></em> / <em>il a <strong>fait</strong></em> ;</li>\n<li><em>il <strong>mit</strong></em> / <em>il a <strong>mis</strong></em> ;</li>\n<li><em>il <strong>dit</strong></em> (passé simple ou présent) / <em>il a <strong>dit</strong></em>.</li>\n</ul>\n<p>Astuce : remplacez par <em>il prenait</em> ou <em>il vendit</em>. Si on peut mettre « il vendit », c'est le passé simple (pas d'auxiliaire).</p>\n<p>Ne confondez pas non plus le passé simple et le subjonctif imparfait : <em>il fut</em> (passé simple, sans accent) / <em>qu'il fût</em> (subjonctif imparfait, avec accent) ; <em>il eut</em> / <em>qu'il eût</em>. Le subjonctif imparfait apparaît après <em>bien que</em> au passé dans la langue littéraire : <em>bien qu'il <strong>fût</strong> malade</em>.</p>\n<h4>Le subjonctif présent des verbes irréguliers</h4>\n<table>\n<thead>\n<tr>\n<th>Infinitif</th>\n<th>que je</th>\n<th>que nous</th>\n<th>qu'ils</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>être</td>\n<td>sois</td>\n<td>soyons</td>\n<td>soient</td>\n</tr>\n<tr>\n<td>avoir</td>\n<td>aie</td>\n<td>ayons</td>\n<td>aient</td>\n</tr>\n<tr>\n<td>aller</td>\n<td>aille</td>\n<td>allions</td>\n<td>aillent</td>\n</tr>\n<tr>\n<td>faire</td>\n<td>fasse</td>\n<td>fassions</td>\n<td>fassent</td>\n</tr>\n<tr>\n<td>pouvoir</td>\n<td>puisse</td>\n<td>puissions</td>\n<td>puissent</td>\n</tr>\n<tr>\n<td>savoir</td>\n<td>sache</td>\n<td>sachions</td>\n<td>sachent</td>\n</tr>\n<tr>\n<td>vouloir</td>\n<td>veuille</td>\n<td>voulions</td>\n<td>veuillent</td>\n</tr>\n<tr>\n<td>venir</td>\n<td>vienne</td>\n<td>venions</td>\n<td>viennent</td>\n</tr>\n<tr>\n<td>prendre</td>\n<td>prenne</td>\n<td>prenions</td>\n<td>prennent</td>\n</tr>\n<tr>\n<td>voir</td>\n<td>voie</td>\n<td>voyions</td>\n<td>voient</td>\n</tr>\n<tr>\n<td>croire</td>\n<td>croie</td>\n<td>croyions</td>\n<td>croient</td>\n</tr>\n<tr>\n<td>rire</td>\n<td>rie</td>\n<td>riions</td>\n<td>rient</td>\n</tr>\n</tbody>\n</table>\n<p>Pièges fréquents : <em>que nous <strong>voyions</strong>, que vous <strong>voyiez</strong></em> (avec <em>y</em> puis <em>i</em>), <em>que nous <strong>croyions</strong></em> ; <em>que j'<strong>aie</strong></em> (et non « que j'ai ») ; <em>qu'il <strong>ait</strong></em> (et non « qu'il aie ») ; <em>que tu <strong>sois</strong></em> (et non « que tu soit »).</p>\n<h4>Indicatif ou subjonctif ? Les conjonctions</h4>\n<table>\n<thead>\n<tr>\n<th>Suivies de l'indicatif</th>\n<th>Suivies du subjonctif</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>après que, dès que, lorsque, pendant que, parce que, puisque, si bien que, de sorte que (conséquence réelle), tandis que, alors que, depuis que</td>\n<td>avant que, bien que, quoique, pour que, afin que, à moins que, sans que, jusqu'à ce que, en attendant que, à condition que, pourvu que, de peur que, de crainte que</td>\n</tr>\n</tbody>\n</table>\n<p>Après les verbes d'<strong>opinion</strong> à la forme affirmative (<em>je pense que, je crois que, il me semble que</em>), on emploie l'indicatif ; à la forme négative ou interrogative, plutôt le subjonctif : <em>Je pense qu'il <strong>viendra</strong>. Je ne pense pas qu'il <strong>vienne</strong>.</em></p>\n<h4>Les temps composés</h4>\n<p>Les temps composés sont formés d'un auxiliaire (<em>être</em> ou <em>avoir</em>) et du participe passé. Ils expriment une action <strong>antérieure</strong> à celle du temps simple correspondant.</p>\n<table>\n<thead>\n<tr>\n<th>Temps simple</th>\n<th>Temps composé correspondant</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Présent : je mange</td>\n<td>Passé composé : j'ai mangé</td>\n</tr>\n<tr>\n<td>Imparfait : je mangeais</td>\n<td>Plus-que-parfait : j'avais mangé</td>\n</tr>\n<tr>\n<td>Passé simple : je mangeai</td>\n<td>Passé antérieur : j'eus mangé</td>\n</tr>\n<tr>\n<td>Futur : je mangerai</td>\n<td>Futur antérieur : j'aurai mangé</td>\n</tr>\n<tr>\n<td>Conditionnel présent : je mangerais</td>\n<td>Conditionnel passé : j'aurais mangé</td>\n</tr>\n</tbody>\n</table>\n<p>On emploie <strong>être</strong> avec les verbes pronominaux et une quinzaine de verbes de mouvement ou de changement d'état : <em>aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, retourner, devenir, passer</em>. Mais certains se conjuguent avec <em>avoir</em> quand ils ont un COD : <em>Elle <strong>est</strong> sortie</em> / <em>Elle <strong>a</strong> sorti le chien</em>. <em>Il <strong>est</strong> monté</em> / <em>Il <strong>a</strong> monté les valises</em>.</p>\n<h4>La phrase avec <em>si</em> : tableau complet</h4>\n<table>\n<thead>\n<tr>\n<th>Condition (après si)</th>\n<th>Conséquence</th>\n<th>Sens</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Si + présent</td>\n<td>futur ou présent</td>\n<td>Possible : <em>Si tu viens, je <strong>serai</strong> content.</em></td>\n</tr>\n<tr>\n<td>Si + imparfait</td>\n<td>conditionnel présent</td>\n<td>Hypothèse : <em>Si tu venais, je <strong>serais</strong> content.</em></td>\n</tr>\n<tr>\n<td>Si + plus-que-parfait</td>\n<td>conditionnel passé</td>\n<td>Irréel du passé : <em>Si tu étais venu, j'<strong>aurais été</strong> content.</em></td>\n</tr>\n</tbody>\n</table>\n<p>Rappel : jamais de futur ni de conditionnel juste après <em>si</em> lorsqu'il exprime une condition. Exception : quand <em>si</em> introduit une interrogation indirecte (= <em>est-ce que</em>), le futur et le conditionnel sont possibles : <em>Je me demande <strong>s'il</strong> viendra.</em></p>"
+  },
+  {
+   "id": 7,
+   "title": "Les accents, la ponctuation, les majuscules",
+   "html": "<h3>7.1 Les accents</h3>\n<ul>\n<li><strong>é</strong> (aigu) : son fermé (<em>été</em>). <strong>è</strong> (grave) : son ouvert (<em>mère</em>). <strong>ê</strong> (circonflexe) : souvent la trace d'un <em>s</em> disparu (<em>forêt / forestier, hôpital / hospitalier, fête / festin</em>).</li>\n<li>Pas d'accent sur un <strong>e</strong> suivi de deux consonnes ou d'une consonne finale prononcée : <em>terre, mer, perdu, effet</em>.</li>\n<li>Distinguer : <em>du</em> (de le) / <em>dû</em> (participe de <em>devoir</em>, mais <em>due, dus, dues</em> sans accent) ; <em>sur</em> (préposition) / <em>sûr</em> (certain) ; <em>mur</em> / <em>mûr</em> ; <em>a</em> / <em>à</em> ; <em>ou</em> / <em>où</em> ; <em>la</em> / <em>là</em>.</li>\n<li>Les <strong>majuscules prennent les accents</strong> : <em>État, Égypte, À bientôt</em>.</li>\n</ul>\n<h3>7.2 La ponctuation française</h3>\n<ul>\n<li>En français, on met une <strong>espace avant</strong> les signes doubles : <strong>; : ! ? « »</strong> (et une espace après). Pas d'espace avant le point et la virgule.</li>\n<li>La <strong>virgule</strong> ne sépare jamais le sujet de son verbe : <del><em>Les élèves de cette classe, sont attentifs.</em></del></li>\n<li>Virgule obligatoire pour isoler une incise ou une apposition, et dans les énumérations.</li>\n<li>Pas de virgule avant <em>et</em> dans une énumération simple : <em>des pommes, des poires et des cerises</em>.</li>\n</ul>\n<h3>7.3 Les majuscules</h3>\n<ul>\n<li>Majuscule aux noms propres, au début de phrase, aux noms de peuples (<em>les Français</em>), mais pas aux adjectifs ni aux langues (<em>la cuisine française, il parle français</em>).</li>\n<li>Pas de majuscule aux jours et aux mois : <em>lundi 3 mars</em>.</li>\n<li>Majuscule à <em>État</em> (l'institution), à <em>Église</em> (l'institution), aux noms d'institutions uniques (<em>le Sénat, la Cour de cassation</em>).</li>\n</ul>\n<h3>7.4 Le trait d'union, l'apostrophe, l'élision</h3>\n<h4>Le <em>t</em> euphonique</h4>\n<p>Dans les phrases interrogatives, quand le verbe se termine par une voyelle et que le pronom sujet commence par une voyelle, on intercale un <strong>-t-</strong> entre deux traits d'union : <em>A-<strong>t</strong>-il compris ? Va-<strong>t</strong>-elle venir ? Que pense-<strong>t</strong>-on ?</em> Ne pas confondre avec <strong>t'</strong> (pronom <em>te</em> élidé) : <em>Va-<strong>t'</strong>en</em> (va-te-en), avec une apostrophe.</p>\n<h4>Le trait d'union dans l'inversion du sujet</h4>\n<p><em>Viens-tu ? Pourquoi part-il ? Que dites-vous ?</em> et avec l'impératif suivi d'un pronom : <em>Donne-le-moi. Prends-en. Vas-y.</em></p>\n<h4>L'élision</h4>\n<p>La voyelle finale de certains mots disparaît devant une voyelle ou un <em>h</em> muet et est remplacée par une apostrophe : <em>le, la, je, me, te, se, de, ne, que, ce, si (devant il, ils seulement)</em> : <em>l'arbre, j'aime, qu'il, s'il, jusqu'à, lorsqu'il, puisqu'elle, quoiqu'on</em>. On écrit <em>presqu'île</em> mais <em>presque entier</em> ; <em>quelqu'un</em> mais <em>quelque autre</em>. Pas d'élision devant un <em>h</em> aspiré : <em>le héros, la hache, le hibou, la honte</em> (et donc pas de liaison : <em>les / héros</em>).</p>\n<h4>Les rectifications orthographiques de 1990</h4>\n<p>Une réforme de 1990, recommandée par l'Académie française, autorise des graphies simplifiées. Les deux orthographes (traditionnelle et rectifiée) sont acceptées. Principaux changements :</p>\n<ul>\n<li>l'accent circonflexe n'est plus obligatoire sur le <em>i</em> et le <em>u</em> (<em>connaitre, il parait, maitre, cout, flute</em>), sauf s'il permet de distinguer deux mots (<em>mûr, sûr, dû, jeûne</em>) et dans les terminaisons verbales (<em>nous vînmes, qu'il fût</em>) ;</li>\n<li>les numéraux composés peuvent tous être reliés par des traits d'union (<em>vingt-et-un, deux-cents</em>) ;</li>\n<li>certains mots composés sont soudés (<em>portemonnaie, weekend, millepatte</em>) ;</li>\n<li>accentuation régularisée (<em>évènement, règlementaire, sècheresse</em>) ;</li>\n<li>simplification de certains pluriels (<em>des après-midis, des sèche-cheveux</em>) ;</li>\n<li>simplifications diverses (<em>ognon, nénufar</em>).</li>\n</ul>"
+  },
+  {
+   "id": 8,
+   "title": "Les erreurs de langue les plus courantes",
+   "html": "<table>\n<thead>\n<tr>\n<th>À éviter</th>\n<th>Forme correcte</th>\n<th>Explication</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Malgré que</td>\n<td><strong>Bien que</strong></td>\n<td><em>Malgré</em> s'emploie devant un nom : <em>malgré la pluie</em></td>\n</tr>\n<tr>\n<td>Pallier à un problème</td>\n<td><strong>Pallier un problème</strong></td>\n<td><em>Pallier</em> est transitif direct</td>\n</tr>\n<tr>\n<td>Se rappeler de quelque chose</td>\n<td><strong>Se rappeler quelque chose</strong> / <strong>se souvenir de</strong> quelque chose</td>\n<td><em>Se rappeler</em> est transitif direct</td>\n</tr>\n<tr>\n<td>Au jour d'aujourd'hui</td>\n<td><strong>Aujourd'hui</strong></td>\n<td>Pléonasme</td>\n</tr>\n<tr>\n<td>Comme même</td>\n<td><strong>Quand même</strong></td>\n<td>—</td>\n</tr>\n<tr>\n<td>Je m'en rappelle</td>\n<td><strong>Je m'en souviens</strong> / <strong>je me le rappelle</strong></td>\n<td>Voir <em>se rappeler</em></td>\n</tr>\n<tr>\n<td>Une espèce de fou (accordé au masculin « un espèce »)</td>\n<td><strong>Une espèce de</strong></td>\n<td><em>Espèce</em> est féminin</td>\n</tr>\n<tr>\n<td>Pareil que</td>\n<td><strong>Pareil à</strong> / <strong>le même que</strong></td>\n<td>—</td>\n</tr>\n<tr>\n<td>Aller au coiffeur</td>\n<td><strong>Aller chez le coiffeur</strong></td>\n<td><em>À</em> devant un lieu, <em>chez</em> devant une personne</td>\n</tr>\n<tr>\n<td>Sortir dehors, monter en haut, prévoir à l'avance</td>\n<td><strong>Sortir, monter, prévoir</strong></td>\n<td>Pléonasmes</td>\n</tr>\n<tr>\n<td>Si j'aurais su</td>\n<td><strong>Si j'avais su</strong></td>\n<td>Pas de conditionnel après <em>si</em></td>\n</tr>\n<tr>\n<td>Ils croivent, ils voyent</td>\n<td><strong>Ils croient, ils voient</strong></td>\n<td>—</td>\n</tr>\n<tr>\n<td>Je vous serais gré</td>\n<td><strong>Je vous saurais gré</strong></td>\n<td>Verbe <em>savoir gré</em></td>\n</tr>\n<tr>\n<td>Partir à Paris</td>\n<td><strong>Partir pour Paris</strong> (soutenu) / <strong>aller à Paris</strong></td>\n<td>L'usage courant tolère <em>partir à</em></td>\n</tr>\n<tr>\n<td>Une solution pour palier</td>\n<td><strong>pallier</strong> (deux <em>l</em>)</td>\n<td>Un <em>palier</em> est une plateforme d'escalier</td>\n</tr>\n<tr>\n<td>Quelque soit</td>\n<td><strong>Quel que soit</strong></td>\n<td>Voir fiche 5.7</td>\n</tr>\n<tr>\n<td>Ceci dit</td>\n<td><strong>Cela dit</strong></td>\n<td><em>Ceci</em> annonce, <em>cela</em> reprend</td>\n</tr>\n<tr>\n<td>Rénumérer</td>\n<td><strong>Rémunérer</strong></td>\n<td>Vient de <em>munus</em>, la charge</td>\n</tr>\n<tr>\n<td>Infractus</td>\n<td><strong>Infarctus</strong></td>\n<td>—</td>\n</tr>\n<tr>\n<td>Aréoport</td>\n<td><strong>Aéroport</strong></td>\n<td>—</td>\n</tr>\n</tbody>\n</table>\n<h3>Les mots souvent mal orthographiés</h3>\n<p><em>Abréviation, accueil, acquérir, apercevoir, appeler, apparaître, ascenseur, bizarre, connaissance, développement, dilemme, envoyer, exagérer, excellent, exigence, hypothèse, intéressant, langage, magasin, mœurs, néanmoins, occurrence, parallèle, plupart, quotidien, rationnel, recommandation, ressource, rythme, succès, symptôme, tranquille, vraisemblable.</em></p>"
+  },
+  {
+   "id": 9,
+   "title": "Bien construire ses phrases",
+   "html": "<h3>9.1 Les règles de clarté</h3>\n<ul>\n<li><strong>Une idée par phrase</strong> : les phrases trop longues multiplient les erreurs d'accord.</li>\n<li>Sujet + verbe + complément : l'ordre le plus clair.</li>\n<li>Évitez les répétitions en utilisant des pronoms ou des synonymes, mais vérifiez que le pronom renvoie sans ambiguïté au bon nom.</li>\n<li>Préférez les verbes précis aux verbes passe-partout (<em>faire, avoir, être, mettre, dire</em>) : <em>faire un discours → prononcer un discours ; mettre en place → instaurer, établir</em>.</li>\n</ul>\n<h3>9.2 Les connecteurs logiques</h3>\n<table>\n<thead>\n<tr>\n<th>Relation</th>\n<th>Connecteurs</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Addition</td>\n<td>et, de plus, en outre, par ailleurs, également</td>\n</tr>\n<tr>\n<td>Cause</td>\n<td>car, parce que, puisque, en effet, étant donné que</td>\n</tr>\n<tr>\n<td>Conséquence</td>\n<td>donc, ainsi, par conséquent, c'est pourquoi, si bien que</td>\n</tr>\n<tr>\n<td>Opposition</td>\n<td>mais, cependant, pourtant, néanmoins, toutefois, en revanche</td>\n</tr>\n<tr>\n<td>Concession</td>\n<td>bien que, même si, certes… mais, quoique</td>\n</tr>\n<tr>\n<td>But</td>\n<td>pour que, afin que, afin de</td>\n</tr>\n<tr>\n<td>Illustration</td>\n<td>par exemple, ainsi, notamment</td>\n</tr>\n<tr>\n<td>Conclusion</td>\n<td>en conclusion, en somme, finalement, en définitive</td>\n</tr>\n</tbody>\n</table>\n<p>Attention : <em>en revanche</em> est plus correct que <em>par contre</em> dans un écrit soutenu (les deux sont admis, mais <em>par contre</em> est parfois critiqué).</p>\n<h3>9.3 La concordance des temps</h3>\n<ul>\n<li>Principale au présent ou au futur → subordonnée à n'importe quel temps selon le sens.</li>\n<li>Principale au passé → subordonnée à l'imparfait (simultanéité), au plus-que-parfait (antériorité) ou au conditionnel (postériorité) : <em>Il disait qu'il <strong>était</strong> malade / qu'il <strong>avait été</strong> malade / qu'il <strong>serait</strong> absent.</em></li>\n</ul>\n<h3>9.4 Les registres de langue</h3>\n<ul>\n<li><strong>Familier</strong> : <em>Il bosse dans une boîte sympa.</em></li>\n<li><strong>Courant</strong> : <em>Il travaille dans une entreprise agréable.</em></li>\n<li><strong>Soutenu</strong> : <em>Il exerce dans une société où règne une atmosphère plaisante.</em></li>\n</ul>\n<p>À l'écrit (devoirs, courriels professionnels, CV, lettres), utilisez le registre courant ou soutenu.</p>\n<h3>9.5 La nature et la fonction des mots : les bases de la grammaire</h3>\n<p>Pour bien accorder, il faut savoir analyser une phrase. On distingue la <strong>nature</strong> d'un mot (sa catégorie, toujours la même : nom, verbe…) et sa <strong>fonction</strong> (son rôle dans la phrase, qui varie : sujet, complément…).</p>\n<h4>Les natures (classes grammaticales)</h4>\n<ul>\n<li><strong>Nom</strong> : désigne un être, une chose, une idée (<em>maison, Paul, liberté</em>).</li>\n<li><strong>Déterminant</strong> : introduit le nom (<em>le, un, ce, mon, quelques, chaque</em>).</li>\n<li><strong>Adjectif</strong> : qualifie le nom (<em>grand, rouge</em>).</li>\n<li><strong>Pronom</strong> : remplace un nom (<em>il, le, lui, celui-ci, qui, personne</em>).</li>\n<li><strong>Verbe</strong> : exprime une action ou un état.</li>\n<li><strong>Adverbe</strong> : modifie un verbe, un adjectif ou un autre adverbe ; invariable (<em>très, vite, hier, souvent</em>).</li>\n<li><strong>Préposition</strong> : introduit un complément ; invariable (<em>à, de, pour, avec, sans, sur</em>).</li>\n<li><strong>Conjonction de coordination</strong> : relie deux éléments de même fonction (<em>mais, ou, et, donc, or, ni, car</em>).</li>\n<li><strong>Conjonction de subordination</strong> : introduit une proposition subordonnée (<em>que, quand, si, parce que, bien que</em>).</li>\n</ul>\n<h4>Les fonctions essentielles</h4>\n<ul>\n<li><strong>Sujet</strong> : celui qui fait l'action ou dont on dit quelque chose. Question : <em>qui est-ce qui ?</em></li>\n<li><strong>Complément d'objet direct (COD)</strong> : complète le verbe sans préposition. Question : <em>quoi ? qui ?</em> après le verbe. <em>Je lis <strong>un livre</strong>.</em></li>\n<li><strong>Complément d'objet indirect (COI)</strong> : complète le verbe avec une préposition. Question : <em>à qui ? à quoi ? de quoi ?</em> <em>Je parle <strong>à mon frère</strong>.</em></li>\n<li><strong>Attribut du sujet</strong> : après un verbe d'état (<em>être, paraître, sembler, devenir, demeurer, rester</em>), il exprime une caractéristique du sujet et s'accorde avec lui. <em>Elles semblent <strong>fatiguées</strong>.</em></li>\n<li><strong>Complément circonstanciel</strong> : indique les circonstances (lieu, temps, cause, manière…) ; il peut souvent être déplacé ou supprimé.</li>\n<li><strong>Épithète</strong> : adjectif directement accolé au nom.</li>\n<li><strong>Complément du nom</strong> : complète un nom, souvent avec une préposition (<em>la maison <strong>de mon père</strong></em>).</li>\n</ul>\n<p>Savoir distinguer COD et COI est indispensable pour accorder le participe passé et pour choisir entre <em>le / lui</em>, <em>les / leur</em> : <em>Je <strong>le</strong> vois</em> (voir quelqu'un : COD) ; <em>je <strong>lui</strong> parle</em> (parler à quelqu'un : COI). Erreurs courantes : « je lui aide » au lieu de <em>je l'aide</em> (aider quelqu'un), « je l'ai demandé de venir » au lieu de <em>je lui ai demandé</em> (demander à quelqu'un).</p>\n<h3>9.6 Écrire un courriel ou une lettre formelle</h3>\n<h4>Structure</h4>\n<ul>\n<li><strong>Objet</strong> clair et précis : <em>Demande de stage en contrôle de gestion – juin 2027</em>.</li>\n<li><strong>Formule d'appel</strong> : <em>Madame, Monsieur,</em> (si l'on ne connaît pas le destinataire) ou <em>Madame,</em> / <em>Monsieur,</em> suivi éventuellement du titre (<em>Madame la Directrice,</em>). Évitez « Bonjour Madame » dans une lettre très formelle ; il est accepté dans un courriel courant. Ne mettez pas le nom de famille après <em>Madame</em> ou <em>Monsieur</em> dans la formule d'appel (« Monsieur Dupont, » est considéré comme peu élégant).</li>\n<li><strong>Introduction</strong> : qui vous êtes et pourquoi vous écrivez.</li>\n<li><strong>Développement</strong> : un paragraphe par idée.</li>\n<li><strong>Conclusion</strong> : la demande ou l'action attendue.</li>\n<li><strong>Formule de politesse</strong> : <em>Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</em> Dans un courriel moins formel : <em>Bien cordialement</em>, <em>Cordialement</em>.</li>\n</ul>\n<h4>Formules à connaître (et à bien écrire)</h4>\n<ul>\n<li><em>Je vous <strong>saurais</strong> gré de bien vouloir…</em> (verbe <em>savoir</em>, au conditionnel).</li>\n<li><em>Veuillez <strong>trouver ci-joint</strong> mon curriculum vitae</em> (<em>ci-joint</em> est invariable placé avant le nom).</li>\n<li><em>Dans l'attente de votre réponse, je vous prie d'agréer…</em></li>\n<li><em>Je me permets de vous <strong>relancer</strong> au sujet de…</em></li>\n<li><em>Je reste à votre disposition pour tout complément d'information.</em></li>\n<li><em>Suite à notre conversation</em> est très répandu mais critiqué : préférez <em>À la suite de notre conversation</em> ou <em>Comme suite à notre conversation</em>.</li>\n</ul>"
+  },
+  {
+   "id": 12,
+   "title": "Fiche mémo : les dix réflexes anti-fautes",
+   "html": "<ul>\n<li><strong>a / à</strong> → remplacez par <em>avait</em>.</li>\n<li><strong>et / est</strong> → remplacez par <em>était</em>.</li>\n<li><strong>on / ont</strong> → remplacez par <em>avaient</em>.</li>\n<li><strong>-er / -é</strong> → remplacez par <em>vendre / vendu</em>.</li>\n<li><strong>leur</strong> devant un verbe → invariable (<em>lui</em>).</li>\n<li><strong>Participe avec être</strong> → accord avec le sujet.</li>\n<li><strong>Participe avec avoir</strong> → accord seulement avec le COD placé avant.</li>\n<li><strong>Futur / conditionnel</strong> → passez à <em>il</em> (<em>il sera / il serait</em>).</li>\n<li><strong>Si + imparfait</strong> → jamais de conditionnel après <em>si</em>.</li>\n<li><strong>Sujet du verbe</strong> → cherchez-le avec « qui est-ce qui ? », surtout quand il est loin du verbe.</li>\n</ul>\n<blockquote>\n<p><strong>Pour aller plus loin.</strong> Lisez régulièrement (romans, presse de qualité) : la lecture fixe l'orthographe visuelle des mots. Utilisez un correcteur (par exemple celui de votre traitement de texte) en cherchant à comprendre chaque correction plutôt qu'à l'accepter mécaniquement. Ressources utiles : le site de l'Académie française (rubrique « Dire, ne pas dire »), le Bescherelle pour la conjugaison, le dictionnaire en ligne du Robert ou du Larousse.</p>\n</blockquote>"
+  }
+ ],
+ "sets": [
+  {
+   "id": "homo1",
+   "lesson": 1,
+   "title": "Homophones 1 : a/à, et/est, son/sont, on/ont",
+   "items": [
+    {
+     "t": "Il ___ beaucoup travaillé cette semaine.",
+     "o": [
+      "a",
+      "à"
+     ],
+     "a": 0,
+     "e": "On peut dire « il avait travaillé » : c'est le verbe avoir."
+    },
+    {
+     "t": "Nous partons ___ Lyon demain.",
+     "o": [
+      "a",
+      "à"
+     ],
+     "a": 1,
+     "e": "« Nous partons avait Lyon » est impossible : c'est la préposition à."
+    },
+    {
+     "t": "Elle a mal ___ la tête.",
+     "o": [
+      "a",
+      "à"
+     ],
+     "a": 1,
+     "e": "On ne peut pas remplacer par « avait » : préposition à."
+    },
+    {
+     "t": "C'est un livre ___ lire absolument.",
+     "o": [
+      "a",
+      "à"
+     ],
+     "a": 1,
+     "e": "Préposition devant un infinitif : à lire."
+    },
+    {
+     "t": "Le ciel ___ couvert ce matin.",
+     "o": [
+      "et",
+      "est"
+     ],
+     "a": 1,
+     "e": "On peut dire « le ciel était couvert » : verbe être."
+    },
+    {
+     "t": "Il a acheté du pain ___ du fromage.",
+     "o": [
+      "et",
+      "est"
+     ],
+     "a": 0,
+     "e": "On peut dire « et puis du fromage » : conjonction et."
+    },
+    {
+     "t": "Mes parents ___ partis en vacances.",
+     "o": [
+      "son",
+      "sont"
+     ],
+     "a": 1,
+     "e": "On peut dire « étaient partis » : verbe être."
+    },
+    {
+     "t": "Paul a oublié ___ téléphone.",
+     "o": [
+      "son",
+      "sont"
+     ],
+     "a": 0,
+     "e": "On peut dire « mon téléphone » : déterminant possessif son."
+    },
+    {
+     "t": "Ils ___ réussi leur examen.",
+     "o": [
+      "on",
+      "ont"
+     ],
+     "a": 1,
+     "e": "On peut dire « ils avaient réussi » : verbe avoir."
+    },
+    {
+     "t": "___ dit que la réunion est annulée.",
+     "o": [
+      "On",
+      "Ont"
+     ],
+     "a": 0,
+     "e": "On peut dire « il dit » : pronom on."
+    },
+    {
+     "t": "___ a jamais vu ça.",
+     "o": [
+      "On",
+      "On n'"
+     ],
+     "a": 1,
+     "e": "Remplacez par « il » : « il n'a jamais vu ça ». La négation exige ne : on n'a jamais vu."
+    },
+    {
+     "t": "___ en a parlé hier.",
+     "o": [
+      "On",
+      "On n'"
+     ],
+     "a": 0,
+     "e": "Phrase affirmative : « il en a parlé ». Le son [n] vient de la liaison, pas d'une négation."
+    }
+   ]
+  },
+  {
+   "id": "homo2",
+   "lesson": 1,
+   "title": "Homophones 2 : ces/ses/c'est/s'est, leur/leurs, ou/où, la/là/l'a, peu/peut",
+   "items": [
+    {
+     "t": "Tu vois ___ maisons, là-bas ? Elles sont anciennes.",
+     "o": [
+      "ces",
+      "ses",
+      "c'est",
+      "s'est"
+     ],
+     "a": 0,
+     "e": "On montre les maisons : au singulier on dirait « cette maison ». Démonstratif ces."
+    },
+    {
+     "t": "Paul cherche ___ lunettes ; il ne sait plus où il les a mises.",
+     "o": [
+      "ces",
+      "ses",
+      "c'est",
+      "s'est"
+     ],
+     "a": 1,
+     "e": "Ce sont les lunettes de Paul (« mes lunettes ») : possessif ses."
+    },
+    {
+     "t": "___ une excellente idée !",
+     "o": [
+      "Ces",
+      "Ses",
+      "C'est",
+      "S'est"
+     ],
+     "a": 2,
+     "e": "On peut dire « cela est une excellente idée » : c'est."
+    },
+    {
+     "t": "Elle ___ trompée de chemin.",
+     "o": [
+      "ces",
+      "ses",
+      "c'est",
+      "s'est"
+     ],
+     "a": 3,
+     "e": "Verbe pronominal se tromper : « je me suis trompée » → elle s'est trompée."
+    },
+    {
+     "t": "Je ___ parlerai demain.",
+     "o": [
+      "leur",
+      "leurs"
+     ],
+     "a": 0,
+     "e": "Devant un verbe, leur est un pronom invariable (« je lui parlerai »)."
+    },
+    {
+     "t": "Les enfants ont rangé ___ jouets.",
+     "o": [
+      "leur",
+      "leurs"
+     ],
+     "a": 1,
+     "e": "Devant un nom pluriel (plusieurs jouets), le possessif s'accorde : leurs."
+    },
+    {
+     "t": "Tu préfères le thé ___ le café ?",
+     "o": [
+      "ou",
+      "où"
+     ],
+     "a": 0,
+     "e": "On peut dire « ou bien le café » : choix, sans accent."
+    },
+    {
+     "t": "La ville ___ je suis né est petite.",
+     "o": [
+      "ou",
+      "où"
+     ],
+     "a": 1,
+     "e": "Idée de lieu : où, avec accent."
+    },
+    {
+     "t": "Pose ton sac ___.",
+     "o": [
+      "la",
+      "là",
+      "l'a"
+     ],
+     "a": 1,
+     "e": "On peut dire « pose ton sac ici » : adverbe de lieu là."
+    },
+    {
+     "t": "Ce film, il ___ déjà vu.",
+     "o": [
+      "la",
+      "là",
+      "l'a"
+     ],
+     "a": 2,
+     "e": "On peut dire « il l'avait déjà vu » : pronom l' + avoir."
+    },
+    {
+     "t": "Il ___ venir demain s'il le veut.",
+     "o": [
+      "peu",
+      "peut",
+      "peux"
+     ],
+     "a": 1,
+     "e": "Verbe pouvoir, 3e personne : il pouvait → il peut."
+    },
+    {
+     "t": "Il reste ___ de temps.",
+     "o": [
+      "peu",
+      "peut",
+      "peux"
+     ],
+     "a": 0,
+     "e": "Contraire de « beaucoup » : adverbe peu."
+    },
+    {
+     "t": "Je ne ___ pas venir ce soir.",
+     "o": [
+      "peu",
+      "peut",
+      "peux"
+     ],
+     "a": 2,
+     "e": "Verbe pouvoir, 1re personne : je peux."
+    }
+   ]
+  },
+  {
+   "id": "homo3",
+   "lesson": 1,
+   "title": "Homophones 3 : quel/qu'elle, quand/quant, sans/s'en, n'y, voire…",
+   "items": [
+    {
+     "t": "___ belle surprise !",
+     "o": [
+      "Quel",
+      "Quelle",
+      "Qu'elle"
+     ],
+     "a": 1,
+     "e": "On ne peut pas dire « qu'il belle surprise » ; quel s'accorde avec surprise (féminin) : quelle."
+    },
+    {
+     "t": "Je crois ___ a raison.",
+     "o": [
+      "quel",
+      "quelle",
+      "qu'elle"
+     ],
+     "a": 2,
+     "e": "On peut dire « je crois qu'il a raison » : qu'elle."
+    },
+    {
+     "t": "___ à moi, je reste ici.",
+     "o": [
+      "Quand",
+      "Quant",
+      "Qu'en"
+     ],
+     "a": 1,
+     "e": "« En ce qui concerne moi » : quant à."
+    },
+    {
+     "t": "Appelle-moi ___ tu arrives.",
+     "o": [
+      "quand",
+      "quant",
+      "qu'en"
+     ],
+     "a": 0,
+     "e": "On peut dire « lorsque tu arrives » : quand."
+    },
+    {
+     "t": "___ penses-tu ?",
+     "o": [
+      "Quand",
+      "Quant",
+      "Qu'en"
+     ],
+     "a": 2,
+     "e": "Que + en : « que penses-tu de cela ? » → qu'en."
+    },
+    {
+     "t": "Il est parti ___ dire au revoir.",
+     "o": [
+      "sans",
+      "s'en",
+      "c'en"
+     ],
+     "a": 0,
+     "e": "Contraire de « avec » : sans."
+    },
+    {
+     "t": "Il ___ souvient très bien.",
+     "o": [
+      "sans",
+      "s'en",
+      "c'en"
+     ],
+     "a": 1,
+     "e": "Se + en devant un verbe : « je m'en souviens » → il s'en souvient."
+    },
+    {
+     "t": "Il ___ a plus de pain.",
+     "o": [
+      "ni",
+      "n'y"
+     ],
+     "a": 1,
+     "e": "Négation + y : il n'y a plus."
+    },
+    {
+     "t": "Je veux ___ de temps pour réfléchir.",
+     "o": [
+      "davantage",
+      "d'avantage"
+     ],
+     "a": 0,
+     "e": "Davantage (en un mot) = plus."
+    },
+    {
+     "t": "Je prendrai ___ un thé.",
+     "o": [
+      "plutôt",
+      "plus tôt"
+     ],
+     "a": 0,
+     "e": "« De préférence » : plutôt. « Plus tôt » est le contraire de « plus tard »."
+    },
+    {
+     "t": "Il est ___ arriver à huit heures.",
+     "o": [
+      "censé",
+      "sensé"
+     ],
+     "a": 0,
+     "e": "Censé = supposé. Sensé = qui a du bon sens."
+    },
+    {
+     "t": "C'est difficile, ___ impossible.",
+     "o": [
+      "voir",
+      "voire"
+     ],
+     "a": 1,
+     "e": "Voire = et même."
+    },
+    {
+     "t": "Elle est ___ à partir.",
+     "o": [
+      "près",
+      "prête"
+     ],
+     "a": 1,
+     "e": "Préparée : adjectif prêt, accordé au féminin."
+    },
+    {
+     "t": "Je suis surpris ___ tu dis.",
+     "o": [
+      "parce que",
+      "par ce que"
+     ],
+     "a": 1,
+     "e": "Par + ce que = par la chose que tu dis. Parce que exprime la cause."
+    },
+    {
+     "t": "___ tu fasses, fais-le bien.",
+     "o": [
+      "Quoique",
+      "Quoi que"
+     ],
+     "a": 1,
+     "e": "Quoi que = quelle que soit la chose que. Quoique = bien que."
+    }
+   ]
+  },
+  {
+   "id": "sujet",
+   "lesson": 2,
+   "title": "L'accord sujet-verbe",
+   "items": [
+    {
+     "t": "Les résultats de l'enquête ___ intéressants.",
+     "o": [
+      "est",
+      "sont"
+     ],
+     "a": 1,
+     "e": "Qu'est-ce qui est intéressant ? Les résultats (pluriel), pas l'enquête."
+    },
+    {
+     "t": "C'est moi qui ___ cette lettre.",
+     "o": [
+      "ai écrit",
+      "a écrit"
+     ],
+     "a": 0,
+     "e": "Avec qui, le verbe s'accorde avec l'antécédent moi : j'ai écrit → moi qui ai écrit."
+    },
+    {
+     "t": "C'est toi qui ___ raison.",
+     "o": [
+      "as",
+      "a"
+     ],
+     "a": 0,
+     "e": "Antécédent toi (2e personne) : toi qui as."
+    },
+    {
+     "t": "Je les ___ chaque matin.",
+     "o": [
+      "vois",
+      "voient"
+     ],
+     "a": 0,
+     "e": "Le sujet est je ; les est un complément, il ne commande pas l'accord."
+    },
+    {
+     "t": "Toi et moi ___ prêts.",
+     "o": [
+      "sommes",
+      "êtes",
+      "sont"
+     ],
+     "a": 0,
+     "e": "La 1re personne l'emporte : toi et moi = nous."
+    },
+    {
+     "t": "Toi et lui ___ prêts.",
+     "o": [
+      "sommes",
+      "êtes",
+      "sont"
+     ],
+     "a": 1,
+     "e": "La 2e personne l'emporte sur la 3e : toi et lui = vous."
+    },
+    {
+     "t": "La plupart des élèves ___ venus.",
+     "o": [
+      "est",
+      "sont"
+     ],
+     "a": 1,
+     "e": "Après la plupart, le verbe se met au pluriel."
+    },
+    {
+     "t": "Que ___ les experts ?",
+     "o": [
+      "dit",
+      "disent"
+     ],
+     "a": 1,
+     "e": "Sujet inversé : ce sont les experts qui disent."
+    },
+    {
+     "t": "Chacun de nous ___ ses responsabilités.",
+     "o": [
+      "a",
+      "avons"
+     ],
+     "a": 0,
+     "e": "Le sujet est chacun (singulier)."
+    },
+    {
+     "t": "Le groupe de touristes ___ arrivé.",
+     "o": [
+      "est",
+      "sont"
+     ],
+     "a": 0,
+     "e": "Le sujet est le groupe (singulier)."
+    },
+    {
+     "t": "Les enfants que tu ___ hier sont mes neveux.",
+     "o": [
+      "as vus",
+      "ont vus"
+     ],
+     "a": 0,
+     "e": "Dans la relative, le sujet de « avoir vu » est tu."
+    }
+   ]
+  },
+  {
+   "id": "termin",
+   "lesson": 3,
+   "title": "Les terminaisons -é, -er, -ez, -ais",
+   "items": [
+    {
+     "t": "Il faut ___ avant de partir.",
+     "o": [
+      "manger",
+      "mangé",
+      "mangez"
+     ],
+     "a": 0,
+     "e": "Test : « il faut vendre » → infinitif en -er."
+    },
+    {
+     "t": "Nous avons ___ le travail.",
+     "o": [
+      "terminer",
+      "terminé"
+     ],
+     "a": 1,
+     "e": "Test : « nous avons vendu » → participe en -é."
+    },
+    {
+     "t": "Je vais ___ mes parents.",
+     "o": [
+      "appeler",
+      "appelé"
+     ],
+     "a": 0,
+     "e": "Test : « je vais vendre » → infinitif."
+    },
+    {
+     "t": "C'est ___ !",
+     "o": [
+      "terminer",
+      "terminé"
+     ],
+     "a": 1,
+     "e": "Test : « c'est vendu » → participe."
+    },
+    {
+     "t": "Il a commencé à ___.",
+     "o": [
+      "travailler",
+      "travaillé"
+     ],
+     "a": 0,
+     "e": "Après une préposition (à, de, pour, sans), toujours l'infinitif."
+    },
+    {
+     "t": "Vous allez ___ la réponse.",
+     "o": [
+      "trouver",
+      "trouvé",
+      "trouvez"
+     ],
+     "a": 0,
+     "e": "Test : « vous allez vendre » → infinitif."
+    },
+    {
+     "t": "Vous ___ la réponse dans le livre.",
+     "o": [
+      "trouver",
+      "trouvé",
+      "trouvez"
+     ],
+     "a": 2,
+     "e": "Verbe conjugué au présent avec vous : -ez."
+    },
+    {
+     "t": "Hier, je ___ dans le parc quand il a plu.",
+     "o": [
+      "marchais",
+      "marché",
+      "marcher"
+     ],
+     "a": 0,
+     "e": "Test : « je vendais » → imparfait -ais."
+    },
+    {
+     "t": "Elle est ___ se reposer.",
+     "o": [
+      "allée",
+      "aller",
+      "allé"
+     ],
+     "a": 0,
+     "e": "Test : « elle est vendue » → participe ; avec être, accord au féminin."
+    },
+    {
+     "t": "Sans ___, il est parti.",
+     "o": [
+      "hésiter",
+      "hésité"
+     ],
+     "a": 0,
+     "e": "Après sans : infinitif."
+    },
+    {
+     "t": "Le dossier ___ hier est complet.",
+     "o": [
+      "envoyé",
+      "envoyer"
+     ],
+     "a": 0,
+     "e": "Test : « le dossier vendu » → participe."
+    },
+    {
+     "t": "Il doit ___ ce soir.",
+     "o": [
+      "téléphoner",
+      "téléphoné"
+     ],
+     "a": 0,
+     "e": "Après un verbe conjugué (autre qu'avoir ou être) : infinitif."
+    }
+   ]
+  },
+  {
+   "id": "pp1",
+   "lesson": 4,
+   "title": "Le participe passé avec être et avoir",
+   "items": [
+    {
+     "t": "Elles sont ___ tôt.",
+     "o": [
+      "parti",
+      "partis",
+      "parties"
+     ],
+     "a": 2,
+     "e": "Avec être : accord avec le sujet elles (féminin pluriel)."
+    },
+    {
+     "t": "Elle a ___ une pomme.",
+     "o": [
+      "mangé",
+      "mangée"
+     ],
+     "a": 0,
+     "e": "Avec avoir : COD « une pomme » placé après → pas d'accord."
+    },
+    {
+     "t": "La pomme qu'elle a ___ était sucrée.",
+     "o": [
+      "mangé",
+      "mangée"
+     ],
+     "a": 1,
+     "e": "COD qu' (= la pomme) placé avant → accord au féminin."
+    },
+    {
+     "t": "Ces lettres, je les ai ___ hier.",
+     "o": [
+      "écrit",
+      "écrits",
+      "écrites"
+     ],
+     "a": 2,
+     "e": "COD les (= les lettres) placé avant → féminin pluriel."
+    },
+    {
+     "t": "Elles ont beaucoup ___.",
+     "o": [
+      "ri",
+      "ries"
+     ],
+     "a": 0,
+     "e": "Avec avoir, jamais d'accord avec le sujet. Pas de COD : invariable."
+    },
+    {
+     "t": "Quelles fautes as-tu ___ ?",
+     "o": [
+      "fait",
+      "faites"
+     ],
+     "a": 1,
+     "e": "Interrogation : le COD « quelles fautes » est placé avant."
+    },
+    {
+     "t": "Des pommes, j'en ai ___ trois.",
+     "o": [
+      "mangé",
+      "mangées"
+     ],
+     "a": 0,
+     "e": "Avec en, pas d'accord."
+    },
+    {
+     "t": "Les efforts qu'il a ___ ont été énormes.",
+     "o": [
+      "fallu",
+      "fallus"
+     ],
+     "a": 0,
+     "e": "Falloir est impersonnel : participe toujours invariable."
+    },
+    {
+     "t": "Les trois heures qu'il a ___ ne suffisent pas.",
+     "o": [
+      "dormi",
+      "dormies"
+     ],
+     "a": 0,
+     "e": "Complément de mesure, pas un COD : invariable."
+    },
+    {
+     "t": "Les maisons ont été ___ en 1990.",
+     "o": [
+      "construit",
+      "construites"
+     ],
+     "a": 1,
+     "e": "Avec être (ont été), accord avec le sujet les maisons."
+    },
+    {
+     "t": "Les fleurs que tu m'as ___ sont magnifiques.",
+     "o": [
+      "offert",
+      "offertes"
+     ],
+     "a": 1,
+     "e": "COD que (= les fleurs) placé avant."
+    },
+    {
+     "t": "Les livres que j'ai ___ étaient passionnants.",
+     "o": [
+      "lu",
+      "lus"
+     ],
+     "a": 1,
+     "e": "COD que (= les livres) placé avant → masculin pluriel."
+    }
+   ]
+  },
+  {
+   "id": "pp2",
+   "lesson": 4,
+   "title": "Participe passé : pronominaux et cas particuliers",
+   "items": [
+    {
+     "t": "Elle s'est ___ en tombant.",
+     "o": [
+      "blessé",
+      "blessée"
+     ],
+     "a": 1,
+     "e": "Elle a blessé qui ? se (elle-même), placé avant → accord."
+    },
+    {
+     "t": "Elle s'est ___ la main.",
+     "o": [
+      "coupé",
+      "coupée"
+     ],
+     "a": 0,
+     "e": "Elle a coupé quoi ? la main, placé après → pas d'accord."
+    },
+    {
+     "t": "Ils se sont ___ hier soir.",
+     "o": [
+      "parlé",
+      "parlés"
+     ],
+     "a": 0,
+     "e": "On parle à quelqu'un : se est complément indirect → invariable."
+    },
+    {
+     "t": "Elles se sont ___ de leur enfance.",
+     "o": [
+      "souvenu",
+      "souvenues"
+     ],
+     "a": 1,
+     "e": "Se souvenir est essentiellement pronominal : accord avec le sujet."
+    },
+    {
+     "t": "Ils se sont ___ des cadeaux.",
+     "o": [
+      "offert",
+      "offerts"
+     ],
+     "a": 0,
+     "e": "Ils ont offert quoi ? des cadeaux, après → pas d'accord (se = à eux-mêmes)."
+    },
+    {
+     "t": "Les cadeaux qu'ils se sont ___ étaient superbes.",
+     "o": [
+      "offert",
+      "offerts"
+     ],
+     "a": 1,
+     "e": "COD qu' (= les cadeaux) placé avant → accord."
+    },
+    {
+     "t": "Elles se sont ___ pendant des années.",
+     "o": [
+      "succédé",
+      "succédées"
+     ],
+     "a": 0,
+     "e": "On succède à quelqu'un : complément indirect → invariable."
+    },
+    {
+     "t": "Les musiciennes que j'ai ___ jouer étaient excellentes.",
+     "o": [
+      "entendu",
+      "entendues"
+     ],
+     "a": 1,
+     "e": "Ce sont les musiciennes qui jouent → accord."
+    },
+    {
+     "t": "Les morceaux que j'ai ___ jouer étaient beaux.",
+     "o": [
+      "entendu",
+      "entendus"
+     ],
+     "a": 0,
+     "e": "Les morceaux ne jouent pas, ils sont joués → pas d'accord."
+    },
+    {
+     "t": "Elle s'est ___ couper les cheveux.",
+     "o": [
+      "fait",
+      "faite"
+     ],
+     "a": 0,
+     "e": "Fait suivi d'un infinitif est toujours invariable."
+    },
+    {
+     "t": "___ les documents demandés.",
+     "o": [
+      "Ci-joint",
+      "Ci-joints"
+     ],
+     "a": 0,
+     "e": "Placé en tête de phrase, ci-joint est invariable."
+    },
+    {
+     "t": "___ les circonstances, la réunion est reportée.",
+     "o": [
+      "Vu",
+      "Vues"
+     ],
+     "a": 0,
+     "e": "Placé avant le nom, vu est une préposition invariable."
+    }
+   ]
+  },
+  {
+   "id": "ppres",
+   "lesson": 3,
+   "title": "Participe présent ou adjectif verbal",
+   "items": [
+    {
+     "t": "C'est un argument ___.",
+     "o": [
+      "convainquant",
+      "convaincant"
+     ],
+     "a": 1,
+     "e": "Qualité de l'argument : adjectif convaincant."
+    },
+    {
+     "t": "En ___ ses amis, il a gagné.",
+     "o": [
+      "convainquant",
+      "convaincant"
+     ],
+     "a": 0,
+     "e": "Action (gérondif) : participe convainquant."
+    },
+    {
+     "t": "Ce travail est ___.",
+     "o": [
+      "fatiguant",
+      "fatigant"
+     ],
+     "a": 1,
+     "e": "Qualité : adjectif fatigant."
+    },
+    {
+     "t": "Les jours ___ l'examen sont stressants.",
+     "o": [
+      "précédant",
+      "précédents"
+     ],
+     "a": 0,
+     "e": "Suivi d'un complément (qui précèdent l'examen) : participe."
+    },
+    {
+     "t": "Le mois ___, il a plu.",
+     "o": [
+      "précédant",
+      "précédent"
+     ],
+     "a": 1,
+     "e": "Qualité : adjectif précédent."
+    },
+    {
+     "t": "Des élèves ___ leurs devoirs.",
+     "o": [
+      "négligeant",
+      "négligents"
+     ],
+     "a": 0,
+     "e": "Qui négligent leurs devoirs : participe, invariable."
+    },
+    {
+     "t": "Le personnel ___ est en grève.",
+     "o": [
+      "naviguant",
+      "navigant"
+     ],
+     "a": 1,
+     "e": "Adjectif : navigant."
+    },
+    {
+     "t": "Une somme ___ à mille euros.",
+     "o": [
+      "équivalant",
+      "équivalente"
+     ],
+     "a": 0,
+     "e": "Suivi de « à mille euros » (qui équivaut) : participe équivalant."
+    },
+    {
+     "t": "Ce sont des résultats très ___.",
+     "o": [
+      "différant",
+      "différents"
+     ],
+     "a": 1,
+     "e": "Qualité : adjectif différent, accordé."
+    }
+   ]
+  },
+  {
+   "id": "gn",
+   "lesson": 5,
+   "title": "Groupe nominal : pluriels, couleurs, nombres",
+   "items": [
+    {
+     "t": "des ___ (cheval)",
+     "o": [
+      "chevals",
+      "chevaux"
+     ],
+     "a": 1,
+     "e": "Les noms en -al font -aux."
+    },
+    {
+     "t": "des ___ (festival)",
+     "o": [
+      "festivals",
+      "festivaux"
+     ],
+     "a": 0,
+     "e": "Exception : bals, carnavals, chacals, festivals, récitals, régals."
+    },
+    {
+     "t": "des ___ (genou)",
+     "o": [
+      "genous",
+      "genoux"
+     ],
+     "a": 1,
+     "e": "Un des 7 noms en -ou qui prennent x : bijoux, cailloux, choux, genoux, hiboux, joujoux, poux."
+    },
+    {
+     "t": "des ___ (pneu)",
+     "o": [
+      "pneus",
+      "pneux"
+     ],
+     "a": 0,
+     "e": "Exception : bleus, pneus, émeus, landaus, sarraus."
+    },
+    {
+     "t": "des ___ (travail)",
+     "o": [
+      "travails",
+      "travaux"
+     ],
+     "a": 1,
+     "e": "Travail fait travaux."
+    },
+    {
+     "t": "des yeux ___",
+     "o": [
+      "marron",
+      "marrons"
+     ],
+     "a": 0,
+     "e": "Nom employé comme couleur : invariable."
+    },
+    {
+     "t": "des robes ___",
+     "o": [
+      "vert",
+      "vertes"
+     ],
+     "a": 1,
+     "e": "Adjectif de couleur simple : accord."
+    },
+    {
+     "t": "des pulls ___",
+     "o": [
+      "bleu clair",
+      "bleus clairs"
+     ],
+     "a": 0,
+     "e": "Couleur composée : invariable."
+    },
+    {
+     "t": "des fleurs ___",
+     "o": [
+      "rose",
+      "roses"
+     ],
+     "a": 1,
+     "e": "Rose fait partie des exceptions qui s'accordent (rose, mauve, pourpre, fauve, écarlate, incarnat)."
+    },
+    {
+     "t": "___ euros (80)",
+     "o": [
+      "quatre-vingt",
+      "quatre-vingts"
+     ],
+     "a": 1,
+     "e": "Vingt multiplié et non suivi d'un autre nombre prend un s."
+    },
+    {
+     "t": "___ dix euros (210)",
+     "o": [
+      "deux cent",
+      "deux cents"
+     ],
+     "a": 0,
+     "e": "Cent suivi d'un autre nombre : pas de s."
+    },
+    {
+     "t": "trois ___ habitants",
+     "o": [
+      "mille",
+      "milles"
+     ],
+     "a": 0,
+     "e": "Mille est toujours invariable."
+    },
+    {
+     "t": "deux ___ d'habitants",
+     "o": [
+      "million",
+      "millions"
+     ],
+     "a": 1,
+     "e": "Million est un nom : il s'accorde."
+    },
+    {
+     "t": "des ___",
+     "o": [
+      "choux-fleurs",
+      "chou-fleurs"
+     ],
+     "a": 0,
+     "e": "Deux noms sur le même plan : les deux s'accordent."
+    },
+    {
+     "t": "des ___",
+     "o": [
+      "tires-bouchons",
+      "tire-bouchons"
+     ],
+     "a": 1,
+     "e": "Verbe + nom : le verbe reste invariable."
+    }
+   ]
+  },
+  {
+   "id": "tout",
+   "lesson": 5,
+   "title": "Tout, même, quelque et le genre des noms",
+   "items": [
+    {
+     "t": "___ les jours, il court.",
+     "o": [
+      "Tout",
+      "Tous"
+     ],
+     "a": 1,
+     "e": "Déterminant devant un nom masculin pluriel : tous."
+    },
+    {
+     "t": "Elle est ___ étonnée.",
+     "o": [
+      "tout",
+      "toute"
+     ],
+     "a": 0,
+     "e": "Adverbe devant un adjectif féminin commençant par une voyelle : invariable."
+    },
+    {
+     "t": "Elle est ___ contente.",
+     "o": [
+      "tout",
+      "toute"
+     ],
+     "a": 1,
+     "e": "Devant un adjectif féminin commençant par une consonne, tout s'accorde."
+    },
+    {
+     "t": "Elles sont ___ honteuses.",
+     "o": [
+      "tout",
+      "toutes"
+     ],
+     "a": 1,
+     "e": "Devant un h aspiré, tout s'accorde aussi."
+    },
+    {
+     "t": "Ils l'ont fait eux-___.",
+     "o": [
+      "même",
+      "mêmes"
+     ],
+     "a": 1,
+     "e": "Après un pronom pluriel : mêmes, avec trait d'union."
+    },
+    {
+     "t": "___ les enfants le savent.",
+     "o": [
+      "Même",
+      "Mêmes"
+     ],
+     "a": 0,
+     "e": "Adverbe (= y compris) : invariable."
+    },
+    {
+     "t": "J'ai invité ___ amis.",
+     "o": [
+      "quelque",
+      "quelques"
+     ],
+     "a": 1,
+     "e": "Devant un nom pluriel : quelques."
+    },
+    {
+     "t": "___ soient tes raisons, je t'écoute.",
+     "o": [
+      "Quelque",
+      "Quelles que",
+      "Quels que"
+     ],
+     "a": 1,
+     "e": "Quel que + être s'accorde avec le sujet raisons (féminin pluriel)."
+    },
+    {
+     "t": "___ oasis",
+     "o": [
+      "un",
+      "une"
+     ],
+     "a": 1,
+     "e": "Oasis est féminin."
+    },
+    {
+     "t": "___ pétale",
+     "o": [
+      "un",
+      "une"
+     ],
+     "a": 0,
+     "e": "Pétale est masculin."
+    },
+    {
+     "t": "___ espèce de livre",
+     "o": [
+      "un",
+      "une"
+     ],
+     "a": 1,
+     "e": "Espèce est féminin, même devant un nom masculin."
+    },
+    {
+     "t": "___ astérisque",
+     "o": [
+      "un",
+      "une"
+     ],
+     "a": 0,
+     "e": "Astérisque est masculin."
+    }
+   ]
+  },
+  {
+   "id": "conj1",
+   "lesson": 6,
+   "title": "Futur, conditionnel, si et impératif",
+   "items": [
+    {
+     "t": "Demain, je ___ à huit heures.",
+     "o": [
+      "partirai",
+      "partirais"
+     ],
+     "a": 0,
+     "e": "Passez à « il » : il partira → futur -rai."
+    },
+    {
+     "t": "Si j'étais riche, je ___ partout.",
+     "o": [
+      "voyagerai",
+      "voyagerais"
+     ],
+     "a": 1,
+     "e": "Si + imparfait → conditionnel."
+    },
+    {
+     "t": "Je ___ un café, s'il vous plaît.",
+     "o": [
+      "voudrai",
+      "voudrais"
+     ],
+     "a": 1,
+     "e": "Conditionnel de politesse : il voudrait."
+    },
+    {
+     "t": "Si j'___ su, je serais venu.",
+     "o": [
+      "aurais",
+      "avais"
+     ],
+     "a": 1,
+     "e": "Jamais de conditionnel après si : si + plus-que-parfait."
+    },
+    {
+     "t": "Si tu viens, je ___ content.",
+     "o": [
+      "serai",
+      "serais"
+     ],
+     "a": 0,
+     "e": "Si + présent → futur."
+    },
+    {
+     "t": "S'il avait plu, nous ___ restés.",
+     "o": [
+      "serions",
+      "serons"
+     ],
+     "a": 0,
+     "e": "Si + plus-que-parfait → conditionnel passé."
+    },
+    {
+     "t": "___ ta chambre !",
+     "o": [
+      "Range",
+      "Ranges"
+     ],
+     "a": 0,
+     "e": "Impératif des verbes en -er : pas de s à la 2e personne."
+    },
+    {
+     "t": "___-y !",
+     "o": [
+      "Va",
+      "Vas"
+     ],
+     "a": 1,
+     "e": "Devant y et en, on ajoute un s : vas-y."
+    },
+    {
+     "t": "___ attention !",
+     "o": [
+      "Fait",
+      "Fais"
+     ],
+     "a": 1,
+     "e": "Impératif de faire : fais."
+    },
+    {
+     "t": "Vous ___ ce que vous voulez.",
+     "o": [
+      "faites",
+      "faisez"
+     ],
+     "a": 0,
+     "e": "Vous faites, vous dites (formes irrégulières)."
+    },
+    {
+     "t": "Nous ___ demain.",
+     "o": [
+      "commencons",
+      "commençons"
+     ],
+     "a": 1,
+     "e": "Cédille devant a et o pour garder le son [s]."
+    },
+    {
+     "t": "Il ___ son chien.",
+     "o": [
+      "appelle",
+      "appèle"
+     ],
+     "a": 0,
+     "e": "Appeler double le l devant un e muet : il appelle."
+    }
+   ]
+  },
+  {
+   "id": "conj2",
+   "lesson": 6,
+   "title": "Subjonctif, indicatif et passé simple",
+   "items": [
+    {
+     "t": "Bien qu'il ___ tard, nous continuons.",
+     "o": [
+      "est",
+      "soit"
+     ],
+     "a": 1,
+     "e": "Bien que + subjonctif."
+    },
+    {
+     "t": "Après qu'il ___ parti, nous avons rangé.",
+     "o": [
+      "est",
+      "soit"
+     ],
+     "a": 0,
+     "e": "Après que + indicatif (le fait est réalisé)."
+    },
+    {
+     "t": "Avant qu'il ne ___, dis-lui au revoir.",
+     "o": [
+      "part",
+      "parte"
+     ],
+     "a": 1,
+     "e": "Avant que + subjonctif."
+    },
+    {
+     "t": "Il faut que tu ___ confiance.",
+     "o": [
+      "ais",
+      "aies",
+      "ait"
+     ],
+     "a": 1,
+     "e": "Subjonctif d'avoir : que tu aies."
+    },
+    {
+     "t": "Je ne pense pas qu'il ___.",
+     "o": [
+      "viendra",
+      "vienne"
+     ],
+     "a": 1,
+     "e": "Opinion à la forme négative → subjonctif."
+    },
+    {
+     "t": "Je pense qu'il ___.",
+     "o": [
+      "viendra",
+      "vienne"
+     ],
+     "a": 0,
+     "e": "Opinion à la forme affirmative → indicatif."
+    },
+    {
+     "t": "Il faut que nous ___ ce problème.",
+     "o": [
+      "voyons",
+      "voyions"
+     ],
+     "a": 1,
+     "e": "Subjonctif : que nous voyions (y puis i)."
+    },
+    {
+     "t": "Hier, il ___ le train de 8 heures.",
+     "o": [
+      "prit",
+      "pris"
+     ],
+     "a": 0,
+     "e": "Sans auxiliaire : passé simple (il vendit) → prit."
+    },
+    {
+     "t": "Il a ___ le train de 8 heures.",
+     "o": [
+      "prit",
+      "pris"
+     ],
+     "a": 1,
+     "e": "Avec l'auxiliaire avoir : participe passé pris."
+    },
+    {
+     "t": "Passé simple : je ___ la porte et sortis.",
+     "o": [
+      "ouvris",
+      "ouvrai"
+     ],
+     "a": 0,
+     "e": "Ouvrir se conjugue comme un verbe en -i au passé simple : j'ouvris."
+    },
+    {
+     "t": "Passé simple : je ___ toute la soirée.",
+     "o": [
+      "chantai",
+      "chantais"
+     ],
+     "a": 0,
+     "e": "Passé simple des verbes en -er : -ai, sans s (chantais est l'imparfait)."
+    }
+   ]
+  },
+  {
+   "id": "erreurs",
+   "lesson": 8,
+   "title": "Erreurs courantes et formules",
+   "items": [
+    {
+     "t": "___ la pluie, nous sortons.",
+     "o": [
+      "Malgré",
+      "Malgré que"
+     ],
+     "a": 0,
+     "e": "Malgré s'emploie devant un nom."
+    },
+    {
+     "t": "___ il pleuve, nous sortons.",
+     "o": [
+      "Malgré qu'",
+      "Bien qu'"
+     ],
+     "a": 1,
+     "e": "« Malgré que » est incorrect : bien que."
+    },
+    {
+     "t": "Il faut ___ ce problème.",
+     "o": [
+      "pallier à",
+      "pallier"
+     ],
+     "a": 1,
+     "e": "Pallier est transitif direct : pallier un problème."
+    },
+    {
+     "t": "Je me rappelle ___.",
+     "o": [
+      "de cette histoire",
+      "cette histoire"
+     ],
+     "a": 1,
+     "e": "Se rappeler quelque chose (mais se souvenir de quelque chose)."
+    },
+    {
+     "t": "Je vais ___ coiffeur.",
+     "o": [
+      "au",
+      "chez le"
+     ],
+     "a": 1,
+     "e": "Chez devant une personne, à devant un lieu."
+    },
+    {
+     "t": "Je vous ___ gré de me répondre rapidement.",
+     "o": [
+      "serais",
+      "saurais"
+     ],
+     "a": 1,
+     "e": "Expression savoir gré : je vous saurais gré."
+    },
+    {
+     "t": "___ soit la solution, il faut agir.",
+     "o": [
+      "Quelque",
+      "Quelle que"
+     ],
+     "a": 1,
+     "e": "Quel que (en deux mots) + être, accordé avec solution."
+    },
+    {
+     "t": "___ votre réponse, je vous prie d'agréer…",
+     "o": [
+      "En attendant",
+      "Dans l'attente de"
+     ],
+     "a": 1,
+     "e": "Le gérondif aurait pour sujet le destinataire : incorrect."
+    },
+    {
+     "t": "Je ___ aide volontiers.",
+     "o": [
+      "lui",
+      "l'"
+     ],
+     "a": 1,
+     "e": "Aider quelqu'un (COD) : je l'aide."
+    },
+    {
+     "t": "Je ___ ai demandé de venir.",
+     "o": [
+      "l'",
+      "lui"
+     ],
+     "a": 1,
+     "e": "Demander à quelqu'un (COI) : je lui ai demandé."
+    },
+    {
+     "t": "___ notre conversation, je vous envoie le dossier.",
+     "o": [
+      "Suite à",
+      "À la suite de"
+     ],
+     "a": 1,
+     "e": "« Suite à » est critiqué ; préférez à la suite de."
+    },
+    {
+     "t": "___, beaucoup de gens travaillent à distance.",
+     "o": [
+      "Au jour d'aujourd'hui",
+      "Aujourd'hui"
+     ],
+     "a": 1,
+     "e": "« Au jour d'aujourd'hui » est un pléonasme : aujourd'hui suffit."
+    }
+   ]
+  }
+ ],
+ "dictees": [
+  {
+   "id": "dictee1",
+   "title": "Dictée 1 : la conférence",
+   "parts": [
+    "Hier, les étudiants qui ",
+    [
+     "était",
+     "étaient",
+     "Le sujet est qui, mis pour les étudiants : pluriel."
+    ],
+    " ",
+    [
+     "venu",
+     "venus",
+     "Auxiliaire être : accord avec le sujet (les étudiants)."
+    ],
+    " assister ",
+    [
+     "a",
+     "à",
+     "Préposition : on ne peut pas dire « avait »."
+    ],
+    " la conférence ",
+    [
+     "on",
+     "ont",
+     "Verbe avoir : « avaient été surpris »."
+    ],
+    " été surpris par ce que l'intervenant ",
+    [
+     "leurs",
+     "leur",
+     "Devant un verbe, leur est un pronom invariable."
+    ],
+    " a expliqué. Ils se sont ",
+    [
+     "posés",
+     "posé",
+     "COD « beaucoup de questions » placé après : pas d'accord."
+    ],
+    " beaucoup de questions, et certains d'entre eux ",
+    [
+     "on",
+     "ont",
+     "Verbe avoir."
+    ],
+    " même demandé des précisions. ",
+    [
+     "Malgré qu'il",
+     "Bien qu'il",
+     "« Malgré que » est incorrect."
+    ],
+    " soit fatigué, le professeur a ",
+    [
+     "prit",
+     "pris",
+     "Participe passé de prendre après avoir."
+    ],
+    " le temps de répondre ",
+    [
+     "a",
+     "à",
+     "Préposition."
+    ],
+    " chacun. Les explications qu'il a ",
+    [
+     "donné",
+     "données",
+     "COD qu' (= les explications) placé avant."
+    ],
+    " étaient claires, ",
+    [
+     "voir",
+     "voire",
+     "Voire = et même."
+    ],
+    " passionnantes. ",
+    [
+     "Quand a",
+     "Quant à",
+     "« En ce qui concerne » : quant à."
+    ],
+    " moi, je pense que cette conférence était la plus intéressante que nous ayons ",
+    [
+     "eu",
+     "eue",
+     "COD que (= la conférence) placé avant."
+    ],
+    " cette année."
+   ]
+  },
+  {
+   "id": "dictee2",
+   "title": "Dictée 2 : les vacances",
+   "parts": [
+    "Les vacances que nous avons ",
+    [
+     "passé",
+     "passées",
+     "COD que (= les vacances) placé avant : féminin pluriel."
+    ],
+    " en Bretagne ",
+    [
+     "était",
+     "étaient",
+     "Le sujet est les vacances : pluriel."
+    ],
+    " magnifiques. Chaque matin, on allait se ",
+    [
+     "promené",
+     "promener",
+     "Après un verbe conjugué : infinitif (« aller se vendre »)."
+    ],
+    " sur la plage, et les enfants ramassaient des coquillages qu'ils mettaient dans leurs seaux. Le soir, nous dînions dans un petit restaurant ",
+    [
+     "ou",
+     "où",
+     "Idée de lieu : où."
+    ],
+    " le patron nous accueillait toujours avec le sourire. Quand nous sommes repartis, les enfants ",
+    [
+     "était",
+     "étaient",
+     "Sujet pluriel : les enfants."
+    ],
+    " tristes ; ils auraient voulu ",
+    [
+     "resté",
+     "rester",
+     "Après vouloir : infinitif (« voulu vendre »)."
+    ],
+    " plus longtemps. L'année prochaine, si nous ",
+    [
+     "pourrons",
+     "pouvons",
+     "Jamais de futur après si : si + présent."
+    ],
+    ", nous y retournerons."
+   ]
+  },
+  {
+   "id": "dictee3",
+   "title": "Dictée 3 : le courriel",
+   "parts": [
+    "Madame, ",
+    [
+     "Suite à",
+     "À la suite de",
+     "« Suite à » est critiqué dans un écrit soigné."
+    ],
+    " notre entretien de mardi, ",
+    [
+     "ou",
+     "où",
+     "Idée de moment : où (« le jour où »)."
+    ],
+    " nous avons évoqué votre projet, je vous ",
+    [
+     "envoi",
+     "envoie",
+     "Verbe envoyer au présent : j'envoie, tu envoies, il envoie (le y devient i devant un e muet). « Envoi » est le nom."
+    ],
+    " ",
+    [
+     "ci-joints",
+     "ci-joint",
+     "Placé avant le nom, ci-joint est invariable."
+    ],
+    " les documents que vous m'avez ",
+    [
+     "demandé",
+     "demandés",
+     "COD que (= les documents) placé avant."
+    ],
+    ". Je vous ",
+    [
+     "serais",
+     "saurais",
+     "Expression savoir gré."
+    ],
+    " gré de bien vouloir me confirmer leur bonne réception. Je reste à votre disposition pour tout complément d'information, et je pourrai vous rencontrer de nouveau si vous le souhaitez. Dans l'attente de votre réponse, je vous prie d'agréer, Madame, l'expression de mes salutations distinguées."
+   ]
+  }
+ ]
+}
