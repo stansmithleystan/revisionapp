@@ -9,12 +9,12 @@
     {
       "after": "Vocabulaire",
       "name": "Vocabulaire en plus",
-      "html": "<h3>Racines et retour au pays</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>jibinaade</td><td>naître</td></tr><tr><td>mawnude</td><td>grandir</td></tr><tr><td>leydi</td><td>le pays, la terre</td></tr><tr><td>wuro</td><td>le village</td></tr><tr><td>artude</td><td>revenir</td></tr><tr><td>yejjitude</td><td>oublier</td></tr><tr><td>Mi yejjitaa on</td><td>Je ne vous oublierai pas</td></tr><tr><td>dokke</td><td>les cadeaux</td></tr><tr><td>Ndey ngar-ataa ?</td><td>Quand reviendras-tu ?</td></tr></tbody></table>"
+      "html": "<h3>Racines et retour au pays</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>jibinaade</td><td>naître</td></tr><tr><td>mawnude</td><td>grandir</td></tr><tr><td>leydi</td><td>le pays, la terre</td></tr><tr><td>wuro</td><td>le village</td></tr><tr><td>artude</td><td>revenir</td></tr><tr><td>yejjitude</td><td>oublier</td></tr><tr><td>Mi yejjitataa on</td><td>Je ne vous oublierai pas</td></tr><tr><td>dokke</td><td>les cadeaux</td></tr><tr><td>Ndey ngartataa ?</td><td>Quand reviendras-tu ?</td></tr></tbody></table>"
     },
     {
       "after": "Phrases utiles",
       "name": "Dialogues",
-      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : rencontrer la grand-mère</h3><div class='box model'><p><strong>Maama :</strong> <em>Jam waali, ɓiɗɗo am ! A arii !</em></p><p><strong>Stan :</strong> <em>Jam tan, Maama. Hiɗon e jam ?</em></p><p><strong>Maama :</strong> <em>Mido e jam. Haa, hiɗa haalude pulaar !</em></p><p><strong>Stan :</strong> <em>Seeɗa seeɗa. Mi janngii e Pari.</em></p><p><strong>Maama :</strong> <em>Mi weltiike no feewi ! Alla yo hokku barke.</em></p><p><strong>Stan :</strong> <em>Aamiin. On jaraama, Maama.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La grand-mère : Bonjour, mon enfant ! Tu es venu ! · Stan : Ça va, Grand-mère. Vous allez bien ? · La grand-mère : Je vais bien. Oh, tu parles pulaar ! · Stan : Petit à petit. Je l'ai appris à Paris. · La grand-mère : Je suis très contente ! Que Dieu te bénisse. · Stan : Amen. Merci à vous, Grand-mère.</p></details><h3>Dialogue 2 : le départ</h3><div class='box model'><p><strong>Baaba Demba :</strong> <em>Ko jaŋngo njah-ataa ?</em></p><p><strong>Stan :</strong> <em>Eey, ko jaŋngo mi yahata Pari.</em></p><p><strong>Baaba Demba :</strong> <em>Wota yejjit en ! Ndey ngar-ataa ?</em></p><p><strong>Stan :</strong> <em>Mi yejjitaa on. Mi artat hitaande garoore, so Alla jaɓii.</em></p><p><strong>Baaba Demba :</strong> <em>Alla yo hokku jam. Salminam ɓesngu maa.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba : C'est demain que tu pars ? · Stan : Oui, c'est demain que je pars pour Paris. · Papa Demba : Ne nous oublie pas ! Quand reviendras-tu ? · Stan : Je ne vous oublierai pas. Je reviendrai l'année prochaine, si Dieu le veut. · Papa Demba : Que Dieu te donne la paix. Salue ta famille pour moi.</p></details>"
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : rencontrer la grand-mère</h3><div class='box model'><p><strong>Maama :</strong> <em>Jam waali, ɓiɗɗo am ! A arii !</em></p><p><strong>Stan :</strong> <em>Jam tan, Maama. Hiɗon e jam ?</em></p><p><strong>Maama :</strong> <em>Mido e jam. Haa, hiɗa haalude pulaar !</em></p><p><strong>Stan :</strong> <em>Seeɗa seeɗa. Mi janngii e Pari.</em></p><p><strong>Maama :</strong> <em>Mi weltiike no feewi ! Alla yo hokku barke.</em></p><p><strong>Stan :</strong> <em>Aamiin. On jaraama, Maama.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La grand-mère : Bonjour, mon enfant ! Tu es venu ! · Stan : Ça va, Grand-mère. Vous allez bien ? · La grand-mère : Je vais bien. Oh, tu parles pulaar ! · Stan : Petit à petit. Je l'ai appris à Paris. · La grand-mère : Je suis très contente ! Que Dieu te bénisse. · Stan : Amen. Merci à vous, Grand-mère.</p></details><h3>Dialogue 2 : le départ</h3><div class='box model'><p><strong>Baaba Demba :</strong> <em>Ko jaŋngo njahataa ?</em></p><p><strong>Stan :</strong> <em>Eey, ko jaŋngo mi yahata Pari.</em></p><p><strong>Baaba Demba :</strong> <em>Wota yejjit en ! Ndey ngartataa ?</em></p><p><strong>Stan :</strong> <em>Mi yejjitataa on. Mi artat hitaande garoore, so Alla jaɓii.</em></p><p><strong>Baaba Demba :</strong> <em>Alla yo hokku jam. Salminam ɓesngu maa.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba : C'est demain que tu pars ? · Stan : Oui, c'est demain que je pars pour Paris. · Papa Demba : Ne nous oublie pas ! Quand reviendras-tu ? · Stan : Je ne vous oublierai pas. Je reviendrai l'année prochaine, si Dieu le veut. · Papa Demba : Que Dieu te donne la paix. Salue ta famille pour moi.</p></details>"
     },
     {
       "after": "Dialogues",
@@ -35,14 +35,14 @@
     ["On jaraama no feewi", "Merci beaucoup à vous"],
     ["Haa jaŋngo, so Alla jaɓii", "À demain, si Dieu le veut"],
     ["leydi", "le pays, la terre"],
-    ["Mi yejjitaa on", "Je ne vous oublierai pas"],
+    ["Mi yejjitataa on", "Je ne vous oublierai pas"],
     ["Wota yejjit en !", "Ne nous oublie pas !"],
     ["dokke", "les cadeaux"],
-    ["Ndey ngar-ataa ?", "Quand reviendras-tu ?"],
+    ["Ndey ngartataa ?", "Quand reviendras-tu ?"],
     ["Mi artat hitaande garoore", "Je reviendrai l'année prochaine"],
     ["Mi janngii e Pari", "Je l'ai appris à Paris"],
     ["balɗe", "jours"],
-    ["Ko jaŋngo njah-ataa ?", "C'est demain que tu pars ?"]
+    ["Ko jaŋngo njahataa ?", "C'est demain que tu pars ?"]
   ],
   "ex": [
     {
@@ -61,7 +61,7 @@
       "items": [
         {"k": "s", "p": "Vraiment ?", "a": ["Ko goonga ?"]},
         {"k": "s", "p": "Merci beaucoup à vous.", "a": ["On jaraama no feewi."]},
-        {"k": "s", "p": "Je ne vous oublierai pas.", "a": ["Mi yejjitaa on."]},
+        {"k": "s", "p": "Je ne vous oublierai pas.", "a": ["Mi yejjitataa on."]},
         {"k": "s", "p": "Je reviendrai l'année prochaine, si Dieu le veut.", "a": ["Mi artat hitaande garoore, so Alla jaɓii."]},
         {"k": "s", "p": "Que Dieu te bénisse.", "a": ["Alla yo hokku barke."]},
         {"k": "s", "p": "Salue ta famille pour moi.", "a": ["Salminam ɓesngu maa."]}
@@ -80,8 +80,8 @@
     {
       "t": "Remets le dialogue du départ dans l'ordre.",
       "order": [
-        "a. Wota yejjit en ! Ndey ngar-ataa ?",
-        "b. Ko jaŋngo njah-ataa ?",
+        "a. Wota yejjit en ! Ndey ngartataa ?",
+        "b. Ko jaŋngo njahataa ?",
         "c. Alla yo hokku jam.",
         "d. Eey, ko jaŋngo mi yahata Pari.",
         "e. Mi artat hitaande garoore, so Alla jaɓii."

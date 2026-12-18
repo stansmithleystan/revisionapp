@@ -4,7 +4,7 @@
     {
       "after": "Grammaire",
       "name": "Pour aller plus loin",
-      "html": "<h3>1. Il y a, il n'y a pas : ina woodi / alaa</h3><ul><li><em>Ndiyam ina woodi.</em> (Il y a de l'eau.)</li><li><em>Ndiyam alaa.</em> (Il n'y a pas d'eau.)</li><li><em>Lekkol ina woodi nder wuro ngo ?</em> (Il y a une école dans le village ?)</li><li><em>Eey, lekkol ina woodi.</em> / <em>Alaa, lekkol alaa.</em></li></ul><h3>2. Les animaux et leur article</h3><p>Comme pour les objets, apprends chaque animal avec son article :</p><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>puccu ngu</td><td>le cheval</td></tr><tr><td>mbabba ndu</td><td>l'âne</td></tr><tr><td>mbeewa ngu</td><td>la chèvre</td></tr><tr><td>mbaalu ndu</td><td>le mouton</td></tr><tr><td>rawaandu ndu</td><td>le chien</td></tr><tr><td>ullundu ndu</td><td>le chat</td></tr><tr><td>gertogal ngal</td><td>la poule</td></tr><tr><td>nagge nge</td><td>la vache</td></tr></tbody></table><h3>3. Combiner lieu et description</h3><ul><li><em>Suudu am ina mawni.</em> (Ma chambre est grande.)</li><li><em>Luumo ina woɗɗi e galle men.</em> (Le marché est loin de notre maison.)</li><li><em>Lekkol ngol ina ɓadii jumaa.</em> (L'école est près de la mosquée.)</li></ul>"
+      "html": "<h3>1. Il y a, il n'y a pas : ina woodi / alaa</h3><ul><li><em>Ndiyam ina woodi.</em> (Il y a de l'eau.)</li><li><em>Ndiyam alaa.</em> (Il n'y a pas d'eau.)</li><li><em>Lekkol ina woodi nder wuro ngo ?</em> (Il y a une école dans le village ?)</li><li><em>Eey, lekkol ina woodi.</em> / <em>Alaa, lekkol alaa.</em></li></ul><h3>2. Les animaux et leur article</h3><p>Comme pour les objets, apprends chaque animal avec son article :</p><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>puccu ngu</td><td>le cheval</td></tr><tr><td>mbabba ba</td><td>l'âne</td></tr><tr><td>mbeewa ba</td><td>la chèvre</td></tr><tr><td>mbaalu ndu</td><td>le mouton</td></tr><tr><td>rawaandu ndu</td><td>le chien</td></tr><tr><td>ullundu ndu</td><td>le chat</td></tr><tr><td>gertogal ngal</td><td>la poule</td></tr><tr><td>nagge nge</td><td>la vache</td></tr></tbody></table><h3>3. Combiner lieu et description</h3><ul><li><em>Suudu am ina mawni.</em> (Ma chambre est grande.)</li><li><em>Luumo ina woɗɗi e galle men.</em> (Le marché est loin de notre maison.)</li><li><em>Lekkol ngol ina ɓadii jumaa.</em> (L'école est près de la mosquée.)</li></ul>"
     },
     {
       "after": "Vocabulaire",
@@ -14,12 +14,12 @@
     {
       "after": "Phrases utiles",
       "name": "Dialogues",
-      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : visiter la concession</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ngar, naat ! Ɗoo ko galle men.</em></p><p><strong>Stan :</strong> <em>Ina mawni no feewi ! Suudu maa ko toy ?</em></p><p><strong>Aïssata :</strong> <em>Suudu am ina woni ɗoon, sara defirde nde.</em></p><p><strong>Stan :</strong> <em>Nagge ina woodi ?</em></p><p><strong>Aïssata :</strong> <em>Eey, na'i ina ngoni ɓaawo galle ngal.</em></p><p><strong>Stan :</strong> <em>Ina moƴƴi !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Viens, entre ! Ici, c'est notre concession. · Stan : C'est très grand ! Où est ta chambre ? · Aïssata : Ma chambre est là-bas, à côté de la cuisine. · Stan : Il y a des vaches ? · Aïssata : Oui, les vaches sont derrière la concession. · Stan : C'est bien !</p></details><h3>Dialogue 2 : il n'y a pas d'eau</h3><div class='box model'><p><strong>Stan :</strong> <em>Neene, ndiyam ina woodi ?</em></p><p><strong>Neene Kumba :</strong> <em>Alaa, ndiyam alaa jooni.</em></p><p><strong>Stan :</strong> <em>Hol to mi heɓata ndiyam ?</em></p><p><strong>Neene Kumba :</strong> <em>Yah ka ɓunndu, ina ɓadii.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Maman, il y a de l'eau ? · Maman Coumba : Non, il n'y a pas d'eau maintenant. · Stan : Où est-ce que je trouve de l'eau ? · Maman Coumba : Va au puits, c'est tout près.</p></details><p><em>ɓunndu</em> : le puits · <em>heɓude</em> : obtenir, trouver</p>"
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : visiter la concession</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ngar, naat ! Ɗoo ko galle men.</em></p><p><strong>Stan :</strong> <em>Ina mawni no feewi ! Suudu maa ko toy ?</em></p><p><strong>Aïssata :</strong> <em>Suudu am ina woni ɗoon, sara defirde nde.</em></p><p><strong>Stan :</strong> <em>Nagge ina woodi ?</em></p><p><strong>Aïssata :</strong> <em>Eey, na'i ina ngoni ɓaawo galle ngal.</em></p><p><strong>Stan :</strong> <em>Ina moƴƴi !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Viens, entre ! Ici, c'est notre concession. · Stan : C'est très grand ! Où est ta chambre ? · Aïssata : Ma chambre est là-bas, à côté de la cuisine. · Stan : Il y a des vaches ? · Aïssata : Oui, les vaches sont derrière la concession. · Stan : C'est bien !</p></details><h3>Dialogue 2 : il n'y a pas d'eau</h3><div class='box model'><p><strong>Stan :</strong> <em>Neene, ndiyam ina woodi ?</em></p><p><strong>Neene Kumba :</strong> <em>Alaa, ndiyam alaa jooni.</em></p><p><strong>Stan :</strong> <em>Hol to mi heɓata ndiyam ?</em></p><p><strong>Neene Kumba :</strong> <em>Yah e woyndu ndu, ina ɓadii.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Maman, il y a de l'eau ? · Maman Coumba : Non, il n'y a pas d'eau maintenant. · Stan : Où est-ce que je trouve de l'eau ? · Maman Coumba : Va au puits, c'est tout près.</p></details><p><em>woyndu</em> : le puits · <em>heɓude</em> : obtenir, trouver</p>"
     },
     {
       "after": "Dialogues",
       "name": "Lecture",
-      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Galle Baaba Demba</strong></p><p><em>Galle Baaba Demba ina mawni. Cuuɗi joy ina ngoni nder galle ngal. Defirde nde ina woni sara damal ngal. Hakkunde galle ngal, lekki mawki ina woodi : yimɓe ina njooɗoo les mum, ina njara attaaya. Ɓaawo galle ngal, na'i e mbaalu ina ngoni. Luumo ina woɗɗi, kono jumaa ina ɓadii. Ndiyam alaa nder galle ngal : sukaaɓe ina njaha ka ɓunndu subaka.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La concession de Papa Demba est grande. Il y a cinq cases dans la concession. La cuisine est à côté de la porte. Au milieu de la concession, il y a un grand arbre : les gens s'assoient dessous et boivent du thé. Derrière la concession, il y a les vaches et un mouton. Le marché est loin, mais la mosquée est proche. Il n'y a pas d'eau dans la concession : les jeunes vont au puits le matin.</p></details><p><em>hakkunde</em> : au milieu de · <em>sukaaɓe</em> : les jeunes, les enfants</p>"
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Galle Baaba Demba</strong></p><p><em>Galle Baaba Demba ina mawni. Cuuɗi joy ina ngoni nder galle ngal. Defirde nde ina woni sara damal ngal. Hakkunde galle ngal, lekki mawki ina woodi : yimɓe ina njooɗoo les mum, ina njara attaaya. Ɓaawo galle ngal, na'i e mbaalu ina ngoni. Luumo ina woɗɗi, kono jumaa ina ɓadii. Ndiyam alaa nder galle ngal : sukaaɓe ina njaha e woyndu ndu subaka.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La concession de Papa Demba est grande. Il y a cinq cases dans la concession. La cuisine est à côté de la porte. Au milieu de la concession, il y a un grand arbre : les gens s'assoient dessous et boivent du thé. Derrière la concession, il y a les vaches et un mouton. Le marché est loin, mais la mosquée est proche. Il n'y a pas d'eau dans la concession : les jeunes vont au puits le matin.</p></details><p><em>hakkunde</em> : au milieu de · <em>sukaaɓe</em> : les jeunes, les enfants</p>"
     },
     {
       "after": "Écoute de la semaine",
@@ -32,15 +32,15 @@
     ["Ndiyam ina woodi ?", "Il y a de l'eau ?"],
     ["Ndiyam alaa", "Il n'y a pas d'eau"],
     ["puccu ngu", "le cheval"],
-    ["mbabba ndu", "l'âne"],
-    ["mbeewa ngu", "la chèvre"],
+    ["mbabba ba", "l'âne"],
+    ["mbeewa ba", "la chèvre"],
     ["rawaandu ndu", "le chien"],
     ["ullundu ndu", "le chat"],
     ["gertogal ngal", "la poule"],
     ["ina laaɓi", "c'est propre"],
     ["Suudu am ina mawni", "Ma chambre est grande"],
     ["Ngar, naat !", "Viens, entre !"],
-    ["ɓunndu", "le puits"],
+    ["woyndu", "le puits"],
     ["heɓude", "obtenir, trouver"],
     ["hakkunde", "au milieu de"],
     ["sukaaɓe", "les jeunes, les enfants"],
@@ -66,7 +66,7 @@
         {"k": "f", "p": "gertogal ___", "a": ["ngal"]},
         {"k": "f", "p": "nagge ___", "a": ["nge"]},
         {"k": "f", "p": "defirde ___", "a": ["nde"]},
-        {"k": "f", "p": "mbeewa ___", "a": ["ngu"]}
+        {"k": "f", "p": "mbeewa ___", "a": ["ba"]}
       ]
     },
     {
@@ -76,7 +76,7 @@
         {"k": "s", "p": "Ma chambre est grande.", "a": ["Suudu am ina mawni."]},
         {"k": "s", "p": "Il y a de l'eau ?", "a": ["Ndiyam ina woodi ?"]},
         {"k": "s", "p": "Le marché est loin.", "a": ["Luumo ina woɗɗi."]},
-        {"k": "s", "p": "le puits", "a": ["ɓunndu"]},
+        {"k": "s", "p": "le puits", "a": ["woyndu"]},
         {"k": "s", "p": "le chien", "a": ["rawaandu", "rawaandu ndu"]}
       ]
     },

@@ -19,7 +19,7 @@
     {
       "after": "Dialogues",
       "name": "Lecture",
-      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Maama ina ñawi</strong></p><p><em>Yontere ɓennunde, maama Aïssata ñawii. Hoore mum ina muusa, o ɗaanaaki. Baaba Demba yahii e mum opitaal e oto. Doktoor rokkii mo lekki. O ñaamii lekki ki ñalnde fof. Ɓesngu ngu fof ina monii, kono jooni maama selli. Yimɓe heewɓe ngarii ƴeewtaade mo. Ɓe mbi'i : « Alla hokku cellal ! »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, la grand-mère d'Aïssata est tombée malade. Elle avait mal à la tête, elle n'a pas dormi. Papa Demba l'a emmenée à l'hôpital en voiture. Le médecin lui a donné un médicament. Elle a pris le médicament chaque jour. Toute la famille était inquiète, mais maintenant la grand-mère va mieux. Beaucoup de gens sont venus lui rendre visite. Ils ont dit : « Que Dieu te donne la santé ! »</p></details>"
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Maama ñawii</strong></p><p><em>Yontere ɓennunde, maama Aïssata ñawii. Hoore mum ina muusa, o ɗaanaaki. Baaba Demba yahii e mum opitaal e oto. Doktoor rokkii mo lekki. O ñaamii lekki ki ñalnde fof. Ɓesngu ngu fof ina monii, kono jooni maama selli. Yimɓe heewɓe ngarii ƴeewtaade mo. Ɓe mbi'i : « Alla hokku cellal ! »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, la grand-mère d'Aïssata est tombée malade. Elle avait mal à la tête, elle n'a pas dormi. Papa Demba l'a emmenée à l'hôpital en voiture. Le médecin lui a donné un médicament. Elle a pris le médicament chaque jour. Toute la famille était inquiète, mais maintenant la grand-mère va mieux. Beaucoup de gens sont venus lui rendre visite. Ils ont dit : « Que Dieu te donne la santé ! »</p></details>"
     },
     {
       "after": "Écoute de la semaine",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "t": "Lecture « Maama ina ñawi » : vrai ou faux ? Écris vrai ou faux.",
+      "t": "Lecture « Maama ñawii » : vrai ou faux ? Écris vrai ou faux.",
       "items": [
         {"k": "f", "p": "C'est la mère d'Aïssata qui est tombée malade. → ___", "a": ["faux"]},
         {"k": "f", "p": "Elle avait mal à la tête. → ___", "a": ["vrai"]},
