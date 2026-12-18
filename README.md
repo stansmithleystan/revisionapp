@@ -2,7 +2,7 @@
 
 Application React Native (Expo) de révision, en neuf sections :
 
-À l’ouverture, un écran de chargement s’affiche 2 secondes, puis l’accueil présente les sections dans un carrousel 3D : on fait glisser les cartes, et celles des côtés pivotent vers le centre. Il n’y a pas d’onglets : pour changer de section, on revient à l’accueil avec le bouton « ‹ Accueil » en haut de chaque section.
+À l’ouverture, un écran de chargement s’affiche 2 secondes, puis l’accueil présente quatre catégories dans un carrousel 3D : on fait glisser les cartes, et celles des côtés pivotent vers le centre. Chaque catégorie ouvre son propre carrousel de sections : **Finance** (AMF), **Culture générale** (Ve République), **Grammaire** (Français) et **Langues** (anglais, espagnol, lingala, swahili, pulaar, japonais). Dans les carrousels, les cartes de langue (et celle du français) prennent les couleurs du drapeau du pays. Il n’y a pas d’onglets : en haut de chaque section, un bouton ramène à sa catégorie (« ‹ Langues »), puis « ‹ Accueil » ramène aux catégories.
 
 L’app est toujours en thème clair, pour un texte foncé sur fond clair qui fatigue moins les yeux : fond crème, cartes blanches, texte presque noir, en-têtes de section en pastel, turquoise en couleur principale, rose en accent. Les couleurs de section sont assez soutenues pour se lire sur fond clair et porter du texte blanc. Chaque section a sa couleur : AMF turquoise, Ve République rose, Français violet, Anglais ambre, Lingala bleu, Espagnol rouge piment, Japonais indigo, Pulaar terre du Fuuta, Swahili vert olive. Toutes les couleurs sont définies dans `src/lib/theme.ts`. L’icône est générée par `scripts/make_icons.py`.
 
@@ -47,13 +47,14 @@ La progression est enregistrée dans le navigateur, propre à chaque appareil.
 
 | Dossier | Contenu |
 | --- | --- |
-| `src/app/index.tsx` | Accueil : carrousel 3D des neuf sections (AMF, Ve République, Français, Anglais, Espagnol, Lingala, Swahili, Pulaar, Japonais), affiché après l’écran de chargement de 2 secondes |
-| `src/app/amf.tsx`, `francais.tsx`, `politique.tsx`, `anglais.tsx`, `espagnol.tsx`, `lingala.tsx`, `swahili.tsx`, `pulaar.tsx`, `japonais.tsx` | Les pages d’accueil des neuf sections, ouvertes depuis le carrousel |
+| `src/app/index.tsx` | Accueil : carrousel 3D des quatre catégories, affiché après l’écran de chargement de 2 secondes |
+| `src/app/categorie/[id].tsx` | Une catégorie (`finance`, `culture`, `grammaire`, `langues`) : carrousel de ses sections. Les catégories et la liste des sections sont dans `src/lib/sections.ts`, le carrousel dans `src/components/Carousel.tsx` |
+| `src/app/amf.tsx`, `francais.tsx`, `politique.tsx`, `anglais.tsx`, `espagnol.tsx`, `lingala.tsx`, `swahili.tsx`, `pulaar.tsx`, `japonais.tsx` | Les pages d’accueil des neuf sections, ouvertes depuis le carrousel de leur catégorie |
 | `src/app/` | Écrans AMF : ligne de métro (`parcours`), `theme/[n]`, `qcm/[n]`, `examen`, `erreurs`, `fiche` |
 | `src/app/francais/` | Écrans Français : `lecon/[id]`, `exo/[id]` (série, `melange` ou `erreurs`), `dictee/[id]` |
 | `src/app/anglais/`, `src/app/lingala/`, `src/app/espagnol/`, `src/app/japonais/`, `src/app/pulaar/`, `src/app/swahili/` | Cours de langue : `semaine/[n]` (leçon, cartes, suivi), `verbes` et `revision` (et `kana` pour le japonais). Ces routes ne font que choisir le cours ; les écrans communs sont dans `src/components/lang/` |
 | `src/app/ve/` | Ve République : `chapitre/[i]` (cours, cartes, quiz, frise, associer) et `jeu/[g]` (`revision`, `duel`, `frise`, `mix`) |
-| `src/components/` | Rendu des cours (`Blocks`), QCM AMF (`Quiz`), exercices à trous (`FrQuiz`), boutons et barres, écran de chargement (`Splash`), bouton « ‹ Accueil » (`HomeLink`) |
+| `src/components/` | Rendu des cours (`Blocks`), QCM AMF (`Quiz`), exercices à trous (`FrQuiz`), boutons et barres, écran de chargement (`Splash`), bouton de retour vers la catégorie ou l’accueil (`HomeLink`) |
 | `src/lib/` | AMF : `content.ts`, `progress.tsx` ; Français : `francais.ts`, `frProgress.tsx` ; Ve République : `ve.ts`, `veProgress.tsx` (jeux dans `src/components/VeGames.tsx`) ; langues : `course.ts` (description de chaque cours : programme, textes, voix, couleurs), `anglais.ts` (types et correction communs), `enProgress.tsx` (progression, une par cours) ; palette du thème clair (`theme.ts`, reprise par `colors.ts`) |
 | `src/data/` | `content.json` (AMF), `francais.json`, `ve.json`, `anglais.json`, `lingala.json`, `espagnol.json`, `japonais.json`, `kana.json`, `pulaar.json` et `swahili.json`, au format natif (générés) |
 | `scripts/` | `source-amf.json`, `source-francais.json` (contenus d'origine, en HTML), `francais-detail/` (leçons de français détaillées, qui remplacent celles du même numéro), `source-ve-republique.json` (chapitres et cours de l’artefact), `anglais/`, `lingala/`, `espagnol/`, `japonais/`, `pulaar/` et `swahili/` (semaines, verbes, exercices et kana des artefacts de langue) et `convert.py` qui produit les JSON de `src/data/` ; `make_icons.py` qui dessine les icônes (nécessite Pillow) |

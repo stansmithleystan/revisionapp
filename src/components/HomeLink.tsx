@@ -1,26 +1,32 @@
-import { useRouter } from 'expo-router';
+import { usePathname, useRouter } from 'expo-router';
+import type { Href } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 import { PressScale } from './anim';
+import { categoryById, categoryOfPath } from '../lib/sections';
 import { T } from '../lib/theme';
 
 /**
- * Bouton « Accueil » en haut des pages de section. Il n'y a pas d'onglets :
- * c'est le seul moyen de revenir au carrousel pour changer de section.
+ * Bouton de retour en haut des pages : d'une section vers sa catégorie (« ‹ Langues »),
+ * d'une catégorie vers l'accueil (« ‹ Accueil »). Il n'y a pas d'onglets : c'est le seul moyen
+ * de revenir aux carrousels pour changer de section.
  */
 export function HomeLink({ color = T.ink as string }: { color?: string }) {
   const router = useRouter();
+  const cat = categoryById(categoryOfPath(usePathname()) ?? '');
+  const label = cat ? cat.title : 'Accueil';
+  const target = (cat ? `/categorie/${cat.id}` : '/') as Href;
   return (
     <PressScale
-      onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+      onPress={() => (router.canGoBack() ? router.back() : router.replace(target))}
       accessibilityRole="button"
-      accessibilityLabel="Revenir à l’accueil pour changer de section"
+      accessibilityLabel={cat ? `Revenir à la catégorie ${cat.title}` : 'Revenir à l’accueil'}
       hitSlop={10}
       style={styles.btn}
     >
       <View style={[styles.icon, { borderColor: color }]}>
         <Text style={[styles.arrow, { color }]}>‹</Text>
       </View>
-      <Text style={[styles.text, { color }]}>Accueil</Text>
+      <Text style={[styles.text, { color }]}>{label}</Text>
     </PressScale>
   );
 }

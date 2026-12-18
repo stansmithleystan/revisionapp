@@ -47,6 +47,28 @@ export const T = {
   headSw: '#ECF1DA',
 } as const;
 
+/**
+ * Couleurs des cartes de langue dans le carrousel de l'accueil, prises au drapeau du pays de la langue.
+ * main : couleur principale du drapeau, qui remplit la carte (assez foncée pour porter du texte blanc),
+ * accent : une autre couleur du drapeau (bordure épaisse, barre de progression), tint : fond pâle (halo).
+ */
+export const COUNTRY = {
+  // France : bleu, bordure rouge.
+  fr: { main: '#0055A4', accent: '#EF4135', tint: '#E1EAF5' },
+  // Royaume-Uni : bleu marine, bordure rouge.
+  en: { main: '#012169', accent: '#C8102E', tint: '#F8E0E3' },
+  // Espagne : rouge, bordure jaune.
+  es: { main: '#AA151B', accent: '#F1BF00', tint: '#F6E1E2' },
+  // RDC : bleu ciel, bordure jaune.
+  ln: { main: '#0070E0', accent: '#F7D618', tint: '#DFECFC' },
+  // Tanzanie : bleu, bordure verte.
+  sw: { main: '#007AAA', accent: '#1EB53A', tint: '#DDEFF6' },
+  // Sénégal : vert, bordure jaune.
+  pl: { main: '#00853F', accent: '#FDEF42', tint: '#DDF0E5' },
+  // Japon : rouge, bordure blanche.
+  ja: { main: '#BC002D', accent: '#FFFFFF', tint: '#F6DEE4' },
+} as const;
+
 /** Couleur de chaque section, partout dans l'app (badges, cartes de l'accueil). */
 export const SECTION = {
   amf: T.teal,

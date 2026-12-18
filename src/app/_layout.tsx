@@ -102,7 +102,8 @@ export default function RootLayout() {
                           contentStyle: { backgroundColor: c.bg },
                         }}
                       >
-                        <Stack.Screen name="index" options={{ headerShown: false, title: 'Sections' }} />
+                        <Stack.Screen name="index" options={{ headerShown: false, title: 'Catégories' }} />
+                        <Stack.Screen name="categorie/[id]" options={{ headerShown: false, title: 'Catégorie' }} />
                         {/* Accueils des sections : on y entre et on en sort uniquement par l'accueil (pas d'onglets). */}
                         <Stack.Screen name="amf" options={{ headerShown: false, title: 'AMF' }} />
                         <Stack.Screen name="francais" options={{ headerShown: false, title: 'Français' }} />
