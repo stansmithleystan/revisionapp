@@ -4,7 +4,7 @@
  */
 import type { CharacterKind } from '../components/characterRig';
 import { themes } from './content';
-import { EN, ES, JA, LN, LR, PL, SW } from './course';
+import { CR, EN, ES, JA, KO, LN, LR, PL, SW } from './course';
 import type { Course } from './course';
 import { useLangProgress, weekDone } from './enProgress';
 import { lessons } from './francais';
@@ -71,7 +71,7 @@ export const CATEGORIES: { id: CategoryId; title: string; badge: string; color: 
     color: SECTION.en,
     deep: T.headEn,
     kind: 'en',
-    desc: 'Anglais, espagnol, lingala, laari, swahili, pulaar et japonais, chacun en 12 semaines.',
+    desc: 'Anglais, espagnol, créole, lingala, laari, swahili, pulaar, japonais et coréen, chacun en 12 semaines.',
   },
 ];
 
@@ -88,6 +88,8 @@ export function useSections(): Section[] {
     ln: useLangProgress('ln').state,
     sw: useLangProgress('sw').state,
     lr: useLangProgress('lr').state,
+    ko: useLangProgress('ko').state,
+    cr: useLangProgress('cr').state,
     pl: useLangProgress('pl').state,
     ja: useLangProgress('ja').state,
   };
@@ -163,6 +165,12 @@ export function useSections(): Section[] {
       'De débutant à A2-B1 : leçons, exercices corrigés, cartes mémoire et 89 verbes irréguliers.',
     ),
     course(
+      CR,
+      'Cr',
+      'Créole en 12 semaines',
+      'Le créole de Guadeloupe et de Martinique, du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
+    ),
+    course(
       LN ,
       'Ln',
       'Lingala en 12 semaines',
@@ -192,6 +200,12 @@ export function useSections(): Section[] {
       'Japonais en 12 semaines',
       'Du grand débutant au JLPT N5 : kana, leçons, exercices corrigés, cartes mémoire et conjugaison.',
     ),
+    course(
+      KO,
+      '한',
+      'Coréen en 12 semaines',
+      'Du hangeul à la conversation : leçons, exercices corrigés, cartes mémoire à écouter et conjugaison.',
+    ),
   ];
 }
 
@@ -201,6 +215,6 @@ export function categoryOfPath(path: string): CategoryId | undefined {
   if (base === '/amf' || ['/parcours', '/theme', '/qcm', '/examen', '/erreurs', '/fiche'].includes(base)) return 'finance';
   if (base === '/politique' || base === '/ve') return 'culture';
   if (base === '/francais') return 'grammaire';
-  if (['/anglais', '/espagnol', '/lingala', '/laari', '/swahili', '/pulaar', '/japonais'].includes(base)) return 'langues';
+  if (['/anglais', '/espagnol', '/creole', '/lingala', '/laari', '/swahili', '/pulaar', '/japonais', '/coreen'].includes(base)) return 'langues';
   return undefined;
 }

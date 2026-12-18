@@ -6,7 +6,7 @@ import { Splash } from '../components/Splash';
 import { StatusBar } from 'expo-status-bar';
 import { useColors } from '../lib/colors';
 import { Music } from '../lib/music';
-import { EN, ES, JA, LN, LR, PL, SW } from '../lib/course';
+import { CR, EN, ES, JA, KO, LN, LR, PL, SW } from '../lib/course';
 import { LangProgressProvider } from '../lib/enProgress';
 import { FrProgressProvider } from '../lib/frProgress';
 import { VeProgressProvider } from '../lib/veProgress';
@@ -76,6 +76,16 @@ export default function RootLayout() {
     headerTintColor: T.ink,
     headerShadowVisible: false,
   };
+  const koHeader = {
+    headerStyle: { backgroundColor: T.headKo },
+    headerTintColor: T.ink,
+    headerShadowVisible: false,
+  };
+  const crHeader = {
+    headerStyle: { backgroundColor: T.headCr },
+    headerTintColor: T.ink,
+    headerShadowVisible: false,
+  };
   const veHeader = {
     headerStyle: { backgroundColor: T.headVe },
     headerTintColor: T.ink,
@@ -92,6 +102,8 @@ export default function RootLayout() {
                   <LangProgressProvider course={PL}>
                     <LangProgressProvider course={SW}>
                     <LangProgressProvider course={LR}>
+                    <LangProgressProvider course={KO}>
+                    <LangProgressProvider course={CR}>
                   <IntroDone.Provider value={!loading}>
                     {/* Sur le web, l'app prend la largeur de la fenêtre (plafonnée et centrée sur très grand écran) ; sur mobile, tout l'écran. */}
                     <View style={web ? webFrame : { flex: 1 }}>
@@ -122,6 +134,8 @@ export default function RootLayout() {
                         <Stack.Screen name="pulaar" options={{ headerShown: false, title: 'Pulaar' }} />
                         <Stack.Screen name="swahili" options={{ headerShown: false, title: 'Swahili' }} />
                         <Stack.Screen name="laari" options={{ headerShown: false, title: 'Laari' }} />
+                        <Stack.Screen name="coreen" options={{ headerShown: false, title: 'Coréen' }} />
+                        <Stack.Screen name="creole" options={{ headerShown: false, title: 'Créole' }} />
                         {/* Certification AMF */}
                         <Stack.Screen name="parcours" options={{ title: 'Parcours' }} />
                         <Stack.Screen name="examen" options={{ title: 'Examen blanc' }} />
@@ -163,12 +177,22 @@ export default function RootLayout() {
                         <Stack.Screen name="laari/semaine/[n]" options={{ title: 'Semaine', ...lrHeader }} />
                         <Stack.Screen name="laari/verbes" options={{ title: 'Conjugaison', ...lrHeader }} />
                         <Stack.Screen name="laari/revision" options={{ title: 'Révision', ...lrHeader }} />
+                        {/* Coréen en 12 semaines */}
+                        <Stack.Screen name="coreen/semaine/[n]" options={{ title: 'Semaine', ...koHeader }} />
+                        <Stack.Screen name="coreen/verbes" options={{ title: 'Conjugaison', ...koHeader }} />
+                        <Stack.Screen name="coreen/revision" options={{ title: 'Révision', ...koHeader }} />
+                        {/* Créole en 12 semaines */}
+                        <Stack.Screen name="creole/semaine/[n]" options={{ title: 'Semaine', ...crHeader }} />
+                        <Stack.Screen name="creole/verbes" options={{ title: 'Conjugaison', ...crHeader }} />
+                        <Stack.Screen name="creole/revision" options={{ title: 'Révision', ...crHeader }} />
                       </Stack>
                       {/* Bande son et bouton ♪ (masqués pendant l'écran de chargement). */}
                       {!loading && <Music />}
                       {loading && <Splash onDone={done} />}
                     </View>
                   </IntroDone.Provider>
+                    </LangProgressProvider>
+                    </LangProgressProvider>
                     </LangProgressProvider>
                     </LangProgressProvider>
                   </LangProgressProvider>
