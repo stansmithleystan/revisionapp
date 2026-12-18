@@ -1,0 +1,321 @@
+{
+ "n": 12,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>〜たら pour proposer et conseiller</h3><ul><li><span lang=\"ja\" class=\"jp\">やすんだら どうですか。</span> <em>Yasundara dō desu ka?</em> (Et si tu te reposais ?)</li><li><span lang=\"ja\" class=\"jp\">つかれたら、やすんで ください。</span> <em>Tsukaretara, yasunde kudasai.</em> (Si tu es fatigué, repose-toi.)</li><li><span lang=\"ja\" class=\"jp\">にほんへ いったら、なにを したいですか。</span> <em>Nihon e ittara, nani o shitai desu ka?</em> (Quand tu iras au Japon, que veux-tu faire ?)</li></ul><h3>〜とき avec le passé ou le présent</h3><p>Le temps du verbe devant <em>toki</em> change le sens :</p><ul><li><span lang=\"ja\" class=\"jp\">にほんへ いく とき、カメラを かいます。</span> <em>Nihon e iku toki, kamera o kaimasu.</em> : j’achète l’appareil <strong>avant</strong> de partir (en France).</li><li><span lang=\"ja\" class=\"jp\">にほんへ いった とき、カメラを かいます。</span> <em>Nihon e itta toki, kamera o kaimasu.</em> : je l’achète <strong>une fois arrivé</strong> au Japon.</li></ul><h3>Raconter une histoire : les liens à connaître</h3><p><em>mazu</em> (d’abord) · <em>sorekara</em> (ensuite) · <em>sono ato</em> (après ça) · <em>tokoro ga</em> (or, mais voilà que) · <em>kekkyoku</em> (finalement) · <em>saigo ni</em> (pour finir).</p>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Relancer une conversation</h3><ul><li><span lang=\"ja\" class=\"jp\">それで？</span> <em>Sorede?</em> : Et alors ?</li><li><span lang=\"ja\" class=\"jp\">ほんとうですか</span> <em>Hontō desu ka?</em> : C’est vrai ?</li><li><span lang=\"ja\" class=\"jp\">それから どうなりましたか</span> <em>Sorekara dō narimashita ka?</em> : Et ensuite, que s’est-il passé ?</li><li><span lang=\"ja\" class=\"jp\">たとえば どんな？</span> <em>Tatoeba donna?</em> : Par exemple, quel genre ?</li><li><span lang=\"ja\" class=\"jp\">わたしも そう おもいます</span> <em>Watashi mo sō omoimasu.</em> : Je pense la même chose.</li><li><span lang=\"ja\" class=\"jp\">そうですね…</span> <em>Sō desu ne…</em> : Voyons… (temps de réflexion)</li><li><span lang=\"ja\" class=\"jp\">ちょっと ちがうと おもいます</span> <em>Chotto chigau to omoimasu.</em> : Je ne suis pas tout à fait d’accord.</li></ul><h3>Météo et saisons</h3><ul><li><span lang=\"ja\" class=\"jp\">あたたかい</span> <em>atatakai</em> : doux, tiède</li><li><span lang=\"ja\" class=\"jp\">すずしい</span> <em>suzushii</em> : frais</li><li><span lang=\"ja\" class=\"jp\">むしあつい</span> <em>mushiatsui</em> : lourd, humide et chaud</li><li><span lang=\"ja\" class=\"jp\">つゆ</span> <em>tsuyu</em> : saison des pluies</li><li><span lang=\"ja\" class=\"jp\">さくら</span> <em>sakura</em> : cerisier</li><li><span lang=\"ja\" class=\"jp\">こうよう</span> <em>kōyō</em> : feuillages d’automne</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Bilan avec le professeur</h3><p><em>-kagetsu</em> : … mois (durée) · <em>gōkaku shimasu</em> : réussir un examen · <em>ōen shimasu</em> : encourager</p><div class='box model'><p class=\"ml\"><strong>Sensei :</strong> <span lang=\"ja\" class=\"jp\">にほんごの べんきょうを はじめて、どのぐらいですか。</span><br><em>Nihongo no benkyō o hajimete, dono gurai desu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">さんかげつぐらいです。</span><br><em>San-kagetsu gurai desu.</em></p><p class=\"ml\"><strong>Sensei :</strong> <span lang=\"ja\" class=\"jp\">じょうずに なりましたね。なにが いちばん むずかしかったですか。</span><br><em>Jōzu ni narimashita ne. Nani ga ichiban muzukashikatta desu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">けいごが いちばん むずかしかったです。でも、たのしかったです。</span><br><em>Keigo ga ichiban muzukashikatta desu. Demo, tanoshikatta desu.</em></p><p class=\"ml\"><strong>Sensei :</strong> <span lang=\"ja\" class=\"jp\">これから どうしますか。</span><br><em>Korekara dō shimasu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">JLPTの N5を うける つもりです。ごうかくしたら、N4も がんばりたいです。</span><br><em>JLPT no N5 o ukeru tsumori desu. Gōkaku shitara, N4 mo ganbaritai desu.</em></p><p class=\"ml\"><strong>Sensei :</strong> <span lang=\"ja\" class=\"jp\">がんばってください。おうえんしていますよ。</span><br><em>Ganbatte kudasai. Ōen shite imasu yo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Sensei : Tu étudies le japonais depuis combien de temps ?<br>Stan : Environ trois mois.<br>Sensei : Tu as fait beaucoup de progrès. Qu’est-ce qui a été le plus difficile ?<br>Stan : Le keigo. Mais c’était amusant.<br>Sensei : Et maintenant, que vas-tu faire ?<br>Stan : Je compte passer le N5 du JLPT. Si je le réussis, je veux aussi m’attaquer au N4.<br>Sensei : Bon courage. Je te soutiens.</p></details><h3>Parler des saisons</h3><p><em>kisetsu</em> : saison</p><div class='box model'><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">にほんの きせつで、いつが いちばん すきですか。</span><br><em>Nihon no kisetsu de, itsu ga ichiban suki desu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">あきが いちばん すきです。すずしくて、こうようが きれいですから。</span><br><em>Aki ga ichiban suki desu. Suzushikute, kōyō ga kirei desu kara.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">わたしは はるです。さくらの とき、こうえんで おはなみを します。</span><br><em>Watashi wa haru desu. Sakura no toki, kōen de o-hanami o shimasu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">なつは どうですか。</span><br><em>Natsu wa dō desu ka?</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">なつは むしあついので、あまり すきじゃありません。</span><br><em>Natsu wa mushiatsui node, amari suki ja arimasen.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Yui : Parmi les saisons au Japon, laquelle préfères-tu ?<br>Stan : L’automne. Il fait frais et les feuillages sont beaux.<br>Yui : Moi, le printemps. Quand les cerisiers fleurissent, on pique-nique au parc.<br>Stan : Et l’été ?<br>Yui : L’été est lourd et humide, alors je n’aime pas trop.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>にほんりょこうの おもいで (Souvenir de voyage au Japon)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">きょねんの はるに、はじめて にほんへ いきました。</span><br><em>Kyonen no haru ni, hajimete Nihon e ikimashita.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">まず、とうきょうで さくらを みました。とても きれいでした。</span><br><em>Mazu, Tōkyō de sakura o mimashita. Totemo kirei deshita.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">それから しんかんせんで きょうとへ いきました。</span><br><em>Sorekara shinkansen de Kyōto e ikimashita.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ところが、きょうとで さいふを なくしました。</span><br><em>Tokoro ga, Kyōto de saifu o nakushimashita.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">こうばんへ いった とき、おまわりさんが とても しんせつでした。</span><br><em>Kōban e itta toki, omawarisan ga totemo shinsetsu deshita.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">けっきょく、つぎの ひに さいふが みつかりました。おかねも ぜんぶ ありました！</span><br><em>Kekkyoku, tsugi no hi ni saifu ga mitsukarimashita. O-kane mo zenbu arimashita!</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Au printemps dernier, je suis allé au Japon pour la première fois. D’abord, j’ai vu les cerisiers à Tokyo. C’était très beau. Ensuite, je suis allé à Kyoto en shinkansen. Mais voilà qu’à Kyoto, j’ai perdu mon portefeuille. Quand je suis allé au poste de police, le policier a été très gentil. Finalement, le lendemain, on a retrouvé mon portefeuille. Il y avait même tout l’argent !</p></details><p><em>hajimete</em> : pour la première fois · <em>nakushimasu</em> : perdre · <em>kōban</em> : petit poste de police · <em>omawarisan</em> : policier · <em>shinsetsu</em> : gentil · <em>mitsukarimasu</em> : être retrouvé</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : continuer après 12 semaines",
+   "html": "<ul><li>Le <strong>JLPT</strong> (examen officiel de japonais) a lieu en juillet et en décembre, du N5 (débutant) au N1 (avancé). Ce cours couvre l’essentiel du N5.</li><li>Pour progresser, commence à apprendre les <strong>kanji</strong> du N5 (environ 100) et lis des textes gradués (<em>tadoku</em>).</li><li>Échange avec des Japonais en ligne (tandem linguistique) : la plupart apprécient qu’on fasse l’effort de parler japonais.</li><li>Les Japonais disent souvent <em>Nihongo jōzu desu ne!</em> même après une seule phrase : c’est un encouragement poli, pas un vrai compliment. Réponds avec modestie : <em>Iie, mada mada desu.</em> (Non, j’ai encore beaucoup à apprendre.)</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "それで？ (Sorede?)",
+   "Et alors ?"
+  ],
+  [
+   "ほんとうですか (Hontō desu ka?)",
+   "C’est vrai ?"
+  ],
+  [
+   "それから どうなりましたか (Sorekara dō narimashita ka?)",
+   "Et ensuite, que s’est-il passé ?"
+  ],
+  [
+   "たとえば どんな？ (Tatoeba donna?)",
+   "Par exemple, quel genre ?"
+  ],
+  [
+   "わたしも そう おもいます (Watashi mo sō omoimasu.)",
+   "Je pense la même chose."
+  ],
+  [
+   "そうですね… (Sō desu ne…)",
+   "Voyons… (temps de réflexion)"
+  ],
+  [
+   "ちょっと ちがうと おもいます (Chotto chigau to omoimasu.)",
+   "Je ne suis pas tout à fait d’accord."
+  ],
+  [
+   "あたたかい (atatakai)",
+   "doux, tiède"
+  ],
+  [
+   "すずしい (suzushii)",
+   "frais"
+  ],
+  [
+   "むしあつい (mushiatsui)",
+   "lourd, humide et chaud"
+  ],
+  [
+   "つゆ (tsuyu)",
+   "saison des pluies"
+  ],
+  [
+   "さくら (sakura)",
+   "cerisier"
+  ],
+  [
+   "こうよう (kōyō)",
+   "feuillages d’automne"
+  ],
+  [
+   "そのあと (sono ato)",
+   "après ça"
+  ],
+  [
+   "ところが (tokoro ga)",
+   "or, mais voilà que"
+  ],
+  [
+   "けっきょく (kekkyoku)",
+   "finalement"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Mets à la forme en -tara.",
+   "items": [
+    {
+     "k": "f",
+     "p": "ikimasu → ___",
+     "a": [
+      "ittara"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "tsukaremasu → ___",
+     "a": [
+      "tsukaretara"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "yasumimasu → ___",
+     "a": [
+      "yasundara"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ame desu → ___",
+     "a": [
+      "ame dattara"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "takai desu → ___",
+     "a": [
+      "takakattara"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "jikan ga arimasu → jikan ga ___",
+     "a": [
+      "attara"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « にほんりょこうの おもいで » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Le voyage a eu lieu au ___ .",
+     "a": [
+      "printemps"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "À Tokyo, il a vu les ___ .",
+     "a": [
+      "cerisiers|sakura"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il est allé à Kyoto en ___ .",
+     "a": [
+      "shinkansen|TGV"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "À Kyoto, il a perdu son ___ .",
+     "a": [
+      "portefeuille"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Le portefeuille a été retrouvé le ___ .",
+     "a": [
+      "lendemain"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète avec le bon connecteur (mazu, tokoro ga, kekkyoku, sono ato).",
+   "items": [
+    {
+     "k": "f",
+     "p": "___ , Tōkyō e ikimashita. (d’abord)",
+     "a": [
+      "mazu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ , saifu o nakushimashita. (mais voilà que)",
+     "a": [
+      "tokoro ga|tokoroga"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ , saifu ga mitsukarimashita. (finalement)",
+     "a": [
+      "kekkyoku"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ , Kyōto e ikimashita. (après ça)",
+     "a": [
+      "sono ato|sonoato"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris en rōmaji.",
+   "items": [
+    {
+     "k": "f",
+     "p": "frais (température) = ___",
+     "a": [
+      "suzushii"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "doux, tiède = ___",
+     "a": [
+      "atatakai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "saison des pluies = ___",
+     "a": [
+      "tsuyu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "feuillages d’automne = ___",
+     "a": [
+      "kōyō|koyo|kouyou"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "lourd et humide = ___",
+     "a": [
+      "mushiatsui"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Et si tu te reposais ?",
+     "a": [
+      "Yasundara dō desu ka?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Quand j’étais enfant, j’aimais les jeux vidéo.",
+     "a": [
+      "Kodomo no toki, gēmu ga suki deshita.",
+      "Kodomo no toki, gēmu ga daisuki deshita."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Si j’ai le temps, j’irai.",
+     "a": [
+      "Jikan ga attara, ikimasu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Non, j’ai encore beaucoup à apprendre.",
+     "a": [
+      "Iie, mada mada desu."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets le récit de voyage dans l’ordre.",
+   "order": [
+    "a. Tokoro ga, saifu o nakushimashita.",
+    "b. Mazu, Tōkyō de sakura o mimashita.",
+    "c. Kekkyoku, saifu ga mitsukarimashita.",
+    "d. Sorekara shinkansen de Kyōto e ikimashita.",
+    "e. Kōban e ikimashita."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d a e c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Raconte en japonais un voyage ou un souvenir marquant (12 phrases au moins, avec mazu, sorekara, tokoro ga, kekkyoku, toki et -tara). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Kyonen, …"
+    }
+   ]
+  }
+ ]
+}

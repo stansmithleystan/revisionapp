@@ -1,0 +1,251 @@
+{
+  "n": 10,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Est-ce que… ? : mbele</h3><p><strong>Mbele</strong> en début de phrase transforme une affirmation en question fermée :</p><ul><li><em>Mbele a faamii ?</em> (Est-ce que tu as compris ?)</li><li><em>Mbele o arii ?</em> (Est-ce qu'il est arrivé ?)</li><li><em>Mbele hiɗa nanude ?</em> (Est-ce que tu entends ?)</li></ul><h3>2. La mise en relief au futur et au passé</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>Ko jaŋngo mi arata.</td><td>C'est demain que je viendrai.</td></tr><tr><td>Ko haŋki mi ari.</td><td>C'est hier que je suis venu.</td></tr><tr><td>Ko Matam mi yahata.</td><td>C'est à Matam que j'irai.</td></tr><tr><td>Ko maaro mi ñaami.</td><td>C'est du riz que j'ai mangé.</td></tr></tbody></table><p>Retiens la règle du cours : <strong>-i</strong> pour le passé mis en relief, <strong>-ata</strong> pour le futur.</p><h3>3. Avant de, pour : hade, ngam</h3><ul><li><em>Noddam hade yahude.</em> (Appelle-moi avant de partir.)</li><li><em>Mi noddii ngam salminde ma.</em> (J'ai appelé pour te saluer.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Téléphone et messages</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>noddude</td><td>appeler</td></tr><tr><td>Noddam</td><td>Appelle-moi</td></tr><tr><td>nelde</td><td>envoyer</td></tr><tr><td>mesaas</td><td>message</td></tr><tr><td>nimero</td><td>numéro</td></tr><tr><td>kredi</td><td>crédit (téléphone)</td></tr><tr><td>salminde</td><td>saluer</td></tr><tr><td>nanude</td><td>entendre, comprendre</td></tr><tr><td>winndude</td><td>écrire</td></tr><tr><td>jaabaade</td><td>répondre</td></tr><tr><td>kabaaru</td><td>nouvelle(s)</td></tr><tr><td>Ko honɗum kabaaru ?</td><td>Quelles nouvelles ?</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : un appel de Matam</h3><div class='box model'><p><strong>Baaba Demba :</strong> <em>Alloo, Stan ? Ko Baaba Demba.</em></p><p><strong>Stan :</strong> <em>Jam hiiri, Baaba ! Hiɗa e jam ?</em></p><p><strong>Baaba Demba :</strong> <em>Jam tan. Ko honɗum kabaaru Pari ?</em></p><p><strong>Stan :</strong> <em>Jam tan. Mbele hiɗa nanude ?</em></p><p><strong>Baaba Demba :</strong> <em>Seeɗa… Rezo alaa no feewi.</em></p><p><strong>Stan :</strong> <em>Mi neldat ma mesaas. Salminam ɓesngu ngu !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba : Allô, Stan ? C'est Papa Demba. · Stan : Bonsoir, Papa ! Tu vas bien ? · Papa Demba : Ça va. Quelles nouvelles de Paris ? · Stan : Tout va bien. Est-ce que tu entends ? · Papa Demba : Un peu… Il n'y a presque pas de réseau. · Stan : Je t'enverrai un message. Salue la famille pour moi !</p></details><h3>Dialogue 2 : quand viendras-tu ?</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ndey ngar-ataa Matam ?</em></p><p><strong>Stan :</strong> <em>Ko hitaande garoore mi arata.</em></p><p><strong>Aïssata :</strong> <em>Mbele a yahat e laana ndiwoowa ?</em></p><p><strong>Stan :</strong> <em>Eey. Noddam hade yahude !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Quand viendras-tu à Matam ? · Stan : C'est l'année prochaine que je viendrai. · Aïssata : Est-ce que tu iras en avion ? · Stan : Oui. Appelle-moi avant de partir !</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis ces messages, puis réponds aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mesaasji Aïssata</strong></p><p><em>Aïssata : « Jam waali Stan ! Hiɗa e jam ? Ko aset mi yahata Matam. Maama ina ñawi seeɗa. »</em></p><p><em>Stan : « Jam tan. Alla hokku mo cellal ! Salminam ɓesngu ngu. Mi neldat ceede ngam lekki. »</em></p><p><em>Aïssata : « A jaraama ! Noddam dewo, hade artude Pari. »</em></p><p><em>Stan : « Eey, mi noddat ma dewo e waktu jeetati. »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : « Bonjour Stan ! Tu vas bien ? C'est samedi que je pars à Matam. Grand-mère est un peu malade. » · Stan : « Ça va. Que Dieu lui donne la santé ! Salue la famille pour moi. J'enverrai de l'argent pour les médicaments. » · Aïssata : « Merci ! Appelle-moi dimanche, avant mon retour à Paris. » · Stan : « Oui, je t'appellerai dimanche à 8 h. »</p></details>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : les nouvelles du pays",
+      "html": "<ul><li>Le téléphone et les messages vocaux relient en permanence le Fuuta à la diaspora : nouvelles de la famille, des récoltes, des fêtes.</li><li>On commence toujours un appel par les salutations complètes, même pour une question rapide.</li><li>Envoyer de l'argent au pays (pour les médicaments, la fête, la scolarité) fait partie des responsabilités de ceux qui travaillent à l'étranger.</li><li><em>Salminam ɓesngu ngu</em> (salue la famille pour moi) clôt presque chaque conversation.</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "Mbele o arii ?",
+      "Est-ce qu'il est arrivé ?"
+    ],
+    [
+      "Ko jaŋngo mi arata",
+      "C'est demain que je viendrai"
+    ],
+    [
+      "Ko haŋki mi ari",
+      "C'est hier que je suis venu"
+    ],
+    [
+      "Ko maaro mi ñaami",
+      "C'est du riz que j'ai mangé"
+    ],
+    [
+      "Noddam",
+      "Appelle-moi"
+    ],
+    [
+      "Noddam hade yahude",
+      "Appelle-moi avant de partir"
+    ],
+    [
+      "noddude",
+      "appeler"
+    ],
+    [
+      "nelde",
+      "envoyer"
+    ],
+    [
+      "nimero",
+      "numéro"
+    ],
+    [
+      "salminde",
+      "saluer"
+    ],
+    [
+      "winndude",
+      "écrire"
+    ],
+    [
+      "jaabaade",
+      "répondre"
+    ],
+    [
+      "kabaaru",
+      "nouvelle(s)"
+    ],
+    [
+      "Ko honɗum kabaaru ?",
+      "Quelles nouvelles ?"
+    ],
+    [
+      "Alla hokku mo cellal",
+      "Que Dieu lui donne la santé"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Transforme en question avec mbele.",
+      "items": [
+        {
+          "k": "s",
+          "p": "A faamii. → Est-ce que tu as compris ?",
+          "a": [
+            "Mbele a faamii ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "O arii. → Est-ce qu'il est arrivé ?",
+          "a": [
+            "Mbele o arii ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "A yahat Matam. → Est-ce que tu iras à Matam ?",
+          "a": [
+            "Mbele a yahat Matam ?"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Mets en relief (ko … mi …-i / -ata).",
+      "items": [
+        {
+          "k": "f",
+          "p": "C'est demain que je viendrai : Ko jaŋngo mi ___ .",
+          "a": [
+            "arata"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "C'est hier que je suis venu : Ko haŋki mi ___ .",
+          "a": [
+            "ari"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "C'est à Matam que j'irai : Ko Matam mi ___ .",
+          "a": [
+            "yahata"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "C'est au marché que je suis allé : Ko luumo mi ___ .",
+          "a": [
+            "yahi"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Appelle-moi.",
+          "a": [
+            "Noddam."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je t'enverrai un message.",
+          "a": [
+            "Mi neldat ma mesaas."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Quelles nouvelles ?",
+          "a": [
+            "Ko honɗum kabaaru ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Salue la famille pour moi.",
+          "a": [
+            "Salminam ɓesngu ngu.",
+            "Salminam ɓesngu maa."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Il n'y a pas de réseau.",
+          "a": [
+            "Rezo alaa."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "écrire",
+          "a": [
+            "winndude"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Lecture « Mesaasji Aïssata » : complète les phrases en français.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Aïssata part à Matam ___ .",
+          "a": [
+            "samedi"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "C'est la ___ qui est un peu malade.",
+          "a": [
+            "grand-mère|grand mère|grand-mere"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Stan enverra de l'argent pour les ___ .",
+          "a": [
+            "médicaments|medicaments"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Stan appellera ___ .",
+          "a": [
+            "dimanche"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Il appellera à ___ heures. (en chiffres)",
+          "a": [
+            "8|huit"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris en pulaar un message à la famille au pays (5 phrases au moins : salutations, nouvelles, une question avec mbele, une mise en relief). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Jam waali ! …"
+        }
+      ]
+    }
+  ]
+}

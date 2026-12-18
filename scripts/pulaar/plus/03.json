@@ -1,0 +1,103 @@
+{
+  "n": 3,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. L'habitude : le tableau à connaître</h3><p>Rappel : les verbes en <strong>-ude</strong> prennent <strong>-at</strong>, les verbes en <strong>-aade</strong> prennent <strong>-oto</strong>.</p><table><thead><tr><th>Infinitif</th><th>D'habitude (« je »)</th><th>Français</th></tr></thead><tbody><tr><td>ummaade</td><td>mi ummoto</td><td>je me lève</td></tr><tr><td>lootaade</td><td>mi loototo</td><td>je me lave</td></tr><tr><td>ɓornaade</td><td>mi ɓornoto</td><td>je m'habille</td></tr><tr><td>fukkaade</td><td>mi fukkoto</td><td>je me couche</td></tr><tr><td>ñaamude</td><td>mi ñaamat</td><td>je mange</td></tr><tr><td>gollude</td><td>mi gollat</td><td>je travaille</td></tr><tr><td>janngude</td><td>mi janngat</td><td>j'étudie</td></tr><tr><td>defude</td><td>mi defat</td><td>je cuisine</td></tr><tr><td>artude</td><td>mi artat</td><td>je rentre</td></tr></tbody></table><h3>2. Avant, après : hade / caggal</h3><ul><li><strong>hade</strong> + infinitif = avant de : <em>Hade ñaamude, mi loototo juuɗe.</em> (Avant de manger, je me lave les mains.)</li><li><strong>caggal</strong> + nom = après : <em>Caggal bottaari, mi fooftoto.</em> (Après le déjeuner, je me repose.)</li><li><em>caggal ɗuum</em> = ensuite (après cela).</li></ul><h3>3. À quelle heure ? : e waktu</h3><ul><li><em>Mi ummoto e waktu jeegom.</em> (Je me lève à 6 h.)</li><li><em>Mi yahat golle e waktu jeetati.</em> (Je vais au travail à 8 h.)</li><li><em>Mi fukkoto e waktu sappo.</em> (Je me couche à 10 h.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>La journée au village</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>juulde</td><td>prier</td></tr><tr><td>remude</td><td>cultiver</td></tr><tr><td>durude</td><td>faire paître (le bétail)</td></tr><tr><td>soodude</td><td>acheter</td></tr><tr><td>yeeyude</td><td>vendre</td></tr><tr><td>fooftaade</td><td>se reposer</td></tr><tr><td>yaltude</td><td>sortir</td></tr><tr><td>naatude</td><td>entrer</td></tr><tr><td>juuɗe</td><td>les mains</td></tr><tr><td>ngesa</td><td>le champ</td></tr><tr><td>law</td><td>tôt</td></tr><tr><td>yaawi</td><td>c'est rapide, vite</td></tr><tr><td>haalude e</td><td>parler avec</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : ta journée</h3><div class='box model'><p><strong>Aïssata :</strong> <em>A ummoto law ?</em></p><p><strong>Stan :</strong> <em>Alaa, mi ummoto e waktu jeeɗiɗi. Aan ?</em></p><p><strong>Aïssata :</strong> <em>Miin, mi ummoto law, e waktu jeegom. Mi juulat, caggal ɗuum mi janngat.</em></p><p><strong>Stan :</strong> <em>A gollat ?</em></p><p><strong>Aïssata :</strong> <em>Eey, mi gollat kikiiɗe. Mi artat hiirnde.</em></p><p><strong>Stan :</strong> <em>A tampii no feewi !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Tu te lèves tôt ? · Stan : Non, je me lève à 7 h. Et toi ? · Aïssata : Moi, je me lève tôt, à 6 h. Je prie, ensuite j'étudie. · Stan : Tu travailles ? · Aïssata : Oui, je travaille l'après-midi. Je rentre le soir. · Stan : Tu dois être très fatiguée !</p></details><h3>Dialogue 2 : au téléphone, le matin</h3><div class='box model'><p><strong>Neene Kumba :</strong> <em>Stan, hiɗa e jam ? Hiɗa ñaamude ?</em></p><p><strong>Stan :</strong> <em>Mido e jam, Neene. Alaa, mido ɓornaade.</em></p><p><strong>Neene Kumba :</strong> <em>Hade yaltude, ñaam !</em></p><p><strong>Stan :</strong> <em>Eey, Neene. Mi ñaamat jooni.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman Coumba : Stan, tu vas bien ? Tu es en train de manger ? · Stan : Je vais bien, Maman. Non, je suis en train de m'habiller. · Maman Coumba : Avant de sortir, mange ! · Stan : Oui, Maman. Je mange maintenant.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Ñalnde Baaba Demba</strong></p><p><em>Baaba Demba ko remoowo. Ñalnde fof, o ummoto law, e waktu joy. O juulat, o yarat attaaya. Caggal ɗuum, o yahat ngesa e koyɗe. O remat haa bottaari. Kikiiɗe, o fooftoto les lekki mawki. Hiirnde, o artat galle, o haalat e sehilaaɓe mum. O fukkoto e waktu sappo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba est cultivateur. Chaque jour, il se lève tôt, à 5 h. Il prie, il boit du thé. Ensuite, il va au champ à pied. Il cultive jusqu'au déjeuner. L'après-midi, il se repose sous un grand arbre. Le soir, il rentre à la maison, il parle avec ses amis. Il se couche à 10 h.</p></details><p><em>haa</em> : jusqu'à · <em>sehilaaɓe</em> : amis (pluriel de sehil)</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : le rythme des prières et du thé",
+      "html": "<ul><li>Au Fuuta, la journée est rythmée par les <strong>cinq prières</strong> : on situe souvent un moment par rapport à elles (après la prière de l'après-midi, au crépuscule…).</li><li>Le <strong>thé</strong> (<em>attaaya</em>) se prépare en trois verres successifs, du plus fort au plus sucré. On le boit en bavardant : c'est un moment de partage qui peut durer une heure.</li><li>Pendant la saison des pluies, les journées sont consacrées aux champs ; en saison sèche, beaucoup de jeunes partent travailler en ville ou à l'étranger.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["mi loototo", "je me lave (d'habitude)"],
+    ["mi ɓornoto", "je m'habille (d'habitude)"],
+    ["mi fukkoto", "je me couche (d'habitude)"],
+    ["mi ñaamat", "je mange (d'habitude)"],
+    ["mi gollat", "je travaille (d'habitude)"],
+    ["mi janngat", "j'étudie (d'habitude)"],
+    ["hade ñaamude", "avant de manger"],
+    ["caggal bottaari", "après le déjeuner"],
+    ["e waktu jeegom", "à 6 heures"],
+    ["juulde", "prier"],
+    ["remude", "cultiver"],
+    ["durude", "faire paître"],
+    ["soodude", "acheter"],
+    ["yeeyude", "vendre"],
+    ["fooftaade", "se reposer"],
+    ["yaltude", "sortir"],
+    ["naatude", "entrer"],
+    ["juuɗe", "les mains"],
+    ["ngesa", "le champ"],
+    ["law", "tôt"],
+    ["haalude e", "parler avec"],
+    ["haa", "jusqu'à"],
+    ["attaaya", "le thé"]
+  ],
+  "ex": [
+    {
+      "t": "Mets le verbe à l'habitude avec « mi » (-at ou -oto).",
+      "items": [
+        {"k": "f", "p": "ummaade → mi ___", "a": ["ummoto"]},
+        {"k": "f", "p": "gollude → mi ___", "a": ["gollat"]},
+        {"k": "f", "p": "lootaade → mi ___", "a": ["loototo"]},
+        {"k": "f", "p": "defude → mi ___", "a": ["defat"]},
+        {"k": "f", "p": "fukkaade → mi ___", "a": ["fukkoto"]},
+        {"k": "f", "p": "artude → mi ___", "a": ["artat"]}
+      ]
+    },
+    {
+      "t": "Complète avec hade, caggal ou e waktu.",
+      "items": [
+        {"k": "f", "p": "___ ñaamude, mi loototo juuɗe. (avant de)", "a": ["Hade"]},
+        {"k": "f", "p": "___ bottaari, mi fooftoto. (après)", "a": ["Caggal"]},
+        {"k": "f", "p": "Mi ummoto ___ jeegom. (à … heures)", "a": ["e waktu"]},
+        {"k": "f", "p": "___ ɗuum, mi yahat golle. (ensuite)", "a": ["Caggal"]}
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {"k": "s", "p": "prier", "a": ["juulde"]},
+        {"k": "s", "p": "se reposer", "a": ["fooftaade"]},
+        {"k": "s", "p": "le champ", "a": ["ngesa"]},
+        {"k": "s", "p": "Je me lève tôt.", "a": ["Mi ummoto law."]},
+        {"k": "s", "p": "Je suis en train de m'habiller.", "a": ["Mido ɓornaade."]},
+        {"k": "s", "p": "Je vais au travail à 8 heures.", "a": ["Mi yahat golle e waktu jeetati."]}
+      ]
+    },
+    {
+      "t": "Lecture « Ñalnde Baaba Demba » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Papa Demba se lève à ___ heures. (en chiffres)", "a": ["5|cinq"]},
+        {"k": "f", "p": "Il boit du ___ .", "a": ["thé|the"]},
+        {"k": "f", "p": "Il va au champ à ___ .", "a": ["pied"]},
+        {"k": "f", "p": "L'après-midi, il se repose sous un grand ___ .", "a": ["arbre"]},
+        {"k": "f", "p": "Il se couche à ___ heures. (en chiffres)", "a": ["10|dix"]}
+      ]
+    },
+    {
+      "t": "Écris ta journée type en pulaar (8 phrases au moins, avec des heures, hade et caggal). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Ñalnde fof, mi ummoto…"}]
+    }
+  ]
+}

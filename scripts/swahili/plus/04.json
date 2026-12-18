@@ -1,0 +1,106 @@
+{
+  "n": 4,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Les possessifs avec la famille</h3><p>Avec les personnes, le possessif s'accorde : <strong>w-</strong> au singulier, <strong>w-</strong> ou <strong>z-</strong> au pluriel selon le mot.</p><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>mutoto wangu / watoto wangu</td><td>mon enfant / mes enfants</td></tr><tr><td>rafiki yangu / rafiki zangu</td><td>mon ami / mes amis</td></tr><tr><td>kaka yake</td><td>son frère</td></tr><tr><td>dada zetu</td><td>nos sœurs</td></tr><tr><td>mama yenu</td><td>votre mère</td></tr><tr><td>baba yao</td><td>leur père</td></tr></tbody></table><p>Formes contractées très courantes : <em>mwanangu</em> (mon enfant), <em>mwanao</em> (ton enfant), <em>mwenzangu</em> (mon camarade).</p><h3>2. Le complément d'objet dans le verbe</h3><p>Le complément « le, la, lui, me, te » se glisse <strong>dans</strong> le verbe, juste avant le radical :</p><ul><li><em>Ninampenda.</em> (Je l'aime : ni-na-<strong>m</strong>-penda.)</li><li><em>Ninawapenda.</em> (Je les aime : <strong>wa</strong>.)</li><li><em>Unanijua ?</em> (Tu me connais ? : <strong>ni</strong>.)</li><li><em>Ninakuona.</em> (Je te vois : <strong>ku</strong>.)</li></ul><h3>3. Combien ? : -ngapi s'accorde</h3><ul><li><em>Una watoto wangapi ?</em> (Tu as combien d'enfants ?)</li><li><em>Niko na watoto wawili.</em> (J'ai deux enfants.) : <em>wawili, watatu, wane, watano</em> pour les personnes.</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>La vie de famille</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>wazazi</td><td>les parents</td></tr><tr><td>kuzaliwa</td><td>naître</td></tr><tr><td>kuoa</td><td>épouser (pour un homme)</td></tr><tr><td>kuolewa</td><td>se marier (pour une femme)</td></tr><tr><td>harusi / arusi</td><td>mariage (fête)</td></tr><tr><td>mapacha</td><td>jumeaux</td></tr><tr><td>mzaliwa wa kwanza</td><td>premier-né, aîné</td></tr><tr><td>mdogo wangu</td><td>mon petit frère, ma petite sœur</td></tr><tr><td>binamu</td><td>cousin(e)</td></tr><tr><td>shemeji</td><td>beau-frère, belle-sœur</td></tr><tr><td>mkwe</td><td>beau-parent, gendre, belle-fille</td></tr><tr><td>yatima</td><td>orphelin</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : tu as des enfants ?</h3><div class='box model'><p><strong>Mama Neema :</strong> <em>Stan, umeoa ?</em></p><p><strong>Stan :</strong> <em>Hapana, bado. Niko na rafiki, jina lake ni Grâce.</em></p><p><strong>Mama Neema :</strong> <em>Muzuri ! Wazazi wako wako wapi ?</em></p><p><strong>Stan :</strong> <em>Wako Paris. Baba yangu alizaliwa Bukavu.</em></p><p><strong>Mama Neema :</strong> <em>Kweli ? Una kaka na dada wangapi ?</em></p><p><strong>Stan :</strong> <em>Niko na dada wawili na mdogo wangu mmoja.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman Neema : Stan, tu es marié ? · Stan : Non, pas encore. J'ai une amie, elle s'appelle Grâce. · Maman Neema : Bien ! Tes parents sont où ? · Stan : Ils sont à Paris. Mon père est né à Bukavu. · Maman Neema : Vraiment ? Tu as combien de frères et sœurs ? · Stan : J'ai deux sœurs et un petit frère.</p></details><p><em>bado</em> : pas encore · <em>kweli</em> : vrai, vraiment</p><h3>Dialogue 2 : je les aime beaucoup</h3><div class='box model'><p><strong>Amani :</strong> <em>Unawapenda watoto ?</em></p><p><strong>Neema :</strong> <em>Ndiyo, ninawapenda sana ! Niko na mapacha.</em></p><p><strong>Amani :</strong> <em>Mapacha ? Majina yao ni nani ?</em></p><p><strong>Neema :</strong> <em>Furaha na Baraka. Wana miaka mitano.</em></p><p><strong>Amani :</strong> <em>Mungu awabariki !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Amani : Tu aimes les enfants ? · Neema : Oui, je les aime beaucoup ! J'ai des jumeaux. · Amani : Des jumeaux ? Comment s'appellent-ils ? · Neema : Furaha et Baraka. Ils ont cinq ans. · Amani : Que Dieu les bénisse !</p></details><p><em>majina</em> : noms (pluriel de <em>jina</em>)</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Harusi ya Baraka</strong></p><p><em>Jumamosi iliyopita, binamu yangu Baraka alioa. Bibi arusi ni Esther, mwalimu wa shule. Familia zote mbili zilikuja : wazazi, babu na bibi, wajomba, shangazi na binamu wengi. Shemeji yangu alikuja kutoka Kinshasa. Watu walikuwa makumi tano ! Tulikula, tulicheza na tuliimba mpaka usiku. Babu yangu, mzee wa miaka makumi nane, alisema : « Ninawapenda wote. Mungu awabariki watoto wangu ! »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Samedi dernier, mon cousin Baraka s'est marié. La mariée est Esther, une enseignante. Les deux familles sont venues : parents, grands-parents, oncles, tantes et beaucoup de cousins. Mon beau-frère est venu de Kinshasa. Il y avait cinquante personnes ! Nous avons mangé, dansé et chanté jusqu'à la nuit. Mon grand-père, un ancien de quatre-vingts ans, a dit : « Je vous aime tous. Que Dieu bénisse mes enfants ! »</p></details><p><em>iliyopita</em> : passé(e), dernier · <em>walikuwa</em> : ils étaient · <em>kutoka</em> : depuis, de</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : la dot et le mariage",
+      "html": "<ul><li>Au Congo, le mariage commence souvent par la <strong>dot</strong> (<em>mahari</em>) : la famille du marié apporte des cadeaux et de l'argent à la famille de la mariée. C'est une grande fête de deux familles.</li><li>Viennent ensuite le mariage civil et le mariage à l'église, souvent la même semaine.</li><li>L'oncle maternel (<em>mjomba</em>, au Congo souvent <em>noko</em>) a un rôle important dans les négociations.</li><li>Dans la famille élargie, les cousins se disent souvent <em>kaka</em> et <em>dada</em> (frère et sœur), et toute tante peut être appelée <em>mama</em>.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["watoto wangu", "mes enfants"],
+    ["rafiki zangu", "mes amis"],
+    ["kaka yake", "son frère"],
+    ["mwanangu", "mon enfant"],
+    ["Ninampenda", "Je l'aime"],
+    ["Ninawapenda", "Je les aime"],
+    ["Unanijua ?", "Tu me connais ?"],
+    ["Ninakuona", "Je te vois"],
+    ["Una watoto wangapi ?", "Tu as combien d'enfants ?"],
+    ["Niko na watoto wawili", "J'ai deux enfants"],
+    ["wazazi", "les parents"],
+    ["kuzaliwa", "naître"],
+    ["Alizaliwa Bukavu", "Il est né à Bukavu"],
+    ["kuoa", "épouser (homme)"],
+    ["kuolewa", "se marier (femme)"],
+    ["Umeoa ?", "Tu es marié ?"],
+    ["harusi", "mariage (fête)"],
+    ["mapacha", "jumeaux"],
+    ["mdogo wangu", "mon petit frère, ma petite sœur"],
+    ["binamu", "cousin(e)"],
+    ["shemeji", "beau-frère, belle-sœur"],
+    ["mkwe", "beau-parent"],
+    ["bado", "pas encore"],
+    ["kweli", "vrai, vraiment"],
+    ["mahari", "dot"],
+    ["Mungu awabariki", "Que Dieu les (vous) bénisse"]
+  ],
+  "ex": [
+    {
+      "t": "Complète avec le bon possessif (wangu, yangu, zangu, yake, yetu).",
+      "items": [
+        {"k": "f", "p": "watoto ___ (mes enfants)", "a": ["wangu"]},
+        {"k": "f", "p": "rafiki ___ (mes amis)", "a": ["zangu"]},
+        {"k": "f", "p": "kaka ___ (son frère)", "a": ["yake"]},
+        {"k": "f", "p": "mama ___ (ma mère)", "a": ["yangu"]},
+        {"k": "f", "p": "nyumba ___ (notre maison)", "a": ["yetu"]}
+      ]
+    },
+    {
+      "t": "Glisse le complément dans le verbe.",
+      "items": [
+        {"k": "f", "p": "Je l'aime : ni-na-___-penda", "a": ["m"]},
+        {"k": "f", "p": "Je les aime : ___", "a": ["ninawapenda"]},
+        {"k": "f", "p": "Tu me connais ? : ___ ?", "a": ["unanijua"]},
+        {"k": "f", "p": "Je te vois : ___", "a": ["ninakuona"]},
+        {"k": "f", "p": "Il nous aide : ___", "a": ["anatusaidia"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "les parents", "a": ["wazazi"]},
+        {"k": "s", "p": "les jumeaux", "a": ["mapacha"]},
+        {"k": "s", "p": "Tu es marié ? (à un homme)", "a": ["Umeoa ?"]},
+        {"k": "s", "p": "Non, pas encore.", "a": ["Hapana, bado."]},
+        {"k": "s", "p": "Tu as combien d'enfants ?", "a": ["Una watoto wangapi ?", "Uko na watoto wangapi ?"]},
+        {"k": "s", "p": "Mon père est né à Bukavu.", "a": ["Baba yangu alizaliwa Bukavu.", "Baba yangu alizaliwa ku Bukavu."]}
+      ]
+    },
+    {
+      "t": "Lecture « Harusi ya Baraka » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Baraka s'est marié ___ dernier.", "a": ["samedi"]},
+        {"k": "f", "p": "La mariée, Esther, est ___ .", "a": ["enseignante|institutrice|professeur|maîtresse"]},
+        {"k": "f", "p": "Le beau-frère est venu de ___ .", "a": ["Kinshasa"]},
+        {"k": "f", "p": "Il y avait ___ personnes. (en chiffres)", "a": ["50|cinquante"]},
+        {"k": "f", "p": "Le grand-père a ___ ans. (en chiffres)", "a": ["80|quatre-vingts|quatre vingts"]}
+      ]
+    },
+    {
+      "t": "Présente ta famille en swahili (8 phrases au moins : qui, où ils sont, âge, métier, avec des possessifs et un verbe avec complément). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Familia yangu…"}]
+    }
+  ]
+}

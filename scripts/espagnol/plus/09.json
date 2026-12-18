@@ -1,0 +1,321 @@
+{
+  "n": 9,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>Les impératifs irréguliers avec tú</h3><p>Huit verbes à connaître par cœur : <em>decir → di · hacer → haz · ir → ve · poner → pon · salir → sal · ser → sé · tener → ten · venir → ven</em>. Avec un pronom : <em>¡Dímelo! ¡Hazlo! ¡Ponte la chaqueta!</em></p><h3>Donner des conseils sans impératif</h3><ul><li><em>Deberías descansar más.</em> (Tu devrais te reposer davantage.)</li><li><em>Te aconsejo beber más agua.</em> (Je te conseille de boire plus d’eau.)</li><li><em>¿Por qué no vas al médico?</em> (Pourquoi tu ne vas pas chez le médecin ?)</li><li><em>Lo mejor es tomar una infusión.</em> (Le mieux, c’est de prendre une tisane.)</li><li><em>Yo que tú, me quedaría en la cama.</em> (À ta place, je resterais au lit.)</li></ul><div class='box'><p><strong>Doler fonctionne comme gustar :</strong> <em>Me duele la cabeza</em> (singulier), <em>Me duelen los pies</em> (pluriel). On dit <em>la cabeza</em>, pas « mi cabeza ».</p></div>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>En la farmacia y el médico</h3><ul><li><em>la tirita</em> : le pansement</li><li><em>el ibuprofeno</em> : l’ibuprofène</li><li><em>la crema</em> : la crème</li><li><em>las gotas</em> : les gouttes</li><li><em>el seguro médico</em> : l’assurance maladie</li><li><em>la tarjeta sanitaria</em> : la carte vitale (équivalent)</li><li><em>pedir cita</em> : prendre rendez-vous</li><li><em>urgencias</em> : les urgences</li></ul><h3>Hábitos saludables</h3><ul><li><em>dormir ocho horas</em> : dormir huit heures</li><li><em>beber agua</em> : boire de l’eau</li><li><em>comer sano</em> : manger sainement</li><li><em>dejar de fumar</em> : arrêter de fumer</li><li><em>hacer ejercicio</em> : faire de l’exercice</li><li><em>evitar el estrés</em> : éviter le stress</li><li><em>desconectar</em> : décrocher, se déconnecter</li></ul>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>En la consulta</h3><p><em>la baja</em> : l’arrêt maladie</p><div class='box model'><p><strong>Médica :</strong> <em>Buenos días. ¿Qué le pasa?</em></p><p><strong>Stan :</strong> <em>Me duele mucho la garganta y tengo fiebre desde ayer.</em></p><p><strong>Médica :</strong> <em>Abra la boca, por favor… Sí, está muy roja. ¿Tiene tos?</em></p><p><strong>Stan :</strong> <em>Un poco, sobre todo por la noche.</em></p><p><strong>Médica :</strong> <em>Es una faringitis. Le voy a recetar un antibiótico. Tómelo cada ocho horas durante siete días.</em></p><p><strong>Stan :</strong> <em>¿Puedo ir a trabajar?</em></p><p><strong>Médica :</strong> <em>No, quédese en casa dos o tres días. Le doy la baja. Y beba mucha agua.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Médica : Bonjour. Qu’est-ce qui vous arrive ?<br>Stan : J’ai très mal à la gorge et j’ai de la fièvre depuis hier.<br>Médica : Ouvrez la bouche, s’il vous plaît… Oui, elle est très rouge. Vous toussez ?<br>Stan : Un peu, surtout la nuit.<br>Médica : C’est une pharyngite. Je vais vous prescrire un antibiotique. Prenez-le toutes les huit heures pendant sept jours.<br>Stan : Je peux aller travailler ?<br>Médica : Non, restez chez vous deux ou trois jours. Je vous fais un arrêt de travail. Et buvez beaucoup d’eau.</p></details><h3>Consejos de una amiga</h3><div class='box model'><p><strong>Lucía :</strong> <em>Estás muy pálido. ¿Duermes bien?</em></p><p><strong>Stan :</strong> <em>La verdad es que no. Tengo mucho estrés en el trabajo.</em></p><p><strong>Lucía :</strong> <em>Deberías desconectar el fin de semana. Yo que tú, apagaría el móvil.</em></p><p><strong>Stan :</strong> <em>Tienes razón. ¿Algún consejo más?</em></p><p><strong>Lucía :</strong> <em>Ven conmigo a yoga el sábado. ¡Ya verás qué bien te sienta!</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Lucía : Tu es tout pâle. Tu dors bien ?<br>Stan : Franchement, non. J’ai beaucoup de stress au travail.<br>Lucía : Tu devrais décrocher le week-end. À ta place, j’éteindrais le portable.<br>Stan : Tu as raison. Un autre conseil ?<br>Lucía : Viens au yoga avec moi samedi. Tu vas voir comme ça fait du bien !</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Diez consejos para dormir mejor</strong></p><p><em>Acuéstate y levántate todos los días a la misma hora, también los fines de semana. No tomes café ni bebidas con cafeína después de las cinco de la tarde. Cena ligero y al menos dos horas antes de irte a la cama. Apaga el móvil y el ordenador una hora antes de dormir: la luz de las pantallas despierta al cerebro. Haz ejercicio durante el día, pero no justo antes de acostarte. Si no puedes dormir después de veinte minutos, levántate, lee un poco y vuelve a la cama cuando tengas sueño.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Couche-toi et lève-toi tous les jours à la même heure, le week-end aussi. Ne prends pas de café ni de boissons à la caféine après 17 h. Dîne léger et au moins deux heures avant d’aller au lit. Éteins le portable et l’ordinateur une heure avant de dormir : la lumière des écrans réveille le cerveau. Fais de l’exercice pendant la journée, mais pas juste avant de te coucher. Si tu n’arrives pas à dormir au bout de vingt minutes, lève-toi, lis un peu et retourne au lit quand tu as sommeil.</p></details><p><em>ligero</em> : léger · <em>la pantalla</em> : l’écran</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la sanidad en España",
+      "html": "<ul><li>L’Espagne a un système de santé <strong>public et gratuit</strong> (la <em>Seguridad Social</em>) : on a un médecin de famille au <em>centro de salud</em> du quartier.</li><li>Les <strong>pharmacies</strong> (croix verte) conseillent beaucoup ; il y a toujours une <em>farmacia de guardia</em> ouverte la nuit.</li><li>La <strong>dieta mediterránea</strong> (huile d’olive, légumes, poisson) et l’espérance de vie espagnole, l’une des plus élevées du monde, sont une fierté nationale.</li><li>Pour une urgence, on appelle le <strong>112</strong>, comme dans toute l’Union européenne.</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "la tirita",
+      "le pansement"
+    ],
+    [
+      "el ibuprofeno",
+      "l’ibuprofène"
+    ],
+    [
+      "la crema",
+      "la crème"
+    ],
+    [
+      "las gotas",
+      "les gouttes"
+    ],
+    [
+      "el seguro médico",
+      "l’assurance maladie"
+    ],
+    [
+      "la tarjeta sanitaria",
+      "la carte vitale (équivalent)"
+    ],
+    [
+      "pedir cita",
+      "prendre rendez-vous"
+    ],
+    [
+      "dormir ocho horas",
+      "dormir huit heures"
+    ],
+    [
+      "beber agua",
+      "boire de l’eau"
+    ],
+    [
+      "comer sano",
+      "manger sainement"
+    ],
+    [
+      "dejar de fumar",
+      "arrêter de fumer"
+    ],
+    [
+      "hacer ejercicio",
+      "faire de l’exercice"
+    ],
+    [
+      "evitar el estrés",
+      "éviter le stress"
+    ],
+    [
+      "desconectar",
+      "décrocher, se déconnecter"
+    ],
+    [
+      "di / haz / ve / pon",
+      "dis / fais / va / mets (impératif tú)"
+    ],
+    [
+      "Deberías…",
+      "Tu devrais…"
+    ],
+    [
+      "Yo que tú, …",
+      "À ta place, …"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Lectura « Diez consejos para dormir mejor » : complète.",
+      "items": [
+        {
+          "k": "f",
+          "p": "No tomes café después de las ___ .",
+          "a": [
+            "cinco|5|17"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Cena al menos ___ horas antes de dormir.",
+          "a": [
+            "dos|2"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Apaga el móvil una ___ antes.",
+          "a": [
+            "hora"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "La luz de las ___ despierta al cerebro.",
+          "a": [
+            "pantallas"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Si no duermes en ___ minutos, levántate.",
+          "a": [
+            "veinte|20"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Mets à l’impératif (tú).",
+      "items": [
+        {
+          "k": "f",
+          "p": "hacer → ¡___ los deberes!",
+          "a": [
+            "Haz"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "venir → ¡___ aquí!",
+          "a": [
+            "Ven"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "decir → ¡___ la verdad!",
+          "a": [
+            "Di"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "poner → ¡___ la mesa!",
+          "a": [
+            "Pon"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "salir → ¡___ ahora!",
+          "a": [
+            "Sal"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "tener → ¡___ cuidado!",
+          "a": [
+            "Ten"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Mets à l’impératif négatif (tú).",
+      "items": [
+        {
+          "k": "f",
+          "p": "tomar café → No ___ café.",
+          "a": [
+            "tomes"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "fumar → No ___ .",
+          "a": [
+            "fumes"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "comer tanto → No ___ tanto.",
+          "a": [
+            "comas"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "salir → No ___ esta noche.",
+          "a": [
+            "salgas"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en espagnol.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Tu devrais te reposer.",
+          "a": [
+            "Deberías descansar."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "À ta place, je resterais au lit.",
+          "a": [
+            "Yo que tú, me quedaría en la cama.",
+            "Yo en tu lugar, me quedaría en la cama."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "J’ai mal aux pieds.",
+          "a": [
+            "Me duelen los pies."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je voudrais prendre rendez-vous.",
+          "a": [
+            "Quería pedir cita.",
+            "Quisiera pedir cita.",
+            "Me gustaría pedir cita.",
+            "Quiero pedir cita."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Duele ou duelen ?",
+      "items": [
+        {
+          "k": "f",
+          "p": "Me ___ la cabeza.",
+          "a": [
+            "duele"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "¿Te ___ los ojos?",
+          "a": [
+            "duelen"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "A mi madre le ___ la espalda.",
+          "a": [
+            "duele"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Nos ___ las piernas.",
+          "a": [
+            "duelen"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Remets la consultation dans l’ordre.",
+      "order": [
+        "a. Me duele la garganta.",
+        "b. Buenos días. ¿Qué le pasa?",
+        "c. Le voy a recetar un antibiótico.",
+        "d. ¿Tiene fiebre?",
+        "e. Sí, desde ayer."
+      ],
+      "items": [
+        {
+          "k": "o",
+          "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+          "a": [
+            "b a d e c"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris en espagnol dix conseils pour être en forme ou pour mieux travailler (à l’impératif tú, affirmatif et négatif). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Duerme ocho horas. No …"
+        }
+      ]
+    }
+  ]
+}

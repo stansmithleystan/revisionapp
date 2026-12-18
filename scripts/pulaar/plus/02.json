@@ -1,0 +1,101 @@
+{
+  "n": 2,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Compter les personnes</h3><p>Pour les personnes, les nombres de 1 à 5 ont une forme propre, qui se place après le nom :</p><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>gooto</td><td>une (personne)</td></tr><tr><td>ɗiɗo</td><td>deux (personnes)</td></tr><tr><td>tato</td><td>trois</td></tr><tr><td>nato</td><td>quatre</td></tr><tr><td>njowo</td><td>cinq</td></tr></tbody></table><ul><li><em>Mi jogii ɓiɓɓe ɗiɗo.</em> (J'ai deux enfants.)</li><li><em>Mi jogii miñiraaɓe tato.</em> (J'ai trois cadets.)</li><li>À partir de 6, on reprend les nombres ordinaires : <em>yimɓe jeegom</em> (six personnes).</li></ul><h3>2. Qui est… ? : Ko moy ?</h3><ul><li><em>Ko moy woni oo ?</em> (Qui est celui-ci ?) → <em>Ko baaba am.</em> (C'est mon père.)</li><li><em>Ko moy woni neene maa ?</em> (Qui est ta mère ?)</li></ul><h3>3. Dire le métier de quelqu'un</h3><p>On reprend la structure « X ko Y » de la semaine 1 :</p><ul><li><em>Baaba am ko remoowo.</em> (Mon père est cultivateur.)</li><li><em>Neene am ko jaŋnginoowo.</em> (Ma mère est enseignante.)</li><li><em>Mawniraaɗo am wonaa doktoor.</em> (Mon aîné n'est pas médecin.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Métiers</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>remoowo / remooɓe</td><td>cultivateur(s)</td></tr><tr><td>gaynaako</td><td>berger</td></tr><tr><td>jaŋnginoowo</td><td>enseignant</td></tr><tr><td>janngoowo</td><td>étudiant, élève</td></tr><tr><td>doktoor</td><td>médecin</td></tr><tr><td>golloowo</td><td>travailleur</td></tr><tr><td>baylo</td><td>forgeron</td></tr><tr><td>gawlo</td><td>griot</td></tr></tbody></table><h3>Famille (suite)</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>jom galle</td><td>chef de famille</td></tr><tr><td>taaniraaɗo</td><td>petit-enfant</td></tr><tr><td>ɓiɗɗo gorko</td><td>fils</td></tr><tr><td>ɓiɗɗo debbo</td><td>fille</td></tr><tr><td>yettoore</td><td>nom de famille</td></tr><tr><td>resaade</td><td>se marier</td></tr><tr><td>Mi resii</td><td>Je suis marié(e)</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : la photo de famille</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ko moy woni oo ?</em></p><p><strong>Stan :</strong> <em>Ko baaba am. Kanko ko doktoor.</em></p><p><strong>Aïssata :</strong> <em>E debbo oo ?</em></p><p><strong>Stan :</strong> <em>Ko neene am. Kanko ko jaŋnginoowo.</em></p><p><strong>Aïssata :</strong> <em>A jogii miñiraaɓe ?</em></p><p><strong>Stan :</strong> <em>Eey, mi jogii miñiraaɓe ɗiɗo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Qui est celui-ci ? · Stan : C'est mon père. Il est médecin. · Aïssata : Et cette femme ? · Stan : C'est ma mère. Elle est enseignante. · Aïssata : Tu as des cadets ? · Stan : Oui, j'ai deux cadets.</p></details><h3>Dialogue 2 : quel âge ?</h3><div class='box model'><p><strong>Neene Kumba :</strong> <em>Duuɓi jelu njogi-ɗaa ?</em></p><p><strong>Stan :</strong> <em>Mi jogii duuɓi noogaas e joy.</em></p><p><strong>Neene Kumba :</strong> <em>A resii ?</em></p><p><strong>Stan :</strong> <em>Alaa, mi resaaki.</em></p><p><strong>Neene Kumba :</strong> <em>Hol yettoore maa ?</em></p><p><strong>Stan :</strong> <em>Yettoore am ko Nakavua.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman Coumba : Quel âge as-tu ? · Stan : J'ai vingt-cinq ans. · Maman Coumba : Tu es marié ? · Stan : Non, je ne suis pas marié. · Maman Coumba : Quel est ton nom de famille ? · Stan : Mon nom de famille est Nakavua.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Ɓesngu Sall</strong></p><p><em>Ɓesngu Sall ina woni ko Matam. Jom galle ko Baaba Demba. Kanko ko remoowo, o jogii duuɓi capanɗe jeegom. Jom suudu mum ko Neene Kumba. Ɓe njogii ɓiɓɓe njowo : ɓiɓɓe worɓe tato e ɓiɓɓe rewɓe ɗiɗo. Aïssata ko ɓiɗɗo debbo mawɗo. Jooni, kanko ko janngoowo e Pari. Maama mum ina wondi e maɓɓe nder galle ngal.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La famille Sall est à Matam. Le chef de famille est Papa Demba. Il est cultivateur, il a soixante ans. Son épouse est Maman Coumba. Ils ont cinq enfants : trois garçons et deux filles. Aïssata est la fille aînée. Maintenant, elle est étudiante à Paris. Sa grand-mère vit avec eux dans la concession.</p></details><p><em>mawɗo</em> : grand, aîné · <em>wondude e</em> : vivre avec</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : le nom de famille",
+      "html": "<ul><li>Chez les Haalpulaar'en, le <strong>nom de famille</strong> (<em>yettoore</em>) est très important : Sall, Ba, Sow, Diallo, Kane, Wane, Ly, Tall, Barry, Bâ… Chacun est lié à une histoire et à une région.</li><li>On salue quelqu'un en prononçant son nom de famille, en signe d'honneur : à « Ba ! », on répond souvent par une formule propre au clan.</li><li>La famille vit souvent dans une grande <strong>concession</strong> (<em>galle</em>) où cohabitent plusieurs générations, sous l'autorité du <em>jom galle</em>.</li><li>Les cousins sont considérés comme des frères et sœurs, et l'oncle maternel (<em>kaaw</em>) a un rôle particulier d'affection et de protection.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["gooto", "une (personne)"],
+    ["ɗiɗo", "deux (personnes)"],
+    ["tato", "trois (personnes)"],
+    ["nato", "quatre (personnes)"],
+    ["njowo", "cinq (personnes)"],
+    ["Mi jogii ɓiɓɓe ɗiɗo", "J'ai deux enfants"],
+    ["Ko moy woni oo ?", "Qui est celui-ci ?"],
+    ["Ko baaba am", "C'est mon père"],
+    ["remoowo", "cultivateur"],
+    ["gaynaako", "berger"],
+    ["jaŋnginoowo", "enseignant"],
+    ["golloowo", "travailleur"],
+    ["baylo", "forgeron"],
+    ["jom galle", "chef de famille"],
+    ["taaniraaɗo", "petit-enfant"],
+    ["ɓiɗɗo gorko", "fils"],
+    ["ɓiɗɗo debbo", "fille"],
+    ["yettoore", "nom de famille"],
+    ["Hol yettoore maa ?", "Quel est ton nom de famille ?"],
+    ["Mi resii", "Je suis marié(e)"],
+    ["A resii ?", "Tu es marié(e) ?"],
+    ["mawɗo", "grand, aîné"]
+  ],
+  "ex": [
+    {
+      "t": "Écris le nombre de personnes en pulaar.",
+      "items": [
+        {"k": "f", "p": "deux enfants : ɓiɓɓe ___", "a": ["ɗiɗo"]},
+        {"k": "f", "p": "trois cadets : miñiraaɓe ___", "a": ["tato"]},
+        {"k": "f", "p": "cinq enfants : ɓiɓɓe ___", "a": ["njowo"]},
+        {"k": "f", "p": "quatre personnes : yimɓe ___", "a": ["nato"]}
+      ]
+    },
+    {
+      "t": "Dis le métier (remoowo, jaŋnginoowo, doktoor, gaynaako, janngoowo).",
+      "items": [
+        {"k": "f", "p": "Il cultive le champ : o ko ___ .", "a": ["remoowo"]},
+        {"k": "f", "p": "Elle enseigne à l'école : o ko ___ .", "a": ["jaŋnginoowo"]},
+        {"k": "f", "p": "Il soigne les malades : o ko ___ .", "a": ["doktoor"]},
+        {"k": "f", "p": "Il garde les vaches : o ko ___ .", "a": ["gaynaako"]},
+        {"k": "f", "p": "Il étudie à l'université : o ko ___ .", "a": ["janngoowo"]}
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {"k": "s", "p": "Qui est celui-ci ?", "a": ["Ko moy woni oo ?"]},
+        {"k": "s", "p": "C'est ma mère.", "a": ["Ko neene am."]},
+        {"k": "s", "p": "J'ai deux enfants.", "a": ["Mi jogii ɓiɓɓe ɗiɗo."]},
+        {"k": "s", "p": "Tu es marié ?", "a": ["A resii ?"]},
+        {"k": "s", "p": "Quel est ton nom de famille ?", "a": ["Hol yettoore maa ?"]},
+        {"k": "s", "p": "Mon père est cultivateur.", "a": ["Baaba am ko remoowo."]}
+      ]
+    },
+    {
+      "t": "Lecture « Ɓesngu Sall » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "La famille Sall habite à ___ .", "a": ["Matam"]},
+        {"k": "f", "p": "Papa Demba est ___ .", "a": ["cultivateur|agriculteur"]},
+        {"k": "f", "p": "Il a ___ ans. (en chiffres)", "a": ["60|soixante"]},
+        {"k": "f", "p": "Ils ont ___ enfants. (en chiffres)", "a": ["5|cinq"]},
+        {"k": "f", "p": "La ___ vit avec eux.", "a": ["grand-mère|grand mère|grand-mere"]}
+      ]
+    },
+    {
+      "t": "Présente ta famille en pulaar (6 phrases au moins : qui, métier, âge, combien d'enfants ou de frères et sœurs). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Ɓesngu am…"}]
+    }
+  ]
+}

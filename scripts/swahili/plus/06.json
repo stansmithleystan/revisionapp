@@ -1,0 +1,105 @@
+{
+  "n": 6,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. L'heure swahilie en détail</h3><p>La journée commence au lever du soleil, vers 6 h. Pour passer de l'heure française à l'heure swahilie, <strong>enlève 6</strong> (ou ajoute 6).</p><table><thead><tr><th>Heure française</th><th>Swahili</th></tr></thead><tbody><tr><td>7 h / 19 h</td><td>saa moja (asubuhi / usiku)</td></tr><tr><td>8 h / 20 h</td><td>saa mbili</td></tr><tr><td>9 h / 21 h</td><td>saa tatu</td></tr><tr><td>12 h / minuit</td><td>saa sita (mchana / usiku)</td></tr><tr><td>16 h</td><td>saa kumi jioni</td></tr><tr><td>18 h / 6 h</td><td>saa kumi na mbili</td></tr></tbody></table><ul><li><em>na nusu</em> : et demie · <em>na robo</em> : et quart · <em>kasoro robo</em> : moins le quart</li><li><em>saa tatu na nusu asubuhi</em> = 9 h 30 · <em>saa nne kasoro robo</em> = 9 h 45</li></ul><div class='box'><p><strong>Au Congo :</strong> en ville, on donne aussi souvent l'heure en français (« huit heures »). En cas de doute, demande : <em>Saa ya Kiswahili ao saa ya Kizungu ?</em> (heure swahilie ou heure européenne ?)</p></div><h3>2. Quand… : -po- et wakati</h3><ul><li><em>Wakati nilifika, alikuwa analala.</em> (Quand je suis arrivé, il dormait.)</li><li><em>Nilipofika, alikuwa analala.</em> (même sens, forme plus soutenue avec <strong>-po-</strong>.)</li></ul><h3>3. J'étais en train de : -likuwa + -na-</h3><ul><li><em>Nilikuwa ninakula.</em> (J'étais en train de manger.)</li><li><em>Walikuwa wanacheza.</em> (Ils jouaient.)</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Les moments de la journée</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>alfajiri</td><td>l'aube</td></tr><tr><td>asubuhi</td><td>le matin</td></tr><tr><td>mchana</td><td>la journée, l'après-midi</td></tr><tr><td>jioni</td><td>le soir</td></tr><tr><td>usiku</td><td>la nuit</td></tr><tr><td>saa ngapi ?</td><td>quelle heure ?</td></tr><tr><td>dakika</td><td>minute</td></tr><tr><td>mapema</td><td>tôt</td></tr><tr><td>kuchelewa</td><td>être en retard</td></tr></tbody></table><h3>Le temps passé</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>wiki iliyopita</td><td>la semaine dernière</td></tr><tr><td>mwezi uliopita</td><td>le mois dernier</td></tr><tr><td>mwaka uliopita</td><td>l'année dernière</td></tr><tr><td>zamani sana</td><td>il y a très longtemps</td></tr><tr><td>siku mbili zilizopita</td><td>il y a deux jours</td></tr><tr><td>kwanza</td><td>d'abord</td></tr><tr><td>halafu / kisha</td><td>ensuite</td></tr><tr><td>mwishowe</td><td>finalement</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : tu es en retard !</h3><div class='box model'><p><strong>Neema :</strong> <em>Stan, umechelewa ! Ni saa nne sasa.</em></p><p><strong>Stan :</strong> <em>Pole sana. Nilingoja moto mapema, lakini haikuja.</em></p><p><strong>Neema :</strong> <em>Ulitoka nyumbani saa ngapi ?</em></p><p><strong>Stan :</strong> <em>Saa mbili na nusu. Halafu kulikuwa na mvua.</em></p><p><strong>Neema :</strong> <em>Hakuna shida. Mkutano haujaanza bado.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Neema : Stan, tu es en retard ! Il est dix heures maintenant. · Stan : Désolé. J'ai attendu une moto de bonne heure, mais elle n'est pas venue. · Neema : Tu es parti de la maison à quelle heure ? · Stan : À huit heures et demie. Ensuite il y avait de la pluie. · Neema : Pas de problème. La réunion n'a pas encore commencé.</p></details><p><em>kutoka</em> : sortir, partir · <em>kulikuwa na</em> : il y avait · <em>kuanza</em> : commencer</p><h3>Dialogue 2 : le week-end dernier</h3><div class='box model'><p><strong>Amani :</strong> <em>Ulifanya nini Jumamosi ?</em></p><p><strong>Stan :</strong> <em>Kwanza, nilienda sokoni. Halafu nilitembelea bibi yangu.</em></p><p><strong>Amani :</strong> <em>Na Jumapili ?</em></p><p><strong>Stan :</strong> <em>Nilienda kanisani asubuhi. Mchana nililala tu !</em></p><p><strong>Amani :</strong> <em>Ha ha ! Mimi sikulala : nilicheza mpira.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Amani : Qu'est-ce que tu as fait samedi ? · Stan : D'abord, je suis allé au marché. Ensuite, j'ai rendu visite à ma grand-mère. · Amani : Et dimanche ? · Stan : Je suis allé à l'église le matin. L'après-midi, j'ai juste dormi ! · Amani : Ha ha ! Moi je n'ai pas dormi : j'ai joué au foot.</p></details><p><em>kutembelea</em> : rendre visite · <em>sokoni, kanisani</em> : au marché, à l'église (-ni = « à ») · <em>mpira</em> : ballon, foot</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Safari ya Bukavu</strong></p><p><em>Wiki iliyopita, Amani alisafiri kutoka Goma kwenda Bukavu kwa boti. Aliamka alfajiri, saa kumi na moja. Boti ilitoka saa moja asubuhi. Safari ilichukua saa tatu kwenye ziwa Kivu. Wakati boti ilikuwa inaenda, Amani aliona visiwa vizuri na milima. Alifika Bukavu saa nne. Kwanza, alikula chakula kwa hoteli ndogo. Halafu alitembelea dada yake. Mwishowe, alirudi Goma siku mbili baadaye.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, Amani a voyagé de Goma à Bukavu en bateau. Il s'est levé à l'aube, à cinq heures. Le bateau est parti à sept heures du matin. Le voyage a pris trois heures sur le lac Kivu. Pendant que le bateau avançait, Amani a vu de belles îles et des montagnes. Il est arrivé à Bukavu à dix heures. D'abord, il a mangé dans un petit restaurant. Ensuite, il a rendu visite à sa sœur. Finalement, il est rentré à Goma deux jours plus tard.</p></details><p><em>boti</em> : bateau · <em>kuchukua</em> : prendre · <em>kisiwa / visiwa</em> : île(s) · <em>baadaye</em> : plus tard</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : le temps à l'africaine",
+      "html": "<ul><li>Près de l'équateur, le soleil se lève et se couche presque à la même heure toute l'année : c'est pourquoi l'heure swahilie compte à partir du lever du jour.</li><li>Le dimanche, beaucoup de familles vont à l'église (<em>kanisani</em>) ; l'est du Congo est aussi marqué par une communauté musulmane, surtout au Maniema.</li><li>Les rendez-vous sont souvent souples : on dit avec humour qu'il y a « l'heure africaine ». Pour un rendez-vous précis, on insiste : <em>saa mbili kamili</em> (8 h pile).</li></ul>"
+    }
+  ],
+  "cards": [
+    ["saa moja asubuhi", "7 h du matin"],
+    ["saa sita mchana", "midi"],
+    ["saa kumi jioni", "16 h"],
+    ["na nusu", "et demie"],
+    ["na robo", "et quart"],
+    ["kasoro robo", "moins le quart"],
+    ["kamili", "pile (heure exacte)"],
+    ["Nilikuwa ninakula", "J'étais en train de manger"],
+    ["wakati", "quand, pendant que"],
+    ["alfajiri", "l'aube"],
+    ["mchana", "la journée, l'après-midi"],
+    ["usiku", "la nuit"],
+    ["dakika", "minute"],
+    ["mapema", "tôt"],
+    ["Umechelewa !", "Tu es en retard !"],
+    ["wiki iliyopita", "la semaine dernière"],
+    ["mwaka uliopita", "l'année dernière"],
+    ["kwanza", "d'abord"],
+    ["halafu", "ensuite"],
+    ["mwishowe", "finalement"],
+    ["baadaye", "plus tard"],
+    ["kutembelea", "rendre visite"],
+    ["kanisani", "à l'église"],
+    ["kulikuwa na", "il y avait"],
+    ["Ulifanya nini Jumamosi ?", "Qu'as-tu fait samedi ?"]
+  ],
+  "ex": [
+    {
+      "t": "Donne l'heure swahilie (avec asubuhi, mchana, jioni ou usiku si tu veux).",
+      "items": [
+        {"k": "f", "p": "7 h du matin = saa ___", "a": ["moja|moja asubuhi"]},
+        {"k": "f", "p": "9 h = saa ___", "a": ["tatu|tatu asubuhi"]},
+        {"k": "f", "p": "midi = saa ___", "a": ["sita|sita mchana"]},
+        {"k": "f", "p": "16 h = saa ___", "a": ["kumi|kumi jioni"]},
+        {"k": "f", "p": "8 h 30 = saa ___", "a": ["mbili na nusu|mbili na nusu asubuhi"]}
+      ]
+    },
+    {
+      "t": "Mets au passé (-li-) ou au négatif passé (-ku-).",
+      "items": [
+        {"k": "f", "p": "ninatembelea → ___", "a": ["nilitembelea"]},
+        {"k": "f", "p": "tunasafiri → ___", "a": ["tulisafiri"]},
+        {"k": "f", "p": "anarudi → ___", "a": ["alirudi"]},
+        {"k": "f", "p": "nililala → (négatif) ___", "a": ["sikulala"]},
+        {"k": "f", "p": "walifika → (négatif) ___", "a": ["hawakufika"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "Tu es en retard !", "a": ["Umechelewa !"]},
+        {"k": "s", "p": "la semaine dernière", "a": ["wiki iliyopita"]},
+        {"k": "s", "p": "J'étais en train de manger.", "a": ["Nilikuwa ninakula.", "Nilikuwa nakula."]},
+        {"k": "s", "p": "D'abord je suis allé au marché.", "a": ["Kwanza nilienda sokoni.", "Kwanza, nilienda sokoni."]},
+        {"k": "s", "p": "Qu'est-ce que tu as fait samedi ?", "a": ["Ulifanya nini Jumamosi ?"]},
+        {"k": "s", "p": "plus tard", "a": ["baadaye"]}
+      ]
+    },
+    {
+      "t": "Lecture « Safari ya Bukavu » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Amani a voyagé en ___ .", "a": ["bateau"]},
+        {"k": "f", "p": "Le bateau est parti à ___ heures du matin (heure française, en chiffres).", "a": ["7|sept"]},
+        {"k": "f", "p": "Le voyage a duré ___ heures. (en chiffres)", "a": ["3|trois"]},
+        {"k": "f", "p": "À Bukavu, il a rendu visite à sa ___ .", "a": ["sœur|soeur"]},
+        {"k": "f", "p": "Il est rentré ___ jours plus tard. (en chiffres)", "a": ["2|deux"]}
+      ]
+    },
+    {
+      "t": "Raconte en swahili ton dernier week-end (8 phrases au moins, avec kwanza, halafu, mwishowe et deux heures en heure swahilie). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Jumamosi iliyopita, kwanza…"}]
+    }
+  ]
+}

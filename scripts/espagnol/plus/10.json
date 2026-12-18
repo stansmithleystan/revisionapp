@@ -1,0 +1,321 @@
+{
+  "n": 10,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>Le subjonctif après les expressions de souhait et de demande</h3><ul><li><em>Espero que pueda pagar esta semana.</em> (J’espère que vous pourrez payer cette semaine.)</li><li><em>Le pido que me envíe el justificante.</em> (Je vous demande de m’envoyer le justificatif.)</li><li><em>Es importante que lo firme hoy.</em> (Il est important que vous le signiez aujourd’hui.)</li><li><em>Le agradecería que me llamara.</em> (Je vous serais reconnaissant de m’appeler. (imparfait du subjonctif))</li></ul><h3>Para que + subjonctif</h3><p><em>Le envío el contrato para que lo revise.</em> (Je vous envoie le contrat pour que vous le relisiez.) Si le sujet est le même, on garde l’infinitif : <em>Llamo para pedir información.</em></p><h3>Les subjonctifs irréguliers essentiels</h3><p><em>ser → sea · ir → vaya · haber → haya · saber → sepa · estar → esté · dar → dé · tener → tenga · hacer → haga · poder → pueda</em>.</p><div class='box'><p><strong>Cuando + subjonctif</strong> pour le futur : <em>Cuando reciba el pago, le enviaré la factura.</em> (Quand je recevrai le paiement…) Mais <em>cuando + indicatif</em> pour une habitude : <em>Cuando recibo un pago, lo registro.</em></p></div>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Atención al cliente</h3><ul><li><em>la queja</em> : la plainte</li><li><em>el plazo</em> : le délai</li><li><em>el aplazamiento</em> : le report</li><li><em>fraccionar el pago</em> : échelonner le paiement</li><li><em>el recargo</em> : la majoration, la pénalité</li><li><em>el justificante</em> : le justificatif</li><li><em>la transferencia</em> : le virement</li><li><em>domiciliar un recibo</em> : mettre un prélèvement automatique</li></ul><h3>Fórmulas útiles</h3><ul><li><em>Disculpe las molestias.</em> : Veuillez excuser la gêne.</li><li><em>Le llamo de parte de…</em> : Je vous appelle de la part de…</li><li><em>En breve…</em> : Sous peu…</li><li><em>Quedo a su disposición.</em> : Je reste à votre disposition.</li><li><em>Le agradecería que…</em> : Je vous serais reconnaissant de…</li><li><em>Lamento informarle de que…</em> : J’ai le regret de vous informer que…</li></ul>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Llamada de cobro</h3><p><em>la cuota</em> : la mensualité · <em>pendiente</em> : en attente, impayé</p><div class='box model'><p><strong>Stan :</strong> <em>Buenos días, ¿hablo con el señor Martínez? Le llamo de parte de Financiera Sol.</em></p><p><strong>Sr. Martínez :</strong> <em>Sí, soy yo. ¿De qué se trata?</em></p><p><strong>Stan :</strong> <em>Le llamo en relación con la cuota de marzo, que todavía está pendiente.</em></p><p><strong>Sr. Martínez :</strong> <em>Lo sé, lo siento. Me he quedado sin trabajo y ahora mismo no puedo pagar.</em></p><p><strong>Stan :</strong> <em>Lo entiendo. Podemos fraccionar la deuda en tres pagos para que le resulte más fácil.</em></p><p><strong>Sr. Martínez :</strong> <em>Eso me ayudaría mucho.</em></p><p><strong>Stan :</strong> <em>Perfecto. Le envío la propuesta por correo. Es importante que la firme antes del viernes.</em></p><p><strong>Sr. Martínez :</strong> <em>De acuerdo. Muchas gracias por su comprensión.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonjour, je suis bien avec M. Martínez ? Je vous appelle de la part de Financiera Sol.<br>Sr. Martínez : Oui, c’est moi. De quoi s’agit-il ?<br>Stan : Je vous appelle au sujet de la mensualité de mars, qui est toujours impayée.<br>Sr. Martínez : Je sais, je suis désolé. J’ai perdu mon travail et en ce moment, je ne peux pas payer.<br>Stan : Je comprends. Nous pouvons échelonner la dette en trois paiements pour que ce soit plus facile pour vous.<br>Sr. Martínez : Ça m’aiderait beaucoup.<br>Stan : Parfait. Je vous envoie la proposition par e-mail. Il est important que vous la signiez avant vendredi.<br>Sr. Martínez : D’accord. Merci beaucoup pour votre compréhension.</p></details><h3>Una queja</h3><div class='box model'><p><strong>Clienta :</strong> <em>Quiero poner una queja. Me han cobrado dos veces el mismo recibo.</em></p><p><strong>Stan :</strong> <em>Disculpe las molestias. ¿Me puede dar su número de cliente?</em></p><p><strong>Clienta :</strong> <em>Es el 4-5-8-2-1.</em></p><p><strong>Stan :</strong> <em>Efectivamente, hay un error. Le devolveremos el importe en breve.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Clienta : Je veux faire une réclamation. On m’a prélevé deux fois la même facture.<br>Stan : Veuillez excuser la gêne. Pouvez-vous me donner votre numéro client ?<br>Clienta : C’est le 45821.<br>Stan : Effectivement, il y a une erreur. Nous vous rembourserons le montant sous peu.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Correo de reclamación de pago</strong></p><p><em>Estimado señor Martínez: Le escribo en relación con la factura n.º 2024-118, por un importe de 1.250 euros, con fecha de vencimiento el 15 de marzo. Según nuestros registros, todavía no hemos recibido el pago. Le agradecería que realizara la transferencia antes del 31 de marzo. En caso contrario, se aplicará un recargo del 5 %. Si ya ha efectuado el pago, le ruego que me envíe el justificante para que podamos actualizar su expediente. Quedo a su disposición para cualquier consulta. Atentamente, Stan Dubois, Departamento de Cobros.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Monsieur Martínez, je vous écris au sujet de la facture n° 2024-118, d’un montant de 1 250 euros, échue le 15 mars. D’après nos registres, nous n’avons pas encore reçu le paiement. Je vous serais reconnaissant d’effectuer le virement avant le 31 mars. Dans le cas contraire, une majoration de 5 % sera appliquée. Si vous avez déjà effectué le paiement, je vous prie de m’envoyer le justificatif afin que nous puissions mettre à jour votre dossier. Je reste à votre disposition pour toute question. Cordialement, Stan Dubois, service recouvrement.</p></details><p><em>le ruego que</em> : je vous prie de · <em>actualizar</em> : mettre à jour</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la comunicación profesional",
+      "html": "<ul><li>Au téléphone, on répond souvent <em>¿Diga?</em> ou <em>¿Sí?</em> en Espagne, <em>¿Aló?</em> ou <em>¿Bueno?</em> (Mexique) en Amérique latine.</li><li>Les e-mails professionnels espagnols commencent par <em>Estimado/a + nom</em> suivi de <strong>deux-points</strong>, pas d’une virgule.</li><li>Le ton est souvent plus chaleureux qu’en France : on termine volontiers par <em>Un saludo</em> même avec un client.</li><li>En recouvrement, la loi espagnole encadre strictement les appels : pas d’appels abusifs, ni de pression auprès de l’entourage.</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "la queja",
+      "la plainte"
+    ],
+    [
+      "el plazo",
+      "le délai"
+    ],
+    [
+      "el aplazamiento",
+      "le report"
+    ],
+    [
+      "fraccionar el pago",
+      "échelonner le paiement"
+    ],
+    [
+      "el justificante",
+      "le justificatif"
+    ],
+    [
+      "domiciliar un recibo",
+      "mettre un prélèvement automatique"
+    ],
+    [
+      "Disculpe las molestias.",
+      "Veuillez excuser la gêne."
+    ],
+    [
+      "Le llamo de parte de…",
+      "Je vous appelle de la part de…"
+    ],
+    [
+      "En breve…",
+      "Sous peu…"
+    ],
+    [
+      "Quedo a su disposición.",
+      "Je reste à votre disposition."
+    ],
+    [
+      "Le agradecería que…",
+      "Je vous serais reconnaissant de…"
+    ],
+    [
+      "Lamento informarle de que…",
+      "J’ai le regret de vous informer que…"
+    ],
+    [
+      "Espero que + subjonctif",
+      "J’espère que…"
+    ],
+    [
+      "para que + subjonctif",
+      "pour que"
+    ],
+    [
+      "sea / vaya / haya / sepa",
+      "subjonctifs de ser, ir, haber, saber"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Lectura « Correo de reclamación » : complète.",
+      "items": [
+        {
+          "k": "f",
+          "p": "El importe es de ___ euros.",
+          "a": [
+            "1250|1.250|1 250"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "La factura venció el 15 de ___ .",
+          "a": [
+            "marzo"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Hay que pagar antes del ___ de marzo.",
+          "a": [
+            "31"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "El recargo es del ___ %.",
+          "a": [
+            "5|cinco"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Si ya ha pagado, debe enviar el ___ .",
+          "a": [
+            "justificante"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Conjugue au subjonctif présent.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Espero que (usted) ___ (poder) pagar.",
+          "a": [
+            "pueda"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Es importante que (usted) lo ___ (firmar) hoy.",
+          "a": [
+            "firme"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Le pido que me ___ (enviar) el justificante.",
+          "a": [
+            "envíe"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ojalá ___ (ser) un error.",
+          "a": [
+            "sea"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Quiero que (tú) ___ (venir) mañana.",
+          "a": [
+            "vengas"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Cuando ___ (saber, yo) algo, te llamo.",
+          "a": [
+            "sepa"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Para + infinitif ou para que + subjonctif ?",
+      "items": [
+        {
+          "k": "f",
+          "p": "Llamo para ___ (pedir) información.",
+          "a": [
+            "pedir"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Le envío el contrato para que lo ___ (revisar).",
+          "a": [
+            "revise"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Te lo explico para que lo ___ (entender).",
+          "a": [
+            "entiendas"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ahorro para ___ (comprar) un piso.",
+          "a": [
+            "comprar"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en espagnol.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Veuillez excuser la gêne.",
+          "a": [
+            "Disculpe las molestias.",
+            "Perdone las molestias."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je reste à votre disposition.",
+          "a": [
+            "Quedo a su disposición.",
+            "Quedo a su entera disposición."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "J’espère que vous pourrez payer.",
+          "a": [
+            "Espero que pueda pagar.",
+            "Espero que usted pueda pagar."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je vous appelle au sujet de la facture.",
+          "a": [
+            "Le llamo en relación con la factura.",
+            "Le llamo por la factura.",
+            "Le llamo en relación a la factura."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris le mot espagnol.",
+      "items": [
+        {
+          "k": "f",
+          "p": "le virement = la ___",
+          "a": [
+            "transferencia"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "la pénalité = el ___",
+          "a": [
+            "recargo"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "le justificatif = el ___",
+          "a": [
+            "justificante"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "échelonner le paiement = ___ el pago",
+          "a": [
+            "fraccionar"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "la plainte = la ___",
+          "a": [
+            "queja"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Remets l’appel dans l’ordre.",
+      "order": [
+        "a. Le llamo en relación con la cuota de marzo.",
+        "b. Buenos días, ¿hablo con el señor Martínez?",
+        "c. Podemos fraccionar la deuda.",
+        "d. Sí, soy yo.",
+        "e. Ahora mismo no puedo pagar."
+      ],
+      "items": [
+        {
+          "k": "o",
+          "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+          "a": [
+            "b d a e c"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris en espagnol un e-mail de relance poli pour une facture impayée (8 phrases au moins, avec le subjonctif : le agradecería que, es importante que, para que). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Estimado señor …:"
+        }
+      ]
+    }
+  ]
+}

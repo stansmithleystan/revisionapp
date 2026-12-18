@@ -1,0 +1,94 @@
+{
+  "n": 7,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Vouloir + infinitif</h3><p>Après <strong>mi yiɗi</strong>, <strong>mi waawi</strong>, <strong>mi anndi</strong>, le verbe reste à l'infinitif :</p><ul><li><em>Mi yiɗi jillaade Fuuta.</em> (Je veux voyager au Fuuta.)</li><li><em>Mi waawi defude maaro.</em> (Je sais cuisiner le riz.)</li><li><em>Mi waawaa haalude wolof.</em> (Je ne sais pas parler wolof.)</li><li><em>Mi anndaa yahude toon.</em> (Je ne sais pas aller là-bas.)</li></ul><h3>2. Le futur avec « tu » et « il »</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>mi yahat / a yahat / o yahat</td><td>j'irai / tu iras / il ira</td></tr><tr><td>mi yahataa / a yahataa / o yahataa</td><td>je n'irai pas / tu n'iras pas / il n'ira pas</td></tr><tr><td>mi fooftoto / a fooftoto</td><td>je me reposerai / tu te reposeras</td></tr></tbody></table><h3>3. Si… : so</h3><ul><li><em>So a arii, en ñaamat.</em> (Si tu viens, nous mangerons.)</li><li><em>So Alla jaɓii, mi yahat hitaande garoore.</em> (Si Dieu le veut, j'irai l'année prochaine.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Projets et avenir</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>golle</td><td>le travail</td></tr><tr><td>ɗaɓɓitude golle</td><td>chercher du travail</td></tr><tr><td>mahude</td><td>construire</td></tr><tr><td>mahude galle</td><td>construire une maison</td></tr><tr><td>soodude oto</td><td>acheter une voiture</td></tr><tr><td>jaŋngirde</td><td>lieu d'études, école</td></tr><tr><td>ceede</td><td>l'argent</td></tr><tr><td>moƴƴinde</td><td>améliorer, arranger</td></tr><tr><td>wallude</td><td>aider</td></tr><tr><td>artude</td><td>rentrer, revenir</td></tr><tr><td>toon</td><td>là-bas</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : les projets de vacances</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ko honɗum ngaɗataa hitaande garoore ?</em></p><p><strong>Stan :</strong> <em>Mi yiɗi jillaade Fuuta, so Alla jaɓii.</em></p><p><strong>Aïssata :</strong> <em>Haa ! A yahat Matam ?</em></p><p><strong>Stan :</strong> <em>Eey. Mi yiɗi ƴeewtaade ɓesngu maa.</em></p><p><strong>Aïssata :</strong> <em>So a arii, Neene am defat maaro e liingu !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Que vas-tu faire l'année prochaine ? · Stan : Je veux voyager au Fuuta, si Dieu le veut. · Aïssata : Oh ! Tu iras à Matam ? · Stan : Oui. Je veux rendre visite à ta famille. · Aïssata : Si tu viens, ma mère cuisinera du riz au poisson !</p></details><h3>Dialogue 2 : construire au pays</h3><div class='box model'><p><strong>Baaba Demba :</strong> <em>Aan, a yiɗi mahude galle e Fuuta ?</em></p><p><strong>Stan :</strong> <em>Eey, kono ceede am ina famɗi jooni.</em></p><p><strong>Baaba Demba :</strong> <em>Seeɗa seeɗa ! Munyal.</em></p><p><strong>Stan :</strong> <em>A jaraama, Baaba.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba : Et toi, tu veux construire une maison au Fuuta ? · Stan : Oui, mais j'ai peu d'argent maintenant. · Papa Demba : Petit à petit ! De la patience. · Stan : Merci, Papa.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Ko Aïssata yiɗi</strong></p><p><em>Aïssata ko janngoowo e Pari. Hitaande garoore, o timminat jaŋde mum. Caggal ɗuum, o ɗaɓɓitat golle e Farayse. O yiɗi heɓude ceede, o walla ɓesngu mum. Kono o yiɗi artude Fuuta. So Alla jaɓii, o mahat lekkol e Matam : sukaaɓe ina njanngoo toon pulaar e farayse.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata est étudiante à Paris. L'année prochaine, elle terminera ses études. Ensuite, elle cherchera du travail en France. Elle veut gagner de l'argent et aider sa famille. Mais elle veut rentrer au Fuuta. Si Dieu le veut, elle construira une école à Matam : les enfants y apprendront le pulaar et le français.</p></details><p><em>jaŋde</em> : les études</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : l'émigration et le pays",
+      "html": "<ul><li>Le Fuuta est une terre d'<strong>émigration</strong> ancienne : beaucoup de familles ont des membres en France, en Afrique centrale ou aux États-Unis.</li><li>Les émigrés se regroupent en <strong>associations de village</strong> : chacun cotise pour construire une école, un dispensaire, une mosquée ou un forage au pays.</li><li>Construire sa maison au village, petit à petit, est un projet très courant ; on dit que la <strong>patience</strong> (<em>munyal</em>) est la première des valeurs peules.</li><li>On termine toujours un projet par <em>So Alla jaɓii</em> (si Dieu le veut).</li></ul>"
+    }
+  ],
+  "cards": [
+    ["Mi yiɗi jillaade", "Je veux voyager"],
+    ["Mi waawi defude maaro", "Je sais cuisiner le riz"],
+    ["Mi waawaa haalude wolof", "Je ne sais pas parler wolof"],
+    ["a yahat", "tu iras"],
+    ["o yahataa", "il n'ira pas"],
+    ["So a arii, en ñaamat", "Si tu viens, nous mangerons"],
+    ["golle", "le travail"],
+    ["mahude", "construire"],
+    ["mahude galle", "construire une maison"],
+    ["wallude", "aider"],
+    ["toon", "là-bas"],
+    ["jaŋde", "les études"],
+    ["heɓude ceede", "gagner de l'argent"],
+    ["Ceede am ina famɗi", "J'ai peu d'argent"],
+    ["munyal", "la patience"],
+    ["Ko honɗum ngaɗataa hitaande garoore ?", "Que vas-tu faire l'année prochaine ?"]
+  ],
+  "ex": [
+    {
+      "t": "Complète avec mi yiɗi, mi waawi ou mi waawaa.",
+      "items": [
+        {"k": "f", "p": "___ jillaade Fuuta. (Je veux)", "a": ["Mi yiɗi"]},
+        {"k": "f", "p": "___ defude maaro. (Je sais)", "a": ["Mi waawi"]},
+        {"k": "f", "p": "___ haalude wolof. (Je ne sais pas)", "a": ["Mi waawaa"]},
+        {"k": "f", "p": "___ mahude galle. (Je veux)", "a": ["Mi yiɗi"]}
+      ]
+    },
+    {
+      "t": "Mets au futur (-at) ou au futur négatif (-ataa).",
+      "items": [
+        {"k": "f", "p": "yahude → mi ___", "a": ["yahat"]},
+        {"k": "f", "p": "mahude → o ___", "a": ["mahat"]},
+        {"k": "f", "p": "yahude (négatif) → mi ___", "a": ["yahataa"]},
+        {"k": "f", "p": "wallude → a ___", "a": ["wallat"]}
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {"k": "s", "p": "Je veux voyager au Fuuta.", "a": ["Mi yiɗi jillaade Fuuta."]},
+        {"k": "s", "p": "Si Dieu le veut.", "a": ["So Alla jaɓii."]},
+        {"k": "s", "p": "construire une maison", "a": ["mahude galle"]},
+        {"k": "s", "p": "chercher du travail", "a": ["ɗaɓɓitude golle"]},
+        {"k": "s", "p": "Je n'irai pas.", "a": ["Mi yahataa."]},
+        {"k": "s", "p": "là-bas", "a": ["toon"]}
+      ]
+    },
+    {
+      "t": "Lecture « Ko Aïssata yiɗi » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Aïssata est étudiante à ___ .", "a": ["Paris"]},
+        {"k": "f", "p": "Après ses études, elle cherchera du travail en ___ .", "a": ["France"]},
+        {"k": "f", "p": "Elle veut aider sa ___ .", "a": ["famille"]},
+        {"k": "f", "p": "Elle veut construire une ___ à Matam.", "a": ["école|ecole"]},
+        {"k": "f", "p": "Les enfants y apprendront le pulaar et le ___ .", "a": ["français|francais"]}
+      ]
+    },
+    {
+      "t": "Écris tes projets en pulaar (6 phrases au moins, avec mi yiɗi, le futur et so Alla jaɓii). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Hitaande garoore, mi…"}]
+    }
+  ]
+}

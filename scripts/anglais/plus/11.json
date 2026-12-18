@@ -1,0 +1,323 @@
+{
+ "n": 11,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Le passif à tous les temps</h3><table><tr><th>Temps</th><th>Exemple</th></tr><tr><td>Présent</td><td><em>Loans <strong>are approved</strong> by the credit team.</em></td></tr><tr><td>Prétérit</td><td><em>The account <strong>was closed</strong> last week.</em></td></tr><tr><td>Present perfect</td><td><em>Your payment <strong>has been received</strong>.</em></td></tr><tr><td>Futur</td><td><em>The fee <strong>will be refunded</strong>.</em></td></tr><tr><td>Modal</td><td><em>The form <strong>must be signed</strong>.</em></td></tr></table><h3>Décrire une tendance : verbe + adverbe ou nom + adjectif</h3><ul><li><em>Sales rose sharply in Q2.</em> (Les ventes ont fortement augmenté au 2e trimestre.)</li><li><em>There was a sharp rise in sales in Q2.</em> (Il y a eu une forte hausse des ventes au T2.)</li><li><em>Costs fell slightly.</em> (Les coûts ont légèrement baissé.)</li><li><em>Revenue increased by 8% to £2.5 million.</em> (Le chiffre d’affaires a augmenté de 8 % pour atteindre 2,5 M£.)</li></ul><div class='box'><p><strong>by / to :</strong> <em>by</em> indique l’écart (<em>rose by 5%</em>), <em>to</em> le point d’arrivée (<em>rose to 12%</em>).</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Finance personnelle</h3><ul><li><em>to pay in instalments</em> : payer en plusieurs fois</li><li><em>a direct debit</em> : un prélèvement automatique</li><li><em>to make ends meet</em> : joindre les deux bouts</li><li><em>to be in debt</em> : être endetté</li><li><em>a pension</em> : une retraite (pension)</li><li><em>a tax return</em> : une déclaration d’impôts</li><li><em>a payslip</em> : une fiche de paie</li><li><em>to go bankrupt</em> : faire faillite</li></ul><h3>Décrire des chiffres</h3><ul><li><em>to rise / to increase</em> : augmenter</li><li><em>to fall / to drop</em> : baisser</li><li><em>to remain stable</em> : rester stable</li><li><em>to peak at</em> : atteindre un pic à</li><li><em>sharply / slightly</em> : fortement / légèrement</li><li><em>a steady growth</em> : une croissance régulière</li><li><em>a quarter (Q1, Q2…)</em> : un trimestre</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>At the bank</h3><div class='box model'><p><strong>Adviser :</strong> <em>Good afternoon. How can I help you?</em></p><p><strong>Stan :</strong> <em>I’d like to open a savings account, and I’ve got a question about a loan.</em></p><p><strong>Adviser :</strong> <em>Of course. The savings account can be opened today. What’s the loan for?</em></p><p><strong>Stan :</strong> <em>I’m planning to buy a car. About fifteen thousand pounds.</em></p><p><strong>Adviser :</strong> <em>All applications are checked by our credit team. You’ll need three recent payslips.</em></p><p><strong>Stan :</strong> <em>And what’s the interest rate?</em></p><p><strong>Adviser :</strong> <em>Currently 6.9%, and it can be repaid over five years.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Adviser : Bonjour. Que puis-je faire pour vous ?<br>Stan : Je voudrais ouvrir un livret d’épargne, et j’ai une question sur un prêt.<br>Adviser : Bien sûr. Le livret peut être ouvert aujourd’hui. C’est pour quel type de prêt ?<br>Stan : Je prévois d’acheter une voiture. Environ quinze mille livres.<br>Adviser : Toutes les demandes sont étudiées par notre équipe crédit. Il vous faudra trois fiches de paie récentes.<br>Stan : Et quel est le taux d’intérêt ?<br>Adviser : Actuellement 6,9 %, et il peut être remboursé sur cinq ans.</p></details><h3>Presenting the figures</h3><div class='box model'><p><strong>Manager :</strong> <em>So, how did we do this quarter?</em></p><p><strong>Stan :</strong> <em>Revenue rose by 8% to 2.5 million pounds, mainly thanks to online sales.</em></p><p><strong>Manager :</strong> <em>Good. And costs?</em></p><p><strong>Stan :</strong> <em>They fell slightly, but late payments increased sharply in March.</em></p><p><strong>Manager :</strong> <em>What’s being done about that?</em></p><p><strong>Stan :</strong> <em>Reminders have been sent to all the clients concerned, and a new process will be introduced next month.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Manager : Alors, comment s’est passé ce trimestre ?<br>Stan : Le chiffre d’affaires a augmenté de 8 % pour atteindre 2,5 millions de livres, surtout grâce aux ventes en ligne.<br>Manager : Bien. Et les coûts ?<br>Stan : Ils ont légèrement baissé, mais les retards de paiement ont fortement augmenté en mars.<br>Manager : Que fait-on à ce sujet ?<br>Stan : Des relances ont été envoyées à tous les clients concernés, et une nouvelle procédure sera mise en place le mois prochain.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>How a loan is approved</strong></p><p><em>When a customer applies for a loan, the application is first checked by an adviser. The customer’s income, expenses and existing debts are analysed to see if the loan is affordable. A credit check is also carried out to look at the customer’s payment history. If everything is in order, the file is sent to the credit team, where the final decision is made. Most applications are approved within five working days. Larger loans, such as mortgages, may take several weeks. Once the contract has been signed, the money is transferred to the customer’s account.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Lorsqu’un client demande un prêt, la demande est d’abord vérifiée par un conseiller. Les revenus, les dépenses et les dettes existantes du client sont analysés pour voir si le prêt est supportable. Une vérification de solvabilité est aussi effectuée pour examiner l’historique de paiement du client. Si tout est en ordre, le dossier est envoyé à l’équipe crédit, où la décision finale est prise. La plupart des demandes sont acceptées sous cinq jours ouvrés. Les prêts plus importants, comme les prêts immobiliers, peuvent prendre plusieurs semaines. Une fois le contrat signé, l’argent est viré sur le compte du client.</p></details><p><em>to carry out</em> : effectuer · <em>working days</em> : jours ouvrés</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : l’argent au quotidien",
+   "html": "<ul><li>Au Royaume-Uni, le <em>credit score</em> (historique de crédit) compte beaucoup pour louer un logement ou obtenir un prêt.</li><li>On parle rarement de son <strong>salaire</strong> entre collègues ; c’est considéré comme privé.</li><li>Les grands nombres s’écrivent avec une <strong>virgule</strong> et les décimales avec un <strong>point</strong> : <em>2,500.75</em> = 2 500,75.</li><li><em>A billion</em> = un milliard (pas un billion).</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "to pay in instalments",
+   "payer en plusieurs fois"
+  ],
+  [
+   "a direct debit",
+   "un prélèvement automatique"
+  ],
+  [
+   "to make ends meet",
+   "joindre les deux bouts"
+  ],
+  [
+   "to be in debt",
+   "être endetté"
+  ],
+  [
+   "a pension",
+   "une retraite (pension)"
+  ],
+  [
+   "a tax return",
+   "une déclaration d’impôts"
+  ],
+  [
+   "a payslip",
+   "une fiche de paie"
+  ],
+  [
+   "to go bankrupt",
+   "faire faillite"
+  ],
+  [
+   "to rise / to increase",
+   "augmenter"
+  ],
+  [
+   "to fall / to drop",
+   "baisser"
+  ],
+  [
+   "to remain stable",
+   "rester stable"
+  ],
+  [
+   "to peak at",
+   "atteindre un pic à"
+  ],
+  [
+   "sharply / slightly",
+   "fortement / légèrement"
+  ],
+  [
+   "a steady growth",
+   "une croissance régulière"
+  ],
+  [
+   "a quarter (Q1, Q2…)",
+   "un trimestre"
+  ],
+  [
+   "to rise by / to",
+   "augmenter de / jusqu’à"
+  ],
+  [
+   "has been received",
+   "a été reçu (passif)"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Reading “How a loan is approved”: complete.",
+   "items": [
+    {
+     "k": "f",
+     "p": "First, the application is checked by an ___ .",
+     "a": [
+      "adviser|advisor"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "A credit ___ looks at the payment history.",
+     "a": [
+      "check"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The final decision is made by the credit ___ .",
+     "a": [
+      "team"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Most loans are approved within ___ working days.",
+     "a": [
+      "5|five"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Mortgages may take several ___ .",
+     "a": [
+      "weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Put the verb into the passive.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Your payment ___ (receive) yesterday.",
+     "a": [
+      "was received"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "All applications ___ (check) by the team. (présent)",
+     "a": [
+      "are checked"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The fee ___ (refund) next week. (futur)",
+     "a": [
+      "will be refunded"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Your file ___ (just / approve).",
+     "a": [
+      "has just been approved"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The form must ___ (sign).",
+     "a": [
+      "be signed"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "By or to?",
+   "items": [
+    {
+     "k": "f",
+     "p": "Sales rose ___ 8%. (écart)",
+     "a": [
+      "by"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Sales rose ___ £2.5 million. (arrivée)",
+     "a": [
+      "to"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Costs fell ___ 3% to £1 million.",
+     "a": [
+      "by"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Unemployment dropped ___ 7%. (nouveau niveau)",
+     "a": [
+      "to"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Translate into English.",
+   "items": [
+    {
+     "k": "s",
+     "p": "Le chiffre d’affaires a fortement augmenté.",
+     "a": [
+      "Revenue rose sharply.",
+      "Revenue increased sharply.",
+      "Turnover rose sharply.",
+      "Turnover increased sharply."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Votre paiement a été reçu.",
+     "a": [
+      "Your payment has been received."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je voudrais ouvrir un compte épargne.",
+     "a": [
+      "I’d like to open a savings account.",
+      "I would like to open a savings account."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Ils ont du mal à joindre les deux bouts.",
+     "a": [
+      "They struggle to make ends meet.",
+      "They’re struggling to make ends meet.",
+      "They are struggling to make ends meet."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Write the English word.",
+   "items": [
+    {
+     "k": "f",
+     "p": "une fiche de paie = a ___",
+     "a": [
+      "payslip|pay slip"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "un prélèvement automatique = a direct ___",
+     "a": [
+      "debit"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "un trimestre = a ___",
+     "a": [
+      "quarter"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "faire faillite = to go ___",
+     "a": [
+      "bankrupt"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "légèrement = ___",
+     "a": [
+      "slightly"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Put the loan process in order.",
+   "order": [
+    "a. The money is transferred.",
+    "b. The customer applies for a loan.",
+    "c. The credit team makes the final decision.",
+    "d. An adviser checks the application.",
+    "e. The contract is signed."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d c e a"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Describe the figures of a company (real or invented) in English (8 sentences at least: revenue, costs, trends with sharply / slightly, by / to, and a passive). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "In the first quarter, revenue …"
+    }
+   ]
+  }
+ ]
+}

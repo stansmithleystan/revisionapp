@@ -1,0 +1,116 @@
+{
+  "n": 7,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Le futur proche et l'intention</h3><ul><li><em>Nitaenda kesho.</em> (J'irai demain : futur en <strong>-ta-</strong>.)</li><li><em>Ninataka kwenda.</em> (Je veux y aller.)</li><li><em>Ninapanga kununua gari.</em> (Je prévois d'acheter une voiture : <strong>kupanga</strong> = prévoir, organiser.)</li><li><em>Karibu nitaondoka.</em> (Je vais bientôt partir.)</li></ul><h3>2. Si… : kama / ikiwa + futur</h3><ul><li><em>Kama utakuja, tutakula pamoja.</em> (Si tu viens, on mangera ensemble.)</li><li><em>Kama bei ni rahisi, nitanunua.</em> (Si le prix est bas, j'achèterai.)</li><li>Forme courte avec <strong>-ki-</strong> : <em>Ukija, tutakula pamoja.</em> (Si tu viens…)</li></ul><h3>3. Payer, rendre la monnaie</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>kulipa</td><td>payer</td></tr><tr><td>Nitalipa kesho</td><td>Je paierai demain</td></tr><tr><td>chenji</td><td>la monnaie</td></tr><tr><td>Uko na chenji ?</td><td>Tu as la monnaie ?</td></tr><tr><td>Nirudishie chenji</td><td>Rends-moi la monnaie</td></tr><tr><td>deni</td><td>dette</td></tr><tr><td>kukopa</td><td>emprunter</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Fruits, légumes et quantités</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>matunda</td><td>fruits</td></tr><tr><td>chungwa / machungwa</td><td>orange(s)</td></tr><tr><td>nanasi</td><td>ananas</td></tr><tr><td>parachichi</td><td>avocat</td></tr><tr><td>karanga</td><td>arachides</td></tr><tr><td>vitunguu</td><td>oignons</td></tr><tr><td>mboga</td><td>légumes (feuilles)</td></tr><tr><td>maharagi</td><td>haricots</td></tr><tr><td>mafuta</td><td>huile</td></tr><tr><td>fungu</td><td>tas (vendu au tas)</td></tr><tr><td>debe</td><td>bidon (mesure)</td></tr><tr><td>nusu kilo</td><td>un demi-kilo</td></tr><tr><td>-ingine</td><td>autre</td></tr><tr><td>Ongeza kidogo</td><td>Ajoute un peu</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : acheter des avocats</h3><div class='box model'><p><strong>Stan :</strong> <em>Mama, parachichi iko bei gani ?</em></p><p><strong>Mama :</strong> <em>Fungu moja ni franga elfu moja.</em></p><p><strong>Stan :</strong> <em>Iko ghali kidogo. Punguza, tafadhali.</em></p><p><strong>Mama :</strong> <em>Kama utanunua mafungu mawili, nitakupa kwa elfu moja na mia tano.</em></p><p><strong>Stan :</strong> <em>Sawa, nitanunua mawili. Hii ni elfu mbili.</em></p><p><strong>Mama :</strong> <em>Asante. Hii ni chenji yako, mia tano.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Maman, combien coûtent les avocats ? · La vendeuse : Un tas fait mille francs. · Stan : C'est un peu cher. Baisse, s'il te plaît. · La vendeuse : Si tu achètes deux tas, je te les fais à mille cinq cents. · Stan : D'accord, j'en achète deux. Voici deux mille. · La vendeuse : Merci. Voici ta monnaie, cinq cents.</p></details><h3>Dialogue 2 : les projets du week-end</h3><div class='box model'><p><strong>Amani :</strong> <em>Utafanya nini kesho ?</em></p><p><strong>Neema :</strong> <em>Nitaenda sokoni na mama. Halafu tutapika.</em></p><p><strong>Amani :</strong> <em>Mtapika nini ?</em></p><p><strong>Neema :</strong> <em>Samaki na sombe. Ukija, utakula pamoja na sisi !</em></p><p><strong>Amani :</strong> <em>Asante ! Nitakuja saa sita.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Amani : Qu'est-ce que tu feras demain ? · Neema : J'irai au marché avec maman. Ensuite nous cuisinerons. · Amani : Qu'est-ce que vous cuisinerez ? · Neema : Du poisson et du sombe. Si tu viens, tu mangeras avec nous ! · Amani : Merci ! Je viendrai à midi.</p></details><p><em>pamoja</em> : ensemble</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mpango wa Bahati</strong></p><p><em>Bahati anafanya kazi ya taxi, lakini anapanga kufungua duka lake. Kila wiki, anaweka franga elfu makumi mbili kwa benki. Mwaka ujao, atakuwa na pesa ya kutosha. Atanunua viti, meza na friji. Duka litauza vinywaji, mkate na sukari. Bibi yake, Furaha, atamsaidia jioni baada ya kazi. Kama biashara itaenda muzuri, Bahati ataacha kazi ya taxi. Anasema : « Pole pole ndio mwendo ! »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Bahati travaille comme chauffeur de taxi, mais il prévoit d'ouvrir sa propre boutique. Chaque semaine, il met vingt mille francs à la banque. L'année prochaine, il aura assez d'argent. Il achètera des chaises, une table et un frigo. La boutique vendra des boissons, du pain et du sucre. Sa femme, Furaha, l'aidera le soir après le travail. Si les affaires marchent bien, Bahati arrêtera le taxi. Il dit : « Doucement, c'est comme ça qu'on avance ! »</p></details><p><em>mpango</em> : projet · <em>kuweka</em> : mettre, déposer · <em>mwaka ujao</em> : l'année prochaine · <em>kuacha</em> : arrêter, laisser</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : francs et dollars",
+      "html": "<ul><li>En RDC, on paie en <strong>francs congolais</strong> (FC), mais le <strong>dollar américain</strong> circule partout, surtout pour les grosses sommes (loyer, moto, téléphone).</li><li>Les billets en dollars doivent être récents et en bon état, sinon ils sont refusés. Les petites sommes se rendent souvent en francs.</li><li>Au marché, on vend beaucoup <strong>au tas</strong> (<em>fungu</em>) plutôt qu'au kilo : on choisit son tas et on négocie.</li><li>Le proverbe <em>Pole pole ndio mwendo</em> (« doucement, c'est la bonne allure ») est l'un des plus connus du swahili.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["kupanga", "prévoir, organiser"],
+    ["Ninapanga kununua gari", "Je prévois d'acheter une voiture"],
+    ["kama", "si"],
+    ["Kama utakuja, tutakula pamoja", "Si tu viens, on mangera ensemble"],
+    ["Ukija…", "Si tu viens…"],
+    ["kulipa", "payer"],
+    ["chenji", "la monnaie"],
+    ["Uko na chenji ?", "Tu as la monnaie ?"],
+    ["deni", "dette"],
+    ["kukopa", "emprunter"],
+    ["parachichi", "avocat (fruit)"],
+    ["chungwa", "orange"],
+    ["nanasi", "ananas"],
+    ["karanga", "arachides"],
+    ["vitunguu", "oignons"],
+    ["mboga", "légumes"],
+    ["mafuta", "huile"],
+    ["fungu", "tas (au marché)"],
+    ["nusu kilo", "un demi-kilo"],
+    ["Ongeza kidogo", "Ajoute un peu"],
+    ["pamoja", "ensemble"],
+    ["mwaka ujao", "l'année prochaine"],
+    ["kuacha", "arrêter, laisser"],
+    ["mpango", "projet"],
+    ["Pole pole ndio mwendo", "Doucement, c'est la bonne allure"]
+  ],
+  "ex": [
+    {
+      "t": "Mets au futur (-ta-).",
+      "items": [
+        {"k": "f", "p": "ninalipa → ___", "a": ["nitalipa"]},
+        {"k": "f", "p": "tunapika → ___", "a": ["tutapika"]},
+        {"k": "f", "p": "anaacha → ___", "a": ["ataacha"]},
+        {"k": "f", "p": "mnakuja → ___", "a": ["mtakuja"]},
+        {"k": "f", "p": "wananunua → ___", "a": ["watanunua"]}
+      ]
+    },
+    {
+      "t": "Complète la phrase en « si » (kama + futur).",
+      "items": [
+        {"k": "f", "p": "Kama ___ (wewe, kuja), tutakula pamoja.", "a": ["utakuja"]},
+        {"k": "f", "p": "Kama bei ni rahisi, ___ (mimi, kununua).", "a": ["nitanunua"]},
+        {"k": "f", "p": "Kama mvua ___ (kunyesha), sitakuja.", "a": ["itanyesha"]},
+        {"k": "f", "p": "Kama biashara itaenda muzuri, Bahati ___ (kuacha) taxi.", "a": ["ataacha"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "Tu as la monnaie ?", "a": ["Uko na chenji ?", "Una chenji ?"]},
+        {"k": "s", "p": "Je paierai demain.", "a": ["Nitalipa kesho."]},
+        {"k": "s", "p": "Ajoute un peu.", "a": ["Ongeza kidogo."]},
+        {"k": "s", "p": "un demi-kilo d'oignons", "a": ["nusu kilo ya vitunguu"]},
+        {"k": "s", "p": "l'année prochaine", "a": ["mwaka ujao"]},
+        {"k": "s", "p": "Je viendrai à midi.", "a": ["Nitakuja saa sita.", "Nitakuja saa sita mchana."]}
+      ]
+    },
+    {
+      "t": "Lecture « Mpango wa Bahati » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Bahati veut ouvrir une ___ .", "a": ["boutique|épicerie|epicerie|magasin"]},
+        {"k": "f", "p": "Chaque semaine, il met ___ mille francs à la banque. (en chiffres)", "a": ["20|vingt"]},
+        {"k": "f", "p": "Il achètera des chaises, une table et un ___ .", "a": ["frigo|réfrigérateur|refrigerateur"]},
+        {"k": "f", "p": "Sa femme l'aidera le ___ .", "a": ["soir"]},
+        {"k": "f", "p": "Si les affaires marchent, il arrêtera le ___ .", "a": ["taxi"]}
+      ]
+    },
+    {
+      "t": "Remets la négociation dans l'ordre.",
+      "order": [
+        "a. Iko ghali kidogo. Punguza, tafadhali.",
+        "b. Mama, parachichi iko bei gani ?",
+        "c. Asante. Hii ni chenji yako.",
+        "d. Fungu moja ni franga elfu moja.",
+        "e. Sawa, nitanunua mawili. Hii ni elfu mbili.",
+        "f. Kama utanunua mawili, nitakupa kwa elfu moja na mia tano."
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["b d a f e c"]}]
+    },
+    {
+      "t": "Écris en swahili tes projets pour l'année prochaine (8 phrases au moins, au futur, avec kama et kupanga). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Mwaka ujao, nita…"}]
+    }
+  ]
+}

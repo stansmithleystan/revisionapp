@@ -1,0 +1,108 @@
+{
+  "n": 5,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. « Ce… -ci » selon la classe</h3><p>Le démonstratif proche s'accorde avec la classe du nom :</p><table><thead><tr><th>Classe</th><th>Singulier</th><th>Pluriel</th></tr></thead><tbody><tr><td>personnes (m- / wa-)</td><td>mtu huyu (cette personne)</td><td>watu hawa</td></tr><tr><td>arbres (m- / mi-)</td><td>mti huu (cet arbre)</td><td>miti hii</td></tr><tr><td>choses (ki- / vi-)</td><td>kitabu hiki (ce livre)</td><td>vitabu hivi</td></tr><tr><td>fruits (ji- / ma-)</td><td>embe hili (cette mangue)</td><td>maembe haya</td></tr><tr><td>n- (maison…)</td><td>nyumba hii (cette maison)</td><td>nyumba hizi</td></tr></tbody></table><div class='box'><p><strong>Au Congo :</strong> on simplifie souvent en <em>hii</em> pour tout ce qui n'est pas une personne : <em>kitabu hii</em>. C'est compris partout, mais la forme accordée (<em>kitabu hiki</em>) est plus juste.</p></div><h3>2. Beaucoup, tous : -ingi, -ote</h3><ul><li><em>watu wengi</em> (beaucoup de gens) · <em>vitu vingi</em> (beaucoup de choses) · <em>miti mingi</em> (beaucoup d'arbres)</li><li><em>watu wote</em> (tout le monde) · <em>vitu vyote</em> (toutes les choses) · <em>siku zote</em> (tous les jours)</li></ul><h3>3. Comparer : kuliko</h3><ul><li><em>Goma ni kubwa kuliko Sake.</em> (Goma est plus grand que Sake.)</li><li><em>Kaka yangu ni murefu kuliko mimi.</em> (Mon frère est plus grand que moi.)</li><li><em>Hii ni nzuri kuliko zote.</em> (Celle-ci est la plus belle de toutes.)</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Objets de tous les jours, par classe</h3><table><thead><tr><th>Swahili (sing. / plur.)</th><th>Français</th></tr></thead><tbody><tr><td>kitabu / vitabu (Congo : bitabu)</td><td>livre</td></tr><tr><td>kikombe / vikombe</td><td>tasse, gobelet</td></tr><tr><td>kisu / visu</td><td>couteau</td></tr><tr><td>kitu / vitu (Congo : bintu)</td><td>chose</td></tr><tr><td>mti / miti</td><td>arbre</td></tr><tr><td>mlima / milima</td><td>montagne</td></tr><tr><td>embe / maembe</td><td>mangue</td></tr><tr><td>gari / magari</td><td>voiture</td></tr><tr><td>jiwe / mawe</td><td>pierre</td></tr><tr><td>nguo</td><td>vêtement(s)</td></tr><tr><td>viatu</td><td>chaussures</td></tr><tr><td>kitenge / vitenge</td><td>pagne imprimé</td></tr></tbody></table><h3>Adjectifs de plus</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>-zee</td><td>vieux</td></tr><tr><td>-safi</td><td>propre (invariable : safi)</td></tr><tr><td>-chafu</td><td>sale</td></tr><tr><td>-tamu</td><td>bon, sucré (invariable : tamu)</td></tr><tr><td>-zito</td><td>lourd</td></tr><tr><td>-epesi</td><td>léger, facile</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : choisir un pagne</h3><div class='box model'><p><strong>Neema :</strong> <em>Unapenda kitenge hiki ?</em></p><p><strong>Stan :</strong> <em>Ni kizuri, lakini rangi ni nyeusi sana. Uko na kingine ?</em></p><p><strong>Neema :</strong> <em>Ndiyo, hiki ni cha rangi ya machungwa na njano.</em></p><p><strong>Stan :</strong> <em>Oh, hiki ni kizuri kuliko kile ! Ninataka kununua viwili.</em></p><p><strong>Neema :</strong> <em>Kwa nani ?</em></p><p><strong>Stan :</strong> <em>Kwa mama yangu na dada yangu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Neema : Tu aimes ce pagne ? · Stan : Il est beau, mais la couleur est très sombre. Tu en as un autre ? · Neema : Oui, celui-ci est orange et jaune. · Stan : Oh, celui-ci est plus beau que l'autre ! Je veux en acheter deux. · Neema : Pour qui ? · Stan : Pour ma mère et ma sœur.</p></details><p><em>kingine</em> : un autre (classe ki-) · <em>kile</em> : celui-là · <em>viwili</em> : deux (classe vi-)</p><h3>Dialogue 2 : la valise lourde</h3><div class='box model'><p><strong>Amani :</strong> <em>Mzigo huu ni mzito sana ! Kuna nini ndani ?</em></p><p><strong>Stan :</strong> <em>Kuna vitabu vingi na nguo.</em></p><p><strong>Amani :</strong> <em>Vitabu vyote ni vyako ?</em></p><p><strong>Stan :</strong> <em>Hapana, ni zawadi kwa watoto wa shule.</em></p><p><strong>Amani :</strong> <em>Asante sana ! Watoto watafurahi.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Amani : Ce bagage est très lourd ! Qu'est-ce qu'il y a dedans ? · Stan : Il y a beaucoup de livres et des vêtements. · Amani : Tous les livres sont à toi ? · Stan : Non, ce sont des cadeaux pour les enfants de l'école. · Amani : Merci beaucoup ! Les enfants seront contents.</p></details><p><em>mzigo</em> : bagage, charge · <em>kuna</em> : il y a · <em>ndani</em> : dedans · <em>zawadi</em> : cadeau</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Soko ya Virunga</strong></p><p><em>Soko ya Virunga ni soko kubwa kuliko zote kwa Goma. Kuna watu wengi kila siku. Wanawake wanauza vitenge vya rangi nyingi : nyekundu, njano, buluu, kijani. Kando yao, vijana wanauza viatu vipya na viatu vya zamani. Pale, kuna maembe matamu na ndizi nyingi. Mzee mmoja anauza vikombe na visu. Vitu vyote ni rahisi kidogo kuliko kwa maduka ya mjini. Lakini kuwa mwangalifu : soko ni chafu kidogo wakati wa mvua !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Le marché Virunga est le plus grand marché de Goma. Il y a beaucoup de monde tous les jours. Des femmes vendent des pagnes de toutes les couleurs : rouge, jaune, bleu, vert. À côté d'elles, des jeunes vendent des chaussures neuves et des chaussures d'occasion. Là-bas, il y a des mangues sucrées et beaucoup de bananes. Un vieil homme vend des tasses et des couteaux. Tout est un peu moins cher que dans les magasins du centre-ville. Mais fais attention : le marché est un peu sale pendant la pluie !</p></details><p><em>vya zamani</em> : anciens, d'occasion · <em>mwangalifu</em> : prudent, attentif · <em>mvua</em> : pluie</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : le pagne",
+      "html": "<ul><li>Le <strong>pagne</strong> (<em>kitenge</em> au Congo, <em>kanga</em> en Tanzanie) est partout : vêtements, porte-bébé, nappe, cadeau. Les femmes se font coudre des tenues assorties pour les grandes occasions.</li><li>Les pagnes portent souvent des motifs qui ont un nom ou un message ; en Tanzanie, le <em>kanga</em> porte même un proverbe imprimé en swahili.</li><li>Pour un mariage ou un deuil, une famille choisit souvent <strong>le même tissu</strong> pour tous ses membres : on reconnaît ainsi les familles dans la foule.</li><li>Offrir un pagne à une maman est un cadeau classique et toujours apprécié.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["mtu huyu", "cette personne"],
+    ["kitabu hiki", "ce livre"],
+    ["vitabu hivi", "ces livres"],
+    ["nyumba hii", "cette maison"],
+    ["maembe haya", "ces mangues"],
+    ["watu wengi", "beaucoup de gens"],
+    ["watu wote", "tout le monde"],
+    ["vitu vyote", "toutes les choses"],
+    ["kuliko", "plus que (comparaison)"],
+    ["Goma ni kubwa kuliko Sake", "Goma est plus grand que Sake"],
+    ["kikombe", "tasse, gobelet"],
+    ["kisu", "couteau"],
+    ["kitu / vitu", "chose(s)"],
+    ["mti / miti", "arbre(s)"],
+    ["mlima", "montagne"],
+    ["embe / maembe", "mangue(s)"],
+    ["gari / magari", "voiture(s)"],
+    ["nguo", "vêtement(s)"],
+    ["viatu", "chaussures"],
+    ["kitenge", "pagne imprimé"],
+    ["safi", "propre"],
+    ["-chafu", "sale"],
+    ["tamu", "bon, sucré"],
+    ["-zito", "lourd"],
+    ["kuna", "il y a"],
+    ["zawadi", "cadeau"],
+    ["mvua", "pluie"]
+  ],
+  "ex": [
+    {
+      "t": "Accorde le démonstratif (huyu, huu, hiki, hili, hii, hawa, hivi, haya).",
+      "items": [
+        {"k": "f", "p": "kitabu ___ (ce livre)", "a": ["hiki"]},
+        {"k": "f", "p": "watu ___ (ces gens)", "a": ["hawa"]},
+        {"k": "f", "p": "mti ___ (cet arbre)", "a": ["huu"]},
+        {"k": "f", "p": "maembe ___ (ces mangues)", "a": ["haya"]},
+        {"k": "f", "p": "vikombe ___ (ces tasses)", "a": ["hivi"]},
+        {"k": "f", "p": "mtoto ___ (cet enfant)", "a": ["huyu"]}
+      ]
+    },
+    {
+      "t": "Accorde -ingi ou -ote.",
+      "items": [
+        {"k": "f", "p": "watu ___ (beaucoup de gens)", "a": ["wengi"]},
+        {"k": "f", "p": "vitu ___ (beaucoup de choses)", "a": ["vingi"]},
+        {"k": "f", "p": "watu ___ (tout le monde)", "a": ["wote"]},
+        {"k": "f", "p": "siku ___ (tous les jours)", "a": ["zote"]},
+        {"k": "f", "p": "miti ___ (beaucoup d'arbres)", "a": ["mingi"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "un pagne", "a": ["kitenge"]},
+        {"k": "s", "p": "des chaussures", "a": ["viatu"]},
+        {"k": "s", "p": "Il y a beaucoup de livres.", "a": ["Kuna vitabu vingi.", "Kuna bitabu bingi."]},
+        {"k": "s", "p": "Goma est plus grand que Sake.", "a": ["Goma ni kubwa kuliko Sake.", "Goma iko kubwa kuliko Sake."]},
+        {"k": "s", "p": "Ce bagage est très lourd.", "a": ["Mzigo huu ni mzito sana."]},
+        {"k": "s", "p": "C'est un cadeau.", "a": ["Ni zawadi."]}
+      ]
+    },
+    {
+      "t": "Lecture « Soko ya Virunga » : vrai ou faux ? Écris vrai ou faux.",
+      "items": [
+        {"k": "f", "p": "C'est le plus petit marché de Goma. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Des femmes vendent des pagnes de toutes les couleurs. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "On n'y trouve que des chaussures neuves. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Un vieil homme vend des tasses et des couteaux. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Tout est plus cher qu'en ville. → ___", "a": ["faux"]}
+      ]
+    },
+    {
+      "t": "Décris en swahili ta chambre ou un marché que tu connais (8 phrases au moins, avec kuna, des couleurs, -ingi, -ote et kuliko). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Kwa chumba yangu, kuna…"}]
+    }
+  ]
+}

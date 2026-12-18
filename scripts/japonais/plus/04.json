@@ -1,0 +1,322 @@
+{
+ "n": 4,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Deux adjectifs à la suite</h3><ul><li>Adjectif en <em>-i</em> : remplace <em>-i</em> par <em>-kute</em> : <span lang=\"ja\" class=\"jp\">ひろくて あかるい へや</span> <em>hirokute akarui heya</em> (une pièce spacieuse et claire).</li><li><em>ii</em> devient <em>yokute</em>.</li><li>Adjectif en <em>-na</em> : ajoute <em>de</em> : <span lang=\"ja\" class=\"jp\">しずかで きれいな まち</span> <em>shizuka de kirei na machi</em> (une ville calme et belle).</li></ul><h3>Atténuer ou renforcer</h3><ul><li><span lang=\"ja\" class=\"jp\">とても ひろいです</span> <em>totemo hiroi desu</em> (très spacieux)</li><li><span lang=\"ja\" class=\"jp\">すこし せまいです</span> <em>sukoshi semai desu</em> (un peu étroit)</li><li><span lang=\"ja\" class=\"jp\">あまり ひろくないです</span> <em>amari hirokunai desu</em> (pas très spacieux)</li><li><span lang=\"ja\" class=\"jp\">ぜんぜん しずかじゃありません</span> <em>zenzen shizuka ja arimasen</em> (pas calme du tout)</li></ul><h3>« Il y a … dans … » : l’ordre des mots</h3><p>Ordre de base : <strong>lieu に objet が あります</strong>. <span lang=\"ja\" class=\"jp\">へやに ベッドが あります。</span> <em>Heya ni beddo ga arimasu.</em> (Dans la chambre, il y a un lit.)</p><p>Pour situer un objet déjà connu : <strong>objet は lieu に あります</strong>. <span lang=\"ja\" class=\"jp\">かぎは つくえの うえに あります。</span> <em>Kagi wa tsukue no ue ni arimasu.</em> (Les clés sont sur le bureau.)</p><div class='box'><p><strong>Compter les objets avec あります :</strong> le nombre se place juste avant le verbe : <em>Isu ga futatsu arimasu.</em> (Il y a deux chaises.) Les compteurs seront approfondis en semaine 8.</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>La maison</h3><ul><li><span lang=\"ja\" class=\"jp\">いえ / うち</span> <em>ie / uchi</em> : maison, chez soi</li><li><span lang=\"ja\" class=\"jp\">アパート</span> <em>apāto</em> : appartement (petit immeuble)</li><li><span lang=\"ja\" class=\"jp\">マンション</span> <em>manshon</em> : appartement (immeuble moderne)</li><li><span lang=\"ja\" class=\"jp\">いま</span> <em>ima</em> : salon, pièce à vivre</li><li><span lang=\"ja\" class=\"jp\">しんしつ</span> <em>shinshitsu</em> : chambre</li><li><span lang=\"ja\" class=\"jp\">おふろ</span> <em>o-furo</em> : bain, salle de bain</li><li><span lang=\"ja\" class=\"jp\">げんかん</span> <em>genkan</em> : entrée (où l’on retire ses chaussures)</li><li><span lang=\"ja\" class=\"jp\">まど</span> <em>mado</em> : fenêtre</li><li><span lang=\"ja\" class=\"jp\">つくえ</span> <em>tsukue</em> : bureau (meuble)</li><li><span lang=\"ja\" class=\"jp\">いす</span> <em>isu</em> : chaise</li><li><span lang=\"ja\" class=\"jp\">ベッド</span> <em>beddo</em> : lit</li><li><span lang=\"ja\" class=\"jp\">れいぞうこ</span> <em>reizōko</em> : réfrigérateur</li></ul><h3>Adjectifs en plus</h3><ul><li><span lang=\"ja\" class=\"jp\">ひろい / せまい</span> <em>hiroi / semai</em> : spacieux / étroit</li><li><span lang=\"ja\" class=\"jp\">あかるい / くらい</span> <em>akarui / kurai</em> : clair / sombre</li><li><span lang=\"ja\" class=\"jp\">ながい / みじかい</span> <em>nagai / mijikai</em> : long / court</li><li><span lang=\"ja\" class=\"jp\">やさしい</span> <em>yasashii</em> : gentil ; facile</li><li><span lang=\"ja\" class=\"jp\">ゆうめい</span> <em>yūmei</em> : célèbre (en -na)</li><li><span lang=\"ja\" class=\"jp\">げんき</span> <em>genki</em> : en forme (en -na)</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Visiter un appartement</h3><p><em>fudōsan</em> : agent immobilier · <em>tōi</em> : loin · <em>aruite</em> : à pied</p><div class='box model'><p class=\"ml\"><strong>Fudōsan :</strong> <span lang=\"ja\" class=\"jp\">こちらが いまです。ひろくて あかるいですよ。</span><br><em>Kochira ga ima desu. Hirokute akarui desu yo.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">いいですね。しんしつは どこですか。</span><br><em>Ii desu ne. Shinshitsu wa doko desu ka?</em></p><p class=\"ml\"><strong>Fudōsan :</strong> <span lang=\"ja\" class=\"jp\">いまの となりです。すこし せまいですが、しずかです。</span><br><em>Ima no tonari desu. Sukoshi semai desu ga, shizuka desu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">おふろは？</span><br><em>O-furo wa?</em></p><p class=\"ml\"><strong>Fudōsan :</strong> <span lang=\"ja\" class=\"jp\">げんかんの ちかくに あります。</span><br><em>Genkan no chikaku ni arimasu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">えきから とおいですか。</span><br><em>Eki kara tōi desu ka?</em></p><p class=\"ml\"><strong>Fudōsan :</strong> <span lang=\"ja\" class=\"jp\">いいえ、あるいて ごふんです。とても べんりですよ。</span><br><em>Iie, aruite go-fun desu. Totemo benri desu yo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Fudōsan : Voici le salon. Il est spacieux et clair.<br>Stan : C’est bien. Où est la chambre ?<br>Fudōsan : À côté du salon. Elle est un peu petite, mais calme.<br>Stan : Et la salle de bain ?<br>Fudōsan : Près de l’entrée.<br>Stan : C’est loin de la gare ?<br>Fudōsan : Non, cinq minutes à pied. C’est très pratique.</p></details><h3>Parler de sa famille</h3><p>Remarque : <em>ane</em> pour sa propre sœur, <em>onēsan</em> pour celle de l’autre.</p><div class='box model'><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">ごかぞくは なんにんですか。</span><br><em>Go-kazoku wa nan-nin desu ka?</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">ごにんです。ちちと ははと あねと おとうとと わたしです。</span><br><em>Go-nin desu. Chichi to haha to ane to otōto to watashi desu.</em></p><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">おねえさんは なにを していますか。</span><br><em>Onēsan wa nani o shite imasu ka?</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">あねは いしゃです。とても やさしいです。</span><br><em>Ane wa isha desu. Totemo yasashii desu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>A : Vous êtes combien dans votre famille ?<br>B : Cinq : mon père, ma mère, ma grande sœur, mon petit frère et moi.<br>A : Que fait votre grande sœur ?<br>B : Ma sœur est médecin. Elle est très gentille.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>わたしの へや (Ma chambre)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">わたしの アパートは えきの ちかくに あります。</span><br><em>Watashi no apāto wa eki no chikaku ni arimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">へやは あまり ひろくないですが、あかるくて きれいです。</span><br><em>Heya wa amari hirokunai desu ga, akarukute kirei desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">まどの まえに つくえと いすが あります。</span><br><em>Mado no mae ni tsukue to isu ga arimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ベッドの したに かばんが あります。</span><br><em>Beddo no shita ni kaban ga arimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">だいどころに れいぞうこが あります。なかに たまごと ジュースが あります。</span><br><em>Daidokoro ni reizōko ga arimasu. Naka ni tamago to jūsu ga arimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">となりの へやに ねこが います。なまえは モモです。</span><br><em>Tonari no heya ni neko ga imasu. Namae wa Momo desu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Mon appartement est près de la gare. La pièce n’est pas très grande, mais elle est claire et propre. Devant la fenêtre, il y a un bureau et une chaise. Sous le lit, il y a un sac. Dans la cuisine, il y a un frigo. Dedans, il y a des œufs et du jus. Dans la pièce d’à côté, il y a un chat. Il s’appelle Momo.</p></details><p><em>neko</em> : chat</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : la maison japonaise",
+   "html": "<ul><li>On retire ses chaussures dans le <em>genkan</em>, un peu en contrebas du reste du logement, et on enfile des chaussons. Il existe même des chaussons réservés aux toilettes !</li><li>Les pièces se mesurent en <strong>tatamis</strong> (<em>jō</em>) : une chambre de « 6 jō » fait environ 10 m².</li><li>Le bain (<em>o-furo</em>) se prend <strong>après</strong> s’être lavé à la douche : l’eau du bain reste propre et sert à toute la famille.</li><li>Pour parler de la famille des autres, on utilise les mots polis (<em>okāsan, onēsan</em>) ; pour la sienne, les mots modestes (<em>haha, ane</em>).</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "いえ / うち (ie / uchi)",
+   "maison, chez soi"
+  ],
+  [
+   "アパート (apāto)",
+   "appartement (petit immeuble)"
+  ],
+  [
+   "マンション (manshon)",
+   "appartement (immeuble moderne)"
+  ],
+  [
+   "いま (ima)",
+   "salon, pièce à vivre"
+  ],
+  [
+   "しんしつ (shinshitsu)",
+   "chambre"
+  ],
+  [
+   "おふろ (o-furo)",
+   "bain, salle de bain"
+  ],
+  [
+   "げんかん (genkan)",
+   "entrée (où l’on retire ses chaussures)"
+  ],
+  [
+   "まど (mado)",
+   "fenêtre"
+  ],
+  [
+   "つくえ (tsukue)",
+   "bureau (meuble)"
+  ],
+  [
+   "いす (isu)",
+   "chaise"
+  ],
+  [
+   "ベッド (beddo)",
+   "lit"
+  ],
+  [
+   "れいぞうこ (reizōko)",
+   "réfrigérateur"
+  ],
+  [
+   "ひろい / せまい (hiroi / semai)",
+   "spacieux / étroit"
+  ],
+  [
+   "あかるい / くらい (akarui / kurai)",
+   "clair / sombre"
+  ],
+  [
+   "ながい / みじかい (nagai / mijikai)",
+   "long / court"
+  ],
+  [
+   "やさしい (yasashii)",
+   "gentil ; facile"
+  ],
+  [
+   "ゆうめい (yūmei)",
+   "célèbre (en -na)"
+  ],
+  [
+   "げんき (genki)",
+   "en forme (en -na)"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Relie les deux adjectifs (forme en -kute ou de).",
+   "items": [
+    {
+     "k": "f",
+     "p": "hiroi + akarui → ___ akarui",
+     "a": [
+      "hirokute"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "shizuka + kirei → ___ kirei",
+     "a": [
+      "shizuka de"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ii + yasui → ___ yasui",
+     "a": [
+      "yokute"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "semai + kurai → ___ kurai",
+     "a": [
+      "semakute"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "benri + yasui → ___ yasui",
+     "a": [
+      "benri de"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète avec ni, ga ou wa.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Heya ___ beddo ga arimasu.",
+     "a": [
+      "ni"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Heya ni beddo ___ arimasu.",
+     "a": [
+      "ga"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Kagi ___ tsukue no ue ni arimasu.",
+     "a": [
+      "wa|ha"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Tonari no heya ni neko ___ imasu.",
+     "a": [
+      "ga"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Eki no chikaku ___ arimasu.",
+     "a": [
+      "ni"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Arimasu ou imasu ?",
+   "items": [
+    {
+     "k": "f",
+     "p": "Daidokoro ni reizōko ga ___ .",
+     "a": [
+      "arimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Kōen ni kodomo ga ___ .",
+     "a": [
+      "imasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Genkan ni kutsu ga ___ .",
+     "a": [
+      "arimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Uchi ni inu ga ___ .",
+     "a": [
+      "imasu"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « わたしの へや » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "L’appartement est près de la ___ .",
+     "a": [
+      "gare"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Devant la fenêtre, il y a un bureau et une ___ .",
+     "a": [
+      "chaise"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Sous le lit, il y a un ___ .",
+     "a": [
+      "sac"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Dans le frigo, il y a des œufs et du ___ .",
+     "a": [
+      "jus"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Le chat s’appelle ___ .",
+     "a": [
+      "Momo"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "La chambre n’est pas très grande.",
+     "a": [
+      "Heya wa amari hirokunai desu.",
+      "Shinshitsu wa amari hirokunai desu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Les clés sont sur le bureau.",
+     "a": [
+      "Kagi wa tsukue no ue ni arimasu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "C’est une ville calme et belle.",
+     "a": [
+      "Shizuka de kirei na machi desu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Il y a deux chaises.",
+     "a": [
+      "Isu ga futatsu arimasu."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets la visite dans l’ordre.",
+   "order": [
+    "a. Ii desu ne. Shinshitsu wa doko desu ka?",
+    "b. Kochira ga ima desu.",
+    "c. Ima no tonari desu.",
+    "d. Eki kara tōi desu ka?",
+    "e. Iie, aruite go-fun desu."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b a c d e"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Décris ton logement en japonais (8 phrases au moins : pièces, meubles, adjectifs, où sont les choses). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Watashi no uchi wa …"
+    }
+   ]
+  }
+ ]
+}

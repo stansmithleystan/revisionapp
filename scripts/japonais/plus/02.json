@@ -1,0 +1,345 @@
+{
+ "n": 2,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Les katakana qui posent problème</h3><p>Ces paires se ressemblent : regarde l’angle des traits.</p><ul><li><span lang=\"ja\" class=\"jp\">シ</span> <em>shi</em> / <span lang=\"ja\" class=\"jp\">ツ</span> <em>tsu</em> : traits presque horizontaux pour シ, presque verticaux pour ツ.</li><li><span lang=\"ja\" class=\"jp\">ソ</span> <em>so</em> / <span lang=\"ja\" class=\"jp\">ン</span> <em>n</em> : même logique.</li><li><span lang=\"ja\" class=\"jp\">ク</span> <em>ku</em> / <span lang=\"ja\" class=\"jp\">ケ</span> <em>ke</em> / <span lang=\"ja\" class=\"jp\">タ</span> <em>ta</em>.</li><li><span lang=\"ja\" class=\"jp\">ウ</span> <em>u</em> / <span lang=\"ja\" class=\"jp\">ワ</span> <em>wa</em> / <span lang=\"ja\" class=\"jp\">フ</span> <em>fu</em>.</li></ul><h3>Les sons étrangers en katakana</h3><ul><li><span lang=\"ja\" class=\"jp\">ファ・フィ・フェ・フォ</span> <em>fa, fi, fe, fo</em> (ex. フォーク fōku, fourchette)</li><li><span lang=\"ja\" class=\"jp\">ティ・ディ</span> <em>ti, di</em> (ex. パーティー pātī, fête)</li><li><span lang=\"ja\" class=\"jp\">ウィ・ウェ</span> <em>wi, we</em> (ex. ウェブ webu, web)</li><li><span lang=\"ja\" class=\"jp\">ヴ</span> <em>vu</em> (rare, souvent remplacé par ブ)</li></ul><h3>Demander « lequel ? » : どれ et どの</h3><ul><li><span lang=\"ja\" class=\"jp\">どれですか。</span> <em>Dore desu ka?</em> (Lequel est-ce ? (seul))</li><li><span lang=\"ja\" class=\"jp\">どの かばんですか。</span> <em>Dono kaban desu ka?</em> (Quel sac ? (devant un nom))</li><li><span lang=\"ja\" class=\"jp\">この あかい かばんです。</span> <em>Kono akai kaban desu.</em> (Ce sac rouge-ci.)</li></ul><div class='box'><p><strong>Prix :</strong> pour lire un prix, on dit le nombre puis <em>en</em> : <span lang=\"ja\" class=\"jp\">せんごひゃくえん</span> <em>sen-gohyaku en</em> (1 500 ¥). Attention aux sons qui changent : <em>sanbyaku</em>, <em>roppyaku</em>, <em>happyaku</em>, <em>sanzen</em>, <em>hassen</em>.</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Objets du quotidien</h3><ul><li><span lang=\"ja\" class=\"jp\">めがね</span> <em>megane</em> : lunettes</li><li><span lang=\"ja\" class=\"jp\">ノート</span> <em>nōto</em> : cahier</li><li><span lang=\"ja\" class=\"jp\">ペン</span> <em>pen</em> : stylo</li><li><span lang=\"ja\" class=\"jp\">じしょ</span> <em>jisho</em> : dictionnaire</li><li><span lang=\"ja\" class=\"jp\">しんぶん</span> <em>shinbun</em> : journal</li><li><span lang=\"ja\" class=\"jp\">くつ</span> <em>kutsu</em> : chaussures</li><li><span lang=\"ja\" class=\"jp\">ぼうし</span> <em>bōshi</em> : chapeau</li><li><span lang=\"ja\" class=\"jp\">シャツ</span> <em>shatsu</em> : chemise</li><li><span lang=\"ja\" class=\"jp\">おみやげ</span> <em>omiyage</em> : souvenir, petit cadeau</li><li><span lang=\"ja\" class=\"jp\">ふくろ</span> <em>fukuro</em> : sac (plastique, papier)</li></ul><h3>Mots en katakana</h3><ul><li><span lang=\"ja\" class=\"jp\">テレビ</span> <em>terebi</em> : télévision</li><li><span lang=\"ja\" class=\"jp\">カメラ</span> <em>kamera</em> : appareil photo</li><li><span lang=\"ja\" class=\"jp\">レストラン</span> <em>resutoran</em> : restaurant</li><li><span lang=\"ja\" class=\"jp\">ホテル</span> <em>hoteru</em> : hôtel</li><li><span lang=\"ja\" class=\"jp\">タクシー</span> <em>takushī</em> : taxi</li><li><span lang=\"ja\" class=\"jp\">アイスクリーム</span> <em>aisukurīmu</em> : glace</li><li><span lang=\"ja\" class=\"jp\">レシート</span> <em>reshīto</em> : ticket de caisse</li></ul><h3>Au magasin</h3><ul><li><span lang=\"ja\" class=\"jp\">〜を みせて ください</span> <em>... o misete kudasai</em> : Montrez-moi … s’il vous plaît</li><li><span lang=\"ja\" class=\"jp\">ぜんぶで いくらですか</span> <em>Zenbu de ikura desu ka?</em> : Ça fait combien en tout ?</li><li><span lang=\"ja\" class=\"jp\">カードで いいですか</span> <em>Kādo de ii desu ka?</em> : Je peux payer par carte ?</li><li><span lang=\"ja\" class=\"jp\">ふくろは いりますか</span> <em>Fukuro wa irimasu ka?</em> : Vous voulez un sac ?</li><li><span lang=\"ja\" class=\"jp\">だいじょうぶです</span> <em>Daijōbu desu.</em> : Ça ira (non merci).</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>À la boutique de souvenirs</h3><div class='box model'><p class=\"ml\"><strong>Ten-in :</strong> <span lang=\"ja\" class=\"jp\">いらっしゃいませ。</span><br><em>Irasshaimase.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">すみません、その ぼうしを みせて ください。</span><br><em>Sumimasen, sono bōshi o misete kudasai.</em></p><p class=\"ml\"><strong>Ten-in :</strong> <span lang=\"ja\" class=\"jp\">はい、どうぞ。</span><br><em>Hai, dōzo.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">いくらですか。</span><br><em>Ikura desu ka?</em></p><p class=\"ml\"><strong>Ten-in :</strong> <span lang=\"ja\" class=\"jp\">さんぜんごひゃくえんです。</span><br><em>Sanzen-gohyaku en desu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">じゃあ、これと この おみやげを ください。ぜんぶで いくらですか。</span><br><em>Jā, kore to kono omiyage o kudasai. Zenbu de ikura desu ka?</em></p><p class=\"ml\"><strong>Ten-in :</strong> <span lang=\"ja\" class=\"jp\">よんせんはっぴゃくえんです。</span><br><em>Yonsen-happyaku en desu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">カードで いいですか。</span><br><em>Kādo de ii desu ka?</em></p><p class=\"ml\"><strong>Ten-in :</strong> <span lang=\"ja\" class=\"jp\">はい、だいじょうぶです。ふくろは いりますか。</span><br><em>Hai, daijōbu desu. Fukuro wa irimasu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">いいえ、だいじょうぶです。</span><br><em>Iie, daijōbu desu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Ten-in : Bienvenue.<br>Stan : Excusez-moi, montrez-moi ce chapeau, s’il vous plaît.<br>Ten-in : Voici.<br>Stan : Combien est-ce ?<br>Ten-in : 3 500 yens.<br>Stan : Alors je prends ça et ce souvenir. Ça fait combien en tout ?<br>Ten-in : 4 800 yens.<br>Stan : Je peux payer par carte ?<br>Ten-in : Oui, pas de problème. Vous voulez un sac ?<br>Stan : Non, ça ira.</p></details><h3>Chercher son chemin à la gare</h3><p><em>noriba</em> : endroit où l’on monte (station) · <em>deguchi</em> : sortie · <em>tonari</em> sera revu en semaine 4.</p><div class='box model'><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">すみません、トイレは どこですか。</span><br><em>Sumimasen, toire wa doko desu ka?</em></p><p class=\"ml\"><strong>Eki-in :</strong> <span lang=\"ja\" class=\"jp\">あそこです。コンビニの となりです。</span><br><em>Asoko desu. Konbini no tonari desu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">ありがとうございます。タクシーのりばは？</span><br><em>Arigatō gozaimasu. Takushī noriba wa?</em></p><p class=\"ml\"><strong>Eki-in :</strong> <span lang=\"ja\" class=\"jp\">そこの でぐちです。</span><br><em>Soko no deguchi desu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Excusez-moi, où sont les toilettes ?<br>Eki-in : Là-bas. À côté de la supérette.<br>Stan : Merci. Et la station de taxis ?<br>Eki-in : C’est la sortie juste là.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>コンビニで (À la supérette)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ここは えきの コンビニです。</span><br><em>Koko wa eki no konbini desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">コンビニは べんりです。</span><br><em>Konbini wa benri desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">おにぎりは ひゃくごじゅうえんです。おちゃは ひゃくにじゅうえんです。</span><br><em>Onigiri wa hyaku-gojū en desu. O-cha wa hyaku-nijū en desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">アイスクリームは にひゃくえんです。</span><br><em>Aisukurīmu wa nihyaku en desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">レジの ひとは「ふくろは いりますか」と ききます。</span><br><em>Reji no hito wa \"Fukuro wa irimasu ka\" to kikimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">わたしは「だいじょうぶです」と いいます。</span><br><em>Watashi wa \"Daijōbu desu\" to iimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Ici, c’est la supérette de la gare. Les supérettes, c’est pratique. Un onigiri coûte 150 yens. Un thé coûte 120 yens. Une glace coûte 200 yens. La personne à la caisse demande : « Vous voulez un sac ? ». Je réponds : « Ça ira ».</p></details><p><em>reji</em> : caisse · <em>onigiri</em> : boulette de riz · <em>kikimasu</em> ici : demander · <em>iimasu</em> : dire</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : les konbini et l’argent",
+   "html": "<ul><li>Les <em>konbini</em> (supérettes ouvertes 24 h/24) sont partout : on y paie ses factures, on y retire de l’argent, on y imprime des documents et on y achète des billets de concert.</li><li>À la caisse, on pose l’argent dans le petit <strong>plateau</strong> (<em>karuton</em>) au lieu de le donner dans la main.</li><li>Le <strong>pourboire</strong> n’existe pas au Japon : en laisser peut même gêner.</li><li>Le liquide reste très utilisé, mais les cartes et le paiement par téléphone sont désormais acceptés presque partout dans les villes.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "めがね (megane)",
+   "lunettes"
+  ],
+  [
+   "ノート (nōto)",
+   "cahier"
+  ],
+  [
+   "ペン (pen)",
+   "stylo"
+  ],
+  [
+   "じしょ (jisho)",
+   "dictionnaire"
+  ],
+  [
+   "しんぶん (shinbun)",
+   "journal"
+  ],
+  [
+   "くつ (kutsu)",
+   "chaussures"
+  ],
+  [
+   "ぼうし (bōshi)",
+   "chapeau"
+  ],
+  [
+   "シャツ (shatsu)",
+   "chemise"
+  ],
+  [
+   "おみやげ (omiyage)",
+   "souvenir, petit cadeau"
+  ],
+  [
+   "ふくろ (fukuro)",
+   "sac (plastique, papier)"
+  ],
+  [
+   "テレビ (terebi)",
+   "télévision"
+  ],
+  [
+   "カメラ (kamera)",
+   "appareil photo"
+  ],
+  [
+   "レストラン (resutoran)",
+   "restaurant"
+  ],
+  [
+   "ホテル (hoteru)",
+   "hôtel"
+  ],
+  [
+   "タクシー (takushī)",
+   "taxi"
+  ],
+  [
+   "アイスクリーム (aisukurīmu)",
+   "glace"
+  ],
+  [
+   "レシート (reshīto)",
+   "ticket de caisse"
+  ],
+  [
+   "〜を みせて ください (... o misete kudasai)",
+   "Montrez-moi … s’il vous plaît"
+  ],
+  [
+   "ぜんぶで いくらですか (Zenbu de ikura desu ka?)",
+   "Ça fait combien en tout ?"
+  ],
+  [
+   "カードで いいですか (Kādo de ii desu ka?)",
+   "Je peux payer par carte ?"
+  ],
+  [
+   "ふくろは いりますか (Fukuro wa irimasu ka?)",
+   "Vous voulez un sac ?"
+  ],
+  [
+   "だいじょうぶです (Daijōbu desu.)",
+   "Ça ira (non merci)."
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Lis le prix et écris-le en chiffres.",
+   "items": [
+    {
+     "k": "f",
+     "p": "さんびゃくえん = ___ ¥",
+     "a": [
+      "300"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ろっぴゃくごじゅうえん = ___ ¥",
+     "a": [
+      "650"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "せんにひゃくえん = ___ ¥",
+     "a": [
+      "1200|1 200"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "さんぜんはっぴゃくえん = ___ ¥",
+     "a": [
+      "3800|3 800"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "いちまんごせんえん = ___ ¥",
+     "a": [
+      "15000|15 000"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris en rōmaji le mot en katakana.",
+   "items": [
+    {
+     "k": "f",
+     "p": "テレビ → ___",
+     "a": [
+      "terebi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ホテル → ___",
+     "a": [
+      "hoteru"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "タクシー → ___",
+     "a": [
+      "takushī|takushii"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "カメラ → ___",
+     "a": [
+      "kamera"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "レストラン → ___",
+     "a": [
+      "resutoran"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ノート → ___",
+     "a": [
+      "nōto|noto|nooto"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète avec kore, kono, dore ou dono.",
+   "items": [
+    {
+     "k": "f",
+     "p": "___ wa nan desu ka? (ceci, près de moi)",
+     "a": [
+      "kore"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ kasa wa watashi no desu. (ce parapluie-ci)",
+     "a": [
+      "kono"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Anata no kaban wa ___ desu ka? (lequel ?)",
+     "a": [
+      "dore"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ hon desu ka? (quel livre ?)",
+     "a": [
+      "dono"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « コンビニで » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Un onigiri coûte ___ yens.",
+     "a": [
+      "150"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Un thé coûte ___ yens.",
+     "a": [
+      "120"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "La glace coûte ___ yens.",
+     "a": [
+      "200"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "La supérette est à la ___ .",
+     "a": [
+      "gare"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "« Daijōbu desu » veut dire ici : non ___ .",
+     "a": [
+      "merci"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Ça fait combien en tout ?",
+     "a": [
+      "Zenbu de ikura desu ka?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je peux payer par carte ?",
+     "a": [
+      "Kādo de ii desu ka?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Montrez-moi ces chaussures (près de vous), s’il vous plaît.",
+     "a": [
+      "Sono kutsu o misete kudasai."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Ce n’est pas mon dictionnaire.",
+     "a": [
+      "Watashi no jisho ja arimasen.",
+      "Watashi no jisho dewa arimasen."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets l’achat dans l’ordre.",
+   "order": [
+    "a. Sanzen-gohyaku en desu.",
+    "b. Irasshaimase.",
+    "c. Ikura desu ka?",
+    "d. Jā, kore o kudasai.",
+    "e. Sumimasen, sono bōshi o misete kudasai."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b e c a d"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris un dialogue dans un magasin (8 répliques au moins : saluer, demander à voir, le prix, payer, le sac). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Irasshaimase. …"
+    }
+   ]
+  }
+ ]
+}

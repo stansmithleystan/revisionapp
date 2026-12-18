@@ -1,0 +1,348 @@
+{
+ "n": 1,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Ne répète pas わたしは</h3><p>Une fois que l’on sait de qui on parle, le japonais <strong>supprime le sujet</strong>. Dire <em>watashi wa</em> à chaque phrase sonne lourd, voire insistant.</p><ul><li><span lang=\"ja\" class=\"jp\">スタンです。がくせいです。</span> <em>Sutan desu. Gakusei desu.</em> (Je suis Stan. Je suis étudiant.)</li><li><span lang=\"ja\" class=\"jp\">フランスじんです。</span> <em>Furansu-jin desu.</em> (Je suis français.)</li></ul><h3>〜さん, 〜くん, 〜ちゃん</h3><ul><li><em>-san</em> s’ajoute au nom des <strong>autres</strong>, jamais au sien : <span lang=\"ja\" class=\"jp\">たなかさん</span> <em>Tanaka-san</em>, mais <span lang=\"ja\" class=\"jp\">わたしは スタンです</span>.</li><li><em>-kun</em> : pour les garçons, entre amis ou d’un supérieur vers un cadet.</li><li><em>-chan</em> : pour les enfants et les proches, affectueux.</li><li><em>-sensei</em> : pour un professeur ou un médecin (<span lang=\"ja\" class=\"jp\">たなかせんせい</span>).</li></ul><h3>Poser des questions polies sur l’autre</h3><ul><li><span lang=\"ja\" class=\"jp\">おしごとは？</span> <em>O-shigoto wa?</em> (Et votre travail ?)</li><li><span lang=\"ja\" class=\"jp\">どちらから きましたか。</span> <em>Dochira kara kimashita ka?</em> (D’où venez-vous ? (plus poli que doko))</li><li><span lang=\"ja\" class=\"jp\">おいくつですか。</span> <em>O-ikutsu desu ka?</em> (Quel âge avez-vous ? (plus poli que nansai))</li><li><span lang=\"ja\" class=\"jp\">せんもんは なんですか。</span> <em>Senmon wa nan desu ka?</em> (Quelle est votre spécialité ?)</li></ul><div class='box'><p><strong>Le は de la question en bout de phrase :</strong> <em>O-shigoto wa?</em>, avec une intonation montante, suffit pour demander « Et votre travail ? ». C’est très courant à l’oral.</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Métiers</h3><ul><li><span lang=\"ja\" class=\"jp\">いしゃ</span> <em>isha</em> : médecin</li><li><span lang=\"ja\" class=\"jp\">かんごし</span> <em>kangoshi</em> : infirmier, infirmière</li><li><span lang=\"ja\" class=\"jp\">べんごし</span> <em>bengoshi</em> : avocat</li><li><span lang=\"ja\" class=\"jp\">てんいん</span> <em>ten-in</em> : vendeur, employé de magasin</li><li><span lang=\"ja\" class=\"jp\">ぎんこういん</span> <em>ginkōin</em> : employé de banque</li><li><span lang=\"ja\" class=\"jp\">しゅふ</span> <em>shufu</em> : personne au foyer</li><li><span lang=\"ja\" class=\"jp\">だいがくせい</span> <em>daigakusei</em> : étudiant (université)</li><li><span lang=\"ja\" class=\"jp\">こうこうせい</span> <em>kōkōsei</em> : lycéen</li></ul><h3>Pays et langues</h3><ul><li><span lang=\"ja\" class=\"jp\">にほん</span> <em>Nihon</em> : le Japon</li><li><span lang=\"ja\" class=\"jp\">ちゅうごく</span> <em>Chūgoku</em> : la Chine</li><li><span lang=\"ja\" class=\"jp\">かんこく</span> <em>Kankoku</em> : la Corée du Sud</li><li><span lang=\"ja\" class=\"jp\">ちゅうごくご</span> <em>chūgokugo</em> : le chinois</li><li><span lang=\"ja\" class=\"jp\">えいご</span> <em>eigo</em> : l'anglais</li></ul><h3>Formules de tous les jours</h3><ul><li><span lang=\"ja\" class=\"jp\">おげんきですか</span> <em>O-genki desu ka?</em> : Tu vas bien ? / Vous allez bien ?</li><li><span lang=\"ja\" class=\"jp\">げんきです</span> <em>Genki desu.</em> : Je vais bien.</li><li><span lang=\"ja\" class=\"jp\">おひさしぶりです</span> <em>O-hisashiburi desu.</em> : Ça fait longtemps !</li><li><span lang=\"ja\" class=\"jp\">いってきます</span> <em>Itte kimasu.</em> : J’y vais (en sortant de chez soi).</li><li><span lang=\"ja\" class=\"jp\">いってらっしゃい</span> <em>Itte rasshai.</em> : Vas-y, à tout à l’heure (réponse).</li><li><span lang=\"ja\" class=\"jp\">ただいま</span> <em>Tadaima.</em> : Je suis rentré !</li><li><span lang=\"ja\" class=\"jp\">おかえりなさい</span> <em>Okaerinasai.</em> : Bon retour ! (réponse)</li><li><span lang=\"ja\" class=\"jp\">どういたしまして</span> <em>Dō itashimashite.</em> : De rien.</li><li><span lang=\"ja\" class=\"jp\">ごめんなさい</span> <em>Gomen nasai.</em> : Pardon (excuse sincère).</li></ul><div class='box'><p>Les formules <em>itte kimasu / itte rasshai</em> et <em>tadaima / okaerinasai</em> vont par paires : on les entend tous les jours dans une famille japonaise.</p></div>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Au cours de langue</h3><div class='box model'><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">はじめまして。キムです。</span><br><em>Hajimemashite. Kimu desu.</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">はじめまして。マリーです。キムさんは ちゅうごくじんですか。</span><br><em>Hajimemashite. Marī desu. Kimu-san wa Chūgoku-jin desu ka?</em></p><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">いいえ、ちゅうごくじんじゃありません。かんこくじんです。</span><br><em>Iie, Chūgoku-jin ja arimasen. Kankoku-jin desu.</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">そうですか。わたしは フランスじんです。</span><br><em>Sō desu ka. Watashi wa Furansu-jin desu.</em></p><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">マリーさんは がくせいですか。</span><br><em>Marī-san wa gakusei desu ka?</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">いいえ、かんごしです。キムさんは？</span><br><em>Iie, kangoshi desu. Kimu-san wa?</em></p><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">わたしも がくせいじゃありません。ぎんこういんです。</span><br><em>Watashi mo gakusei ja arimasen. Ginkōin desu.</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">よろしく おねがいします。</span><br><em>Yoroshiku onegai shimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>A : Enchanté. Je suis Kim.<br>B : Enchantée. Je suis Marie. Kim, tu es chinois ?<br>A : Non, je ne suis pas chinois. Je suis coréen.<br>B : Ah bon. Moi, je suis française.<br>A : Marie, tu es étudiante ?<br>B : Non, je suis infirmière. Et toi, Kim ?<br>A : Moi non plus, je ne suis pas étudiant. Je travaille dans une banque.<br>B : Ravie de te connaître.</p></details><h3>Le retour à la maison</h3><p>Ken parle familièrement avec sa mère (<em>genki da yo</em>) : cette forme sera vue en semaine 9.</p><div class='box model'><p class=\"ml\"><strong>Ken :</strong> <span lang=\"ja\" class=\"jp\">ただいま！</span><br><em>Tadaima!</em></p><p class=\"ml\"><strong>Okāsan :</strong> <span lang=\"ja\" class=\"jp\">おかえりなさい。げんき？</span><br><em>Okaerinasai. Genki?</em></p><p class=\"ml\"><strong>Ken :</strong> <span lang=\"ja\" class=\"jp\">うん、げんきだよ。こちらは ともだちの スタンさん。</span><br><em>Un, genki da yo. Kochira wa tomodachi no Sutan-san.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">はじめまして。スタンです。フランスから きました。</span><br><em>Hajimemashite. Sutan desu. Furansu kara kimashita.</em></p><p class=\"ml\"><strong>Okāsan :</strong> <span lang=\"ja\" class=\"jp\">はじめまして。ケンの ははです。どうぞ よろしく。</span><br><em>Hajimemashite. Ken no haha desu. Dōzo yoroshiku.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Ken : Je suis rentré !<br>Okāsan : Bon retour. Ça va ?<br>Ken : Oui, ça va. Voici mon ami Stan.<br>Stan : Enchanté. Je suis Stan. Je viens de France.<br>Okāsan : Enchantée. Je suis la mère de Ken. Ravie de vous connaître.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>じこしょうかい (Se présenter)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">はじめまして。わたしは ルカです。</span><br><em>Hajimemashite. Watashi wa Ruka desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">イタリアじんです。ローマから きました。</span><br><em>Itaria-jin desu. Rōma kara kimashita.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">にじゅうはっさいです。いしゃです。</span><br><em>Nijūhassai desu. Isha desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">いま、とうきょうに すんでいます。</span><br><em>Ima, Tōkyō ni sunde imasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">にほんごの がくせいです。にほんごは たのしいです。</span><br><em>Nihongo no gakusei desu. Nihongo wa tanoshii desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">しゅみは りょうりです。どうぞ よろしく おねがいします。</span><br><em>Shumi wa ryōri desu. Dōzo yoroshiku onegai shimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Enchanté. Je m’appelle Luca. Je suis italien. Je viens de Rome. J’ai 28 ans. Je suis médecin. En ce moment, j’habite à Tokyo. J’étudie le japonais (je suis élève de japonais). Le japonais, c’est amusant. Mon passe-temps, c’est la cuisine. Ravi de vous connaître.</p></details><p><em>ryōri</em> : la cuisine · <em>ima</em> : maintenant</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : saluer et s’incliner",
+   "html": "<ul><li>Au Japon, on <strong>s’incline</strong> (<em>ojigi</em>) plutôt que de se serrer la main ou de se faire la bise. Plus l’inclinaison est profonde, plus on montre de respect.</li><li>On se présente avec son <strong>nom de famille</strong> dans un cadre formel, souvent suivi de son entreprise : <em>ABC no Tanaka desu</em> (« Tanaka, de chez ABC »).</li><li>Les Japonais placent le nom de famille avant le prénom : <em>Yamada Hanako</em>. Dans une langue étrangère, beaucoup inversent pour s’adapter.</li><li>On évite de demander l’âge à quelqu’un de plus âgé, sauf s’il en parle lui-même.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "いしゃ (isha)",
+   "médecin"
+  ],
+  [
+   "かんごし (kangoshi)",
+   "infirmier, infirmière"
+  ],
+  [
+   "べんごし (bengoshi)",
+   "avocat"
+  ],
+  [
+   "てんいん (ten-in)",
+   "vendeur, employé de magasin"
+  ],
+  [
+   "ぎんこういん (ginkōin)",
+   "employé de banque"
+  ],
+  [
+   "しゅふ (shufu)",
+   "personne au foyer"
+  ],
+  [
+   "だいがくせい (daigakusei)",
+   "étudiant (université)"
+  ],
+  [
+   "こうこうせい (kōkōsei)",
+   "lycéen"
+  ],
+  [
+   "にほん (Nihon)",
+   "le Japon"
+  ],
+  [
+   "ちゅうごく (Chūgoku)",
+   "la Chine"
+  ],
+  [
+   "かんこく (Kankoku)",
+   "la Corée du Sud"
+  ],
+  [
+   "ちゅうごくご (chūgokugo)",
+   "le chinois"
+  ],
+  [
+   "えいご (eigo)",
+   "l'anglais"
+  ],
+  [
+   "おげんきですか (O-genki desu ka?)",
+   "Tu vas bien ? / Vous allez bien ?"
+  ],
+  [
+   "げんきです (Genki desu.)",
+   "Je vais bien."
+  ],
+  [
+   "おひさしぶりです (O-hisashiburi desu.)",
+   "Ça fait longtemps !"
+  ],
+  [
+   "いってきます (Itte kimasu.)",
+   "J’y vais (en sortant de chez soi)."
+  ],
+  [
+   "いってらっしゃい (Itte rasshai.)",
+   "Vas-y, à tout à l’heure (réponse)."
+  ],
+  [
+   "ただいま (Tadaima.)",
+   "Je suis rentré !"
+  ],
+  [
+   "おかえりなさい (Okaerinasai.)",
+   "Bon retour ! (réponse)"
+  ],
+  [
+   "どういたしまして (Dō itashimashite.)",
+   "De rien."
+  ],
+  [
+   "ごめんなさい (Gomen nasai.)",
+   "Pardon (excuse sincère)."
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Lecture « じこしょうかい » : complète en français ou avec un nombre.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Luca vient de la ville de ___ .",
+     "a": [
+      "Rome"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il a ___ ans. (en chiffres)",
+     "a": [
+      "28|vingt-huit"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Son métier : ___ .",
+     "a": [
+      "médecin"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il habite en ce moment à ___ .",
+     "a": [
+      "Tokyo"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Son passe-temps : la ___ .",
+     "a": [
+      "cuisine"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris en rōmaji (ou en kana) le mot japonais.",
+   "items": [
+    {
+     "k": "f",
+     "p": "médecin = ___",
+     "a": [
+      "isha"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "avocat = ___",
+     "a": [
+      "bengoshi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "infirmier = ___",
+     "a": [
+      "kangoshi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "la Chine = ___",
+     "a": [
+      "Chūgoku"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "l’anglais (la langue) = ___",
+     "a": [
+      "eigo"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "lycéen = ___",
+     "a": [
+      "kōkōsei"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Quelle formule répond à… ?",
+   "items": [
+    {
+     "k": "f",
+     "p": "« Itte kimasu. » → ___",
+     "a": [
+      "itte rasshai|itterasshai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "« Tadaima. » → ___",
+     "a": [
+      "okaerinasai|okaeri"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "« Arigatō gozaimasu. » → ___",
+     "a": [
+      "dō itashimashite|do itashimashite"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "« O-genki desu ka? » → Hai, ___ desu.",
+     "a": [
+      "genki"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète avec wa, mo, no, ka ou ja.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Kimu-san ___ Kankoku-jin desu.",
+     "a": [
+      "wa|ha"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Watashi ___ ginkōin desu. (moi aussi)",
+     "a": [
+      "mo"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Ken ___ haha desu. (la mère de Ken)",
+     "a": [
+      "no"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Isha desu ___ ?",
+     "a": [
+      "ka"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Gakusei ___ arimasen.",
+     "a": [
+      "ja|dewa|de wa"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Je ne suis pas médecin.",
+     "a": [
+      "Isha ja arimasen.",
+      "Watashi wa isha ja arimasen.",
+      "Isha dewa arimasen.",
+      "Watashi wa isha dewa arimasen."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Vous allez bien ?",
+     "a": [
+      "O-genki desu ka?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Ça fait longtemps !",
+     "a": [
+      "O-hisashiburi desu.",
+      "Hisashiburi."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je suis employé de banque.",
+     "a": [
+      "Ginkōin desu.",
+      "Watashi wa ginkōin desu."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets le dialogue dans l’ordre.",
+   "order": [
+    "a. Iie, Kankoku-jin desu.",
+    "b. Hajimemashite. Kimu desu.",
+    "c. Sō desu ka. Yoroshiku onegai shimasu.",
+    "d. Hajimemashite. Marī desu. Kimu-san wa Chūgoku-jin desu ka?"
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d a c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris ta présentation en japonais (6 phrases au moins : nom, nationalité, ville, âge, métier, passe-temps), en kana si possible. Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Hajimemashite. …"
+    }
+   ]
+  }
+ ]
+}

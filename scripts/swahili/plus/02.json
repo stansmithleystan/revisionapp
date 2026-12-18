@@ -1,0 +1,105 @@
+{
+  "n": 2,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. « Être quelque part » : niko, uko, iko…</h3><p>Pour dire où l'on est, ou comment on va, on utilise <strong>-ko</strong> avec le préfixe de la personne :</p><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>niko</td><td>je suis (là, ici)</td></tr><tr><td>uko</td><td>tu es</td></tr><tr><td>yuko</td><td>il / elle est (au Congo, souvent : iko)</td></tr><tr><td>tuko</td><td>nous sommes</td></tr><tr><td>muko (std : mko)</td><td>vous êtes</td></tr><tr><td>wako</td><td>ils / elles sont</td></tr></tbody></table><ul><li><em>Uko wapi ?</em> (Où es-tu ?) → <em>Niko nyumbani.</em> (Je suis à la maison.)</li><li><em>Tuko muzuri.</em> (Nous allons bien.)</li><li>Négatif : <em>siko, huko, hayuko (haiko), hatuko, hamuko, hawako</em> : <em>Mama hayuko.</em> (Maman n'est pas là.)</li></ul><h3>2. Les nombres de 20 à 100</h3><table><thead><tr><th>Nombre</th><th>Swahili du Congo</th><th>Standard</th></tr></thead><tbody><tr><td>20</td><td>makumi mbili</td><td>ishirini</td></tr><tr><td>30</td><td>makumi tatu</td><td>thelathini</td></tr><tr><td>40</td><td>makumi ine</td><td>arobaini</td></tr><tr><td>50</td><td>makumi tano</td><td>hamsini</td></tr><tr><td>100</td><td>mia moja</td><td>mia moja</td></tr></tbody></table><p>On ajoute l'unité avec <strong>na</strong> : 25 = <em>makumi mbili na tano</em>, 47 = <em>makumi ine na saba</em>.</p><h3>3. Les démonstratifs proches : huyu, hawa, hii</h3><ul><li><em>Huyu ni nani ?</em> (Qui est-ce ? : une personne) · <em>Hawa ni watoto wangu.</em> (Ce sont mes enfants.)</li><li><em>Hii ni nini ?</em> (Qu'est-ce que c'est ?) · <em>Hii ni chai.</em> (C'est du thé.)</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Décrire quelqu'un simplement</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>mrefu / murefu</td><td>grand (de taille)</td></tr><tr><td>mfupi / mufupi</td><td>petit (de taille)</td></tr><tr><td>mzee</td><td>âgé ; un ancien</td></tr><tr><td>kijana</td><td>jeune, un jeune</td></tr><tr><td>mchangamfu</td><td>joyeux, souriant</td></tr><tr><td>mpole / mupole</td><td>calme, doux</td></tr><tr><td>mkali / mukali</td><td>sévère, strict</td></tr><tr><td>mgonjwa / mugonjwa</td><td>malade</td></tr><tr><td>tajiri</td><td>riche</td></tr><tr><td>maskini</td><td>pauvre</td></tr></tbody></table><h3>Les métiers courants</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>mwalimu</td><td>enseignant</td></tr><tr><td>daktari / docteur</td><td>médecin</td></tr><tr><td>muuguzi / infirmier</td><td>infirmier</td></tr><tr><td>mkulima / mulimaji</td><td>agriculteur</td></tr><tr><td>dereva / chauffeur</td><td>chauffeur</td></tr><tr><td>mfanyabiashara</td><td>commerçant</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : au téléphone</h3><div class='box model'><p><strong>Amani :</strong> <em>Allô Stan, uko wapi ?</em></p><p><strong>Stan :</strong> <em>Niko kwa soko. Na wewe ?</em></p><p><strong>Amani :</strong> <em>Niko nyumbani. Mama yuko hapa pia.</em></p><p><strong>Stan :</strong> <em>Muzuri. Baba iko ?</em></p><p><strong>Amani :</strong> <em>Hapana, hayuko. Iko kazini.</em></p><p><strong>Stan :</strong> <em>Sawa. Ninakuja saa kumi.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Amani : Allô Stan, où es-tu ? · Stan : Je suis au marché. Et toi ? · Amani : Je suis à la maison. Maman est ici aussi. · Stan : Bien. Papa est là ? · Amani : Non, il n'est pas là. Il est au travail. · Stan : D'accord. J'arrive à quatre heures (16 h).</p></details><p><em>kazini</em> : au travail · Attention : <em>saa kumi</em> = 16 h, voir la semaine 6.</p><h3>Dialogue 2 : qui est-ce ?</h3><div class='box model'><p><strong>Neema :</strong> <em>Huyu ni nani kwa picha ?</em></p><p><strong>Stan :</strong> <em>Huyu ni baba yangu. Yeye ni daktari.</em></p><p><strong>Neema :</strong> <em>Ni murefu sana ! Na hawa ?</em></p><p><strong>Stan :</strong> <em>Hawa ni dada zangu. Wako Paris.</em></p><p><strong>Neema :</strong> <em>Wana miaka ngapi ?</em></p><p><strong>Stan :</strong> <em>Moja ana miaka makumi mbili na mbili, mwingine ana miaka kumi na tisa.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Neema : Qui est-ce sur la photo ? · Stan : C'est mon père. Il est médecin. · Neema : Il est très grand ! Et celles-ci ? · Stan : Ce sont mes sœurs. Elles sont à Paris. · Neema : Elles ont quel âge ? · Stan : L'une a vingt-deux ans, l'autre a dix-neuf ans.</p></details><p><em>picha</em> : photo · <em>mwingine</em> : l'autre</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Familia ya Bahati</strong></p><p><em>Bahati ni kijana wa miaka makumi tatu. Yeye ni dereva wa taxi kwa Goma. Ni mupole na mchangamfu. Bibi yake, Furaha, ni muuguzi kwa hospitali. Wako na watoto watatu : Esther, Josué na David. Esther ana miaka kumi, Josué ana miaka saba, na David ni mutoto mudogo wa miaka mbili. Baba ya Bahati ni mzee wa miaka makumi saba ; yeye ni mulimaji kwa kijiji karibu na Sake. Sasa hivi, Bahati iko kazini, lakini Furaha iko nyumbani na watoto.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Bahati est un jeune homme de trente ans. Il est chauffeur de taxi à Goma. Il est calme et joyeux. Sa femme, Furaha, est infirmière à l'hôpital. Ils ont trois enfants : Esther, Josué et David. Esther a dix ans, Josué a sept ans, et David est un petit enfant de deux ans. Le père de Bahati est un ancien de soixante-dix ans ; il est agriculteur dans un village près de Sake. En ce moment, Bahati est au travail, mais Furaha est à la maison avec les enfants.</p></details>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : les prénoms en swahili",
+      "html": "<ul><li>Beaucoup de prénoms congolais de l'est sont des mots swahilis : <strong>Amani</strong> (paix), <strong>Neema</strong> (grâce), <strong>Furaha</strong> (joie), <strong>Bahati</strong> (chance), <strong>Imani</strong> (foi), <strong>Baraka</strong> (bénédiction), <strong>Zawadi</strong> (cadeau).</li><li>On les porte souvent à côté d'un prénom chrétien (Esther, Josué…) et d'un nom de famille de la langue de l'ethnie (mashi, kinande, kihavu…).</li><li>Après la naissance d'un enfant, on appelle souvent les parents par le prénom de l'aîné : <em>Mama Esther</em>, <em>Papa Esther</em>.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["niko", "je suis (là)"],
+    ["Uko wapi ?", "Où es-tu ?"],
+    ["Niko nyumbani", "Je suis à la maison"],
+    ["Tuko muzuri", "Nous allons bien"],
+    ["Mama hayuko", "Maman n'est pas là"],
+    ["Iko kazini", "Il est au travail"],
+    ["makumi tatu", "30"],
+    ["makumi tano", "50"],
+    ["makumi mbili na tano", "25"],
+    ["Huyu ni nani ?", "Qui est-ce ?"],
+    ["Hawa ni watoto wangu", "Ce sont mes enfants"],
+    ["Hii ni nini ?", "Qu'est-ce que c'est ?"],
+    ["murefu", "grand (de taille)"],
+    ["mufupi", "petit (de taille)"],
+    ["kijana", "jeune"],
+    ["mchangamfu", "joyeux, souriant"],
+    ["mupole", "calme, doux"],
+    ["mukali", "sévère"],
+    ["tajiri", "riche"],
+    ["maskini", "pauvre"],
+    ["muuguzi", "infirmier"],
+    ["mulimaji", "agriculteur"],
+    ["dereva", "chauffeur"],
+    ["picha", "photo"],
+    ["mwingine", "l'autre, un autre"]
+  ],
+  "ex": [
+    {
+      "t": "Complète avec niko, uko, iko, tuko, wako.",
+      "items": [
+        {"k": "f", "p": "Wewe ___ wapi ? (Où es-tu ?)", "a": ["uko"]},
+        {"k": "f", "p": "Mimi ___ nyumbani. (Je suis à la maison.)", "a": ["niko"]},
+        {"k": "f", "p": "Sisi ___ muzuri. (Nous allons bien.)", "a": ["tuko"]},
+        {"k": "f", "p": "Watoto ___ shule. (Les enfants sont à l'école.)", "a": ["wako"]},
+        {"k": "f", "p": "Baba ___ kazini. (Papa est au travail.)", "a": ["iko|yuko"]}
+      ]
+    },
+    {
+      "t": "Écris le nombre en swahili du Congo.",
+      "items": [
+        {"k": "f", "p": "30 = ___", "a": ["makumi tatu|thelathini"]},
+        {"k": "f", "p": "25 = ___", "a": ["makumi mbili na tano|ishirini na tano"]},
+        {"k": "f", "p": "47 = ___", "a": ["makumi ine na saba|arobaini na saba"]},
+        {"k": "f", "p": "50 = ___", "a": ["makumi tano|hamsini"]},
+        {"k": "f", "p": "100 = ___", "a": ["mia moja"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "Qui est-ce ?", "a": ["Huyu ni nani ?"]},
+        {"k": "s", "p": "Qu'est-ce que c'est ?", "a": ["Hii ni nini ?"]},
+        {"k": "s", "p": "Maman n'est pas là.", "a": ["Mama hayuko.", "Mama haiko."]},
+        {"k": "s", "p": "Il est très grand.", "a": ["Ni murefu sana.", "Ni mrefu sana.", "Yeye ni murefu sana."]},
+        {"k": "s", "p": "C'est mon père, il est médecin.", "a": ["Huyu ni baba yangu, yeye ni daktari.", "Huyu ni baba yangu, ni daktari."]},
+        {"k": "s", "p": "un chauffeur", "a": ["dereva"]}
+      ]
+    },
+    {
+      "t": "Lecture « Familia ya Bahati » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Bahati a ___ ans. (en chiffres)", "a": ["30|trente"]},
+        {"k": "f", "p": "Il est chauffeur de ___ .", "a": ["taxi"]},
+        {"k": "f", "p": "Sa femme Furaha est ___ .", "a": ["infirmière|infirmiere"]},
+        {"k": "f", "p": "Ils ont ___ enfants. (en chiffres)", "a": ["3|trois"]},
+        {"k": "f", "p": "Le père de Bahati est ___ .", "a": ["agriculteur|cultivateur"]}
+      ]
+    },
+    {
+      "t": "Décris en swahili trois personnes de ton entourage (nom, âge, métier, un trait de caractère, où elles sont). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Huyu ni…"}]
+    }
+  ]
+}

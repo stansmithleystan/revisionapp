@@ -1,0 +1,98 @@
+{
+  "n": 5,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Le passé avec « tu » et « il »</h3><p>Au singulier, la forme du verbe ne change pas : seul le pronom change.</p><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>mi yahii / a yahii / o yahii</td><td>je suis / tu es / il est allé</td></tr><tr><td>mi ñaamii / a ñaamii / o ñaamii</td><td>j'ai / tu as / il a mangé</td></tr><tr><td>mi ummiike / a ummiike / o ummiike</td><td>je me suis / tu t'es / il s'est levé</td></tr></tbody></table><ul><li><em>A yahii luumo ?</em> (Tu es allé au marché ?) → <em>Eey, mi yahii.</em> / <em>Alaa, mi yahaani.</em></li><li><em>O arii haŋki.</em> (Il est venu hier.)</li></ul><h3>2. Pas encore : tawo</h3><ul><li><em>Mi ñaamaani tawo.</em> (Je n'ai pas encore mangé.)</li><li><em>O araani tawo.</em> (Il n'est pas encore arrivé.)</li><li><em>A ñaamii ? — Alaa, tawo.</em> (Tu as mangé ? — Non, pas encore.)</li></ul><h3>3. Raconter dans l'ordre</h3><p>Enchaîne avec <strong>adan</strong> (d'abord), <strong>caggal ɗuum</strong> (ensuite), <strong>ndeen</strong> (alors), <strong>sakket</strong> (à la fin) :</p><ul><li><em>Adan, mi yahii luumo. Caggal ɗuum, mi soodii liingu. Sakket, mi artii galle.</em></li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Sorties et fêtes</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>fijde</td><td>jouer</td></tr><tr><td>yimde</td><td>chanter</td></tr><tr><td>amde</td><td>danser</td></tr><tr><td>ƴeewtaade</td><td>rendre visite</td></tr><tr><td>hawrude</td><td>rencontrer</td></tr><tr><td>dewgal</td><td>le mariage</td></tr><tr><td>juulde</td><td>la fête religieuse ; prier</td></tr><tr><td>sakket</td><td>à la fin</td></tr><tr><td>tawo</td><td>pas encore</td></tr><tr><td>ñalnde aset</td><td>samedi</td></tr><tr><td>ñalnde dewo</td><td>dimanche</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : le week-end</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ko honɗum mbaɗ-ɗaa aset ?</em></p><p><strong>Stan :</strong> <em>Adan, mi yahii luumo. Caggal ɗuum, mi ƴeewtiike sehil am.</em></p><p><strong>Aïssata :</strong> <em>E dewo ?</em></p><p><strong>Stan :</strong> <em>Mi yahii dewgal. Mi amii no feewi !</em></p><p><strong>Aïssata :</strong> <em>Haa ! A tampii jooni ?</em></p><p><strong>Stan :</strong> <em>Eey, mi tampii. Mi ɗaanaaki seeɗa.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Qu'as-tu fait samedi ? · Stan : D'abord, je suis allé au marché. Ensuite, j'ai rendu visite à mon ami. · Aïssata : Et dimanche ? · Stan : Je suis allé à un mariage. J'ai beaucoup dansé ! · Aïssata : Oh ! Tu es fatigué maintenant ? · Stan : Oui, je suis fatigué. Je n'ai pas assez dormi.</p></details><h3>Dialogue 2 : tu as mangé ?</h3><div class='box model'><p><strong>Neene Kumba :</strong> <em>A ñaamii ?</em></p><p><strong>Stan :</strong> <em>Alaa, tawo. Mi artii jooni jooni.</em></p><p><strong>Neene Kumba :</strong> <em>Jooɗo, ñaam ! Maaro ina woodi.</em></p><p><strong>Stan :</strong> <em>A jaraama, Neene.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman Coumba : Tu as mangé ? · Stan : Non, pas encore. Je viens juste de rentrer. · Maman Coumba : Assieds-toi, mange ! Il y a du riz. · Stan : Merci, Maman.</p></details><p><em>jooni jooni</em> : à l'instant</p>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Dewgal Kummba</strong></p><p><em>Yontere ɓennunde, mi yahii dewgal Kummba e Matam. Adan, mi ummiike law, mi lootiike, mi ɓorniike. Caggal ɗuum, mi yahii e kaar. Yimɓe heewɓe ngarii. Awluɓe njimii, sukaaɓe ngamii. Mi ñaamii maaro e teew. Mi hawrii sehilaaɓe am. Sakket, mi artii galle jamma. Mi tampii no feewi, kono mi weltiike !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, je suis allé au mariage de Coumba à Matam. D'abord, je me suis levé tôt, je me suis lavé, je me suis habillé. Ensuite, je suis parti en car. Beaucoup de gens sont venus. Les griots ont chanté, les jeunes ont dansé. J'ai mangé du riz et de la viande. J'ai rencontré mes amis. À la fin, je suis rentré à la maison la nuit. J'étais très fatigué, mais j'étais content !</p></details><p><em>heewɓe</em> : nombreux · <em>awluɓe</em> : les griots (chanteurs)</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : le mariage au Fuuta",
+      "html": "<ul><li>Un mariage (<em>dewgal</em>) au Fuuta est une fête de plusieurs jours, qui réunit les deux familles et tout le village.</li><li>Les <strong>griots</strong> chantent les louanges des familles, rappellent les ancêtres et animent la fête ; on leur donne de l'argent en remerciement.</li><li>Beaucoup d'émigrés reviennent au pays pour les mariages, souvent pendant les vacances d'été.</li><li>On félicite les mariés et leurs familles en souhaitant la paix et la bénédiction : <em>Alla yo hokku barke !</em></li></ul>"
+    }
+  ],
+  "cards": [
+    ["a yahii", "tu es allé"],
+    ["o yahii", "il est allé"],
+    ["A yahii luumo ?", "Tu es allé au marché ?"],
+    ["O arii haŋki", "Il est venu hier"],
+    ["tawo", "pas encore"],
+    ["Mi ñaamaani tawo", "Je n'ai pas encore mangé"],
+    ["O araani tawo", "Il n'est pas encore arrivé"],
+    ["Alaa, tawo", "Non, pas encore"],
+    ["caggal ɗuum", "ensuite"],
+    ["sakket", "à la fin"],
+    ["fijde", "jouer"],
+    ["yimde", "chanter"],
+    ["amde", "danser"],
+    ["Mi amii no feewi", "J'ai beaucoup dansé"],
+    ["hawrude", "rencontrer"],
+    ["Mi hawrii sehilaaɓe am", "J'ai rencontré mes amis"],
+    ["jooni jooni", "à l'instant"],
+    ["Ko honɗum mbaɗ-ɗaa aset ?", "Qu'as-tu fait samedi ?"],
+    ["heewɓe", "nombreux"]
+  ],
+  "ex": [
+    {
+      "t": "Mets au passé (-ii ou -iike) avec « mi ».",
+      "items": [
+        {"k": "f", "p": "yahude → mi ___", "a": ["yahii"]},
+        {"k": "f", "p": "soodude → mi ___", "a": ["soodii"]},
+        {"k": "f", "p": "amde → mi ___", "a": ["amii"]},
+        {"k": "f", "p": "ummaade → mi ___", "a": ["ummiike"]},
+        {"k": "f", "p": "hawrude → mi ___", "a": ["hawrii"]}
+      ]
+    },
+    {
+      "t": "Mets au négatif « pas encore » (-aani + tawo).",
+      "items": [
+        {"k": "f", "p": "Mi ñaamii. → Mi ___ tawo.", "a": ["ñaamaani"]},
+        {"k": "f", "p": "O arii. → O ___ tawo.", "a": ["araani"]},
+        {"k": "f", "p": "Mi yahii. → Mi ___ tawo.", "a": ["yahaani"]},
+        {"k": "f", "p": "Mi faamii. → Mi ___ tawo.", "a": ["faamaani"]}
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {"k": "s", "p": "Tu es allé au marché ?", "a": ["A yahii luumo ?"]},
+        {"k": "s", "p": "Je n'ai pas encore mangé.", "a": ["Mi ñaamaani tawo."]},
+        {"k": "s", "p": "D'abord, je suis allé au marché.", "a": ["Adan, mi yahii luumo."]},
+        {"k": "s", "p": "J'ai beaucoup dansé.", "a": ["Mi amii no feewi."]},
+        {"k": "s", "p": "Il est venu hier.", "a": ["O arii haŋki."]},
+        {"k": "s", "p": "chanter", "a": ["yimde"]}
+      ]
+    },
+    {
+      "t": "Lecture « Dewgal Kummba » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Le mariage était à ___ .", "a": ["Matam"]},
+        {"k": "f", "p": "Il y est allé en ___ .", "a": ["car|bus"]},
+        {"k": "f", "p": "Les ___ ont chanté.", "a": ["griots"]},
+        {"k": "f", "p": "Il a mangé du riz et de la ___ .", "a": ["viande"]},
+        {"k": "f", "p": "Il est rentré la ___ .", "a": ["nuit"]}
+      ]
+    },
+    {
+      "t": "Raconte ton dernier week-end en pulaar (6 phrases au moins, avec adan, caggal ɗuum et sakket). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Aset, adan mi…"}]
+    }
+  ]
+}

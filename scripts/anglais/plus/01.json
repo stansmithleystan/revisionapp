@@ -1,0 +1,359 @@
+{
+ "n": 1,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>A / an devant un métier</h3><p>En anglais, on met toujours l’article devant un métier : <em>I’m <strong>an</strong> engineer.</em> (Je suis ingénieur.) On utilise <em>an</em> devant un <strong>son</strong> voyelle : <em>an accountant, an hour</em>, mais <em>a university</em> (« you »).</p><h3>Les questions avec be</h3><p>On inverse le sujet et le verbe : <em>You are French.</em> → <em>Are you French?</em> Réponses courtes : <em>Yes, I am. / No, I’m not.</em> (jamais « Yes, I’m. »)</p><h3>Les mots interrogatifs</h3><ul><li><em>What</em> (quoi, quel)</li><li><em>Where</em> (où)</li><li><em>When</em> (quand)</li><li><em>Who</em> (qui)</li><li><em>Why</em> (pourquoi)</li><li><em>How</em> (comment)</li><li><em>How old</em> (quel âge)</li><li><em>How many</em> (combien (dénombrable))</li></ul><div class='box'><p><strong>Le génitif ’s :</strong> pour la possession, on dit <em>my sister’s name</em> (le prénom de ma sœur), <em>Tom’s car</em> (la voiture de Tom). Au pluriel en -s : <em>my parents’ house</em>.</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Pays et nationalités</h3><ul><li><em>Germany / German</em> : Allemagne / allemand</li><li><em>Spain / Spanish</em> : Espagne / espagnol</li><li><em>Italy / Italian</em> : Italie / italien</li><li><em>the United Kingdom / British</em> : Royaume-Uni / britannique</li><li><em>the United States / American</em> : États-Unis / américain</li><li><em>China / Chinese</em> : Chine / chinois</li><li><em>Morocco / Moroccan</em> : Maroc / marocain</li><li><em>Senegal / Senegalese</em> : Sénégal / sénégalais</li></ul><h3>Métiers</h3><ul><li><em>an accountant</em> : un comptable</li><li><em>a nurse</em> : un infirmier, une infirmière</li><li><em>a lawyer</em> : un avocat</li><li><em>an engineer</em> : un ingénieur</li><li><em>a sales assistant</em> : un vendeur</li><li><em>a developer</em> : un développeur</li><li><em>a civil servant</em> : un fonctionnaire</li><li><em>self-employed</em> : indépendant, à son compte</li></ul><h3>Pour faire connaissance</h3><ul><li><em>Where are you from?</em> : D’où viens-tu ?</li><li><em>What do you do?</em> : Que fais-tu dans la vie ?</li><li><em>How old are you?</em> : Quel âge as-tu ?</li><li><em>How do you spell that?</em> : Comment ça s’écrit ?</li><li><em>Pleased to meet you.</em> : Enchanté (plus formel).</li></ul><div class='box'><p>Les nationalités prennent toujours une <strong>majuscule</strong> en anglais : <em>French, English, Spanish</em>, même les langues.</p></div>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>At a conference</h3><div class='box model'><p><strong>Emma :</strong> <em>Hi, I’m Emma. Is this seat free?</em></p><p><strong>Stan :</strong> <em>Yes, sure. I’m Stan. Nice to meet you.</em></p><p><strong>Emma :</strong> <em>Nice to meet you too. Where are you from?</em></p><p><strong>Stan :</strong> <em>I’m from France, from Lyon. And you?</em></p><p><strong>Emma :</strong> <em>I’m Irish, but I live in London. What do you do?</em></p><p><strong>Stan :</strong> <em>I’m a student. I’m studying finance. What about you?</em></p><p><strong>Emma :</strong> <em>I’m an accountant. I work for a bank.</em></p><p><strong>Stan :</strong> <em>Oh, interesting! We have something in common.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Emma : Salut, je suis Emma. Cette place est libre ?<br>Stan : Oui, bien sûr. Moi, c’est Stan. Ravi de te rencontrer.<br>Emma : Moi de même. D’où viens-tu ?<br>Stan : Je viens de France, de Lyon. Et toi ?<br>Emma : Je suis irlandaise, mais je vis à Londres. Que fais-tu dans la vie ?<br>Stan : Je suis étudiant. J’étudie la finance. Et toi ?<br>Emma : Je suis comptable. Je travaille pour une banque.<br>Stan : Oh, intéressant ! On a un point commun.</p></details><h3>Spelling a name</h3><p>Révise l’alphabet anglais : <em>A</em> se dit « eï », <em>E</em> « i », <em>I</em> « aï », <em>G</em> « dji », <em>J</em> « djeï », <em>R</em> « ar », <em>W</em> « double-you », <em>Y</em> « waï ».</p><div class='box model'><p><strong>Receptionist :</strong> <em>Good morning. Can I have your name, please?</em></p><p><strong>Stan :</strong> <em>Yes, it’s Stan Dubois.</em></p><p><strong>Receptionist :</strong> <em>How do you spell your surname?</em></p><p><strong>Stan :</strong> <em>D-U-B-O-I-S.</em></p><p><strong>Receptionist :</strong> <em>Thank you. And what’s your date of birth?</em></p><p><strong>Stan :</strong> <em>The twelfth of May, two thousand and one.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Receptionist : Bonjour. Puis-je avoir votre nom, s’il vous plaît ?<br>Stan : Oui, c’est Stan Dubois.<br>Receptionist : Comment s’écrit votre nom de famille ?<br>Stan : D-U-B-O-I-S.<br>Receptionist : Merci. Et votre date de naissance ?<br>Stan : Le 12 mai 2001.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Meet the Lopez family</strong></p><p><em>My name is Sofia Lopez. I’m 34 and I’m Spanish, but I live in Manchester with my family. My husband, David, is British. He’s a nurse and he works in a big hospital. We have two children: a son, Leo, who is eight, and a daughter, Mia, who is five. I’m an engineer. I work for a car company. My parents live in Seville, so we visit them every summer. In my free time, I like cooking and running. David’s hobby is photography.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Je m’appelle Sofia Lopez. J’ai 34 ans, je suis espagnole, mais je vis à Manchester avec ma famille. Mon mari, David, est britannique. Il est infirmier et travaille dans un grand hôpital. Nous avons deux enfants : un fils, Leo, qui a huit ans, et une fille, Mia, qui a cinq ans. Je suis ingénieure. Je travaille pour un constructeur automobile. Mes parents vivent à Séville, alors nous leur rendons visite chaque été. Pendant mon temps libre, j’aime cuisiner et courir. Le loisir de David, c’est la photographie.</p></details>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : small talk",
+   "html": "<ul><li>Les anglophones posent volontiers des questions personnelles légères (<em>Where are you from? What do you do?</em>) : ce n’est pas indiscret, c’est une façon d’être aimable.</li><li>En revanche, on évite au premier contact le <strong>salaire</strong>, la <strong>religion</strong> et la <strong>politique</strong>.</li><li><em>How are you?</em> n’attend pas une vraie réponse : <em>Fine, thanks. And you?</em> suffit.</li><li>Au Royaume-Uni, <em>Cheers</em> veut souvent dire « merci » ; <em>mate</em> s’utilise entre amis.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "Germany / German",
+   "Allemagne / allemand"
+  ],
+  [
+   "Spain / Spanish",
+   "Espagne / espagnol"
+  ],
+  [
+   "Italy / Italian",
+   "Italie / italien"
+  ],
+  [
+   "the United Kingdom / British",
+   "Royaume-Uni / britannique"
+  ],
+  [
+   "the United States / American",
+   "États-Unis / américain"
+  ],
+  [
+   "China / Chinese",
+   "Chine / chinois"
+  ],
+  [
+   "Morocco / Moroccan",
+   "Maroc / marocain"
+  ],
+  [
+   "Senegal / Senegalese",
+   "Sénégal / sénégalais"
+  ],
+  [
+   "an accountant",
+   "un comptable"
+  ],
+  [
+   "a nurse",
+   "un infirmier, une infirmière"
+  ],
+  [
+   "a lawyer",
+   "un avocat"
+  ],
+  [
+   "an engineer",
+   "un ingénieur"
+  ],
+  [
+   "a sales assistant",
+   "un vendeur"
+  ],
+  [
+   "a developer",
+   "un développeur"
+  ],
+  [
+   "a civil servant",
+   "un fonctionnaire"
+  ],
+  [
+   "self-employed",
+   "indépendant, à son compte"
+  ],
+  [
+   "Where are you from?",
+   "D’où viens-tu ?"
+  ],
+  [
+   "What do you do?",
+   "Que fais-tu dans la vie ?"
+  ],
+  [
+   "How old are you?",
+   "Quel âge as-tu ?"
+  ],
+  [
+   "How do you spell that?",
+   "Comment ça s’écrit ?"
+  ],
+  [
+   "Pleased to meet you.",
+   "Enchanté (plus formel)."
+  ],
+  [
+   "What’s your sister’s name?",
+   "Comment s’appelle ta sœur ?"
+  ],
+  [
+   "my parents’ house",
+   "la maison de mes parents"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Reading “Meet the Lopez family”: complete in English.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Sofia is ___ years old. (number)",
+     "a": [
+      "34|thirty-four|thirty four"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "She lives in ___ .",
+     "a": [
+      "Manchester"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "David is a ___ .",
+     "a": [
+      "nurse"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Their daughter is ___ years old.",
+     "a": [
+      "5|five"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Sofia’s parents live in ___ .",
+     "a": [
+      "Seville|Sevilla"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "David’s hobby is ___ .",
+     "a": [
+      "photography"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complete with a or an.",
+   "items": [
+    {
+     "k": "f",
+     "p": "I’m ___ engineer.",
+     "a": [
+      "an"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "She’s ___ nurse.",
+     "a": [
+      "a"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "He’s ___ accountant.",
+     "a": [
+      "an"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "It’s ___ university.",
+     "a": [
+      "a"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "I waited ___ hour.",
+     "a": [
+      "an"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Write the nationality.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Germany → ___",
+     "a": [
+      "German"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Spain → ___",
+     "a": [
+      "Spanish"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "China → ___",
+     "a": [
+      "Chinese"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Morocco → ___",
+     "a": [
+      "Moroccan"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "the United Kingdom → ___",
+     "a": [
+      "British"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complete with the right question word.",
+   "items": [
+    {
+     "k": "f",
+     "p": "___ are you from? — From Paris.",
+     "a": [
+      "Where"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ old are you? — 25.",
+     "a": [
+      "How"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ do you do? — I’m a lawyer.",
+     "a": [
+      "What"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ is your best friend? — Julie.",
+     "a": [
+      "Who"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ is your birthday? — In May.",
+     "a": [
+      "When"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Translate into English.",
+   "items": [
+    {
+     "k": "s",
+     "p": "Je suis comptable.",
+     "a": [
+      "I’m an accountant.",
+      "I am an accountant."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Comment ça s’écrit ?",
+     "a": [
+      "How do you spell that?",
+      "How do you spell it?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "La voiture de Tom est rouge.",
+     "a": [
+      "Tom’s car is red."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Tu es français ? — Oui.",
+     "a": [
+      "Are you French? — Yes, I am.",
+      "Are you French? Yes, I am.",
+      "Are you French? Yes."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Put the dialogue in order.",
+   "order": [
+    "a. I’m from France. And you?",
+    "b. Hi, I’m Emma. Nice to meet you.",
+    "c. I’m Irish, but I live in London.",
+    "d. Nice to meet you too. I’m Stan.",
+    "e. Where are you from, Stan?"
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d e a c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Write a short text about your family in English (8 sentences at least: names, ages, jobs, where they live, hobbies). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "My name is … I have …"
+    }
+   ]
+  }
+ ]
+}

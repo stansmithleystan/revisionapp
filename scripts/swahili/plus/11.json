@@ -1,0 +1,105 @@
+{
+  "n": 11,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Le parfait en -me- : un état qui dure</h3><p><strong>-me-</strong> exprime une action finie dont le résultat compte maintenant. Il sert beaucoup pour les états du corps :</p><ul><li><em>Nimechoka.</em> (Je suis fatigué.) · <em>Nimepona.</em> (Je suis guéri.)</li><li><em>Ameumia mguu.</em> (Il s'est blessé au pied.)</li><li><em>Nimepata kazi !</em> (J'ai trouvé du travail !)</li><li>Négatif « pas encore » : <em>Sijapona bado.</em> (Je ne suis pas encore guéri.)</li></ul><h3>2. « Me fait mal » : -na-ni-uma</h3><ul><li><em>Kichwa kinaniuma.</em> (J'ai mal à la tête : la tête me fait mal.)</li><li><em>Tumbo linaniuma.</em> (J'ai mal au ventre.) · Au Congo : <em>Tumbo inaniuma.</em></li><li><em>Wapi panakuuma ?</em> (Où as-tu mal ?)</li></ul><h3>3. Depuis : tangu</h3><ul><li><em>Niko mugonjwa tangu jana.</em> (Je suis malade depuis hier.)</li><li><em>Ninafanya kazi hapa tangu mwaka jana.</em> (Je travaille ici depuis l'an dernier.)</li><li><em>Tangu lini ?</em> (Depuis quand ?)</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Santé</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>malaria</td><td>paludisme</td></tr><tr><td>kikohozi</td><td>toux</td></tr><tr><td>kukohoa</td><td>tousser</td></tr><tr><td>kutapika</td><td>vomir</td></tr><tr><td>kuhara</td><td>avoir la diarrhée</td></tr><tr><td>jeraha</td><td>blessure</td></tr><tr><td>kuumia</td><td>se blesser</td></tr><tr><td>sindano</td><td>piqûre, aiguille</td></tr><tr><td>famasia / pharmacie</td><td>pharmacie</td></tr><tr><td>kupona</td><td>guérir</td></tr></tbody></table><h3>Travail</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>kuajiri</td><td>embaucher</td></tr><tr><td>kufukuzwa kazi</td><td>être renvoyé</td></tr><tr><td>likizo / congé</td><td>congé, vacances</td></tr><tr><td>mwenzangu wa kazi</td><td>mon collègue</td></tr><tr><td>mkataba / contrat</td><td>contrat</td></tr><tr><td>shirika / ONG</td><td>organisation, ONG</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : chez le médecin</h3><div class='box model'><p><strong>Daktari :</strong> <em>Karibu. Una shida gani ?</em></p><p><strong>Stan :</strong> <em>Kichwa kinaniuma, na niko na homa.</em></p><p><strong>Daktari :</strong> <em>Tangu lini ?</em></p><p><strong>Stan :</strong> <em>Tangu juzi. Na ninakohoa usiku.</em></p><p><strong>Daktari :</strong> <em>Tutapima malaria. Kunywa dawa hii mara tatu kwa siku.</em></p><p><strong>Stan :</strong> <em>Asante daktari.</em></p><p><strong>Daktari :</strong> <em>Pumzika na unywe maji mengi. Pole, upone haraka !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Le médecin : Bienvenue. Qu'est-ce qui ne va pas ? · Stan : J'ai mal à la tête, et j'ai de la fièvre. · Le médecin : Depuis quand ? · Stan : Depuis avant-hier. Et je tousse la nuit. · Le médecin : Nous allons faire un test de paludisme. Prends ce médicament trois fois par jour. · Stan : Merci docteur. · Le médecin : Repose-toi et bois beaucoup d'eau. Courage, guéris vite !</p></details><p><em>kupima</em> : mesurer, tester · <em>kupumzika</em> : se reposer</p><h3>Dialogue 2 : une bonne nouvelle</h3><div class='box model'><p><strong>Amani :</strong> <em>Neema ! Nimepata kazi !</em></p><p><strong>Neema :</strong> <em>Kweli ? Hongera sana ! Kazi gani ?</em></p><p><strong>Amani :</strong> <em>Kwa shirika moja la afya. Wameniajiri kama dereva.</em></p><p><strong>Neema :</strong> <em>Muzuri sana ! Utaanza lini ?</em></p><p><strong>Amani :</strong> <em>Jumatatu ijayo. Mkataba ni wa mwaka mmoja.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Amani : Neema ! J'ai trouvé du travail ! · Neema : Vraiment ? Félicitations ! Quel travail ? · Amani : Dans une organisation de santé. Ils m'ont embauché comme chauffeur. · Neema : Très bien ! Tu commences quand ? · Amani : Lundi prochain. Le contrat est d'un an.</p></details><p><em>hongera</em> : félicitations · <em>afya</em> : santé · <em>ijayo</em> : prochain</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Wiki ngumu ya Amani</strong></p><p><em>Wiki iliyopita, Amani alikuwa mugonjwa. Jumatatu, alianza kukohoa na kichwa kilimuuma sana. Jumanne, alikuwa na homa kubwa. Mke wake alimpeleka hospitali. Daktari alipima damu yake : ilikuwa malaria. Amani alipata sindano na dawa. Alilala nyumbani siku tatu. Chef wake alimpigia simu na kusema : « Usijali, pumzika. Kazi itasubiri. » Leo, Amani amepona. Anasema : « Afya ni muhimu kuliko pesa ! »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, Amani était malade. Lundi, il a commencé à tousser et il avait très mal à la tête. Mardi, il avait une forte fièvre. Sa femme l'a emmené à l'hôpital. Le médecin a analysé son sang : c'était le paludisme. Amani a eu une piqûre et des médicaments. Il est resté couché à la maison trois jours. Son chef l'a appelé et a dit : « Ne t'inquiète pas, repose-toi. Le travail attendra. » Aujourd'hui, Amani est guéri. Il dit : « La santé est plus importante que l'argent ! »</p></details><p><em>ngumu</em> : dur, difficile · <em>damu</em> : sang · <em>kujali</em> : se soucier · <em>muhimu</em> : important</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : le swahili de la rue",
+      "html": "<ul><li>À Goma, Bukavu ou Lubumbashi, on mélange en permanence swahili et français : <em>Niko na rendez-vous ku bureau</em>, <em>Iko normal</em>, <em>Hakuna problème</em>.</li><li>À Lubumbashi, le swahili est très influencé par le français et les langues du Katanga : <em>bantu</em> au lieu de <em>watu</em>, <em>bintu</em> au lieu de <em>vitu</em>.</li><li>Les jeunes ont leur argot : <em>iko poa</em> ou <em>iko fresh</em> (c'est cool), <em>sheri</em> (chéri·e)…</li><li>Comprendre ce mélange est plus utile que parler un swahili « de manuel » : n'aie pas peur de glisser un mot français si un mot te manque.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["Nimechoka", "Je suis fatigué"],
+    ["Nimepona", "Je suis guéri"],
+    ["Sijapona bado", "Je ne suis pas encore guéri"],
+    ["Nimepata kazi !", "J'ai trouvé du travail !"],
+    ["Kichwa kinaniuma", "J'ai mal à la tête"],
+    ["Wapi panakuuma ?", "Où as-tu mal ?"],
+    ["tangu", "depuis"],
+    ["Tangu lini ?", "Depuis quand ?"],
+    ["malaria", "paludisme"],
+    ["kukohoa", "tousser"],
+    ["kutapika", "vomir"],
+    ["kuumia", "se blesser"],
+    ["sindano", "piqûre"],
+    ["kupona", "guérir"],
+    ["kupumzika", "se reposer"],
+    ["mara tatu kwa siku", "trois fois par jour"],
+    ["kuajiri", "embaucher"],
+    ["likizo", "congé, vacances"],
+    ["mkataba", "contrat"],
+    ["shirika", "organisation"],
+    ["Hongera !", "Félicitations !"],
+    ["afya", "santé"],
+    ["muhimu", "important"],
+    ["Usijali", "Ne t'inquiète pas"],
+    ["ngumu", "dur, difficile"]
+  ],
+  "ex": [
+    {
+      "t": "Mets au parfait (-me-).",
+      "items": [
+        {"k": "f", "p": "ninachoka → ___", "a": ["nimechoka"]},
+        {"k": "f", "p": "anapona → ___", "a": ["amepona"]},
+        {"k": "f", "p": "tunapata kazi → ___", "a": ["tumepata kazi"]},
+        {"k": "f", "p": "wanafika → ___", "a": ["wamefika"]},
+        {"k": "f", "p": "nimepona → (pas encore) ___ bado", "a": ["sijapona"]}
+      ]
+    },
+    {
+      "t": "Dis où tu as mal.",
+      "items": [
+        {"k": "s", "p": "J'ai mal à la tête.", "a": ["Kichwa kinaniuma.", "Ninaumwa na kichwa.", "Kichwa inaniuma."]},
+        {"k": "s", "p": "J'ai mal au ventre.", "a": ["Tumbo linaniuma.", "Tumbo inaniuma.", "Ninaumwa na tumbo."]},
+        {"k": "s", "p": "Où as-tu mal ?", "a": ["Wapi panakuuma ?", "Unaumwa wapi ?"]},
+        {"k": "s", "p": "Je suis malade depuis hier.", "a": ["Niko mugonjwa tangu jana.", "Mimi ni mgonjwa tangu jana."]},
+        {"k": "s", "p": "Depuis quand ?", "a": ["Tangu lini ?"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "Félicitations !", "a": ["Hongera !", "Hongera sana !"]},
+        {"k": "s", "p": "J'ai trouvé du travail !", "a": ["Nimepata kazi !"]},
+        {"k": "s", "p": "Ne t'inquiète pas.", "a": ["Usijali."]},
+        {"k": "s", "p": "La santé est importante.", "a": ["Afya ni muhimu."]},
+        {"k": "s", "p": "trois fois par jour", "a": ["mara tatu kwa siku"]},
+        {"k": "s", "p": "tousser", "a": ["kukohoa"]}
+      ]
+    },
+    {
+      "t": "Lecture « Wiki ngumu ya Amani » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Lundi, Amani a commencé à ___ .", "a": ["tousser"]},
+        {"k": "f", "p": "C'est sa ___ qui l'a emmené à l'hôpital.", "a": ["femme"]},
+        {"k": "f", "p": "Il avait le ___ .", "a": ["paludisme|palu|malaria"]},
+        {"k": "f", "p": "Il est resté couché ___ jours. (en chiffres)", "a": ["3|trois"]},
+        {"k": "f", "p": "Il dit que la santé est plus importante que l'___ .", "a": ["argent"]}
+      ]
+    },
+    {
+      "t": "Raconte en swahili une fois où tu as été malade, ou ton travail (8 phrases au moins, avec -me-, tangu et -niuma). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Mwaka jana, nilikuwa mugonjwa…"}]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "n": 4,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Il y a, il n'y a pas : ina woodi / alaa</h3><ul><li><em>Ndiyam ina woodi.</em> (Il y a de l'eau.)</li><li><em>Ndiyam alaa.</em> (Il n'y a pas d'eau.)</li><li><em>Lekkol ina woodi nder wuro ngo ?</em> (Il y a une école dans le village ?)</li><li><em>Eey, lekkol ina woodi.</em> / <em>Alaa, lekkol alaa.</em></li></ul><h3>2. Les animaux et leur article</h3><p>Comme pour les objets, apprends chaque animal avec son article :</p><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>puccu ngu</td><td>le cheval</td></tr><tr><td>mbabba ndu</td><td>l'âne</td></tr><tr><td>mbeewa ngu</td><td>la chèvre</td></tr><tr><td>mbaalu ndu</td><td>le mouton</td></tr><tr><td>rawaandu ndu</td><td>le chien</td></tr><tr><td>ullundu ndu</td><td>le chat</td></tr><tr><td>gertogal ngal</td><td>la poule</td></tr><tr><td>nagge nge</td><td>la vache</td></tr></tbody></table><h3>3. Combiner lieu et description</h3><ul><li><em>Suudu am ina mawni.</em> (Ma chambre est grande.)</li><li><em>Luumo ina woɗɗi e galle men.</em> (Le marché est loin de notre maison.)</li><li><em>Lekkol ngol ina ɓadii jumaa.</em> (L'école est près de la mosquée.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Dans la concession</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>suudu ndu</td><td>la case, la chambre</td></tr><tr><td>damal ngal</td><td>la porte</td></tr><tr><td>leeso</td><td>le lit</td></tr><tr><td>defirde nde</td><td>la cuisine</td></tr><tr><td>teeru</td><td>la natte, le hangar (selon les régions)</td></tr><tr><td>lekki ki</td><td>l'arbre</td></tr><tr><td>ndiyam ɗam</td><td>l'eau</td></tr><tr><td>ngesa</td><td>le champ</td></tr><tr><td>wuro ngo</td><td>le village</td></tr><tr><td>saare nde</td><td>la ville</td></tr></tbody></table><h3>Pour décrire</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>ina mawni</td><td>c'est grand</td></tr><tr><td>ina famɗi</td><td>c'est petit</td></tr><tr><td>ina laaɓi</td><td>c'est propre</td></tr><tr><td>ina woɗɗi</td><td>c'est loin</td></tr><tr><td>ina ɓadii</td><td>c'est proche</td></tr><tr><td>ina woodi</td><td>il y a</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : visiter la concession</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ngar, naat ! Ɗoo ko galle men.</em></p><p><strong>Stan :</strong> <em>Ina mawni no feewi ! Suudu maa ko toy ?</em></p><p><strong>Aïssata :</strong> <em>Suudu am ina woni ɗoon, sara defirde nde.</em></p><p><strong>Stan :</strong> <em>Nagge ina woodi ?</em></p><p><strong>Aïssata :</strong> <em>Eey, na'i ina ngoni ɓaawo galle ngal.</em></p><p><strong>Stan :</strong> <em>Ina moƴƴi !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Viens, entre ! Ici, c'est notre concession. · Stan : C'est très grand ! Où est ta chambre ? · Aïssata : Ma chambre est là-bas, à côté de la cuisine. · Stan : Il y a des vaches ? · Aïssata : Oui, les vaches sont derrière la concession. · Stan : C'est bien !</p></details><h3>Dialogue 2 : il n'y a pas d'eau</h3><div class='box model'><p><strong>Stan :</strong> <em>Neene, ndiyam ina woodi ?</em></p><p><strong>Neene Kumba :</strong> <em>Alaa, ndiyam alaa jooni.</em></p><p><strong>Stan :</strong> <em>Hol to mi heɓata ndiyam ?</em></p><p><strong>Neene Kumba :</strong> <em>Yah ka ɓunndu, ina ɓadii.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Maman, il y a de l'eau ? · Maman Coumba : Non, il n'y a pas d'eau maintenant. · Stan : Où est-ce que je trouve de l'eau ? · Maman Coumba : Va au puits, c'est tout près.</p></details><p><em>ɓunndu</em> : le puits · <em>heɓude</em> : obtenir, trouver</p>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Galle Baaba Demba</strong></p><p><em>Galle Baaba Demba ina mawni. Cuuɗi joy ina ngoni nder galle ngal. Defirde nde ina woni sara damal ngal. Hakkunde galle ngal, lekki mawki ina woodi : yimɓe ina njooɗoo les mum, ina njara attaaya. Ɓaawo galle ngal, na'i e mbaalu ina ngoni. Luumo ina woɗɗi, kono jumaa ina ɓadii. Ndiyam alaa nder galle ngal : sukaaɓe ina njaha ka ɓunndu subaka.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La concession de Papa Demba est grande. Il y a cinq cases dans la concession. La cuisine est à côté de la porte. Au milieu de la concession, il y a un grand arbre : les gens s'assoient dessous et boivent du thé. Derrière la concession, il y a les vaches et un mouton. Le marché est loin, mais la mosquée est proche. Il n'y a pas d'eau dans la concession : les jeunes vont au puits le matin.</p></details><p><em>hakkunde</em> : au milieu de · <em>sukaaɓe</em> : les jeunes, les enfants</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la concession",
+      "html": "<ul><li>Le <strong>galle</strong> est une concession familiale fermée par un mur ou une clôture, avec plusieurs cases autour d'une cour. Chaque épouse et ses enfants ont souvent leur propre case.</li><li>La cour, avec son arbre, est le lieu de vie : on y mange, on y boit le thé, on y reçoit les visiteurs.</li><li>Chez les Peuls, le <strong>bétail</strong> (surtout la vache) a une grande valeur, économique et symbolique : posséder des vaches, c'est une richesse et une fierté.</li><li>Quand un invité arrive, on lui dit <em>Ngar, naat !</em> et on lui offre de l'eau avant toute chose.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["ina woodi", "il y a"],
+    ["Ndiyam ina woodi ?", "Il y a de l'eau ?"],
+    ["Ndiyam alaa", "Il n'y a pas d'eau"],
+    ["puccu ngu", "le cheval"],
+    ["mbabba ndu", "l'âne"],
+    ["mbeewa ngu", "la chèvre"],
+    ["rawaandu ndu", "le chien"],
+    ["ullundu ndu", "le chat"],
+    ["gertogal ngal", "la poule"],
+    ["ina laaɓi", "c'est propre"],
+    ["Suudu am ina mawni", "Ma chambre est grande"],
+    ["Ngar, naat !", "Viens, entre !"],
+    ["ɓunndu", "le puits"],
+    ["heɓude", "obtenir, trouver"],
+    ["hakkunde", "au milieu de"],
+    ["sukaaɓe", "les jeunes, les enfants"],
+    ["Ɗoo ko galle men", "Ici, c'est notre concession"],
+    ["Lekkol ina woodi ?", "Il y a une école ?"],
+    ["na'i", "les vaches"]
+  ],
+  "ex": [
+    {
+      "t": "Il y a / il n'y a pas : complète avec ina woodi ou alaa.",
+      "items": [
+        {"k": "f", "p": "Ndiyam ___ . (Il y a de l'eau.)", "a": ["ina woodi"]},
+        {"k": "f", "p": "Ndiyam ___ . (Il n'y a pas d'eau.)", "a": ["alaa"]},
+        {"k": "f", "p": "Lekkol ___ nder wuro ngo. (Il y a une école.)", "a": ["ina woodi"]},
+        {"k": "f", "p": "Luumo ___ ɗoo. (Il n'y a pas de marché ici.)", "a": ["alaa"]}
+      ]
+    },
+    {
+      "t": "Donne l'article de l'animal ou de l'objet (ngu, ndu, ngal, nge, nde).",
+      "items": [
+        {"k": "f", "p": "puccu ___", "a": ["ngu"]},
+        {"k": "f", "p": "rawaandu ___", "a": ["ndu"]},
+        {"k": "f", "p": "gertogal ___", "a": ["ngal"]},
+        {"k": "f", "p": "nagge ___", "a": ["nge"]},
+        {"k": "f", "p": "defirde ___", "a": ["nde"]},
+        {"k": "f", "p": "mbeewa ___", "a": ["ngu"]}
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {"k": "s", "p": "Viens, entre !", "a": ["Ngar, naat !", "Ar, naat !"]},
+        {"k": "s", "p": "Ma chambre est grande.", "a": ["Suudu am ina mawni."]},
+        {"k": "s", "p": "Il y a de l'eau ?", "a": ["Ndiyam ina woodi ?"]},
+        {"k": "s", "p": "Le marché est loin.", "a": ["Luumo ina woɗɗi."]},
+        {"k": "s", "p": "le puits", "a": ["ɓunndu"]},
+        {"k": "s", "p": "le chien", "a": ["rawaandu", "rawaandu ndu"]}
+      ]
+    },
+    {
+      "t": "Lecture « Galle Baaba Demba » : vrai ou faux ? Écris vrai ou faux.",
+      "items": [
+        {"k": "f", "p": "La concession est petite. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Il y a cinq cases. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Il y a un grand arbre au milieu. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "La mosquée est loin. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Il y a l'eau courante dans la concession. → ___", "a": ["faux"]}
+      ]
+    },
+    {
+      "t": "Décris en pulaar ta maison ou ton quartier (6 phrases au moins, avec ina woodi, alaa et des prépositions de lieu). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Galle am…"}]
+    }
+  ]
+}

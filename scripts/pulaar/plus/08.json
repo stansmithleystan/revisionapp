@@ -1,0 +1,98 @@
+{
+  "n": 8,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Compter l'argent</h3><p>On combine les nombres avec <strong>e</strong> (et) :</p><table><thead><tr><th>Nombre</th><th>Pulaar</th></tr></thead><tbody><tr><td>150</td><td>teemedde e capanɗe joy</td></tr><tr><td>500</td><td>teemedde joy</td></tr><tr><td>1 000</td><td>ujunere</td></tr><tr><td>2 500</td><td>ujunaaje ɗiɗi e teemedde joy</td></tr><tr><td>5 000</td><td>ujunaaje joy</td></tr><tr><td>10 000</td><td>ujunaaje sappo</td></tr></tbody></table><div class='box'><p><strong>La monnaie :</strong> au Sénégal, on paie en <strong>francs CFA</strong> ; en Mauritanie, en <strong>ouguiya</strong>. À l'oral, en wolof, on compte parfois en <em>dërëm</em> (pièces de 5 francs) : un prix qui paraît bizarre est peut-être donné en dërëm.</p></div><h3>2. Donne-moi : rokkam</h3><ul><li><em>Rokkam kilo maaro.</em> (Donne-moi un kilo de riz.)</li><li><em>Rokkam mburu ɗiɗi.</em> (Donne-moi deux pains.)</li><li><em>Rokkam seeɗa tan.</em> (Donne-m'en juste un peu.)</li></ul><h3>3. Assez, trop : ina yonii, ina ɓuri</h3><ul><li><em>Ina yonii.</em> (Ça suffit, c'est assez.)</li><li><em>Ina tiiɗi no feewi !</em> (C'est beaucoup trop cher !)</li><li><em>Ɗum ɓuri moƴƴude.</em> (Celui-là est mieux.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Au marché</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>gerte</td><td>arachides</td></tr><tr><td>suukara</td><td>sucre</td></tr><tr><td>lamɗam</td><td>sel</td></tr><tr><td>kaaɗam</td><td>lait caillé</td></tr><tr><td>ñiiri</td><td>plat de céréales (couscous, riz cuit)</td></tr><tr><td>soble</td><td>oignon</td></tr><tr><td>kilo</td><td>kilo</td></tr><tr><td>yeeyoowo</td><td>vendeur</td></tr><tr><td>soodoowo</td><td>acheteur, client</td></tr><tr><td>ina yonii</td><td>ça suffit</td></tr><tr><td>Rokkam</td><td>Donne-moi</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : acheter du riz et du poisson</h3><div class='box model'><p><strong>Stan :</strong> <em>Jam ñalli, Neene ! Kilo maaro ko jelu ?</em></p><p><strong>Yeeyoowo :</strong> <em>Ko teemedde jeetati.</em></p><p><strong>Stan :</strong> <em>Rokkam kilo ɗiɗi. E liingu oo ?</em></p><p><strong>Yeeyoowo :</strong> <em>Liingu oo ko ujunaaje ɗiɗi.</em></p><p><strong>Stan :</strong> <em>Ina tiiɗi ! Ustu seeɗa.</em></p><p><strong>Yeeyoowo :</strong> <em>Ujunere e teemedde joy.</em></p><p><strong>Stan :</strong> <em>Mi jaɓii. A jaraama !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonjour, Maman ! Le kilo de riz, c'est combien ? · La vendeuse : C'est huit cents. · Stan : Donne-moi deux kilos. Et ce poisson ? · La vendeuse : Ce poisson, c'est deux mille. · Stan : C'est cher ! Baisse un peu. · La vendeuse : Mille cinq cents. · Stan : D'accord. Merci !</p></details><h3>Dialogue 2 : le lait caillé</h3><div class='box model'><p><strong>Aïssata :</strong> <em>A yiɗi kaaɗam ?</em></p><p><strong>Stan :</strong> <em>Eey ! Ko honɗum ɗum ?</em></p><p><strong>Aïssata :</strong> <em>Ko kosam kaaɗam, e lacciri. Ina welli no feewi.</em></p><p><strong>Stan :</strong> <em>Rokkam seeɗa… Haa, ina welli ! Ina yonii, mi haarii.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Tu veux du lait caillé ? · Stan : Oui ! Qu'est-ce que c'est ? · Aïssata : C'est du lait caillé, avec du couscous de mil. C'est très bon. · Stan : Donne-m'en un peu… Oh, c'est délicieux ! Ça suffit, je suis rassasié.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Luumo Matam</strong></p><p><em>Aset, Neene Kumba yahii luumo Matam. Luumo ngo ina mawni, yimɓe ina keewi. Adan, o soodii maaro kilo tati e nebam. Caggal ɗuum, o soodii liingu e soble. Yeeyoowo liingu wi'i : « Ujunaaje tati. » Neene Kumba wi'i : « Ina tiiɗi ! » Sakket, ɓe njaɓii ujunaaje ɗiɗi e teemedde joy. Neene Kumba artii galle e oto, ceede mum fof timmii !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Samedi, Maman Coumba est allée au marché de Matam. Le marché est grand, il y a beaucoup de monde. D'abord, elle a acheté trois kilos de riz et de l'huile. Ensuite, elle a acheté du poisson et des oignons. Le vendeur de poisson a dit : « Trois mille. » Maman Coumba a dit : « C'est cher ! » À la fin, ils se sont mis d'accord sur deux mille cinq cents. Maman Coumba est rentrée en voiture : tout son argent était dépensé !</p></details><p><em>wi'i</em> : il / elle a dit · <em>timmude</em> : finir, s'épuiser</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : le lait et le marché",
+      "html": "<ul><li>Le <strong>lait</strong> (<em>kosam</em>) est au cœur de la culture peule : frais, caillé (<em>kaaɗam</em>), avec du couscous de mil (<em>lacciri</em>) ou du riz. Offrir du lait, c'est offrir l'hospitalité.</li><li>Au marché, la négociation se fait avec calme et humour. Le vendeur ajoute souvent un petit supplément au client fidèle.</li><li>Les <strong>loumas</strong> (marchés hebdomadaires) réunissent les villages alentour un jour fixe de la semaine : on y vend bétail, céréales, tissus.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["teemedde joy", "cinq cents"],
+    ["ujunaaje joy", "cinq mille"],
+    ["ujunaaje sappo", "dix mille"],
+    ["Rokkam kilo maaro", "Donne-moi un kilo de riz"],
+    ["Rokkam seeɗa tan", "Donne-m'en juste un peu"],
+    ["Ina yonii", "Ça suffit"],
+    ["Ina tiiɗi no feewi !", "C'est beaucoup trop cher !"],
+    ["Ɗum ɓuri moƴƴude", "Celui-là est mieux"],
+    ["gerte", "arachides"],
+    ["suukara", "sucre"],
+    ["lamɗam", "sel"],
+    ["kaaɗam", "lait caillé"],
+    ["yeeyoowo", "vendeur"],
+    ["soodoowo", "acheteur, client"],
+    ["Kilo maaro ko jelu ?", "Le kilo de riz, c'est combien ?"],
+    ["wi'i", "il / elle a dit"],
+    ["Ina welli no feewi", "C'est très bon"]
+  ],
+  "ex": [
+    {
+      "t": "Écris le prix en pulaar.",
+      "items": [
+        {"k": "f", "p": "500 = ___", "a": ["teemedde joy"]},
+        {"k": "f", "p": "1 000 = ___", "a": ["ujunere"]},
+        {"k": "f", "p": "2 000 = ___", "a": ["ujunaaje ɗiɗi"]},
+        {"k": "f", "p": "5 000 = ___", "a": ["ujunaaje joy"]},
+        {"k": "f", "p": "1 500 = ___", "a": ["ujunere e teemedde joy"]}
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {"k": "s", "p": "Donne-moi un kilo de riz.", "a": ["Rokkam kilo maaro."]},
+        {"k": "s", "p": "C'est cher ! Baisse un peu.", "a": ["Ina tiiɗi ! Ustu seeɗa."]},
+        {"k": "s", "p": "Ça suffit.", "a": ["Ina yonii."]},
+        {"k": "s", "p": "D'accord.", "a": ["Mi jaɓii."]},
+        {"k": "s", "p": "le sucre", "a": ["suukara"]},
+        {"k": "s", "p": "le lait caillé", "a": ["kaaɗam", "kosam kaaɗam"]}
+      ]
+    },
+    {
+      "t": "Lecture « Luumo Matam » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Maman Coumba est allée au marché ___ .", "a": ["samedi"]},
+        {"k": "f", "p": "Elle a acheté ___ kilos de riz. (en chiffres)", "a": ["3|trois"]},
+        {"k": "f", "p": "Le vendeur de poisson a demandé ___ francs. (en chiffres)", "a": ["3000|3 000|trois mille"]},
+        {"k": "f", "p": "Ils se sont mis d'accord sur ___ francs. (en chiffres)", "a": ["2500|2 500|deux mille cinq cents"]},
+        {"k": "f", "p": "Elle est rentrée en ___ .", "a": ["voiture|oto"]}
+      ]
+    },
+    {
+      "t": "Remets la négociation dans l'ordre.",
+      "order": [
+        "a. Ina tiiɗi ! Ustu seeɗa.",
+        "b. Kilo maaro ko jelu ?",
+        "c. Mi jaɓii. A jaraama !",
+        "d. Ko teemedde jeetati.",
+        "e. Teemedde jeeɗiɗi."
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["b d a e c"]}]
+    },
+    {
+      "t": "Écris en pulaar un dialogue au marché (8 répliques au moins : saluer, demander le prix, négocier, payer, remercier). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "— Jam ñalli ! … ko jelu ?"}]
+    }
+  ]
+}

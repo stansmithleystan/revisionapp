@@ -1,0 +1,108 @@
+{
+  "n": 12,
+  "sections": [
+    {
+      "before": "Et après",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Relier les idées</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>lakini</td><td>mais</td></tr><tr><td>kwa sababu</td><td>parce que</td></tr><tr><td>kwa hiyo</td><td>donc, c'est pourquoi</td></tr><tr><td>ingawa</td><td>bien que</td></tr><tr><td>pia</td><td>aussi</td></tr><tr><td>au / ao</td><td>ou</td></tr><tr><td>kisha</td><td>ensuite</td></tr><tr><td>yaani</td><td>c'est-à-dire</td></tr></tbody></table><ul><li><em>Ninapenda Goma kwa sababu watu ni wakarimu.</em> (J'aime Goma parce que les gens sont accueillants.)</li><li><em>Nilichoka, kwa hiyo nililala mapema.</em> (J'étais fatigué, donc je me suis couché tôt.)</li></ul><h3>2. Qui, que : amba-</h3><p><strong>amba-</strong> + marque de la classe forme le relatif :</p><ul><li><em>mtu ambaye anasema Kiswahili</em> (une personne qui parle swahili)</li><li><em>watu ambao ninawajua</em> (des gens que je connais)</li><li><em>kitabu ambacho nilinunua</em> (le livre que j'ai acheté)</li><li><em>nyumba ambayo ninaishi</em> (la maison où j'habite)</li></ul><h3>3. Quatre proverbes à connaître</h3><ul><li><em>Haraka haraka haina baraka.</em> (La précipitation n'apporte pas de bénédiction.)</li><li><em>Pole pole ndio mwendo.</em> (Doucement, c'est la bonne allure.)</li><li><em>Umoja ni nguvu, utengano ni udhaifu.</em> (L'union fait la force, la division fait la faiblesse.)</li><li><em>Asiyesikia la mkuu huvunjika guu.</em> (Qui n'écoute pas l'aîné se casse la jambe.)</li></ul>"
+    },
+    {
+      "before": "Et après",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Parler de soi et de ses racines</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>kuzaliwa</td><td>naître</td></tr><tr><td>kukua</td><td>grandir</td></tr><tr><td>asili</td><td>origine</td></tr><tr><td>mababu</td><td>ancêtres</td></tr><tr><td>nchi</td><td>pays</td></tr><tr><td>nyumbani</td><td>chez soi, à la maison</td></tr><tr><td>kukumbuka</td><td>se souvenir</td></tr><tr><td>kusahau</td><td>oublier</td></tr><tr><td>mkarimu / wakarimu</td><td>accueillant(s), généreux</td></tr><tr><td>Nimekumisi / Nimekukumbuka</td><td>Tu m'as manqué</td></tr><tr><td>Mungu akulinde</td><td>Que Dieu te protège</td></tr><tr><td>Safari njema, urudi salama</td><td>Bon voyage, reviens bien</td></tr></tbody></table>"
+    },
+    {
+      "before": "Et après",
+      "name": "Lecture",
+      "html": "<p>Lis cette lettre une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Barua kwa Amani</strong></p><p><em>Rafiki yangu Amani,</em></p><p><em>Nimefika Paris salama. Ninakukumbuka sana, na Goma pia ! Siku kumi ambazo nilikaa kwenu zilikuwa siku nzuri kuliko zote. Nilijifunza mambo mengi : jinsi ya kupika bugali, jinsi ya kupanda moto bila kuogopa, na maneno mengi ya Kiswahili. Ingawa sisemi vizuri bado, ninaelewa zaidi kuliko zamani. Kwa hiyo, nitaendelea kujifunza kila siku. Salimia Neema, Mama na watoto wote. Mwaka ujao, nitarudi !</em></p><p><em>Rafiki yako, Stan.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Mon ami Amani, je suis bien arrivé à Paris. Tu me manques beaucoup, et Goma aussi ! Les dix jours que j'ai passés chez vous ont été les plus beaux de tous. J'ai appris beaucoup de choses : comment cuisiner le bugali, comment monter sur une moto sans avoir peur, et beaucoup de mots de swahili. Bien que je ne parle pas encore bien, je comprends plus qu'avant. Donc, je vais continuer à apprendre chaque jour. Salue Neema, Maman et tous les enfants. L'année prochaine, je reviendrai ! Ton ami, Stan.</p></details><p><em>barua</em> : lettre · <em>salama</em> : en paix, sans encombre · <em>jinsi ya</em> : la manière de · <em>maneno</em> : mots · <em>kuendelea</em> : continuer</p>"
+    },
+    {
+      "before": "Et après",
+      "name": "Culture : continuer après 12 semaines",
+      "html": "<ul><li>Écoute la radio et la musique de l'est du Congo : beaucoup de chanteurs de Goma et de Bukavu chantent en swahili.</li><li>Les séries et chaînes YouTube de Tanzanie et du Kenya sont nombreuses : tu y entendras le swahili standard, un peu différent mais compréhensible.</li><li>Garde les deux registres en tête : le swahili du Congo pour parler avec la famille, le swahili standard pour lire et écouter les médias.</li><li>Une phrase pour finir chaque conversation : <em>Tutaonana, Mungu akubariki !</em></li></ul>"
+    }
+  ],
+  "cards": [
+    ["kwa hiyo", "donc"],
+    ["ingawa", "bien que"],
+    ["yaani", "c'est-à-dire"],
+    ["au / ao", "ou"],
+    ["ambaye", "qui (personne)"],
+    ["kitabu ambacho nilinunua", "le livre que j'ai acheté"],
+    ["nyumba ambayo ninaishi", "la maison où j'habite"],
+    ["Haraka haraka haina baraka", "La précipitation n'apporte pas de bénédiction"],
+    ["Umoja ni nguvu", "L'union fait la force"],
+    ["kukua", "grandir"],
+    ["asili", "origine"],
+    ["mababu", "ancêtres"],
+    ["nchi", "pays"],
+    ["kukumbuka", "se souvenir"],
+    ["kusahau", "oublier"],
+    ["wakarimu", "accueillants, généreux"],
+    ["Ninakukumbuka", "Tu me manques (je pense à toi)"],
+    ["Mungu akulinde", "Que Dieu te protège"],
+    ["Safari njema, urudi salama", "Bon voyage, reviens bien"],
+    ["Nimefika salama", "Je suis bien arrivé"],
+    ["barua", "lettre"],
+    ["maneno", "mots"],
+    ["kuendelea", "continuer"],
+    ["jinsi ya", "la manière de"],
+    ["Nitarudi", "Je reviendrai"]
+  ],
+  "ex": [
+    {
+      "t": "Relie les idées (lakini, kwa sababu, kwa hiyo, ingawa).",
+      "items": [
+        {"k": "f", "p": "Ninapenda Goma ___ watu ni wakarimu. (parce que)", "a": ["kwa sababu"]},
+        {"k": "f", "p": "Nilichoka, ___ nililala mapema. (donc)", "a": ["kwa hiyo"]},
+        {"k": "f", "p": "___ sisemi vizuri, ninaelewa. (bien que)", "a": ["Ingawa"]},
+        {"k": "f", "p": "Nilitaka kuja, ___ sikuweza. (mais)", "a": ["lakini"]}
+      ]
+    },
+    {
+      "t": "Complète avec le relatif (ambaye, ambao, ambacho, ambayo).",
+      "items": [
+        {"k": "f", "p": "mtu ___ anasema Kiswahili (une personne qui…)", "a": ["ambaye"]},
+        {"k": "f", "p": "watu ___ ninawajua (des gens que…)", "a": ["ambao"]},
+        {"k": "f", "p": "kitabu ___ nilinunua (le livre que…)", "a": ["ambacho"]},
+        {"k": "f", "p": "nyumba ___ ninaishi (la maison où…)", "a": ["ambayo"]}
+      ]
+    },
+    {
+      "t": "Révision des temps : conjugue kusoma (lire) avec « je ».",
+      "items": [
+        {"k": "f", "p": "maintenant : ___", "a": ["ninasoma"]},
+        {"k": "f", "p": "hier : ___", "a": ["nilisoma"]},
+        {"k": "f", "p": "demain : ___", "a": ["nitasoma"]},
+        {"k": "f", "p": "déjà (parfait) : ___", "a": ["nimesoma"]},
+        {"k": "f", "p": "négatif présent : ___", "a": ["sisomi"]},
+        {"k": "f", "p": "négatif passé : ___", "a": ["sikusoma"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "Je suis bien arrivé.", "a": ["Nimefika salama."]},
+        {"k": "s", "p": "Tu me manques beaucoup.", "a": ["Ninakukumbuka sana.", "Nimekumisi sana."]},
+        {"k": "s", "p": "Que Dieu te protège.", "a": ["Mungu akulinde."]},
+        {"k": "s", "p": "Je reviendrai l'année prochaine.", "a": ["Nitarudi mwaka ujao.", "Mwaka ujao, nitarudi."]},
+        {"k": "s", "p": "L'union fait la force.", "a": ["Umoja ni nguvu."]}
+      ]
+    },
+    {
+      "t": "Lecture « Barua kwa Amani » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Stan est bien arrivé à ___ .", "a": ["Paris"]},
+        {"k": "f", "p": "Il est resté ___ jours à Goma. (en chiffres)", "a": ["10|dix"]},
+        {"k": "f", "p": "Il a appris à cuisiner le ___ .", "a": ["bugali"]},
+        {"k": "f", "p": "Il a appris à monter sur une ___ sans avoir peur.", "a": ["moto"]},
+        {"k": "f", "p": "Il reviendra l'année ___ .", "a": ["prochaine"]}
+      ]
+    },
+    {
+      "t": "Écris en swahili une lettre à un ami ou à un parent au Congo (10 phrases au moins, avec des connecteurs, un relatif amba- et un proverbe). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "… yangu mpendwa,"}]
+    }
+  ]
+}

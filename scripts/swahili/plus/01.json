@@ -1,0 +1,121 @@
+{
+  "n": 1,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Les salutations à réponse fixe</h3><p>Certaines salutations appellent une réponse précise. Apprends-les par paires :</p><table><thead><tr><th>On te dit</th><th>Tu réponds</th><th>Sens</th></tr></thead><tbody><tr><td>Jambo !</td><td>Jambo !</td><td>Salut !</td></tr><tr><td>Habari ?</td><td>Muzuri (sana).</td><td>Quelles nouvelles ? · Bien (très bien).</td></tr><tr><td>Hujambo ?</td><td>Sijambo.</td><td>Tu vas bien ? · Je vais bien.</td></tr><tr><td>Hamjambo ? (à plusieurs)</td><td>Hatujambo.</td><td>Vous allez bien ? · Nous allons bien.</td></tr><tr><td>Shikamoo (à un aîné)</td><td>Marahaba.</td><td>Mes respects. · Je les reçois.</td></tr><tr><td>Karibu !</td><td>Asante !</td><td>Bienvenue ! · Merci !</td></tr><tr><td>Pole !</td><td>Asante !</td><td>Désolé pour toi ! · Merci !</td></tr></tbody></table><div class='box'><p><strong>Au Congo :</strong> <em>Shikamoo / Marahaba</em> vient de Tanzanie et s'entend surtout à l'est (Bukavu, Uvira). À Goma ou Lubumbashi, on salue un aîné plus simplement : <em>Jambo Papa !</em>, <em>Habari Mama ?</em></p></div><h3>2. Mimi ni… / Mimi si… : je suis, je ne suis pas</h3><ul><li><em>Mimi ni mwanafunzi.</em> (Je suis étudiant.) · <em>Mimi si mwalimu.</em> (Je ne suis pas enseignant.)</li><li><em>Wewe ni nani ?</em> (Qui es-tu ?) · <em>Yeye ni rafiki yangu.</em> (C'est mon ami.)</li></ul><h3>3. Na : et, avec</h3><ul><li><em>Muzuri, na wewe ?</em> (Bien, et toi ?)</li><li><em>Mimi na rafiki yangu.</em> (Moi et mon ami.)</li><li><em>Ninakuja na mama.</em> (Je viens avec maman.)</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Pays, langues et villes</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>Kongo</td><td>le Congo</td></tr><tr><td>Ufaransa / Ulaya</td><td>la France / l'Europe</td></tr><tr><td>Mufransa (std : Mfaransa)</td><td>un Français</td></tr><tr><td>Mukongomani</td><td>un Congolais</td></tr><tr><td>Kiswahili</td><td>le swahili</td></tr><tr><td>Kifransa (std : Kifaransa)</td><td>le français</td></tr><tr><td>Kingereza</td><td>l'anglais</td></tr><tr><td>Kilingala</td><td>le lingala</td></tr><tr><td>mji / muji</td><td>ville</td></tr><tr><td>kijiji</td><td>village</td></tr><tr><td>kuishi</td><td>habiter, vivre</td></tr></tbody></table><h3>Formules utiles</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>Nimefurahi kukujua</td><td>Enchanté (je suis content de te connaître)</td></tr><tr><td>Lala salama</td><td>Bonne nuit</td></tr><tr><td>Safari njema</td><td>Bon voyage</td></tr><tr><td>Siku njema</td><td>Bonne journée</td></tr><tr><td>Salimia nyumbani</td><td>Salue ta famille</td></tr><tr><td>Hakuna shida</td><td>Pas de problème</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : à l'arrivée à Goma</h3><div class='box model'><p><strong>Amani :</strong> <em>Karibu Goma, bwana !</em></p><p><strong>Stan :</strong> <em>Asante sana ! Hujambo ?</em></p><p><strong>Amani :</strong> <em>Sijambo. Jina langu ni Amani. Na wewe ?</em></p><p><strong>Stan :</strong> <em>Jina langu ni Stan. Ninatoka Paris.</em></p><p><strong>Amani :</strong> <em>Unasema Kiswahili ?</em></p><p><strong>Stan :</strong> <em>Kidogo tu. Ninajifunza.</em></p><p><strong>Amani :</strong> <em>Muzuri sana ! Nimefurahi kukujua.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Amani : Bienvenue à Goma, monsieur ! · Stan : Merci beaucoup ! Tu vas bien ? · Amani : Je vais bien. Je m'appelle Amani. Et toi ? · Stan : Je m'appelle Stan. Je viens de Paris. · Amani : Tu parles swahili ? · Stan : Un peu seulement. J'apprends. · Amani : Très bien ! Enchanté.</p></details><p><em>kidogo tu</em> : un peu seulement · <em>kujifunza</em> : apprendre</p><h3>Dialogue 2 : saluer une maman au marché</h3><div class='box model'><p><strong>Stan :</strong> <em>Jambo Mama ! Habari ya asubuhi ?</em></p><p><strong>Mama Neema :</strong> <em>Muzuri, mwanangu. Na wewe ?</em></p><p><strong>Stan :</strong> <em>Muzuri sana, asante. Habari ya nyumbani ?</em></p><p><strong>Mama Neema :</strong> <em>Wote wako muzuri. Karibu !</em></p><p><strong>Stan :</strong> <em>Asante. Siku njema, Mama !</em></p><p><strong>Mama Neema :</strong> <em>Na wewe pia. Kwaheri !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonjour Maman ! Comment ça va ce matin ? · Maman Neema : Bien, mon enfant. Et toi ? · Stan : Très bien, merci. Comment va la famille ? · Maman Neema : Tout le monde va bien. Bienvenue ! · Stan : Merci. Bonne journée, Maman ! · Maman Neema : À toi aussi. Au revoir !</p></details><p><em>mwanangu</em> : mon enfant · <em>wote</em> : tous · <em>pia</em> : aussi</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mimi ni Neema</strong></p><p><em>Jambo ! Jina langu ni Neema. Mimi ni Mukongomani, ninatoka Bukavu, lakini sasa ninaishi Goma. Niko na miaka makumi mbili na nane. Mimi ni mwalimu wa Kifransa kwa shule ya msingi. Ninasema Kiswahili, Kifransa na Mashi, lugha ya kabila yangu. Ninapenda kusoma vitabu na kutembea karibu na ziwa Kivu. Karibu Goma !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Bonjour ! Je m'appelle Neema. Je suis Congolaise, je viens de Bukavu, mais maintenant j'habite à Goma. J'ai vingt-huit ans. Je suis enseignante de français à l'école primaire. Je parle swahili, français et mashi, la langue de mon ethnie. J'aime lire des livres et me promener près du lac Kivu. Bienvenue à Goma !</p></details><p><em>lakini</em> : mais · <em>shule ya msingi</em> : école primaire · <em>lugha</em> : langue · <em>kabila</em> : ethnie · <em>kutembea</em> : se promener</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : le swahili au Congo",
+      "html": "<ul><li>Le swahili est l'une des quatre langues nationales de la RDC, avec le lingala, le kikongo et le tshiluba. On le parle dans tout l'est : Nord et Sud-Kivu, Maniema, Katanga, Ituri.</li><li>Le swahili du Congo (<em>Kingwana</em> pour les anciens) diffère du swahili de Tanzanie : <em>muzuri</em> au lieu de <em>mzuri</em>, <em>iko</em> partout, beaucoup de mots français (<em>merci, pardon, bureau</em>).</li><li>Les salutations sont longues : on demande des nouvelles du matin, de la maison, du travail, des enfants. Couper court paraît impoli.</li><li>On appelle les aînés <strong>Papa</strong>, <strong>Mama</strong> ou <strong>Mzee</strong> (pour un homme âgé), en signe de respect.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["Hujambo ?", "Tu vas bien ?"],
+    ["Sijambo", "Je vais bien (réponse à Hujambo)"],
+    ["Hamjambo ?", "Vous allez bien ?"],
+    ["Hatujambo", "Nous allons bien"],
+    ["Shikamoo", "Mes respects (à un aîné)"],
+    ["Marahaba", "Je les reçois (réponse à Shikamoo)"],
+    ["Mimi si mwalimu", "Je ne suis pas enseignant"],
+    ["Na wewe ?", "Et toi ?"],
+    ["Mimi na rafiki yangu", "Moi et mon ami"],
+    ["Kiswahili", "le swahili"],
+    ["Kifransa", "le français"],
+    ["Kingereza", "l'anglais"],
+    ["kijiji", "village"],
+    ["kuishi", "habiter, vivre"],
+    ["Ninaishi Goma", "J'habite à Goma"],
+    ["Nimefurahi kukujua", "Enchanté"],
+    ["Lala salama", "Bonne nuit"],
+    ["Safari njema", "Bon voyage"],
+    ["Siku njema", "Bonne journée"],
+    ["Salimia nyumbani", "Salue ta famille"],
+    ["Kidogo tu", "Un peu seulement"],
+    ["Ninajifunza", "J'apprends"],
+    ["Habari ya nyumbani ?", "Comment va la famille ?"],
+    ["Wote wako muzuri", "Tout le monde va bien"],
+    ["lakini", "mais"],
+    ["pia", "aussi"],
+    ["Mzee", "Ancien, monsieur âgé (respect)"]
+  ],
+  "ex": [
+    {
+      "t": "Donne la réponse attendue.",
+      "items": [
+        {"k": "f", "p": "Hujambo ? → ___", "a": ["Sijambo"]},
+        {"k": "f", "p": "Hamjambo ? → ___", "a": ["Hatujambo"]},
+        {"k": "f", "p": "Shikamoo ! → ___", "a": ["Marahaba"]},
+        {"k": "f", "p": "Habari ? → ___", "a": ["Muzuri|Mzuri|Muzuri sana|Mzuri sana"]},
+        {"k": "f", "p": "Karibu ! → ___", "a": ["Asante|Asante sana"]},
+        {"k": "f", "p": "Jambo ! → ___", "a": ["Jambo"]}
+      ]
+    },
+    {
+      "t": "Complète avec ni, si ou na.",
+      "items": [
+        {"k": "f", "p": "Mimi ___ mwanafunzi. (je suis)", "a": ["ni"]},
+        {"k": "f", "p": "Mimi ___ mwalimu. (je ne suis pas)", "a": ["si"]},
+        {"k": "f", "p": "Muzuri, ___ wewe ? (et toi ?)", "a": ["na"]},
+        {"k": "f", "p": "Ninakuja ___ mama. (avec)", "a": ["na"]},
+        {"k": "f", "p": "Yeye ___ rafiki yangu. (c'est)", "a": ["ni"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "le français (la langue)", "a": ["Kifransa", "Kifaransa"]},
+        {"k": "s", "p": "J'habite à Goma.", "a": ["Ninaishi Goma.", "Ninaishi ku Goma.", "Ninakaa Goma."]},
+        {"k": "s", "p": "Enchanté.", "a": ["Nimefurahi kukujua."]},
+        {"k": "s", "p": "Bonne nuit.", "a": ["Lala salama."]},
+        {"k": "s", "p": "Bon voyage.", "a": ["Safari njema."]},
+        {"k": "s", "p": "Un peu seulement.", "a": ["Kidogo tu."]},
+        {"k": "s", "p": "J'apprends le swahili.", "a": ["Ninajifunza Kiswahili."]}
+      ]
+    },
+    {
+      "t": "Lecture « Mimi ni Neema » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Neema vient de ___ .", "a": ["Bukavu"]},
+        {"k": "f", "p": "Maintenant, elle habite à ___ .", "a": ["Goma"]},
+        {"k": "f", "p": "Elle a ___ ans. (en chiffres)", "a": ["28|vingt-huit|vingt huit"]},
+        {"k": "f", "p": "Elle enseigne le ___ .", "a": ["français|francais"]},
+        {"k": "f", "p": "Elle aime se promener près du lac ___ .", "a": ["Kivu"]}
+      ]
+    },
+    {
+      "t": "Remets le dialogue dans l'ordre.",
+      "order": [
+        "a. Jina langu ni Stan. Ninatoka Paris.",
+        "b. Karibu Goma, bwana !",
+        "c. Kidogo tu. Ninajifunza.",
+        "d. Asante sana ! Hujambo ?",
+        "e. Unasema Kiswahili ?",
+        "f. Sijambo. Jina langu ni Amani. Na wewe ?"
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["b d f a e c"]}]
+    },
+    {
+      "t": "Écris ta présentation en swahili (6 phrases au moins : nom, âge, origine, ville, métier, langues). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Jambo ! Jina langu ni…"}]
+    }
+  ]
+}

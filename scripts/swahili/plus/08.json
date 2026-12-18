@@ -1,0 +1,106 @@
+{
+  "n": 8,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Le possessif s'accorde avec la classe</h3><p>Le début du possessif suit la classe de l'objet possédé :</p><table><thead><tr><th>Classe</th><th>« mon »</th><th>Exemple</th></tr></thead><tbody><tr><td>personnes (m- / wa-)</td><td>wangu</td><td>mtoto wangu, watoto wangu</td></tr><tr><td>ki- / vi-</td><td>changu / vyangu</td><td>kitabu changu, vitabu vyangu</td></tr><tr><td>m- / mi-</td><td>wangu / yangu</td><td>mti wangu, miti yangu</td></tr><tr><td>ji- / ma-</td><td>langu / yangu</td><td>jina langu, majina yetu</td></tr><tr><td>n-</td><td>yangu / zangu</td><td>nyumba yangu, nyumba zangu</td></tr></tbody></table><div class='box'><p><strong>Au Congo :</strong> on entend souvent <em>yangu</em> partout (<em>kitabu yangu, jina yangu</em>). C'est compris de tous ; la forme accordée reste plus soignée.</p></div><h3>2. Avoir faim, soif, être rassasié</h3><ul><li><em>Niko na njaa.</em> (J'ai faim.) · <em>Niko na kiu.</em> (J'ai soif.)</li><li><em>Nimeshiba.</em> (Je suis rassasié.) · <em>Sijashiba.</em> (Je n'ai pas fini de manger.)</li></ul><h3>3. Inviter à table</h3><ul><li><em>Karibu chakula !</em> (Viens manger !)</li><li><em>Kula zaidi !</em> (Mange encore !) · <em>Ongeza !</em> (Ressers-toi !)</li><li><em>Chakula kitamu sana.</em> (Le repas est très bon.) : au Congo, <em>chakula iko tamu</em>.</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>La cuisine</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>sufuria</td><td>casserole</td></tr><tr><td>sahani</td><td>assiette</td></tr><tr><td>kijiko</td><td>cuillère</td></tr><tr><td>uma</td><td>fourchette</td></tr><tr><td>moto</td><td>feu (aussi : moto-taxi)</td></tr><tr><td>makaa</td><td>charbon de bois</td></tr><tr><td>kuchemsha</td><td>faire bouillir</td></tr><tr><td>kukaanga</td><td>faire frire</td></tr><tr><td>kuchoma</td><td>griller, brûler</td></tr><tr><td>chumvi kidogo</td><td>un peu de sel</td></tr></tbody></table><h3>La maison (suite)</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>sebule / salon</td><td>salon</td></tr><tr><td>uani / lupango</td><td>cour, parcelle</td></tr><tr><td>paa</td><td>toit</td></tr><tr><td>ukuta</td><td>mur</td></tr><tr><td>kodi</td><td>loyer</td></tr><tr><td>mwenye nyumba</td><td>propriétaire</td></tr><tr><td>kufagia</td><td>balayer</td></tr><tr><td>kuosha vyombo</td><td>faire la vaisselle</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : invité à manger</h3><div class='box model'><p><strong>Mama Neema :</strong> <em>Karibu chakula, Stan !</em></p><p><strong>Stan :</strong> <em>Asante Mama. Hii ni nini ?</em></p><p><strong>Mama Neema :</strong> <em>Ni bugali na sombe, na samaki ya kuchoma.</em></p><p><strong>Stan :</strong> <em>Chakula iko tamu sana !</em></p><p><strong>Mama Neema :</strong> <em>Kula zaidi ! Ongeza !</em></p><p><strong>Stan :</strong> <em>Asante, nimeshiba kabisa.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman Neema : Viens manger, Stan ! · Stan : Merci Maman. Qu'est-ce que c'est ? · Maman Neema : C'est du bugali et du sombe, avec du poisson grillé. · Stan : Le repas est très bon ! · Maman Neema : Mange encore ! Ressers-toi ! · Stan : Merci, je suis complètement rassasié.</p></details><h3>Dialogue 2 : louer une maison</h3><div class='box model'><p><strong>Stan :</strong> <em>Nyumba hii iko na vyumba vingapi ?</em></p><p><strong>Mwenye nyumba :</strong> <em>Vyumba vitatu, sebule na jikoni.</em></p><p><strong>Stan :</strong> <em>Kodi ni bei gani kwa mwezi ?</em></p><p><strong>Mwenye nyumba :</strong> <em>Dolari mia moja.</em></p><p><strong>Stan :</strong> <em>Kuna maji na umeme ?</em></p><p><strong>Mwenye nyumba :</strong> <em>Maji iko, lakini umeme inakatika mara moja moja.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Cette maison a combien de pièces ? · Le propriétaire : Trois chambres, un salon et une cuisine. · Stan : Le loyer coûte combien par mois ? · Le propriétaire : Cent dollars. · Stan : Il y a l'eau et l'électricité ? · Le propriétaire : L'eau oui, mais le courant est coupé de temps en temps.</p></details><p><em>kukatika</em> : être coupé</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Nyumba ya bibi</strong></p><p><em>Nyumba ya bibi yangu iko kwa kijiji karibu na Bukavu. Ni nyumba ndogo ya mawe, na paa ya mabati. Iko na vyumba viwili na jikoni nje. Kwa uani, kuna miti ya maembe na parachichi. Bibi anapika kwa makaa, si kwa gesi. Asubuhi, anachemsha maji kwa chai. Mchana, anapika maharagi, bugali na mboga. Wajukuu wanapenda kufagia uani na kuosha vyombo na yeye. Jioni, familia yote inakaa nje na kusikiliza hadithi za bibi.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La maison de ma grand-mère est dans un village près de Bukavu. C'est une petite maison en pierre, avec un toit en tôle. Elle a deux chambres et une cuisine dehors. Dans la cour, il y a des manguiers et des avocatiers. Grand-mère cuisine au charbon de bois, pas au gaz. Le matin, elle fait bouillir l'eau pour le thé. À midi, elle cuisine des haricots, du bugali et des légumes. Les petits-enfants aiment balayer la cour et faire la vaisselle avec elle. Le soir, toute la famille s'assoit dehors et écoute les histoires de grand-mère.</p></details><p><em>mabati</em> : tôles · <em>nje</em> : dehors · <em>wajukuu</em> : petits-enfants · <em>hadithi</em> : histoire, conte</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : le bugali et le sombe",
+      "html": "<ul><li>Le <strong>bugali</strong> (en swahili standard <em>ugali</em>) est la pâte de farine de manioc ou de maïs qui accompagne presque tous les repas. On en prend un morceau avec la main droite pour attraper la sauce.</li><li>Le <strong>sombe</strong> (feuilles de manioc pilées) est le légume le plus courant ; on le prépare avec de l'huile de palme, des oignons, parfois du poisson.</li><li>Au bord du lac Kivu, on mange le <strong>sambaza</strong>, de petits poissons frits.</li><li>Quand on arrive chez quelqu'un pendant le repas, on est presque toujours invité : <em>Karibu chakula !</em> Refuser poliment : <em>Asante, nimeshiba.</em></li></ul>"
+    }
+  ],
+  "cards": [
+    ["kitabu changu", "mon livre"],
+    ["vitabu vyangu", "mes livres"],
+    ["jina langu", "mon nom"],
+    ["nyumba zangu", "mes maisons"],
+    ["Niko na kiu", "J'ai soif"],
+    ["Sijashiba", "Je n'ai pas fini (encore faim)"],
+    ["Karibu chakula !", "Viens manger !"],
+    ["Kula zaidi !", "Mange encore !"],
+    ["Ongeza !", "Ressers-toi !"],
+    ["sufuria", "casserole"],
+    ["sahani", "assiette"],
+    ["kijiko", "cuillère"],
+    ["makaa", "charbon de bois"],
+    ["kuchemsha", "faire bouillir"],
+    ["kukaanga", "faire frire"],
+    ["kuchoma", "griller"],
+    ["sebule", "salon"],
+    ["uani", "cour"],
+    ["paa", "toit"],
+    ["kodi", "loyer"],
+    ["mwenye nyumba", "propriétaire"],
+    ["kufagia", "balayer"],
+    ["kuosha vyombo", "faire la vaisselle"],
+    ["nje", "dehors"],
+    ["hadithi", "histoire, conte"],
+    ["Umeme inakatika", "Le courant est coupé"]
+  ],
+  "ex": [
+    {
+      "t": "Accorde le possessif « mon / mes » (wangu, changu, vyangu, langu, yangu, zangu).",
+      "items": [
+        {"k": "f", "p": "kitabu ___ (mon livre)", "a": ["changu"]},
+        {"k": "f", "p": "vitabu ___ (mes livres)", "a": ["vyangu"]},
+        {"k": "f", "p": "jina ___ (mon nom)", "a": ["langu"]},
+        {"k": "f", "p": "watoto ___ (mes enfants)", "a": ["wangu"]},
+        {"k": "f", "p": "nyumba ___ (mes maisons)", "a": ["zangu"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "J'ai soif.", "a": ["Niko na kiu.", "Nina kiu."]},
+        {"k": "s", "p": "Je suis rassasié.", "a": ["Nimeshiba."]},
+        {"k": "s", "p": "Viens manger !", "a": ["Karibu chakula !"]},
+        {"k": "s", "p": "Le repas est très bon.", "a": ["Chakula iko tamu sana.", "Chakula ni kitamu sana.", "Chakula kitamu sana."]},
+        {"k": "s", "p": "Le loyer coûte combien par mois ?", "a": ["Kodi ni bei gani kwa mwezi ?", "Kodi iko bei gani kwa mwezi ?"]},
+        {"k": "s", "p": "faire la vaisselle", "a": ["kuosha vyombo"]},
+        {"k": "s", "p": "une assiette", "a": ["sahani"]}
+      ]
+    },
+    {
+      "t": "Choisis le bon verbe (kuchemsha, kukaanga, kuchoma, kufagia).",
+      "items": [
+        {"k": "f", "p": "Pour le thé, il faut ___ maji.", "a": ["kuchemsha"]},
+        {"k": "f", "p": "Samaki ya ___ : du poisson grillé.", "a": ["kuchoma"]},
+        {"k": "f", "p": "Pour les sambaza, il faut ___ dans l'huile.", "a": ["kukaanga"]},
+        {"k": "f", "p": "Le matin, les enfants vont ___ uani.", "a": ["kufagia"]}
+      ]
+    },
+    {
+      "t": "Lecture « Nyumba ya bibi » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "La maison est près de ___ .", "a": ["Bukavu"]},
+        {"k": "f", "p": "Le toit est en ___ .", "a": ["tôle|tole|tôles|toles"]},
+        {"k": "f", "p": "La maison a ___ chambres. (en chiffres)", "a": ["2|deux"]},
+        {"k": "f", "p": "Grand-mère cuisine au ___ de bois.", "a": ["charbon"]},
+        {"k": "f", "p": "Le soir, la famille écoute les ___ de grand-mère.", "a": ["histoires|contes"]}
+      ]
+    },
+    {
+      "t": "Décris en swahili ta maison et ton plat préféré (8 phrases au moins, avec des possessifs accordés). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Nyumba yangu…"}]
+    }
+  ]
+}

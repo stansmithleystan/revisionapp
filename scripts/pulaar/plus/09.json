@@ -1,0 +1,86 @@
+{
+  "n": 9,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Demander des nouvelles de la santé</h3><table><thead><tr><th>Question</th><th>Réponse</th></tr></thead><tbody><tr><td>A selli ? (Tu vas bien, tu es en bonne santé ?)</td><td>Mi selli. / Mi ñawii.</td></tr><tr><td>Hol ko muusi ma ? (Où as-tu mal ?)</td><td>Hoore am ina muusa.</td></tr><tr><td>A yahii doktoor ? (Tu es allé chez le médecin ?)</td><td>Eey, mi yahii. / Alaa, tawo.</td></tr><tr><td>A ñaamii lekki ? (Tu as pris le médicament ?)</td><td>Eey, mi ñaamii.</td></tr></tbody></table><p>Attention : en pulaar, on « mange » le médicament : <em>ñaamude lekki</em>.</p><h3>2. Bénédictions et souhaits</h3><ul><li><em>Alla hokku cellal !</em> (Que Dieu te donne la santé !) → <em>Aamiin.</em></li><li><em>Alla yo hokku jam !</em> (Que Dieu te donne la paix !)</li><li><em>Munyal !</em> (Courage, patience !) : on le dit à quelqu'un qui souffre.</li></ul><h3>3. Parce que, mais : sabu, kono</h3><ul><li><em>Mi yahaani golle sabu mi ñawii.</em> (Je ne suis pas allé travailler parce que je suis malade.)</li><li><em>Mi tampii, kono mi weltiike.</em> (Je suis fatigué, mais content.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Corps et santé</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>hoore</td><td>tête</td></tr><tr><td>reedu</td><td>ventre</td></tr><tr><td>ɓernde</td><td>cœur</td></tr><tr><td>junngo / juuɗe</td><td>main(s), bras</td></tr><tr><td>koyngal / koyɗe</td><td>pied(s), jambe(s)</td></tr><tr><td>yitere / gite</td><td>œil, yeux</td></tr><tr><td>ñawu</td><td>la maladie</td></tr><tr><td>opitaal</td><td>hôpital</td></tr><tr><td>ñawɗo</td><td>malade (une personne)</td></tr><tr><td>munyal</td><td>patience, courage</td></tr></tbody></table><h3>Émotions</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>Mi weltiike</td><td>Je suis content</td></tr><tr><td>Mi suniike</td><td>Je suis triste</td></tr><tr><td>Mi monii</td><td>Je suis inquiet</td></tr><tr><td>Mi huli</td><td>J'ai peur</td></tr><tr><td>Mi seyii</td><td>Je suis ravi</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : chez le médecin</h3><div class='box model'><p><strong>Doktoor :</strong> <em>Jam waali. Hol ko muusi ma ?</em></p><p><strong>Stan :</strong> <em>Hoore am ina muusa, reedu am kadi.</em></p><p><strong>Doktoor :</strong> <em>Ɓooyii ?</em></p><p><strong>Stan :</strong> <em>Haŋki tan. Mi ɗaanaaki jamma.</em></p><p><strong>Doktoor :</strong> <em>Ñaam lekki ki subaka e hiirnde. Yar ndiyam ko heewi.</em></p><p><strong>Stan :</strong> <em>A jaraama, doktoor.</em></p><p><strong>Doktoor :</strong> <em>Alla hokku cellal !</em></p><p><strong>Stan :</strong> <em>Aamiin.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Le médecin : Bonjour. Où as-tu mal ? · Stan : J'ai mal à la tête, et au ventre aussi. · Le médecin : Depuis longtemps ? · Stan : Depuis hier seulement. Je n'ai pas dormi la nuit. · Le médecin : Prends ce médicament le matin et le soir. Bois beaucoup d'eau. · Stan : Merci, docteur. · Le médecin : Que Dieu te donne la santé ! · Stan : Amen.</p></details><h3>Dialogue 2 : prendre des nouvelles</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Stan, a selli jooni ?</em></p><p><strong>Stan :</strong> <em>Eey, mi selli. A jaraama !</em></p><p><strong>Aïssata :</strong> <em>Mi monii no feewi haŋki.</em></p><p><strong>Stan :</strong> <em>Wota hulu. Jooni mi weltiike.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Stan, tu vas mieux maintenant ? · Stan : Oui, je vais bien. Merci ! · Aïssata : J'étais très inquiète hier. · Stan : N'aie pas peur. Maintenant je suis content.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Maama ina ñawi</strong></p><p><em>Yontere ɓennunde, maama Aïssata ñawii. Hoore mum ina muusa, o ɗaanaaki. Baaba Demba yahii e mum opitaal e oto. Doktoor rokkii mo lekki. O ñaamii lekki ki ñalnde fof. Ɓesngu ngu fof ina monii, kono jooni maama selli. Yimɓe heewɓe ngarii ƴeewtaade mo. Ɓe mbi'i : « Alla hokku cellal ! »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, la grand-mère d'Aïssata est tombée malade. Elle avait mal à la tête, elle n'a pas dormi. Papa Demba l'a emmenée à l'hôpital en voiture. Le médecin lui a donné un médicament. Elle a pris le médicament chaque jour. Toute la famille était inquiète, mais maintenant la grand-mère va mieux. Beaucoup de gens sont venus lui rendre visite. Ils ont dit : « Que Dieu te donne la santé ! »</p></details>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la visite au malade",
+      "html": "<ul><li>Rendre visite à un malade est un devoir : la famille, les voisins et les amis passent, s'assoient un moment, et repartent en laissant des bénédictions.</li><li>On ne parle pas trop de la maladie : on souhaite la santé (<em>Alla hokku cellal</em>) et on encourage la patience (<em>munyal</em>).</li><li>Beaucoup de familles combinent médecine moderne et remèdes traditionnels à base de plantes.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["A selli ?", "Tu vas bien (santé) ?"],
+    ["A yahii doktoor ?", "Tu es allé chez le médecin ?"],
+    ["ñaamude lekki", "prendre un médicament"],
+    ["A ñaamii lekki ?", "Tu as pris le médicament ?"],
+    ["Alla yo hokku jam !", "Que Dieu te donne la paix !"],
+    ["Munyal !", "Courage, patience !"],
+    ["Mi yahaani golle sabu mi ñawii", "Je ne suis pas allé travailler car je suis malade"],
+    ["yitere / gite", "œil, yeux"],
+    ["ñawu", "la maladie"],
+    ["ñawɗo", "un malade"],
+    ["opitaal", "hôpital"],
+    ["Ɓooyii ?", "Depuis longtemps ?"],
+    ["Haŋki tan", "Depuis hier seulement"],
+    ["Yar ndiyam ko heewi", "Bois beaucoup d'eau"],
+    ["Mi monii no feewi", "J'étais très inquiet"],
+    ["kadi", "aussi"]
+  ],
+  "ex": [
+    {
+      "t": "Complète (selli, muusa, lekki, sabu, kono).",
+      "items": [
+        {"k": "f", "p": "A ___ ? (Tu vas bien, santé ?)", "a": ["selli"]},
+        {"k": "f", "p": "Hoore am ina ___ . (J'ai mal à la tête.)", "a": ["muusa"]},
+        {"k": "f", "p": "Ñaam ___ ki subaka. (Prends le médicament le matin.)", "a": ["lekki"]},
+        {"k": "f", "p": "Mi yahaani golle ___ mi ñawii. (parce que)", "a": ["sabu"]},
+        {"k": "f", "p": "Mi tampii, ___ mi weltiike. (mais)", "a": ["kono"]}
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {"k": "s", "p": "J'ai mal au ventre.", "a": ["Reedu am ina muusa."]},
+        {"k": "s", "p": "Où as-tu mal ?", "a": ["Hol ko muusi ma ?"]},
+        {"k": "s", "p": "Je suis malade.", "a": ["Mi ñawii."]},
+        {"k": "s", "p": "Que Dieu te donne la santé !", "a": ["Alla hokku cellal !", "Alla yo hokku cellal !"]},
+        {"k": "s", "p": "Je suis inquiet.", "a": ["Mi monii."]},
+        {"k": "s", "p": "Bois beaucoup d'eau.", "a": ["Yar ndiyam ko heewi."]}
+      ]
+    },
+    {
+      "t": "Lecture « Maama ina ñawi » : vrai ou faux ? Écris vrai ou faux.",
+      "items": [
+        {"k": "f", "p": "C'est la mère d'Aïssata qui est tombée malade. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Elle avait mal à la tête. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Papa Demba l'a emmenée à l'hôpital en voiture. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Personne n'est venu lui rendre visite. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Maintenant, elle va mieux. → ___", "a": ["vrai"]}
+      ]
+    },
+    {
+      "t": "Écris en pulaar comment tu te sens aujourd'hui, et pourquoi (5 phrases au moins, avec sabu et kono). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Hannde, mi…"}]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+ "n": 10,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>« Je ne peux pas venir parce que… » : んです + から</h3><p>Pour s’excuser, on combine souvent <em>n desu</em> et une raison : <span lang=\"ja\" class=\"jp\">すみません、きょうは ねつが あるんです。</span> <em>Sumimasen, kyō wa netsu ga aru n desu.</em> (Désolé, c’est que j’ai de la fièvre aujourd’hui.)</p><h3>« Il paraît que » : そうです (ouï-dire)</h3><p>Forme familière + <em>sō desu</em> : <span lang=\"ja\" class=\"jp\">あしたは あめが ふるそうです。</span> <em>Ashita wa ame ga furu sō desu.</em> (Il paraît qu’il va pleuvoir demain.) Pour la source : <em>tenki yohō ni yoru to</em> (d’après la météo).</p><h3>Donner un conseil de santé</h3><ul><li><span lang=\"ja\" class=\"jp\">くすりを のんだ ほうが いいですよ。</span> <em>Kusuri o nonda hō ga ii desu yo.</em> (Tu devrais prendre un médicament.)</li><li><span lang=\"ja\" class=\"jp\">むりを しないで ください。</span> <em>Muri o shinaide kudasai.</em> (Ne force pas.)</li><li><span lang=\"ja\" class=\"jp\">びょういんへ いかなければなりません。</span> <em>Byōin e ikanakereba narimasen.</em> (Je dois aller à l’hôpital.)</li></ul><div class='box'><p><strong>Chez le médecin :</strong> <em>doko ga itai desu ka?</em> (Où avez-vous mal ?) · <em>itsu kara desu ka?</em> (Depuis quand ?) · <em>kinō kara desu.</em> (Depuis hier.)</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Santé</h3><ul><li><span lang=\"ja\" class=\"jp\">いたい</span> <em>itai</em> : avoir mal</li><li><span lang=\"ja\" class=\"jp\">おなか</span> <em>onaka</em> : ventre</li><li><span lang=\"ja\" class=\"jp\">のど</span> <em>nodo</em> : gorge</li><li><span lang=\"ja\" class=\"jp\">は</span> <em>ha</em> : dent</li><li><span lang=\"ja\" class=\"jp\">せき</span> <em>seki</em> : toux</li><li><span lang=\"ja\" class=\"jp\">くすり</span> <em>kusuri</em> : médicament</li><li><span lang=\"ja\" class=\"jp\">くすりを のみます</span> <em>kusuri o nomimasu</em> : prendre un médicament</li><li><span lang=\"ja\" class=\"jp\">けが</span> <em>kega</em> : blessure</li><li><span lang=\"ja\" class=\"jp\">ねむい</span> <em>nemui</em> : avoir sommeil</li><li><span lang=\"ja\" class=\"jp\">きぶんが わるい</span> <em>kibun ga warui</em> : se sentir mal</li></ul><h3>Sentiments</h3><ul><li><span lang=\"ja\" class=\"jp\">さびしい</span> <em>sabishii</em> : se sentir seul</li><li><span lang=\"ja\" class=\"jp\">はずかしい</span> <em>hazukashii</em> : avoir honte, être gêné</li><li><span lang=\"ja\" class=\"jp\">こわい</span> <em>kowai</em> : avoir peur ; effrayant</li><li><span lang=\"ja\" class=\"jp\">おどろきました</span> <em>odorokimashita</em> : j’ai été surpris</li><li><span lang=\"ja\" class=\"jp\">ほっとしました</span> <em>hotto shimashita</em> : je suis soulagé</li><li><span lang=\"ja\" class=\"jp\">ざんねん</span> <em>zannen</em> : dommage, déçu</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Chez le médecin</h3><p><em>seki ga demasu</em> : tousser · <em>dashimasu</em> : prescrire (donner) · <em>sankai</em> : trois fois</p><div class='box model'><p class=\"ml\"><strong>Isha :</strong> <span lang=\"ja\" class=\"jp\">きょうは どうしましたか。</span><br><em>Kyō wa dō shimashita ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">のどが いたくて、せきが でるんです。</span><br><em>Nodo ga itakute, seki ga deru n desu.</em></p><p class=\"ml\"><strong>Isha :</strong> <span lang=\"ja\" class=\"jp\">いつからですか。</span><br><em>Itsu kara desu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">おとといからです。ねつも すこし あります。</span><br><em>Ototoi kara desu. Netsu mo sukoshi arimasu.</em></p><p class=\"ml\"><strong>Isha :</strong> <span lang=\"ja\" class=\"jp\">かぜでしょう。くすりを だしますから、いちにち さんかい のんで ください。</span><br><em>Kaze deshō. Kusuri o dashimasu kara, ichinichi sankai nonde kudasai.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">しごとに いっても いいですか。</span><br><em>Shigoto ni itte mo ii desu ka?</em></p><p class=\"ml\"><strong>Isha :</strong> <span lang=\"ja\" class=\"jp\">にさんにちは やすんだ ほうが いいですよ。</span><br><em>Ni-san-nichi wa yasunda hō ga ii desu yo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Isha : Qu’est-ce qui vous amène aujourd’hui ?<br>Stan : J’ai mal à la gorge et je tousse.<br>Isha : Depuis quand ?<br>Stan : Depuis avant-hier. J’ai aussi un peu de fièvre.<br>Isha : C’est sans doute un rhume. Je vous prescris un médicament, prenez-le trois fois par jour.<br>Stan : Je peux aller travailler ?<br>Isha : Vous feriez mieux de vous reposer deux ou trois jours.</p></details><h3>Une absence au bureau</h3><p><em>kachō</em> : chef de service</p><div class='box model'><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">もしもし、かちょう。スタンです。</span><br><em>Moshimoshi, kachō. Sutan desu.</em></p><p class=\"ml\"><strong>Kachō :</strong> <span lang=\"ja\" class=\"jp\">どうしたんですか。</span><br><em>Dō shita n desu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">じつは、かぜを ひいて、ねつが あるんです。きょうは やすんでも いいですか。</span><br><em>Jitsu wa, kaze o hiite, netsu ga aru n desu. Kyō wa yasunde mo ii desu ka?</em></p><p class=\"ml\"><strong>Kachō :</strong> <span lang=\"ja\" class=\"jp\">それは たいへんですね。むりを しないで ください。おだいじに。</span><br><em>Sore wa taihen desu ne. Muri o shinaide kudasai. O-daiji ni.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Allô, chef. C’est Stan.<br>Kachō : Que se passe-t-il ?<br>Stan : En fait, j’ai attrapé un rhume et j’ai de la fièvre. Je peux prendre ma journée ?<br>Kachō : C’est embêtant. Ne forcez pas. Soignez-vous bien.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>たいふうの ニュース (Info typhon)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">てんきよほうに よると、あした たいふうが くるそうです。</span><br><em>Tenki yohō ni yoru to, ashita taifū ga kuru sō desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">かぜが つよいので、でんしゃが とまるかもしれません。</span><br><em>Kaze ga tsuyoi node, densha ga tomaru kamoshiremasen.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">がっこうは やすみに なるでしょう。</span><br><em>Gakkō wa yasumi ni naru deshō.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">そとに でないで ください。まどを しめて ください。</span><br><em>Soto ni denaide kudasai. Mado o shimete kudasai.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">みずと たべものを かって おいた ほうが いいです。</span><br><em>Mizu to tabemono o katte oita hō ga ii desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">たいふうは あさって いなくなるそうです。</span><br><em>Taifū wa asatte inaku naru sō desu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>D’après la météo, un typhon arrive demain, paraît-il. Comme le vent est fort, les trains vont peut-être s’arrêter. Les écoles seront sans doute fermées. Ne sortez pas. Fermez les fenêtres. Il vaut mieux acheter de l’eau et de la nourriture à l’avance. Le typhon devrait partir après-demain.</p></details><p><em>taifū</em> : typhon · <em>kaze</em> (風) : vent (même son que « rhume ») · <em>katte oku</em> : acheter à l’avance · <em>asatte</em> : après-demain</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : santé et saisons",
+   "html": "<ul><li>Porter un <strong>masque</strong> quand on est enrhumé est une marque de politesse envers les autres, bien avant la pandémie.</li><li>On achète beaucoup de médicaments en <strong>pharmacie-droguerie</strong> (<em>doraggusutoa</em>) sans ordonnance.</li><li>Les <strong>typhons</strong> (août–octobre) et les <strong>séismes</strong> font partie de la vie : chaque foyer prépare un sac d’urgence, et des alertes arrivent sur les téléphones.</li><li><em>O-daiji ni</em> (« prenez soin de vous ») se dit à toute personne malade.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "いたい (itai)",
+   "avoir mal"
+  ],
+  [
+   "おなか (onaka)",
+   "ventre"
+  ],
+  [
+   "のど (nodo)",
+   "gorge"
+  ],
+  [
+   "は (ha)",
+   "dent"
+  ],
+  [
+   "せき (seki)",
+   "toux"
+  ],
+  [
+   "くすり (kusuri)",
+   "médicament"
+  ],
+  [
+   "くすりを のみます (kusuri o nomimasu)",
+   "prendre un médicament"
+  ],
+  [
+   "けが (kega)",
+   "blessure"
+  ],
+  [
+   "ねむい (nemui)",
+   "avoir sommeil"
+  ],
+  [
+   "きぶんが わるい (kibun ga warui)",
+   "se sentir mal"
+  ],
+  [
+   "さびしい (sabishii)",
+   "se sentir seul"
+  ],
+  [
+   "はずかしい (hazukashii)",
+   "avoir honte, être gêné"
+  ],
+  [
+   "こわい (kowai)",
+   "avoir peur ; effrayant"
+  ],
+  [
+   "おどろきました (odorokimashita)",
+   "j’ai été surpris"
+  ],
+  [
+   "ほっとしました (hotto shimashita)",
+   "je suis soulagé"
+  ],
+  [
+   "ざんねん (zannen)",
+   "dommage, déçu"
+  ],
+  [
+   "〜に よると (... ni yoru to)",
+   "d’après …"
+  ],
+  [
+   "いつから (itsu kara)",
+   "depuis quand"
+  ],
+  [
+   "むりを しないで (muri o shinaide)",
+   "ne force pas"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Mets la raison avec n desu (forme familière + n desu).",
+   "items": [
+    {
+     "k": "f",
+     "p": "Netsu ga arimasu → netsu ga ___ desu.",
+     "a": [
+      "aru n|arun"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Atama ga itai desu → atama ga ___ desu.",
+     "a": [
+      "itai n|itain"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Isogashii desu → isogashii ___ desu.",
+     "a": [
+      "n"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Kaze o hikimashita → kaze o ___ desu.",
+     "a": [
+      "hiita n|hiitan"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète avec kara, node, kedo ou sō desu.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Ame ga futte iru ___ , ikimasen. (parce que, familier)",
+     "a": [
+      "kara"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Taifū ga kuru ___ , gakkō wa yasumi desu. (parce que, neutre)",
+     "a": [
+      "node"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Takai ___ , kaimasu. (mais)",
+     "a": [
+      "kedo|keredo|kedomo"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Ashita wa ame da ___ . (il paraît)",
+     "a": [
+      "sō desu|so desu|sou desu"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « たいふうの ニュース » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Le typhon arrive ___ .",
+     "a": [
+      "demain"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Les ___ vont peut-être s’arrêter.",
+     "a": [
+      "trains"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il ne faut pas ___ .",
+     "a": [
+      "sortir"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il faut fermer les ___ .",
+     "a": [
+      "fenêtres|fenetres"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Le typhon part ___ .",
+     "a": [
+      "après-demain|apres-demain|apres demain|après demain"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris en rōmaji.",
+   "items": [
+    {
+     "k": "f",
+     "p": "médicament = ___",
+     "a": [
+      "kusuri"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "gorge = ___",
+     "a": [
+      "nodo"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ventre = ___",
+     "a": [
+      "onaka"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "avoir peur = ___",
+     "a": [
+      "kowai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "toux = ___",
+     "a": [
+      "seki"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "J’ai mal à la gorge.",
+     "a": [
+      "Nodo ga itai desu.",
+      "Nodo ga itai n desu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Depuis quand ?",
+     "a": [
+      "Itsu kara desu ka?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Tu devrais prendre un médicament.",
+     "a": [
+      "Kusuri o nonda hō ga ii desu yo.",
+      "Kusuri o nonda hō ga ii desu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Ne force pas.",
+     "a": [
+      "Muri o shinaide kudasai.",
+      "Muri shinaide kudasai.",
+      "Muri shinaide."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets la consultation dans l’ordre.",
+   "order": [
+    "a. Itsu kara desu ka?",
+    "b. Kyō wa dō shimashita ka?",
+    "c. Kaze deshō.",
+    "d. Nodo ga itakute, seki ga deru n desu.",
+    "e. Ototoi kara desu."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d a e c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris un message à ton chef en japonais pour t’excuser d’être absent (6 phrases au moins : raison avec n desu, symptômes, demande polie, quand tu reviens). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Sumimasen, …"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+  "n": 2,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>Ser / estar : les adjectifs qui changent de sens</h3><table><tr><th>Adjectif</th><th>Avec ser</th><th>Avec estar</th></tr><tr><td>listo</td><td>intelligent</td><td>prêt</td></tr><tr><td>aburrido</td><td>ennuyeux</td><td>qui s’ennuie</td></tr><tr><td>malo</td><td>méchant, mauvais</td><td>malade</td></tr><tr><td>rico</td><td>riche</td><td>délicieux</td></tr><tr><td>orgulloso</td><td>orgueilleux</td><td>fier (de)</td></tr></table><h3>Muy, bastante, un poco</h3><ul><li><em>Es muy simpática.</em> (Elle est très sympathique.)</li><li><em>Es bastante tímido.</em> (Il est assez timide.)</li><li><em>Es un poco pesado.</em> (Il est un peu lourd. (seulement pour un défaut))</li><li><em>No es nada serio.</em> (Il n’est pas du tout sérieux.)</li></ul><div class='box'><p><strong>Un poco</strong> s’emploie surtout avec des qualités négatives. Pour une qualité, dis <em>bastante</em> : <em>es bastante trabajador</em>, pas « un poco trabajador ».</p></div>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Más adjetivos de carácter</h3><ul><li><em>cariñoso / cariñosa</em> : affectueux</li><li><em>generoso / generosa</em> : généreux</li><li><em>celoso / celosa</em> : jaloux</li><li><em>sincero / sincera</em> : sincère</li><li><em>hablador / habladora</em> : bavard</li><li><em>callado / callada</em> : silencieux, réservé</li><li><em>maleducado / maleducada</em> : mal élevé, impoli</li><li><em>pesado / pesada</em> : lourd, casse-pieds</li></ul><h3>Actividades</h3><ul><li><em>pintar</em> : peindre</li><li><em>cantar</em> : chanter</li><li><em>bailar</em> : danser</li><li><em>correr</em> : courir</li><li><em>nadar</em> : nager</li><li><em>escribir</em> : écrire</li><li><em>aprender</em> : apprendre</li><li><em>compartir</em> : partager</li></ul>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Hablando de la nueva compañera</h3><div class='box model'><p><strong>Marta :</strong> <em>¿Conoces a la nueva compañera de la oficina?</em></p><p><strong>Stan :</strong> <em>Sí, se llama Elena. Es alta, morena y lleva gafas.</em></p><p><strong>Marta :</strong> <em>¿Y qué tal es?</em></p><p><strong>Stan :</strong> <em>Es muy simpática y bastante habladora. Pero hoy está un poco nerviosa.</em></p><p><strong>Marta :</strong> <em>Normal, es su primer día. ¿Y de dónde es?</em></p><p><strong>Stan :</strong> <em>Es de Sevilla, pero vive aquí con su pareja.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Marta : Tu connais la nouvelle collègue du bureau ?<br>Stan : Oui, elle s’appelle Elena. Elle est grande, brune et porte des lunettes.<br>Marta : Et elle est comment ?<br>Stan : Elle est très sympa et assez bavarde. Mais aujourd’hui, elle est un peu nerveuse.<br>Marta : Normal, c’est son premier jour. Et elle est d’où ?<br>Stan : Elle est de Séville, mais elle vit ici avec son compagnon.</p></details><h3>El fin de semana</h3><div class='box model'><p><strong>Pablo :</strong> <em>¿Qué haces los fines de semana?</em></p><p><strong>Stan :</strong> <em>Corro por el parque, leo y a veces pinto. ¿Y tú?</em></p><p><strong>Pablo :</strong> <em>Yo canto en un coro y aprendo a tocar la guitarra.</em></p><p><strong>Stan :</strong> <em>¡Qué interesante! ¿Tocas bien?</em></p><p><strong>Pablo :</strong> <em>Todavía no, pero estoy muy motivado.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Pablo : Qu’est-ce que tu fais le week-end ?<br>Stan : Je cours au parc, je lis et parfois je peins. Et toi ?<br>Pablo : Moi, je chante dans une chorale et j’apprends à jouer de la guitare.<br>Stan : Intéressant ! Tu joues bien ?<br>Pablo : Pas encore, mais je suis très motivé.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mi mejor amigo</strong></p><p><em>Mi mejor amigo se llama Diego. Es de Valencia y tiene treinta años. Es bajo, delgado y tiene el pelo rizado. Siempre lleva una gorra roja. Diego es muy divertido y generoso, pero también es un poco despistado: siempre olvida las llaves. Trabaja en un restaurante como cocinero. Cocina muy bien: su paella está riquísima. Ahora está muy contento porque va a ser padre en marzo. Yo estoy muy orgulloso de él.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Mon meilleur ami s’appelle Diego. Il est de Valence et il a trente ans. Il est petit, mince et il a les cheveux bouclés. Il porte toujours une casquette rouge. Diego est très drôle et généreux, mais il est aussi un peu tête en l’air : il oublie toujours ses clés. Il travaille dans un restaurant comme cuisinier. Il cuisine très bien : sa paella est délicieuse. En ce moment, il est très content parce qu’il va être père en mars. Je suis très fier de lui.</p></details><p><em>despistado</em> : distrait, tête en l’air · <em>riquísima</em> : délicieuse (superlatif de <em>rica</em>)</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : el carácter y los estereotipos",
+      "html": "<ul><li>Chaque région a ses clichés amusés : les Andalous seraient drôles et bavards, les Catalans travailleurs et économes, les Galiciens prudents (ils répondraient à une question par une question).</li><li>En Espagne, on parle fort et on se coupe volontiers la parole : ce n’est pas de l’agressivité, c’est un signe d’intérêt.</li><li>On complimente facilement : <em>¡Qué guapa estás!</em> (Que tu es jolie aujourd’hui !) se dit entre amies sans arrière-pensée.</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "cariñoso / cariñosa",
+      "affectueux"
+    ],
+    [
+      "generoso / generosa",
+      "généreux"
+    ],
+    [
+      "celoso / celosa",
+      "jaloux"
+    ],
+    [
+      "sincero / sincera",
+      "sincère"
+    ],
+    [
+      "hablador / habladora",
+      "bavard"
+    ],
+    [
+      "callado / callada",
+      "silencieux, réservé"
+    ],
+    [
+      "maleducado / maleducada",
+      "mal élevé, impoli"
+    ],
+    [
+      "pesado / pesada",
+      "lourd, casse-pieds"
+    ],
+    [
+      "pintar",
+      "peindre"
+    ],
+    [
+      "cantar",
+      "chanter"
+    ],
+    [
+      "bailar",
+      "danser"
+    ],
+    [
+      "nadar",
+      "nager"
+    ],
+    [
+      "ser listo / estar listo",
+      "être intelligent / être prêt"
+    ],
+    [
+      "ser aburrido / estar aburrido",
+      "être ennuyeux / s’ennuyer"
+    ],
+    [
+      "estar orgulloso de",
+      "être fier de"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Lectura « Mi mejor amigo » : complète.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Diego es de ___ .",
+          "a": [
+            "Valencia|Valence"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Siempre lleva una gorra ___ .",
+          "a": [
+            "roja"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Siempre olvida las ___ .",
+          "a": [
+            "llaves"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Trabaja como ___ .",
+          "a": [
+            "cocinero"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Va a ser padre en ___ .",
+          "a": [
+            "marzo"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Ser ou estar ? Conjugue à la bonne personne.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Mi hermano ___ muy listo: siempre saca buenas notas.",
+          "a": [
+            "es"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "¿___ (tú) listo? Nos vamos.",
+          "a": [
+            "Estás"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Esta paella ___ muy rica.",
+          "a": [
+            "está"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "La película ___ aburrida.",
+          "a": [
+            "es"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Hoy (yo) ___ cansado.",
+          "a": [
+            "estoy"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Mis padres ___ orgullosos de mí.",
+          "a": [
+            "están"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Conjugue au présent.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Yo ___ (correr) por el parque.",
+          "a": [
+            "corro"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Nosotros ___ (aprender) español.",
+          "a": [
+            "aprendemos"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ellos ___ (vivir) en Sevilla.",
+          "a": [
+            "viven"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "¿Tú ___ (cantar) bien?",
+          "a": [
+            "cantas"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Vosotros ___ (escribir) mucho.",
+          "a": [
+            "escribís"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en espagnol.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Elle est assez timide.",
+          "a": [
+            "Es bastante tímida."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je m’ennuie.",
+          "a": [
+            "Estoy aburrido.",
+            "Estoy aburrida.",
+            "Me aburro."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Il porte des lunettes.",
+          "a": [
+            "Lleva gafas."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Elle est très bavarde.",
+          "a": [
+            "Es muy habladora."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris le contraire.",
+      "items": [
+        {
+          "k": "f",
+          "p": "generoso ↔ ___",
+          "a": [
+            "tacaño"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "hablador ↔ ___",
+          "a": [
+            "callado"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "simpático ↔ ___",
+          "a": [
+            "antipático"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "trabajador ↔ ___",
+          "a": [
+            "perezoso|vago"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Remets la description dans l’ordre (physique → caractère → situation).",
+      "order": [
+        "a. Es muy divertido y generoso.",
+        "b. Se llama Diego y tiene treinta años.",
+        "c. Ahora está muy contento.",
+        "d. Es bajo y tiene el pelo rizado."
+      ],
+      "items": [
+        {
+          "k": "o",
+          "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+          "a": [
+            "b d a c"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Décris ton meilleur ami ou ta meilleure amie en espagnol (8 phrases au moins : physique, caractère avec ser, état du moment avec estar, activités). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Mi mejor amigo se llama …"
+        }
+      ]
+    }
+  ]
+}

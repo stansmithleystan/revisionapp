@@ -1,0 +1,312 @@
+{
+ "n": 7,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Les trois seuls imparfaits irréguliers</h3><table><tr><th></th><th>ser</th><th>ir</th><th>ver</th></tr><tr><td>yo</td><td>era</td><td>iba</td><td>veía</td></tr><tr><td>tú</td><td>eras</td><td>ibas</td><td>veías</td></tr><tr><td>él / ella</td><td>era</td><td>iba</td><td>veía</td></tr><tr><td>nosotros</td><td>éramos</td><td>íbamos</td><td>veíamos</td></tr><tr><td>ellos</td><td>eran</td><td>iban</td><td>veían</td></tr></table><h3>Décor et action : le récit au passé</h3><p>L’imparfait plante le décor (description, habitude, action en cours), l’indefinido fait avancer l’histoire :</p><ul><li><em>Era domingo y hacía mucho calor.</em> (C’était dimanche et il faisait très chaud. (décor))</li><li><em>Estábamos en la playa cuando empezó la tormenta.</em> (Nous étions à la plage quand l’orage a commencé.)</li><li><em>Mientras mi padre dormía, yo me comí todo el helado.</em> (Pendant que mon père dormait, j’ai mangé toute la glace.)</li></ul><div class='box'><p><strong>Ya no / todavía :</strong> <em>Antes fumaba, pero ya no fumo.</em> (Avant je fumais, mais je ne fume plus.) · <em>Todavía vivo en el mismo barrio.</em> (J’habite toujours dans le même quartier.)</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Recuerdos de infancia</h3><ul><li><em>la guardería</em> : la crèche</li><li><em>el patio</em> : la cour de récréation</li><li><em>los dibujos animados</em> : les dessins animés</li><li><em>la bici</em> : le vélo</li><li><em>trepar a los árboles</em> : grimper aux arbres</li><li><em>coleccionar cromos</em> : collectionner les images autocollantes</li><li><em>los abuelos</em> : les grands-parents</li><li><em>el campamento de verano</em> : la colonie de vacances</li></ul><h3>Expresiones para recordar</h3><ul><li><em>Me acuerdo de que…</em> : Je me souviens que…</li><li><em>Cuando era pequeño, …</em> : Quand j’étais petit, …</li><li><em>Siempre que…</em> : Chaque fois que…</li><li><em>En aquella época, …</em> : À cette époque-là, …</li><li><em>¡Qué tiempos!</em> : C’était le bon temps !</li><li><em>Lo echo de menos.</em> : Ça me manque.</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Fotos antiguas</h3><p><em>los bisabuelos</em> : les arrière-grands-parents · <em>hacerse daño</em> : se faire mal</p><div class='box model'><p><strong>Abuela :</strong> <em>Mira esta foto. Aquí tenías cinco años.</em></p><p><strong>Stan :</strong> <em>¡Qué pelo tan largo tenía! ¿Dónde estábamos?</em></p><p><strong>Abuela :</strong> <em>En el pueblo, en casa de tus bisabuelos. Íbamos todos los veranos.</em></p><p><strong>Stan :</strong> <em>Me acuerdo del perro. Se llamaba Toby, ¿no?</em></p><p><strong>Abuela :</strong> <em>Sí. Un día te caíste del árbol y Toby vino a buscarme.</em></p><p><strong>Stan :</strong> <em>¡No me acuerdo de eso! ¿Me hice daño?</em></p><p><strong>Abuela :</strong> <em>Solo un poco. Eras muy travieso.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Abuela : Regarde cette photo. Là, tu avais cinq ans.<br>Stan : J’avais les cheveux tellement longs ! On était où ?<br>Abuela : Au village, chez tes arrière-grands-parents. On y allait tous les étés.<br>Stan : Je me souviens du chien. Il s’appelait Toby, non ?<br>Abuela : Oui. Un jour, tu es tombé de l’arbre et Toby est venu me chercher.<br>Stan : Je ne m’en souviens pas ! Je me suis fait mal ?<br>Abuela : Juste un peu. Tu étais très turbulent.</p></details><h3>¿Cómo era tu colegio?</h3><div class='box model'><p><strong>Marta :</strong> <em>¿Te gustaba el colegio cuando eras pequeño?</em></p><p><strong>Stan :</strong> <em>Sí, mucho. Lo que más me gustaba era el recreo.</em></p><p><strong>Marta :</strong> <em>A mí también. Jugábamos al fútbol todos los días.</em></p><p><strong>Stan :</strong> <em>Yo coleccionaba cromos. ¡Tenía más de quinientos!</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Marta : Tu aimais l’école quand tu étais petit ?<br>Stan : Oui, beaucoup. Ce que je préférais, c’était la récré.<br>Marta : Moi aussi. On jouait au foot tous les jours.<br>Stan : Moi, je collectionnais les images. J’en avais plus de cinq cents !</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Los veranos en el pueblo</strong></p><p><em>Cuando era niña, pasaba todos los veranos en el pueblo de mis abuelos, en Asturias. Era un pueblo pequeño, verde y tranquilo. No había internet y casi no teníamos televisión. Por las mañanas, ayudaba a mi abuelo en el huerto. Por las tardes, iba al río con mis primos y nadábamos durante horas. Mi abuela hacía un arroz con leche buenísimo. Siempre que lo como ahora, me acuerdo de ella. Un verano, cuando tenía diez años, nos perdimos en el bosque. Por suerte, un pastor nos encontró y nos llevó a casa. Ahora vivo en Madrid y ya no voy tanto al pueblo. Lo echo mucho de menos.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Quand j’étais petite, je passais tous les étés dans le village de mes grands-parents, dans les Asturies. C’était un petit village, vert et calme. Il n’y avait pas internet et nous n’avions presque pas de télévision. Le matin, j’aidais mon grand-père au potager. L’après-midi, j’allais à la rivière avec mes cousins et nous nagions pendant des heures. Ma grand-mère faisait un riz au lait délicieux. Chaque fois que j’en mange maintenant, je pense à elle. Un été, quand j’avais dix ans, nous nous sommes perdus dans la forêt. Heureusement, un berger nous a trouvés et nous a ramenés à la maison. Maintenant, j’habite à Madrid et je ne vais plus autant au village. Ça me manque beaucoup.</p></details><p><em>el huerto</em> : le potager · <em>el pastor</em> : le berger</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : la España rural y el pueblo",
+   "html": "<ul><li>Beaucoup d’Espagnols ont un <strong>pueblo</strong> : le village d’origine de la famille, où l’on retourne l’été et pour les fêtes patronales (<em>fiestas del pueblo</em>).</li><li>La <em>España vaciada</em> (« l’Espagne vidée ») désigne les régions intérieures qui ont perdu leurs habitants au profit des villes.</li><li>Les grands-parents jouent un grand rôle dans la garde des enfants.</li><li>Les séries et dessins animés des années 80–90 (<em>Barrio Sésamo</em>, <em>Los Fruittis</em>…) sont des références générationnelles.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "la guardería",
+   "la crèche"
+  ],
+  [
+   "el patio",
+   "la cour de récréation"
+  ],
+  [
+   "los dibujos animados",
+   "les dessins animés"
+  ],
+  [
+   "la bici",
+   "le vélo"
+  ],
+  [
+   "trepar a los árboles",
+   "grimper aux arbres"
+  ],
+  [
+   "coleccionar cromos",
+   "collectionner les images autocollantes"
+  ],
+  [
+   "los abuelos",
+   "les grands-parents"
+  ],
+  [
+   "el campamento de verano",
+   "la colonie de vacances"
+  ],
+  [
+   "Me acuerdo de que…",
+   "Je me souviens que…"
+  ],
+  [
+   "Cuando era pequeño, …",
+   "Quand j’étais petit, …"
+  ],
+  [
+   "Siempre que…",
+   "Chaque fois que…"
+  ],
+  [
+   "En aquella época, …",
+   "À cette époque-là, …"
+  ],
+  [
+   "¡Qué tiempos!",
+   "C’était le bon temps !"
+  ],
+  [
+   "Lo echo de menos.",
+   "Ça me manque."
+  ],
+  [
+   "era / iba / veía",
+   "j’étais / j’allais / je voyais"
+  ],
+  [
+   "mientras",
+   "pendant que"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Lectura « Los veranos en el pueblo » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "El pueblo estaba en ___ .",
+     "a": [
+      "Asturias|Asturies"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Por las mañanas, ayudaba a su abuelo en el ___ .",
+     "a": [
+      "huerto"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Por las tardes, iba al ___ .",
+     "a": [
+      "río|rio"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Su abuela hacía arroz con ___ .",
+     "a": [
+      "leche"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Un ___ los encontró en el bosque.",
+     "a": [
+      "pastor"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Conjugue à l’imparfait.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Cuando (yo) ___ (ser) pequeño, ___ (vivir) en Lyon.",
+     "a": [
+      "era",
+      "vivía"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "(Nosotros) ___ (ir) a la playa cada verano.",
+     "a": [
+      "íbamos"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Mis abuelos ___ (tener) un perro.",
+     "a": [
+      "tenían"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "¿(Tú) ___ (ver) los dibujos animados?",
+     "a": [
+      "veías"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Imparfait ou indefinido ?",
+   "items": [
+    {
+     "k": "f",
+     "p": "Estábamos en la playa cuando ___ (empezar) la tormenta.",
+     "a": [
+      "empezó"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ (hacer) mucho calor ese día.",
+     "a": [
+      "Hacía"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Un día, (yo) me ___ (caer) del árbol.",
+     "a": [
+      "caí"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Mientras mi padre ___ (dormir), yo vi la tele.",
+     "a": [
+      "dormía"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en espagnol.",
+   "items": [
+    {
+     "k": "s",
+     "p": "Ça me manque.",
+     "a": [
+      "Lo echo de menos.",
+      "Lo extraño.",
+      "La echo de menos."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Quand j’étais petit, j’allais à la plage.",
+     "a": [
+      "Cuando era pequeño, iba a la playa.",
+      "Cuando era niño, iba a la playa.",
+      "De pequeño, iba a la playa."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je ne fume plus.",
+     "a": [
+      "Ya no fumo."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je me souviens du chien.",
+     "a": [
+      "Me acuerdo del perro.",
+      "Recuerdo el perro.",
+      "Recuerdo al perro."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris le mot espagnol.",
+   "items": [
+    {
+     "k": "f",
+     "p": "la crèche = la ___",
+     "a": [
+      "guardería"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "les dessins animés = los dibujos ___",
+     "a": [
+      "animados"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "le vélo = la ___",
+     "a": [
+      "bici|bicicleta"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "les grands-parents = los ___",
+     "a": [
+      "abuelos"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "la colonie de vacances = el ___ de verano",
+     "a": [
+      "campamento"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets le souvenir dans l’ordre (décor → événement → fin).",
+   "order": [
+    "a. Un día, nos perdimos en el bosque.",
+    "b. Cuando era niña, pasaba los veranos en el pueblo.",
+    "c. Por suerte, un pastor nos encontró.",
+    "d. Era un pueblo pequeño y tranquilo."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d a c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Raconte en espagnol un souvenir d’enfance (12 phrases au moins, imparfait pour le décor, indefinido pour les événements). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Cuando era pequeño, …"
+    }
+   ]
+  }
+ ]
+}

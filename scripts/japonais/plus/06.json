@@ -1,0 +1,311 @@
+{
+ "n": 6,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>La comptine des formes en -て</h3><p>Pour les verbes du groupe 1, retiens la terminaison du radical en <em>-masu</em> :</p><table><tr><th>Avant -masu</th><th>Forme en -te</th><th>Exemple</th></tr><tr><td>い・ち・り</td><td>って</td><td><em>kaimasu → katte, machimasu → matte, kaerimasu → kaette</em></td></tr><tr><td>み・び・に</td><td>んで</td><td><em>nomimasu → nonde, asobimasu → asonde, shinimasu → shinde</em></td></tr><tr><td>き</td><td>いて</td><td><em>kakimasu → kaite</em> (exception : <em>ikimasu → itte</em>)</td></tr><tr><td>ぎ</td><td>いで</td><td><em>oyogimasu → oyoide</em></td></tr><tr><td>し</td><td>して</td><td><em>hanashimasu → hanashite</em></td></tr></table><h3>La forme négative en -ないで ください : « ne … pas, s’il vous plaît »</h3><p>Forme en <em>-nai</em> (vue en détail en semaine 9) + <em>de kudasai</em>. Retiens d’abord les plus courantes :</p><ul><li><span lang=\"ja\" class=\"jp\">わすれないで ください</span> <em>wasurenaide kudasai</em> (n’oubliez pas)</li><li><span lang=\"ja\" class=\"jp\">しんぱいしないで ください</span> <em>shinpai shinaide kudasai</em> (ne vous inquiétez pas)</li><li><span lang=\"ja\" class=\"jp\">はいらないで ください</span> <em>hairanaide kudasai</em> (n’entrez pas)</li><li><span lang=\"ja\" class=\"jp\">たべないで ください</span> <em>tabenaide kudasai</em> (ne mangez pas)</li></ul><h3>Enchaîner plusieurs actions</h3><p>La forme en -te relie des actions dans l’ordre ; seul le dernier verbe porte le temps : <span lang=\"ja\" class=\"jp\">あさ おきて、シャワーを あびて、でかけました。</span> <em>Asa okite, shawā o abite, dekakemashita.</em> (Je me suis levé, j’ai pris une douche et je suis sorti.)</p>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Verbes utiles (avec leur forme en -te)</h3><ul><li><span lang=\"ja\" class=\"jp\">あるきます → あるいて</span> <em>arukimasu → aruite</em> : marcher</li><li><span lang=\"ja\" class=\"jp\">およぎます → およいで</span> <em>oyogimasu → oyoide</em> : nager</li><li><span lang=\"ja\" class=\"jp\">はなします → はなして</span> <em>hanashimasu → hanashite</em> : parler</li><li><span lang=\"ja\" class=\"jp\">まちます → まって</span> <em>machimasu → matte</em> : attendre</li><li><span lang=\"ja\" class=\"jp\">しにます → しんで</span> <em>shinimasu → shinde</em> : mourir</li><li><span lang=\"ja\" class=\"jp\">あそびます → あそんで</span> <em>asobimasu → asonde</em> : jouer, s’amuser</li><li><span lang=\"ja\" class=\"jp\">とります → とって</span> <em>torimasu → totte</em> : prendre</li><li><span lang=\"ja\" class=\"jp\">みせます → みせて</span> <em>misemasu → misete</em> : montrer</li><li><span lang=\"ja\" class=\"jp\">おります → おりて</span> <em>orimasu → orite</em> : descendre (du train)</li><li><span lang=\"ja\" class=\"jp\">のります → のって</span> <em>norimasu → notte</em> : monter (dans un véhicule)</li></ul><h3>Consignes et panneaux</h3><ul><li><span lang=\"ja\" class=\"jp\">たばこを すわないで ください</span> <em>tabako o suwanaide kudasai</em> : ne fumez pas</li><li><span lang=\"ja\" class=\"jp\">しゃしんを とらないで ください</span> <em>shashin o toranaide kudasai</em> : ne prenez pas de photos</li><li><span lang=\"ja\" class=\"jp\">ここに なまえを かいて ください</span> <em>koko ni namae o kaite kudasai</em> : écrivez votre nom ici</li><li><span lang=\"ja\" class=\"jp\">ちょっと まって ください</span> <em>chotto matte kudasai</em> : attendez un instant</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Dans un temple</h3><p><em>o-inori</em> : prière · <em>shizuka ni shimasu</em> : faire silence</p><div class='box model'><p class=\"ml\"><strong>Gaido :</strong> <span lang=\"ja\" class=\"jp\">ここで くつを ぬいで ください。</span><br><em>Koko de kutsu o nuide kudasai.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">はい。しゃしんを とっても いいですか。</span><br><em>Hai. Shashin o totte mo ii desu ka?</em></p><p class=\"ml\"><strong>Gaido :</strong> <span lang=\"ja\" class=\"jp\">そとは いいですが、なかでは とらないで ください。</span><br><em>Soto wa ii desu ga, naka de wa toranaide kudasai.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">わかりました。あの ひとは なにを していますか。</span><br><em>Wakarimashita. Ano hito wa nani o shite imasu ka?</em></p><p class=\"ml\"><strong>Gaido :</strong> <span lang=\"ja\" class=\"jp\">おいのりを しています。しずかに してくださいね。</span><br><em>O-inori o shite imasu. Shizuka ni shite kudasai ne.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Gaido : Retirez vos chaussures ici, s’il vous plaît.<br>Stan : D’accord. Je peux prendre des photos ?<br>Gaido : Dehors oui, mais à l’intérieur, ne prenez pas de photos.<br>Stan : Compris. Que fait cette personne ?<br>Gaido : Elle prie. Restez silencieux, s’il vous plaît.</p></details><h3>Au téléphone avec un ami</h3><div class='box model'><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">いま なにを していますか。</span><br><em>Ima nani o shite imasu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">えきで ともだちを まっています。</span><br><em>Eki de tomodachi o matte imasu.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">そうですか。あとで でんわして ください。</span><br><em>Sō desu ka. Ato de denwa shite kudasai.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">はい。ばんごはんを たべてから、でんわします。</span><br><em>Hai. Bangohan o tabete kara, denwa shimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Yui : Qu’est-ce que tu fais en ce moment ?<br>Stan : J’attends un ami à la gare.<br>Yui : D’accord. Rappelle-moi plus tard.<br>Stan : Oui. J’appellerai après avoir dîné.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>にほんの おんせん (Les sources chaudes)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">おんせんに はいる まえに、ルールを よんで ください。</span><br><em>Onsen ni hairu mae ni, rūru o yonde kudasai.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">まず、ふくを ぬいで、からだを あらって ください。</span><br><em>Mazu, fuku o nuide, karada o aratte kudasai.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">タオルを おゆに いれないで ください。</span><br><em>Taoru o oyu ni irenaide kudasai.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">おんせんの なかで およがないで ください。</span><br><em>Onsen no naka de oyoganaide kudasai.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">しゃしんを とっては いけません。</span><br><em>Shashin o totte wa ikemasen.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ゆっくり やすんで、たくさん みずを のんで ください。</span><br><em>Yukkuri yasunde, takusan mizu o nonde kudasai.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Avant d’entrer dans le bain, lisez le règlement. D’abord, déshabillez-vous et lavez-vous le corps. Ne mettez pas votre serviette dans l’eau. Ne nagez pas dans le bain. Il est interdit de prendre des photos. Reposez-vous tranquillement et buvez beaucoup d’eau.</p></details><p><em>hairu mae ni</em> : avant d’entrer · <em>karada</em> : corps · <em>oyu</em> : eau chaude · <em>takusan</em> : beaucoup</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : la politesse des consignes",
+   "html": "<ul><li>Les panneaux japonais utilisent beaucoup <em>-te kudasai</em> et <em>-naide kudasai</em> : c’est poli, mais ce sont de vraies règles.</li><li>Pour adoucir une demande, on ajoute <em>sumimasen ga…</em> (excusez-moi, mais…) au début.</li><li>Dans un temple ou un sanctuaire, on se purifie les mains et la bouche à la fontaine (<em>temizu</em>) avant de prier.</li><li>Au <em>onsen</em>, on entre nu, après s’être soigneusement lavé ; les tatouages sont encore souvent interdits, même si des établissements les acceptent de plus en plus.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "あるきます → あるいて (arukimasu → aruite)",
+   "marcher"
+  ],
+  [
+   "およぎます → およいで (oyogimasu → oyoide)",
+   "nager"
+  ],
+  [
+   "はなします → はなして (hanashimasu → hanashite)",
+   "parler"
+  ],
+  [
+   "まちます → まって (machimasu → matte)",
+   "attendre"
+  ],
+  [
+   "しにます → しんで (shinimasu → shinde)",
+   "mourir"
+  ],
+  [
+   "あそびます → あそんで (asobimasu → asonde)",
+   "jouer, s’amuser"
+  ],
+  [
+   "とります → とって (torimasu → totte)",
+   "prendre"
+  ],
+  [
+   "みせます → みせて (misemasu → misete)",
+   "montrer"
+  ],
+  [
+   "おります → おりて (orimasu → orite)",
+   "descendre (du train)"
+  ],
+  [
+   "のります → のって (norimasu → notte)",
+   "monter (dans un véhicule)"
+  ],
+  [
+   "たばこを すわないで ください (tabako o suwanaide kudasai)",
+   "ne fumez pas"
+  ],
+  [
+   "しゃしんを とらないで ください (shashin o toranaide kudasai)",
+   "ne prenez pas de photos"
+  ],
+  [
+   "ここに なまえを かいて ください (koko ni namae o kaite kudasai)",
+   "écrivez votre nom ici"
+  ],
+  [
+   "ちょっと まって ください (chotto matte kudasai)",
+   "attendez un instant"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Donne la forme en -te.",
+   "items": [
+    {
+     "k": "f",
+     "p": "arukimasu → ___",
+     "a": [
+      "aruite"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "oyogimasu → ___",
+     "a": [
+      "oyoide"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "machimasu → ___",
+     "a": [
+      "matte"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "asobimasu → ___",
+     "a": [
+      "asonde"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "hanashimasu → ___",
+     "a": [
+      "hanashite"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "torimasu → ___",
+     "a": [
+      "totte"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ikimasu → ___",
+     "a": [
+      "itte"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "nomimasu → ___",
+     "a": [
+      "nonde"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète avec la forme négative + de kudasai.",
+   "items": [
+    {
+     "k": "f",
+     "p": "N’oubliez pas ! → ___ kudasai.",
+     "a": [
+      "wasurenaide"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Ne vous inquiétez pas. → Shinpai ___ kudasai.",
+     "a": [
+      "shinaide"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "N’entrez pas. → ___ kudasai.",
+     "a": [
+      "hairanaide"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Ne mangez pas. → ___ kudasai.",
+     "a": [
+      "tabenaide"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « にほんの おんせん » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Avant d’entrer, il faut lire le ___ .",
+     "a": [
+      "règlement|reglement"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "On ne met pas sa ___ dans l’eau.",
+     "a": [
+      "serviette"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il est interdit de ___ dans le bain.",
+     "a": [
+      "nager"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il est interdit de prendre des ___ .",
+     "a": [
+      "photos"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il faut boire beaucoup d’___ .",
+     "a": [
+      "eau"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Attendez un instant, s’il vous plaît.",
+     "a": [
+      "Chotto matte kudasai."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Écrivez votre nom ici, s’il vous plaît.",
+     "a": [
+      "Koko ni namae o kaite kudasai."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je peux nager ?",
+     "a": [
+      "Oyoide mo ii desu ka?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "J’attends un ami.",
+     "a": [
+      "Tomodachi o matte imasu."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Enchaîne les actions avec la forme en -te.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Okimasu + shawā o abimasu → ___ , shawā o abimashita.",
+     "a": [
+      "okite"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Bangohan o tabemasu + terebi o mimasu → bangohan o ___ , terebi o mimashita.",
+     "a": [
+      "tabete"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Densha ni norimasu + kaisha e ikimasu → densha ni ___ , kaisha e ikimashita.",
+     "a": [
+      "notte"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets les règles du onsen dans l’ordre.",
+   "order": [
+    "a. Karada o aratte kudasai.",
+    "b. Rūru o yonde kudasai.",
+    "c. Yukkuri yasunde kudasai.",
+    "d. Fuku o nuide kudasai."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d a c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris en japonais le règlement de ta maison ou de ton bureau (8 consignes au moins, avec -te kudasai, -naide kudasai, -te mo ii desu, -te wa ikemasen). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Koko de …"
+    }
+   ]
+  }
+ ]
+}

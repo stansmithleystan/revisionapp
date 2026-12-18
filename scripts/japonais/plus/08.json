@@ -1,0 +1,351 @@
+{
+ "n": 8,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Les compteurs qui changent de son</h3><table><tr><th></th><th>-hon (objets longs)</th><th>-hiki (animaux)</th><th>-satsu (livres)</th></tr><tr><td>1</td><td><em>ippon</em></td><td><em>ippiki</em></td><td><em>issatsu</em></td></tr><tr><td>3</td><td><em>sanbon</em></td><td><em>sanbiki</em></td><td><em>sansatsu</em></td></tr><tr><td>6</td><td><em>roppon</em></td><td><em>roppiki</em></td><td><em>rokusatsu</em></td></tr><tr><td>8</td><td><em>happon</em></td><td><em>happiki</em></td><td><em>hassatsu</em></td></tr><tr><td>10</td><td><em>juppon</em></td><td><em>juppiki</em></td><td><em>jussatsu</em></td></tr></table><h3>Où placer le nombre ?</h3><p>Le compteur se met <strong>après</strong> l’objet et sa particule, juste avant le verbe : <span lang=\"ja\" class=\"jp\">ビールを にほん ください。</span> <em>Bīru o nihon kudasai.</em> (Deux bières, s’il vous plaît.)</p><h3>Demander l’avis : どう おもいますか / どうですか</h3><ul><li><span lang=\"ja\" class=\"jp\">この ラーメン、どうですか。</span> <em>Kono rāmen, dō desu ka?</em> (Ce ramen, il est comment ?)</li><li><span lang=\"ja\" class=\"jp\">すこし しょっぱいと おもいます。</span> <em>Sukoshi shoppai to omoimasu.</em> (Je trouve qu’il est un peu salé.)</li><li><span lang=\"ja\" class=\"jp\">この みせの ほうが おいしいと おもいます。</span> <em>Kono mise no hō ga oishii to omoimasu.</em> (Je trouve ce restaurant-ci meilleur.)</li></ul><div class='box'><p><strong>« Le plus … de … » :</strong> <em>[groupe] de [X] ga ichiban …</em> : <em>Nihon ryōri de sushi ga ichiban suki desu.</em> (De la cuisine japonaise, c’est le sushi que je préfère.)</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Au restaurant</h3><ul><li><span lang=\"ja\" class=\"jp\">メニュー</span> <em>menyū</em> : menu, carte</li><li><span lang=\"ja\" class=\"jp\">ていしょく</span> <em>teishoku</em> : menu du jour (plateau complet)</li><li><span lang=\"ja\" class=\"jp\">おはし</span> <em>o-hashi</em> : baguettes</li><li><span lang=\"ja\" class=\"jp\">おしぼり</span> <em>oshibori</em> : serviette chaude</li><li><span lang=\"ja\" class=\"jp\">おかわり</span> <em>okawari</em> : resservir, une autre portion</li><li><span lang=\"ja\" class=\"jp\">もちかえり</span> <em>mochikaeri</em> : à emporter</li><li><span lang=\"ja\" class=\"jp\">ちゅうもん</span> <em>chūmon</em> : commande</li><li><span lang=\"ja\" class=\"jp\">よやく</span> <em>yoyaku</em> : réservation</li></ul><h3>Plats et goûts</h3><ul><li><span lang=\"ja\" class=\"jp\">ごはん</span> <em>gohan</em> : riz cuit ; repas</li><li><span lang=\"ja\" class=\"jp\">みそしる</span> <em>misoshiru</em> : soupe miso</li><li><span lang=\"ja\" class=\"jp\">ラーメン</span> <em>rāmen</em> : ramen</li><li><span lang=\"ja\" class=\"jp\">てんぷら</span> <em>tenpura</em> : tempura (beignets)</li><li><span lang=\"ja\" class=\"jp\">とりにく</span> <em>toriniku</em> : poulet</li><li><span lang=\"ja\" class=\"jp\">ぎゅうにく</span> <em>gyūniku</em> : bœuf</li><li><span lang=\"ja\" class=\"jp\">ぶたにく</span> <em>butaniku</em> : porc</li><li><span lang=\"ja\" class=\"jp\">しょっぱい</span> <em>shoppai</em> : salé</li><li><span lang=\"ja\" class=\"jp\">すっぱい</span> <em>suppai</em> : acide</li><li><span lang=\"ja\" class=\"jp\">にがい</span> <em>nigai</em> : amer</li></ul><h3>Compteurs en plus</h3><ul><li><span lang=\"ja\" class=\"jp\">〜にん / 〜めい</span> <em>...-nin / ...-mei</em> : personnes (-mei : poli)</li><li><span lang=\"ja\" class=\"jp\">〜さつ</span> <em>...-satsu</em> : livres, cahiers</li><li><span lang=\"ja\" class=\"jp\">〜だい</span> <em>...-dai</em> : machines, véhicules</li><li><span lang=\"ja\" class=\"jp\">〜ひき</span> <em>...-hiki</em> : petits animaux</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Au restaurant de ramen</h3><p><em>ninki</em> : populaire, popularité</p><div class='box model'><p class=\"ml\"><strong>Ten-in :</strong> <span lang=\"ja\" class=\"jp\">いらっしゃいませ。なんめいさまですか。</span><br><em>Irasshaimase. Nan-mei-sama desu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">ふたりです。</span><br><em>Futari desu.</em></p><p class=\"ml\"><strong>Ten-in :</strong> <span lang=\"ja\" class=\"jp\">こちらへ どうぞ。メニューです。</span><br><em>Kochira e dōzo. Menyū desu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">おすすめは なんですか。</span><br><em>O-susume wa nan desu ka?</em></p><p class=\"ml\"><strong>Ten-in :</strong> <span lang=\"ja\" class=\"jp\">みそラーメンが いちばん にんきです。</span><br><em>Miso rāmen ga ichiban ninki desu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">じゃあ、みそラーメンを ふたつと ビールを いっぽん おねがいします。</span><br><em>Jā, miso rāmen o futatsu to bīru o ippon onegai shimasu.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">わたしは ぎょうざも たべたいです。</span><br><em>Watashi wa gyōza mo tabetai desu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">ぎょうざも ひとつ おねがいします。</span><br><em>Gyōza mo hitotsu onegai shimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Ten-in : Bienvenue. Combien de personnes ?<br>Stan : Deux.<br>Ten-in : Par ici, je vous prie. Voici le menu.<br>Stan : Que nous conseillez-vous ?<br>Ten-in : Le ramen au miso est le plus populaire.<br>Stan : Alors deux ramen au miso et une bière, s’il vous plaît.<br>Yui : Moi, je veux aussi des gyoza.<br>Stan : Une portion de gyoza aussi, s’il vous plaît.</p></details><h3>À la boutique de vêtements</h3><p><em>niaimasu</em> : aller bien (à quelqu’un)</p><div class='box model'><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">この シャツと あの シャツと、どちらが いいと おもいますか。</span><br><em>Kono shatsu to ano shatsu to, dochira ga ii to omoimasu ka?</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">あおい ほうが いいと おもいます。</span><br><em>Aoi hō ga ii to omoimasu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">でも、あおい ほうが たかいですね。</span><br><em>Demo, aoi hō ga takai desu ne.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">ちょっと たかいですが、いちばん にあいますよ。</span><br><em>Chotto takai desu ga, ichiban niaimasu yo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Cette chemise-ci ou celle-là, laquelle tu trouves la mieux ?<br>Yui : Je trouve que la bleue est mieux.<br>Stan : Mais la bleue est plus chère.<br>Yui : Elle est un peu chère, mais c’est celle qui te va le mieux.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>ラーメンの はなし (À propos des ramen)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">にほんには ラーメンの みせが たくさん あります。</span><br><em>Nihon ni wa rāmen no mise ga takusan arimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">しょうゆ、みそ、しお、とんこつの よっつが ゆうめいです。</span><br><em>Shōyu, miso, shio, tonkotsu no yottsu ga yūmei desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">わたしは とんこつが いちばん すきです。</span><br><em>Watashi wa tonkotsu ga ichiban suki desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">とうきょうの ラーメンより ふくおかの ラーメンの ほうが すきです。</span><br><em>Tōkyō no rāmen yori Fukuoka no rāmen no hō ga suki desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ラーメンは はっぴゃくえんから せんごひゃくえんぐらいです。</span><br><em>Rāmen wa happyaku en kara sen-gohyaku en gurai desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">にほんでは ラーメンを たべる とき、おとを たてても いいです。</span><br><em>Nihon de wa rāmen o taberu toki, oto o tatete mo ii desu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Au Japon, il y a beaucoup de restaurants de ramen. Quatre sont célèbres : sauce soja, miso, sel et tonkotsu (bouillon de porc). Moi, c’est le tonkotsu que je préfère. Je préfère les ramen de Fukuoka à ceux de Tokyo. Un ramen coûte entre 800 et 1 500 yens environ. Au Japon, quand on mange des ramen, on a le droit de faire du bruit.</p></details><p><em>gurai</em> : environ · <em>oto o tatemasu</em> : faire du bruit · <em>… toki</em> : quand (semaine 12)</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : les bonnes manières à table",
+   "html": "<ul><li>On dit <em>itadakimasu</em> avant de manger et <em>gochisōsama deshita</em> après, même au restaurant en partant.</li><li>Ne plante jamais tes baguettes debout dans le riz et ne passe pas de nourriture de baguettes à baguettes : ces gestes rappellent les rites funéraires.</li><li><strong>Aspirer bruyamment</strong> les nouilles est normal ; cela refroidit les nouilles et montre qu’on apprécie.</li><li>Beaucoup de restaurants affichent des <strong>plats en plastique</strong> (<em>sanpuru</em>) en vitrine, ou font commander à un <strong>distributeur de tickets</strong> à l’entrée.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "メニュー (menyū)",
+   "menu, carte"
+  ],
+  [
+   "ていしょく (teishoku)",
+   "menu du jour (plateau complet)"
+  ],
+  [
+   "おはし (o-hashi)",
+   "baguettes"
+  ],
+  [
+   "おしぼり (oshibori)",
+   "serviette chaude"
+  ],
+  [
+   "おかわり (okawari)",
+   "resservir, une autre portion"
+  ],
+  [
+   "もちかえり (mochikaeri)",
+   "à emporter"
+  ],
+  [
+   "ちゅうもん (chūmon)",
+   "commande"
+  ],
+  [
+   "よやく (yoyaku)",
+   "réservation"
+  ],
+  [
+   "ごはん (gohan)",
+   "riz cuit ; repas"
+  ],
+  [
+   "みそしる (misoshiru)",
+   "soupe miso"
+  ],
+  [
+   "ラーメン (rāmen)",
+   "ramen"
+  ],
+  [
+   "てんぷら (tenpura)",
+   "tempura (beignets)"
+  ],
+  [
+   "とりにく (toriniku)",
+   "poulet"
+  ],
+  [
+   "ぎゅうにく (gyūniku)",
+   "bœuf"
+  ],
+  [
+   "ぶたにく (butaniku)",
+   "porc"
+  ],
+  [
+   "しょっぱい (shoppai)",
+   "salé"
+  ],
+  [
+   "すっぱい (suppai)",
+   "acide"
+  ],
+  [
+   "にがい (nigai)",
+   "amer"
+  ],
+  [
+   "〜にん / 〜めい (...-nin / ...-mei)",
+   "personnes (-mei : poli)"
+  ],
+  [
+   "〜さつ (...-satsu)",
+   "livres, cahiers"
+  ],
+  [
+   "〜だい (...-dai)",
+   "machines, véhicules"
+  ],
+  [
+   "〜ひき (...-hiki)",
+   "petits animaux"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Écris le compteur correct.",
+   "items": [
+    {
+     "k": "f",
+     "p": "1 crayon → enpitsu ___",
+     "a": [
+      "ippon"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "3 bouteilles → ___",
+     "a": [
+      "sanbon"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "6 chats → neko ga ___",
+     "a": [
+      "roppiki"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "2 livres → hon ga ___",
+     "a": [
+      "nisatsu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "3 personnes → ___",
+     "a": [
+      "sannin|san-nin|sanmei|san-mei"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "2 voitures → kuruma ga ___",
+     "a": [
+      "nidai"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète avec yori, hō, ichiban ou dochira.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Tōkyō ___ Fukuoka no hō ga suki desu.",
+     "a": [
+      "yori"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Aoi ___ ga ii to omoimasu.",
+     "a": [
+      "hō|ho|hou"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Nihon ryōri de sushi ga ___ suki desu.",
+     "a": [
+      "ichiban"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Kōhī to kōcha to, ___ ga suki desu ka?",
+     "a": [
+      "dochira"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « ラーメンの はなし » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Il y a ___ sortes de ramen célèbres. (en chiffres)",
+     "a": [
+      "4|quatre"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Celle que l’auteur préfère : ___ .",
+     "a": [
+      "tonkotsu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il préfère les ramen de ___ .",
+     "a": [
+      "Fukuoka"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Un ramen coûte au maximum ___ yens environ.",
+     "a": [
+      "1500|1 500"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "On a le droit de faire du ___ .",
+     "a": [
+      "bruit"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris le goût en rōmaji.",
+   "items": [
+    {
+     "k": "f",
+     "p": "salé = ___",
+     "a": [
+      "shoppai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "acide = ___",
+     "a": [
+      "suppai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "amer = ___",
+     "a": [
+      "nigai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "sucré = ___",
+     "a": [
+      "amai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "épicé = ___",
+     "a": [
+      "karai"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Deux bières, s’il vous plaît.",
+     "a": [
+      "Bīru o nihon kudasai.",
+      "Bīru o nihon onegai shimasu.",
+      "Bīru nihon kudasai.",
+      "Bīru nihon onegai shimasu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "C’est à emporter.",
+     "a": [
+      "Mochikaeri desu.",
+      "Mochikaeri de.",
+      "Mochikaeri de onegai shimasu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je trouve que c’est un peu salé.",
+     "a": [
+      "Sukoshi shoppai to omoimasu.",
+      "Chotto shoppai to omoimasu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je voudrais réserver.",
+     "a": [
+      "Yoyaku o onegai shimasu.",
+      "Yoyaku shitai desu."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets la commande dans l’ordre.",
+   "order": [
+    "a. Futari desu.",
+    "b. O-susume wa nan desu ka?",
+    "c. Irasshaimase. Nan-mei-sama desu ka?",
+    "d. Miso rāmen ga ichiban ninki desu.",
+    "e. Jā, miso rāmen o futatsu onegai shimasu."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "c a b d e"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris un dialogue au restaurant en japonais (10 répliques au moins : nombre de personnes, conseil, commande avec compteurs, avis, addition). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Irasshaimase. …"
+    }
+   ]
+  }
+ ]
+}

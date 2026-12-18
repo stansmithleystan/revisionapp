@@ -1,0 +1,295 @@
+{
+ "n": 10,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Unless, as long as, provided that</h3><ul><li><em>Unless you pay by Friday, we’ll add a late fee.</em> (Si vous ne payez pas d’ici vendredi, nous ajouterons des pénalités. (unless = if not))</li><li><em>We can offer a payment plan as long as you pay the first instalment.</em> (Nous pouvons proposer un échéancier à condition que vous payiez la première échéance.)</li><li><em>Provided that the invoice is correct, we’ll pay it.</em> (À condition que la facture soit correcte, nous la paierons.)</li></ul><h3>Les questions indirectes (plus polies)</h3><p>Après <em>Could you tell me…? / Do you know…? / I was wondering…</em>, l’ordre redevient affirmatif et <em>do/did</em> disparaît :</p><ul><li><em>When will the payment arrive? → Could you tell me when the payment will arrive?</em> (Pourriez-vous me dire quand le paiement arrivera ?)</li><li><em>Did you receive our invoice? → I was wondering if you received our invoice.</em> (Je me demandais si vous aviez reçu notre facture.)</li></ul><div class='box'><p><strong>Registre :</strong> à l’écrit professionnel, évite les contractions dans les e-mails formels (<em>I am writing</em>, <em>we would</em>), mais garde-les à l’oral.</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>E-mails professionnels</h3><ul><li><em>Dear Mr / Ms…</em> : Monsieur / Madame…</li><li><em>I’m writing to…</em> : Je vous écris pour…</li><li><em>Please find attached…</em> : Veuillez trouver ci-joint…</li><li><em>Further to our conversation, …</em> : Suite à notre conversation, …</li><li><em>I look forward to hearing from you.</em> : Dans l’attente de votre réponse.</li><li><em>Kind regards / Best regards</em> : Cordialement</li><li><em>to follow up on</em> : faire le suivi de, relancer</li><li><em>as soon as possible (ASAP)</em> : dès que possible</li></ul><h3>Gérer un client mécontent</h3><ul><li><em>I completely understand your frustration.</em> : Je comprends tout à fait votre agacement.</li><li><em>I apologise for the inconvenience.</em> : Je vous prie de nous excuser pour la gêne occasionnée.</li><li><em>Let me look into it.</em> : Laissez-moi vérifier.</li><li><em>I’ll get back to you by…</em> : Je reviens vers vous d’ici…</li><li><em>to escalate a complaint</em> : faire remonter une réclamation</li><li><em>a goodwill gesture</em> : un geste commercial</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>An unhappy customer</h3><div class='box model'><p><strong>Customer :</strong> <em>I’ve been waiting for my refund for three weeks. This is unacceptable!</em></p><p><strong>Stan :</strong> <em>I completely understand your frustration, and I apologise for the inconvenience. Could you give me your reference number?</em></p><p><strong>Customer :</strong> <em>It’s R-4-5-7-2.</em></p><p><strong>Stan :</strong> <em>Thank you. Let me look into it… I can see the refund was approved, but it hasn’t been sent yet.</em></p><p><strong>Customer :</strong> <em>So when will I get it?</em></p><p><strong>Stan :</strong> <em>I’ll escalate it to my manager today. You should receive it within 48 hours. If you don’t, please call me directly.</em></p><p><strong>Customer :</strong> <em>OK. Thank you for your help.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Customer : J’attends mon remboursement depuis trois semaines. C’est inacceptable !<br>Stan : Je comprends tout à fait votre agacement, et je vous prie de nous excuser. Pourriez-vous me donner votre numéro de référence ?<br>Customer : C’est R-4-5-7-2.<br>Stan : Merci. Laissez-moi vérifier… Je vois que le remboursement a été validé, mais il n’a pas encore été envoyé.<br>Customer : Alors quand vais-je le recevoir ?<br>Stan : Je fais remonter le dossier à mon responsable aujourd’hui. Vous devriez le recevoir sous 48 heures. Sinon, appelez-moi directement.<br>Customer : D’accord. Merci pour votre aide.</p></details><h3>Chasing a payment</h3><p><em>cash flow</em> : trésorerie</p><div class='box model'><p><strong>Stan :</strong> <em>Good morning, I’m calling about invoice number 2031, which was due on the fifteenth.</em></p><p><strong>Client :</strong> <em>Ah yes, I’m sorry. We’ve had some cash-flow problems this month.</em></p><p><strong>Stan :</strong> <em>I understand. Would a payment plan help?</em></p><p><strong>Client :</strong> <em>That would be great. Could we pay in three instalments?</em></p><p><strong>Stan :</strong> <em>Yes, as long as the first payment is made by Friday. I’ll send you a confirmation by email.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonjour, j’appelle au sujet de la facture n° 2031, qui était due le 15.<br>Client : Ah oui, désolé. Nous avons eu des problèmes de trésorerie ce mois-ci.<br>Stan : Je comprends. Un échéancier vous aiderait-il ?<br>Client : Ce serait parfait. Pourrions-nous payer en trois fois ?<br>Stan : Oui, à condition que le premier versement soit fait d’ici vendredi. Je vous envoie une confirmation par e-mail.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Payment reminder</strong></p><p><em>Dear Mr Hughes, I am writing to follow up on invoice no. 2031 for £4,200, which was due on 15 March. According to our records, this amount has not been paid yet. If you have already made the payment, please disregard this email. Otherwise, we would appreciate it if you could settle the invoice by 31 March. Unless we receive payment by then, a late fee of 2% will be added. Please find attached a copy of the invoice. If you have any questions, do not hesitate to contact me. Kind regards, Stan Dubois, Accounts Department.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Monsieur Hughes, je vous écris au sujet de la facture n° 2031 d’un montant de 4 200 £, échue le 15 mars. D’après nos registres, ce montant n’a pas encore été payé. Si vous avez déjà effectué le paiement, merci de ne pas tenir compte de cet e-mail. Dans le cas contraire, nous vous serions reconnaissants de régler la facture d’ici le 31 mars. Si nous ne recevons pas le paiement d’ici là, une pénalité de retard de 2 % sera appliquée. Veuillez trouver ci-joint une copie de la facture. Pour toute question, n’hésitez pas à me contacter. Cordialement, Stan Dubois, service comptabilité.</p></details><p><em>to disregard</em> : ne pas tenir compte de · <em>otherwise</em> : sinon</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : le service client anglophone",
+   "html": "<ul><li>Au téléphone, on se présente tout de suite : <em>Hello, this is Stan from ABC.</em></li><li>On utilise beaucoup de <strong>formules d’adoucissement</strong> : <em>I’m afraid…, Would you mind…?, I was wondering if…</em> Un « non » trop direct paraît impoli.</li><li>Dans un e-mail, <em>Dear + nom de famille</em> est formel ; <em>Hi + prénom</em> est courant entre collègues, même avec un client régulier.</li><li>Les dates s’écrivent différemment : <em>03/04</em> = 3 avril au Royaume-Uni, mais <strong>4 mars</strong> aux États-Unis. Écris le mois en lettres pour éviter l’erreur.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "Dear Mr / Ms…",
+   "Monsieur / Madame…"
+  ],
+  [
+   "I’m writing to…",
+   "Je vous écris pour…"
+  ],
+  [
+   "Please find attached…",
+   "Veuillez trouver ci-joint…"
+  ],
+  [
+   "Further to our conversation, …",
+   "Suite à notre conversation, …"
+  ],
+  [
+   "I look forward to hearing from you.",
+   "Dans l’attente de votre réponse."
+  ],
+  [
+   "Kind regards / Best regards",
+   "Cordialement"
+  ],
+  [
+   "to follow up on",
+   "faire le suivi de, relancer"
+  ],
+  [
+   "as soon as possible (ASAP)",
+   "dès que possible"
+  ],
+  [
+   "I completely understand your frustration.",
+   "Je comprends tout à fait votre agacement."
+  ],
+  [
+   "I apologise for the inconvenience.",
+   "Je vous prie de nous excuser pour la gêne occasionnée."
+  ],
+  [
+   "Let me look into it.",
+   "Laissez-moi vérifier."
+  ],
+  [
+   "I’ll get back to you by…",
+   "Je reviens vers vous d’ici…"
+  ],
+  [
+   "to escalate a complaint",
+   "faire remonter une réclamation"
+  ],
+  [
+   "a goodwill gesture",
+   "un geste commercial"
+  ],
+  [
+   "unless",
+   "à moins que, si … ne … pas"
+  ],
+  [
+   "as long as",
+   "à condition que"
+  ],
+  [
+   "I was wondering if…",
+   "Je me demandais si…"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Reading “Payment reminder”: complete.",
+   "items": [
+    {
+     "k": "f",
+     "p": "The invoice number is ___ .",
+     "a": [
+      "2031"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The amount is £___ .",
+     "a": [
+      "4200|4,200|4 200"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "It was due on 15 ___ .",
+     "a": [
+      "March"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The new deadline is ___ March.",
+     "a": [
+      "31"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The late fee is ___ %.",
+     "a": [
+      "2|two"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "If, unless or as long as?",
+   "items": [
+    {
+     "k": "f",
+     "p": "___ you pay by Friday, we’ll add a fee. (si … ne … pas)",
+     "a": [
+      "Unless"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "We’ll accept ___ the first payment arrives on time. (à condition que)",
+     "a": [
+      "as long as|provided that"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "___ you have any questions, call me.",
+     "a": [
+      "If"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Make the question indirect.",
+   "items": [
+    {
+     "k": "f",
+     "p": "When will it arrive? → Could you tell me when it ___ ?",
+     "a": [
+      "will arrive"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Did you get my email? → I was wondering ___ you got my email.",
+     "a": [
+      "if|whether"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Where is the office? → Do you know where the office ___ ?",
+     "a": [
+      "is"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Translate into English.",
+   "items": [
+    {
+     "k": "s",
+     "p": "Veuillez trouver ci-joint la facture.",
+     "a": [
+      "Please find attached the invoice.",
+      "Please find the invoice attached."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je reviens vers vous d’ici vendredi.",
+     "a": [
+      "I’ll get back to you by Friday.",
+      "I will get back to you by Friday."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je vous prie de nous excuser pour la gêne occasionnée.",
+     "a": [
+      "I apologise for the inconvenience.",
+      "I apologize for the inconvenience.",
+      "We apologise for the inconvenience.",
+      "We apologize for the inconvenience."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Laissez-moi vérifier.",
+     "a": [
+      "Let me look into it.",
+      "Let me check."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complete the email phrases.",
+   "items": [
+    {
+     "k": "f",
+     "p": "I am ___ to follow up on our invoice.",
+     "a": [
+      "writing"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "I look forward to ___ from you.",
+     "a": [
+      "hearing"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Kind ___ ,",
+     "a": [
+      "regards"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Further ___ our conversation, …",
+     "a": [
+      "to"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Put the email in order.",
+   "order": [
+    "a. Please find attached a copy of the invoice.",
+    "b. Dear Mr Hughes,",
+    "c. Kind regards, Stan Dubois",
+    "d. I am writing to follow up on invoice no. 2031.",
+    "e. I look forward to hearing from you."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d a e c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Write a polite reply in English to an angry customer whose delivery is late (8 sentences at least: apologise, explain, propose a solution, a goodwill gesture, closing). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Dear …, Thank you for your email. …"
+    }
+   ]
+  }
+ ]
+}

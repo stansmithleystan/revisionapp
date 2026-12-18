@@ -1,0 +1,310 @@
+{
+  "n": 4,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>Les verbes comme gustar</h3><p>Ils se construisent tous pareil : <strong>(a mí) me + verbe + chose aimée</strong>.</p><ul><li><em>Me encanta el jamón.</em> (J’adore le jambon.)</li><li><em>Me interesan los museos.</em> (Les musées m’intéressent.)</li><li><em>Me duele la cabeza.</em> (J’ai mal à la tête.)</li><li><em>Me queda grande.</em> (C’est trop grand pour moi.)</li><li><em>Nos apetece una caña.</em> (On a envie d’une bière.)</li><li><em>Me molesta el ruido.</em> (Le bruit me dérange.)</li></ul><h3>A mí también / a mí tampoco</h3><p>Pour réagir : <em>Me gusta el fútbol. — A mí también.</em> (Moi aussi.) · <em>No me gusta el café. — A mí tampoco.</em> (Moi non plus.) · <em>— A mí sí / A mí no.</em> (Moi si / Moi non.)</p><div class='box'><p><strong>Commander au bar :</strong> les Espagnols disent très directement <em>Ponme una caña</em> ou <em>¿Me pones un café?</em> : ce n’est pas impoli. Ajouter <em>por favor</em> reste apprécié.</p></div>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>En el bar de tapas</h3><ul><li><em>una caña</em> : un demi (bière pression)</li><li><em>un tinto de verano</em> : vin rouge avec limonade</li><li><em>una ración</em> : une portion</li><li><em>una tapa / un pincho</em> : une tapa</li><li><em>las patatas bravas</em> : pommes de terre sauce piquante</li><li><em>la tortilla (de patatas)</em> : omelette aux pommes de terre</li><li><em>¿Me pones…?</em> : Tu me sers… ?</li><li><em>¿Qué te debo?</em> : Je te dois combien ?</li></ul><h3>Comprar ropa</h3><ul><li><em>¿Puedo probármelo?</em> : Je peux l’essayer ?</li><li><em>el probador</em> : la cabine d’essayage</li><li><em>la talla</em> : la taille (vêtement)</li><li><em>el número</em> : la pointure</li><li><em>me queda grande / pequeño</em> : c’est trop grand / petit pour moi</li><li><em>las rebajas</em> : les soldes</li><li><em>en efectivo / con tarjeta</em> : en liquide / par carte</li></ul>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>En el bar</h3><div class='box model'><p><strong>Camarero :</strong> <em>¡Buenas! ¿Qué os pongo?</em></p><p><strong>Stan :</strong> <em>Para mí, una caña. ¿Y tú, Lucía?</em></p><p><strong>Lucía :</strong> <em>Un tinto de verano, por favor. ¿Tenéis tortilla?</em></p><p><strong>Camarero :</strong> <em>Sí, y también croquetas caseras. Están riquísimas.</em></p><p><strong>Stan :</strong> <em>Pues una ración de croquetas y una de patatas bravas.</em></p><p><strong>Lucía :</strong> <em>A mí no me gusta mucho el picante…</em></p><p><strong>Stan :</strong> <em>A mí tampoco, pero las bravas de aquí son famosas.</em></p><p><strong>Stan :</strong> <em>¿Qué te debo?</em></p><p><strong>Camarero :</strong> <em>Son catorce con cincuenta.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Camarero : Bonjour ! Qu’est-ce que je vous sers ?<br>Stan : Pour moi, un demi. Et toi, Lucía ?<br>Lucía : Un tinto de verano, s’il te plaît. Vous avez de la tortilla ?<br>Camarero : Oui, et aussi des croquettes maison. Elles sont délicieuses.<br>Stan : Alors une portion de croquettes et une de patatas bravas.<br>Lucía : Moi, je n’aime pas trop le piquant…<br>Stan : Moi non plus, mais les bravas d’ici sont célèbres.<br>Stan : Je te dois combien ?<br>Camarero : Ça fait 14,50.</p></details><h3>En la tienda de ropa</h3><div class='box model'><p><strong>Dependienta :</strong> <em>Hola, ¿te puedo ayudar?</em></p><p><strong>Stan :</strong> <em>Sí, busco una camisa azul, talla M.</em></p><p><strong>Dependienta :</strong> <em>Mira, esta está de rebajas.</em></p><p><strong>Stan :</strong> <em>¿Puedo probármela?</em></p><p><strong>Dependienta :</strong> <em>Claro, el probador está al fondo.</em></p><p><strong>Stan :</strong> <em>Me queda un poco grande. ¿Tienes una S?</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Dependienta : Bonjour, je peux t’aider ?<br>Stan : Oui, je cherche une chemise bleue, taille M.<br>Dependienta : Regarde, celle-ci est en soldes.<br>Stan : Je peux l’essayer ?<br>Dependienta : Bien sûr, la cabine est au fond.<br>Stan : Elle est un peu grande pour moi. Tu as un S ?</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Ir de tapas en Madrid</strong></p><p><em>En Madrid, “ir de tapas” es una costumbre muy popular, sobre todo los fines de semana. La idea es ir de bar en bar con amigos y tomar algo en cada uno. En algunos bares, cuando pides una bebida, te ponen una tapa gratis: aceitunas, patatas fritas o un trozo de tortilla. Las zonas más famosas son La Latina y el barrio de las Letras. Los domingos por la mañana, después del Rastro, el mercadillo más famoso de la ciudad, los bares de La Latina se llenan de gente. Un consejo: no pidas demasiada comida en el primer bar. ¡La noche es larga!</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>À Madrid, « aller manger des tapas » est une coutume très populaire, surtout le week-end. L’idée est d’aller de bar en bar entre amis et de prendre quelque chose dans chacun. Dans certains bars, quand tu commandes une boisson, on te sert une tapa gratuite : des olives, des chips ou un morceau de tortilla. Les quartiers les plus célèbres sont La Latina et le quartier des Lettres. Le dimanche matin, après le Rastro, le marché aux puces le plus célèbre de la ville, les bars de La Latina se remplissent de monde. Un conseil : ne commande pas trop à manger dans le premier bar. La soirée est longue !</p></details><p><em>las aceitunas</em> : les olives · <em>el mercadillo</em> : le marché (aux puces)</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : el bar, centro de la vida social",
+      "html": "<ul><li>L’Espagne compte l’un des plus grands nombres de bars par habitant d’Europe : c’est le salon collectif du quartier.</li><li>On paie souvent <strong>à la fin</strong>, au comptoir, et entre amis on invite à tour de rôle (<em>hoy invito yo</em>) plutôt que de partager l’addition.</li><li>Le <strong>pourboire</strong> est modeste : on laisse la petite monnaie, ou 5 à 10 % au restaurant.</li><li>Les tailles de vêtements espagnoles sont proches des tailles françaises, mais les pointures aussi (<em>el 42</em>).</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "una caña",
+      "un demi (bière pression)"
+    ],
+    [
+      "un tinto de verano",
+      "vin rouge avec limonade"
+    ],
+    [
+      "una ración",
+      "une portion"
+    ],
+    [
+      "una tapa / un pincho",
+      "une tapa"
+    ],
+    [
+      "las patatas bravas",
+      "pommes de terre sauce piquante"
+    ],
+    [
+      "la tortilla (de patatas)",
+      "omelette aux pommes de terre"
+    ],
+    [
+      "¿Me pones…?",
+      "Tu me sers… ?"
+    ],
+    [
+      "¿Qué te debo?",
+      "Je te dois combien ?"
+    ],
+    [
+      "¿Puedo probármelo?",
+      "Je peux l’essayer ?"
+    ],
+    [
+      "el probador",
+      "la cabine d’essayage"
+    ],
+    [
+      "el número",
+      "la pointure"
+    ],
+    [
+      "me queda grande / pequeño",
+      "c’est trop grand / petit pour moi"
+    ],
+    [
+      "en efectivo / con tarjeta",
+      "en liquide / par carte"
+    ],
+    [
+      "A mí también / A mí tampoco",
+      "Moi aussi / Moi non plus"
+    ],
+    [
+      "Me apetece…",
+      "J’ai envie de…"
+    ],
+    [
+      "Me molesta…",
+      "… me dérange"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Lectura « Ir de tapas en Madrid » : complète.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Ir de tapas es ir de bar en ___ .",
+          "a": [
+            "bar"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "En algunos bares la tapa es ___ .",
+          "a": [
+            "gratis|gratuita"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Una zona famosa: La ___ .",
+          "a": [
+            "Latina"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "El Rastro es un ___ .",
+          "a": [
+            "mercadillo|marché"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Los bares de La Latina se llenan los ___ por la mañana.",
+          "a": [
+            "domingos|domingo"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Complète avec me, te, le, nos, os, les + verbe (gustar, encantar, doler…).",
+      "items": [
+        {
+          "k": "f",
+          "p": "A mí ___ encanta el jamón.",
+          "a": [
+            "me"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "¿A ti ___ gustan las aceitunas?",
+          "a": [
+            "te"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "A mi padre ___ duele la espalda.",
+          "a": [
+            "le"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "A nosotros ___ apetece una caña.",
+          "a": [
+            "nos"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "A ellos ___ molesta el ruido.",
+          "a": [
+            "les"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Gusta ou gustan ?",
+      "items": [
+        {
+          "k": "f",
+          "p": "Me ___ las patatas bravas.",
+          "a": [
+            "gustan"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Me ___ el picante.",
+          "a": [
+            "gusta"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Nos ___ ir de tapas.",
+          "a": [
+            "gusta"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "¿Te ___ estos zapatos?",
+          "a": [
+            "gustan"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Réagis : a mí también, a mí tampoco, a mí sí ou a mí no.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Me gusta el fútbol. — (moi aussi) ___ .",
+          "a": [
+            "a mí también"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "No me gusta el café. — (moi non plus) ___ .",
+          "a": [
+            "a mí tampoco"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "No me gusta bailar. — (moi si) ___ .",
+          "a": [
+            "a mí sí"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Me encanta madrugar. — (moi non) ___ .",
+          "a": [
+            "a mí no"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en espagnol.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Je peux l’essayer ? (la chemise)",
+          "a": [
+            "¿Puedo probármela?",
+            "¿Me la puedo probar?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "C’est trop grand pour moi.",
+          "a": [
+            "Me queda grande.",
+            "Me queda muy grande.",
+            "Me está grande."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je te dois combien ?",
+          "a": [
+            "¿Qué te debo?",
+            "¿Cuánto te debo?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Tu me sers un café ?",
+          "a": [
+            "¿Me pones un café?"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Remets la commande dans l’ordre.",
+      "order": [
+        "a. Para mí, una caña.",
+        "b. ¡Buenas! ¿Qué os pongo?",
+        "c. Son catorce con cincuenta.",
+        "d. ¿Qué te debo?",
+        "e. Y una ración de croquetas."
+      ],
+      "items": [
+        {
+          "k": "o",
+          "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+          "a": [
+            "b a e d c"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris un dialogue en espagnol au bar ou dans un magasin (10 répliques au moins, avec gustar, encantar, quedar et a mí también / tampoco). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "¡Buenas! ¿Qué os pongo? …"
+        }
+      ]
+    }
+  ]
+}

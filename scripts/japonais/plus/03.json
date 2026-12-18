@@ -1,0 +1,346 @@
+{
+ "n": 3,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Les minutes : ふん ou ぷん</h3><ul><li><span lang=\"ja\" class=\"jp\">いっぷん</span> <em>ippun</em> (1 min)</li><li><span lang=\"ja\" class=\"jp\">にふん</span> <em>nifun</em> (2 min)</li><li><span lang=\"ja\" class=\"jp\">さんぷん</span> <em>sanpun</em> (3 min)</li><li><span lang=\"ja\" class=\"jp\">よんぷん</span> <em>yonpun</em> (4 min)</li><li><span lang=\"ja\" class=\"jp\">ごふん</span> <em>gofun</em> (5 min)</li><li><span lang=\"ja\" class=\"jp\">ろっぷん</span> <em>roppun</em> (6 min)</li><li><span lang=\"ja\" class=\"jp\">じゅっぷん</span> <em>juppun</em> (10 min)</li><li><span lang=\"ja\" class=\"jp\">にじゅうごふん</span> <em>nijūgofun</em> (25 min)</li></ul><p>Exemple : <span lang=\"ja\" class=\"jp\">しちじ じゅうごふんに おきます。</span> <em>Shichi-ji jūgofun ni okimasu.</em> (Je me lève à 7 h 15.)</p><h3>ごろ : « vers »</h3><p><em>Goro</em> se place après l’heure et remplace souvent <em>ni</em> : <span lang=\"ja\" class=\"jp\">じゅうにじごろ ねます。</span> <em>Jūni-ji goro nemasu.</em> (Je me couche vers minuit.)</p><h3>Quand ne pas mettre に</h3><p>Les mots de temps « relatifs » se passent de <em>ni</em> : <em>mainichi, asa, kesa, konban, ashita, kinō, shūmatsu</em>. On dit <em>asa okimasu</em> mais <em>shichi-ji ni okimasu</em>. Avec les jours de la semaine, <em>ni</em> est facultatif.</p><h3>Deux actions dans l’ordre : 〜てから (aperçu)</h3><p>Sans la forme en -te (semaine 6), relie simplement par <em>sorekara</em> : <span lang=\"ja\" class=\"jp\">あさごはんを たべます。それから、でかけます。</span> <em>Asagohan o tabemasu. Sorekara, dekakemasu.</em></p>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Gestes du quotidien</h3><ul><li><span lang=\"ja\" class=\"jp\">シャワーを あびます</span> <em>shawā o abimasu</em> : prendre une douche</li><li><span lang=\"ja\" class=\"jp\">はを みがきます</span> <em>ha o migakimasu</em> : se brosser les dents</li><li><span lang=\"ja\" class=\"jp\">かおを あらいます</span> <em>kao o araimasu</em> : se laver le visage</li><li><span lang=\"ja\" class=\"jp\">きがえます</span> <em>kigaemasu</em> : se changer</li><li><span lang=\"ja\" class=\"jp\">でかけます</span> <em>dekakemasu</em> : sortir (de chez soi)</li><li><span lang=\"ja\" class=\"jp\">りょうりを します</span> <em>ryōri o shimasu</em> : faire la cuisine</li><li><span lang=\"ja\" class=\"jp\">せんたくを します</span> <em>sentaku o shimasu</em> : faire la lessive</li><li><span lang=\"ja\" class=\"jp\">うんどうします</span> <em>undō shimasu</em> : faire du sport</li></ul><h3>Moments de la journée</h3><ul><li><span lang=\"ja\" class=\"jp\">あさ</span> <em>asa</em> : le matin</li><li><span lang=\"ja\" class=\"jp\">ひる</span> <em>hiru</em> : midi, la journée</li><li><span lang=\"ja\" class=\"jp\">よる</span> <em>yoru</em> : le soir, la nuit</li><li><span lang=\"ja\" class=\"jp\">けさ</span> <em>kesa</em> : ce matin</li><li><span lang=\"ja\" class=\"jp\">こんばん</span> <em>konban</em> : ce soir</li><li><span lang=\"ja\" class=\"jp\">〜ごろ</span> <em>... goro</em> : vers (+ heure)</li><li><span lang=\"ja\" class=\"jp\">〜ふん / ぷん</span> <em>... fun / pun</em> : minutes</li><li><span lang=\"ja\" class=\"jp\">いつも</span> <em>itsumo</em> : toujours, d’habitude</li></ul><h3>Les jours qui manquent</h3><ul><li><span lang=\"ja\" class=\"jp\">かようび</span> <em>kayōbi</em> : mardi</li><li><span lang=\"ja\" class=\"jp\">すいようび</span> <em>suiyōbi</em> : mercredi</li><li><span lang=\"ja\" class=\"jp\">もくようび</span> <em>mokuyōbi</em> : jeudi</li><li><span lang=\"ja\" class=\"jp\">どようび</span> <em>doyōbi</em> : samedi</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Une journée chargée</h3><div class='box model'><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">スタンさんは まいあさ なんじに おきますか。</span><br><em>Sutan-san wa maiasa nan-ji ni okimasu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">ろくじはんに おきます。ユイさんは？</span><br><em>Roku-ji han ni okimasu. Yui-san wa?</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">わたしは しちじごろです。かいしゃは なんじからですか。</span><br><em>Watashi wa shichi-ji goro desu. Kaisha wa nan-ji kara desu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">くじから ろくじまでです。</span><br><em>Ku-ji kara roku-ji made desu.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">ひるごはんは どこで たべますか。</span><br><em>Hirugohan wa doko de tabemasu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">いつも かいしゃの ちかくの みせで たべます。</span><br><em>Itsumo kaisha no chikaku no mise de tabemasu.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">よるは なにを しますか。</span><br><em>Yoru wa nani o shimasu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">どようびと すいようびは うんどうします。ほかの ひは りょうりを します。</span><br><em>Doyōbi to suiyōbi wa undō shimasu. Hoka no hi wa ryōri o shimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Yui : Stan, tu te lèves à quelle heure le matin ?<br>Stan : À 6 h 30. Et toi, Yui ?<br>Yui : Moi, vers 7 h. Le travail commence à quelle heure ?<br>Stan : De 9 h à 18 h.<br>Yui : Tu déjeunes où ?<br>Stan : D’habitude, dans un restaurant près du bureau.<br>Yui : Et le soir, tu fais quoi ?<br>Stan : Le samedi et le mercredi, je fais du sport. Les autres jours, je cuisine.</p></details><h3>Prendre rendez-vous</h3><div class='box model'><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">あした、ひまですか。</span><br><em>Ashita, hima desu ka?</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">あしたは もくようびですね。ごごは ちょっと…</span><br><em>Ashita wa mokuyōbi desu ne. Gogo wa chotto…</em></p><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">じゃあ、きんようびは？</span><br><em>Jā, kinyōbi wa?</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">きんようびは だいじょうぶです。</span><br><em>Kinyōbi wa daijōbu desu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>A : Tu es libre demain ?<br>B : Demain, c’est jeudi. L’après-midi, c’est un peu difficile…<br>A : Alors vendredi ?<br>B : Vendredi, ça va.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>たなかさんの いちにち (La journée de M. Tanaka)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">たなかさんは かいしゃいんです。</span><br><em>Tanaka-san wa kaishain desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">まいあさ ろくじに おきます。シャワーを あびます。</span><br><em>Maiasa roku-ji ni okimasu. Shawā o abimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">しちじに でかけます。でんしゃで かいしゃへ いきます。</span><br><em>Shichi-ji ni dekakemasu. Densha de kaisha e ikimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">はちじはんから ごご ろくじまで はたらきます。</span><br><em>Hachi-ji han kara gogo roku-ji made hatarakimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">よる、うちで ばんごはんを たべます。それから テレビを みます。</span><br><em>Yoru, uchi de bangohan o tabemasu. Sorekara terebi o mimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">じゅういちじごろ ねます。どようびと にちようびは はたらきません。</span><br><em>Jūichi-ji goro nemasu. Doyōbi to nichiyōbi wa hatarakimasen.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>M. Tanaka est employé de bureau. Tous les matins, il se lève à 6 h. Il prend une douche. À 7 h, il sort. Il va au bureau en train. Il travaille de 8 h 30 à 18 h. Le soir, il dîne chez lui. Ensuite, il regarde la télévision. Il se couche vers 23 h. Le samedi et le dimanche, il ne travaille pas.</p></details>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : les trains et les horaires",
+   "html": "<ul><li>Les trains japonais sont réputés pour leur <strong>ponctualité</strong> : un retard de quelques minutes donne lieu à des excuses, et parfois à un certificat de retard (<em>chien shōmeisho</em>) pour l’employeur.</li><li>Aux heures de pointe (vers 8 h), certaines lignes de Tokyo sont si pleines que des employés aident à pousser les passagers.</li><li>On ne téléphone pas dans le train et on parle à voix basse.</li><li>Beaucoup d’employés font de longs trajets : une heure de train matin et soir n’a rien d’exceptionnel.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "シャワーを あびます (shawā o abimasu)",
+   "prendre une douche"
+  ],
+  [
+   "はを みがきます (ha o migakimasu)",
+   "se brosser les dents"
+  ],
+  [
+   "かおを あらいます (kao o araimasu)",
+   "se laver le visage"
+  ],
+  [
+   "きがえます (kigaemasu)",
+   "se changer"
+  ],
+  [
+   "でかけます (dekakemasu)",
+   "sortir (de chez soi)"
+  ],
+  [
+   "りょうりを します (ryōri o shimasu)",
+   "faire la cuisine"
+  ],
+  [
+   "せんたくを します (sentaku o shimasu)",
+   "faire la lessive"
+  ],
+  [
+   "うんどうします (undō shimasu)",
+   "faire du sport"
+  ],
+  [
+   "あさ (asa)",
+   "le matin"
+  ],
+  [
+   "ひる (hiru)",
+   "midi, la journée"
+  ],
+  [
+   "よる (yoru)",
+   "le soir, la nuit"
+  ],
+  [
+   "けさ (kesa)",
+   "ce matin"
+  ],
+  [
+   "こんばん (konban)",
+   "ce soir"
+  ],
+  [
+   "〜ごろ (... goro)",
+   "vers (+ heure)"
+  ],
+  [
+   "〜ふん / ぷん (... fun / pun)",
+   "minutes"
+  ],
+  [
+   "いつも (itsumo)",
+   "toujours, d’habitude"
+  ],
+  [
+   "かようび (kayōbi)",
+   "mardi"
+  ],
+  [
+   "すいようび (suiyōbi)",
+   "mercredi"
+  ],
+  [
+   "もくようび (mokuyōbi)",
+   "jeudi"
+  ],
+  [
+   "どようび (doyōbi)",
+   "samedi"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Lis l’heure et écris-la en chiffres (format 7h15).",
+   "items": [
+    {
+     "k": "f",
+     "p": "しちじ じゅうごふん = ___",
+     "a": [
+      "7h15|7:15|7 h 15"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "はちじ さんぷん = ___",
+     "a": [
+      "8h03|8:03|8 h 03|8h3"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "くじ じゅっぷん = ___",
+     "a": [
+      "9h10|9:10|9 h 10"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "よじ よんぷん = ___",
+     "a": [
+      "4h04|4:04|4 h 04|4h4"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "じゅうじ はん = ___",
+     "a": [
+      "10h30|10:30|10 h 30"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Ajoute ni si besoin ; sinon écris x.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Shichi-ji ___ okimasu.",
+     "a": [
+      "ni"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Mainichi ___ benkyō shimasu.",
+     "a": [
+      "x"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Kesa ___ kōhī o nomimashita.",
+     "a": [
+      "x"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Jūichi-ji ___ nemasu.",
+     "a": [
+      "ni"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Ashita ___ ikimasu.",
+     "a": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris le mot en rōmaji.",
+   "items": [
+    {
+     "k": "f",
+     "p": "mardi = ___",
+     "a": [
+      "kayōbi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "mercredi = ___",
+     "a": [
+      "suiyōbi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "jeudi = ___",
+     "a": [
+      "mokuyōbi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "samedi = ___",
+     "a": [
+      "doyōbi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ce soir = ___",
+     "a": [
+      "konban"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "se brosser les dents = ha o ___",
+     "a": [
+      "migakimasu"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « たなかさんの いちにち » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "M. Tanaka se lève à ___ h.",
+     "a": [
+      "6|six"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il va au bureau en ___ .",
+     "a": [
+      "train"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il travaille jusqu’à ___ h.",
+     "a": [
+      "18|dix-huit|6"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Après le dîner, il regarde la ___ .",
+     "a": [
+      "télévision|télé|tele|television"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il ne travaille pas le samedi et le ___ .",
+     "a": [
+      "dimanche"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Je me lève à 6 h 30.",
+     "a": [
+      "Roku-ji han ni okimasu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je me couche vers minuit.",
+     "a": [
+      "Jūni-ji goro nemasu.",
+      "Jūni-ji goro ni nemasu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je fais la lessive le samedi.",
+     "a": [
+      "Doyōbi ni sentaku o shimasu.",
+      "Doyōbi sentaku o shimasu.",
+      "Doyōbi wa sentaku o shimasu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "D’habitude, je fais la cuisine.",
+     "a": [
+      "Itsumo ryōri o shimasu."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets la journée de M. Tanaka dans l’ordre.",
+   "order": [
+    "a. Densha de kaisha e ikimasu.",
+    "b. Roku-ji ni okimasu.",
+    "c. Jūichi-ji goro nemasu.",
+    "d. Shawā o abimasu.",
+    "e. Uchi de bangohan o tabemasu."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d a e c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Raconte ta journée type en japonais (8 phrases au moins, avec des heures précises et goro). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Maiasa …-ji ni okimasu. …"
+    }
+   ]
+  }
+ ]
+}

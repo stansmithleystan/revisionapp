@@ -1,0 +1,340 @@
+{
+ "n": 9,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Les questions familières</h3><p>Entre amis, on supprime <em>ka</em> et on monte l’intonation : <span lang=\"ja\" class=\"jp\">たべる？</span> <em>Taberu?</em> (Tu manges ?) · <span lang=\"ja\" class=\"jp\">いく？</span> <em>Iku?</em> (Tu viens ?). Avec un nom ou un adjectif en -na, on enlève <em>da</em> : <span lang=\"ja\" class=\"jp\">げんき？</span> <em>Genki?</em></p><h3>Les particules qui disparaissent</h3><p>À l’oral familier, <em>wa, o, e</em> tombent souvent : <span lang=\"ja\" class=\"jp\">ごはん たべた？</span> <em>Gohan tabeta?</em> (Tu as mangé ?) · <span lang=\"ja\" class=\"jp\">あした がっこう いく。</span> <em>Ashita gakkō iku.</em> (Demain je vais à l’école.)</p><h3>Les fins de phrase familières</h3><ul><li><span lang=\"ja\" class=\"jp\">おいしいね。</span> <em>Oishii ne.</em> (C’est bon, hein.)</li><li><span lang=\"ja\" class=\"jp\">しらないよ。</span> <em>Shiranai yo.</em> (J’en sais rien, moi.)</li><li><span lang=\"ja\" class=\"jp\">そうだね。</span> <em>Sō da ne.</em> (C’est vrai.)</li><li><span lang=\"ja\" class=\"jp\">いいよね。</span> <em>Ii yo ne.</em> (C’est bien, non ?)</li><li><span lang=\"ja\" class=\"jp\">いこう！</span> <em>Ikō!</em> (Allons-y ! (forme volitive de iku))</li></ul><div class='box'><p><strong>Poli ou familier ?</strong> Familier : amis, famille, enfants, personnes plus jeunes. Poli : inconnus, collègues, supérieurs, clients, personnes âgées. En cas de doute, reste poli : c’est l’autre qui propose le passage au familier.</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Japonais familier</h3><ul><li><span lang=\"ja\" class=\"jp\">マジ？</span> <em>maji?</em> : sérieux ?</li><li><span lang=\"ja\" class=\"jp\">やばい</span> <em>yabai</em> : dingue (en bien ou en mal)</li><li><span lang=\"ja\" class=\"jp\">めっちゃ</span> <em>meccha</em> : super, trop (très)</li><li><span lang=\"ja\" class=\"jp\">いいよ</span> <em>ii yo</em> : d’accord, ok</li><li><span lang=\"ja\" class=\"jp\">だめ</span> <em>dame</em> : pas possible, interdit</li><li><span lang=\"ja\" class=\"jp\">ちょっと まって</span> <em>chotto matte</em> : attends une seconde</li><li><span lang=\"ja\" class=\"jp\">じゃあね</span> <em>jā ne</em> : salut, à plus</li><li><span lang=\"ja\" class=\"jp\">またね</span> <em>mata ne</em> : à plus</li><li><span lang=\"ja\" class=\"jp\">おつかれ</span> <em>otsukare</em> : bon boulot, bien joué</li><li><span lang=\"ja\" class=\"jp\">いいね</span> <em>ii ne</em> : sympa, j’aime bien</li></ul><h3>Expériences</h3><ul><li><span lang=\"ja\" class=\"jp\">ふじさん</span> <em>Fujisan</em> : le mont Fuji</li><li><span lang=\"ja\" class=\"jp\">しんかんせん</span> <em>shinkansen</em> : TGV japonais</li><li><span lang=\"ja\" class=\"jp\">きもの</span> <em>kimono</em> : kimono</li><li><span lang=\"ja\" class=\"jp\">すもう</span> <em>sumō</em> : sumo</li><li><span lang=\"ja\" class=\"jp\">なっとう</span> <em>nattō</em> : soja fermenté</li><li><span lang=\"ja\" class=\"jp\">さしみ</span> <em>sashimi</em> : poisson cru tranché</li></ul><div class='box'><p>Les mots comme <em>maji</em>, <em>yabai</em> ou <em>meccha</em> sont très familiers : à utiliser uniquement avec des amis proches.</p></div>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Entre amis</h3><p><em>boku</em> : « je » masculin familier · <em>yakusoku</em> : promesse</p><div class='box model'><p class=\"ml\"><strong>Ken :</strong> <span lang=\"ja\" class=\"jp\">ねえ、ふじさん のぼった こと ある？</span><br><em>Nē, Fujisan nobotta koto aru?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">ううん、ない。ケンは？</span><br><em>Uun, nai. Ken wa?</em></p><p class=\"ml\"><strong>Ken :</strong> <span lang=\"ja\" class=\"jp\">きょねん のぼった。めっちゃ つかれた けど、やばかったよ。</span><br><em>Kyonen nobotta. Meccha tsukareta kedo, yabakatta yo.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">マジ？ぼくも いきたい！</span><br><em>Maji? Boku mo ikitai!</em></p><p class=\"ml\"><strong>Ken :</strong> <span lang=\"ja\" class=\"jp\">じゃあ、らいねんの なつ、いっしょに いこう。</span><br><em>Jā, rainen no natsu, issho ni ikō.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">いいね！やくそく だよ。</span><br><em>Ii ne! Yakusoku da yo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Ken : Dis, tu as déjà escaladé le mont Fuji ?<br>Stan : Non, jamais. Et toi, Ken ?<br>Ken : L’année dernière. J’étais crevé, mais c’était dingue.<br>Stan : Sérieux ? Moi aussi, je veux y aller !<br>Ken : Alors allons-y ensemble l’été prochain.<br>Stan : Génial ! C’est promis.</p></details><h3>Goûter le nattō</h3><p><em>anmari</em> : forme orale de <em>amari</em> · <em>sokka</em> : forme orale de <em>sō ka</em></p><div class='box model'><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">なっとう たべた こと ある？</span><br><em>Nattō tabeta koto aru?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">うん、いちど たべた。でも、あんまり すきじゃない。</span><br><em>Un, ichido tabeta. Demo, anmari suki ja nai.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">そっか。わたしは まいあさ たべるよ。</span><br><em>Sokka. Watashi wa maiasa taberu yo.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">すごい！からだに いいからね。</span><br><em>Sugoi! Karada ni ii kara ne.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Yui : Tu as déjà mangé du nattō ?<br>Stan : Oui, une fois. Mais je n’aime pas trop.<br>Yui : Ah d’accord. Moi, j’en mange tous les matins.<br>Stan : Impressionnant ! C’est bon pour la santé, hein.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>ケンの にっき (Le journal de Ken)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">きょうは にちようび。あさ くじに おきた。</span><br><em>Kyō wa nichiyōbi. Asa ku-ji ni okita.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ひるに スタンと あきはばらへ いった。</span><br><em>Hiru ni Sutan to Akihabara e itta.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">スタンは にほんの ゲームが だいすきだ。</span><br><em>Sutan wa Nihon no gēmu ga daisuki da.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ふるい ゲームを さんぼん かった。</span><br><em>Furui gēmu o sanbon katta.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ばんごはんは すしを たべた。すごく おいしかった。</span><br><em>Bangohan wa sushi o tabeta. Sugoku oishikatta.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">でも、おかねが ぜんぜん ない。あしたから がんばろう。</span><br><em>Demo, o-kane ga zenzen nai. Ashita kara ganbarō.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aujourd’hui, c’est dimanche. Je me suis levé à 9 h. À midi, je suis allé à Akihabara avec Stan. Stan adore les jeux vidéo japonais. Il a acheté trois vieux jeux. Au dîner, on a mangé des sushis. C’était super bon. Mais je n’ai plus du tout d’argent. À partir de demain, je m’y remets.</p></details><p>Un journal intime s’écrit à la forme familière, même quand on n’y parle à personne. <em>ganbarō</em> : faisons des efforts.</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : le registre de langue",
+   "html": "<ul><li>Le japonais a plusieurs niveaux de langue : familier (<em>futsūtai</em>), poli (<em>teineitai</em>, en -masu/desu) et très poli (<em>keigo</em>, semaine 11).</li><li>Les <strong>journaux, livres et articles</strong> utilisent la forme familière écrite (<em>da/de aru</em>), qui n’est pas impolie à l’écrit.</li><li>Il existe plusieurs « je » : <em>watashi</em> (neutre), <em>boku</em> (garçons, hommes, décontracté), <em>ore</em> (très familier, masculin), <em>atashi</em> (féminin, familier).</li><li>Passer au familier trop tôt avec un collègue plus âgé peut paraître irrespectueux.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "マジ？ (maji?)",
+   "sérieux ?"
+  ],
+  [
+   "やばい (yabai)",
+   "dingue (en bien ou en mal)"
+  ],
+  [
+   "めっちゃ (meccha)",
+   "super, trop (très)"
+  ],
+  [
+   "いいよ (ii yo)",
+   "d’accord, ok"
+  ],
+  [
+   "だめ (dame)",
+   "pas possible, interdit"
+  ],
+  [
+   "ちょっと まって (chotto matte)",
+   "attends une seconde"
+  ],
+  [
+   "じゃあね (jā ne)",
+   "salut, à plus"
+  ],
+  [
+   "またね (mata ne)",
+   "à plus"
+  ],
+  [
+   "おつかれ (otsukare)",
+   "bon boulot, bien joué"
+  ],
+  [
+   "いいね (ii ne)",
+   "sympa, j’aime bien"
+  ],
+  [
+   "ふじさん (Fujisan)",
+   "le mont Fuji"
+  ],
+  [
+   "しんかんせん (shinkansen)",
+   "TGV japonais"
+  ],
+  [
+   "きもの (kimono)",
+   "kimono"
+  ],
+  [
+   "すもう (sumō)",
+   "sumo"
+  ],
+  [
+   "なっとう (nattō)",
+   "soja fermenté"
+  ],
+  [
+   "さしみ (sashimi)",
+   "poisson cru tranché"
+  ],
+  [
+   "いこう (ikō)",
+   "allons-y (familier)"
+  ],
+  [
+   "たべよう (tabeyō)",
+   "mangeons (familier)"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Mets à la forme familière (dictionnaire, -nai, -ta ou -nakatta).",
+   "items": [
+    {
+     "k": "f",
+     "p": "tabemasu → ___",
+     "a": [
+      "taberu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ikimasen → ___",
+     "a": [
+      "ikanai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "mimashita → ___",
+     "a": [
+      "mita"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "kaimasen deshita → ___",
+     "a": [
+      "kawanakatta"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "shimasu → ___",
+     "a": [
+      "suru"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "kimashita → ___",
+     "a": [
+      "kita"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "arimasen → ___",
+     "a": [
+      "nai"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Mets à la forme familière (noms et adjectifs).",
+   "items": [
+    {
+     "k": "f",
+     "p": "genki desu → ___",
+     "a": [
+      "genki da|genki"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "takai desu → ___",
+     "a": [
+      "takai"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ame deshita → ___",
+     "a": [
+      "ame datta"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "oishikatta desu → ___",
+     "a": [
+      "oishikatta"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "suki ja arimasen → ___",
+     "a": [
+      "suki ja nai|suki janai"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « ケンの にっき » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Ken s’est levé à ___ h.",
+     "a": [
+      "9|neuf"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Ils sont allés à ___ .",
+     "a": [
+      "Akihabara"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Stan a acheté ___ vieux jeux. (en chiffres)",
+     "a": [
+      "3|trois"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Au dîner, ils ont mangé des ___ .",
+     "a": [
+      "sushis|sushi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Ken n’a plus d’___ .",
+     "a": [
+      "argent"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète avec koto ga arimasu ou hō ga ii desu.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Fujisan ni nobotta ___ .",
+     "a": [
+      "koto ga arimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Kaze desu ka? Hayaku neta ___ .",
+     "a": [
+      "hō ga ii desu|ho ga ii desu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Nattō o tabeta ___ ka?",
+     "a": [
+      "koto ga arimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Tabako o suwanai ___ .",
+     "a": [
+      "hō ga ii desu|ho ga ii desu"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais familier (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Tu as mangé ?",
+     "a": [
+      "Gohan tabeta?",
+      "Tabeta?",
+      "Gohan o tabeta?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je ne sais pas.",
+     "a": [
+      "Shiranai.",
+      "Shiranai yo."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Allons-y ensemble !",
+     "a": [
+      "Issho ni ikō!",
+      "Issho ni ikou"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Tu es déjà allé au Japon ?",
+     "a": [
+      "Nihon ni itta koto aru?",
+      "Nihon e itta koto aru?"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets la conversation dans l’ordre.",
+   "order": [
+    "a. Uun, nai. Ken wa?",
+    "b. Maji? Boku mo ikitai!",
+    "c. Nē, Fujisan nobotta koto aru?",
+    "d. Kyonen nobotta. Yabakatta yo.",
+    "e. Jā, issho ni ikō."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "c a d b e"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris ton journal d’aujourd’hui en japonais familier (8 phrases au moins, au passé familier). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Kyō wa …"
+    }
+   ]
+  }
+ ]
+}

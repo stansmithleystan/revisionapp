@@ -1,0 +1,330 @@
+{
+ "n": 11,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>La règle de l’« intérieur » et de l’« extérieur »</h3><p>Face à un client, on parle de son propre chef avec des formes <strong>humbles</strong> et <strong>sans -san</strong> : <span lang=\"ja\" class=\"jp\">たなかは いま せきを はずして おります。</span> <em>Tanaka wa ima seki o hazushite orimasu.</em> (Tanaka n’est pas à son bureau.) Avec ses collègues, on dit <em>Tanaka-buchō</em>.</p><h3>お〜します : se rendre humble avec n’importe quel verbe</h3><ul><li><span lang=\"ja\" class=\"jp\">おもちします</span> <em>o-mochi shimasu</em> (je vais porter (pour vous))</li><li><span lang=\"ja\" class=\"jp\">おまちします</span> <em>o-machi shimasu</em> (je vous attends)</li><li><span lang=\"ja\" class=\"jp\">ごあんないします</span> <em>go-annai shimasu</em> (je vous guide)</li><li><span lang=\"ja\" class=\"jp\">ごれんらくします</span> <em>go-renraku shimasu</em> (je vous contacterai)</li></ul><h3>お〜ください : demander très poliment</h3><ul><li><span lang=\"ja\" class=\"jp\">おかけください</span> <em>o-kake kudasai</em> (asseyez-vous, je vous prie)</li><li><span lang=\"ja\" class=\"jp\">おまちください</span> <em>o-machi kudasai</em> (veuillez patienter)</li><li><span lang=\"ja\" class=\"jp\">ごらんください</span> <em>goran kudasai</em> (veuillez regarder)</li></ul><div class='box'><p><strong>Formules d’e-mail :</strong> on commence par <em>O-sewa ni natte orimasu</em> et on termine par <em>Yoroshiku onegai itashimasu</em>, presque à chaque fois.</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Au bureau</h3><ul><li><span lang=\"ja\" class=\"jp\">しりょう</span> <em>shiryō</em> : documents</li><li><span lang=\"ja\" class=\"jp\">うちあわせ</span> <em>uchiawase</em> : réunion de travail</li><li><span lang=\"ja\" class=\"jp\">しめきり</span> <em>shimekiri</em> : date limite</li><li><span lang=\"ja\" class=\"jp\">ざんぎょう</span> <em>zangyō</em> : heures supplémentaires</li><li><span lang=\"ja\" class=\"jp\">しゅっちょう</span> <em>shutchō</em> : déplacement professionnel</li><li><span lang=\"ja\" class=\"jp\">ゆうきゅう</span> <em>yūkyū</em> : congé payé</li><li><span lang=\"ja\" class=\"jp\">ほうこく</span> <em>hōkoku</em> : rapport, compte rendu</li><li><span lang=\"ja\" class=\"jp\">ぶちょう</span> <em>buchō</em> : directeur de département</li><li><span lang=\"ja\" class=\"jp\">かちょう</span> <em>kachō</em> : chef de service</li><li><span lang=\"ja\" class=\"jp\">しゃちょう</span> <em>shachō</em> : PDG</li></ul><h3>Au téléphone</h3><ul><li><span lang=\"ja\" class=\"jp\">〜と もうします</span> <em>... to mōshimasu</em> : je m’appelle … (humble)</li><li><span lang=\"ja\" class=\"jp\">〜は いらっしゃいますか</span> <em>... wa irasshaimasu ka?</em> : … est-il là ?</li><li><span lang=\"ja\" class=\"jp\">ただいま せきを はずして おります</span> <em>Tadaima seki o hazushite orimasu.</em> : Il n’est pas à son bureau en ce moment.</li><li><span lang=\"ja\" class=\"jp\">でんごんを おねがいできますか</span> <em>Dengon o onegai dekimasu ka?</em> : Puis-je laisser un message ?</li><li><span lang=\"ja\" class=\"jp\">しつれいいたします</span> <em>Shitsurei itashimasu.</em> : Au revoir (en raccrochant).</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Un appel client</h3><p><em>watakushi</em> : « je » très formel · <em>eigyōbu</em> : service commercial · <em>-chū</em> : en cours de · <em>tsutaemasu</em> : transmettre</p><div class='box model'><p class=\"ml\"><strong>Uketsuke :</strong> <span lang=\"ja\" class=\"jp\">はい、ABCしょうじでございます。</span><br><em>Hai, ABC shōji de gozaimasu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">わたくし、XYZの スタンと もうします。えいぎょうぶの たなかさまは いらっしゃいますか。</span><br><em>Watakushi, XYZ no Sutan to mōshimasu. Eigyōbu no Tanaka-sama wa irasshaimasu ka?</em></p><p class=\"ml\"><strong>Uketsuke :</strong> <span lang=\"ja\" class=\"jp\">もうしわけございません。たなかは ただいま かいぎちゅうで ございます。</span><br><em>Mōshiwake gozaimasen. Tanaka wa tadaima kaigi-chū de gozaimasu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">そうですか。でんごんを おねがいできますか。</span><br><em>Sō desu ka. Dengon o onegai dekimasu ka?</em></p><p class=\"ml\"><strong>Uketsuke :</strong> <span lang=\"ja\" class=\"jp\">はい、どうぞ。</span><br><em>Hai, dōzo.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">あしたの うちあわせの しりょうを おくりましたと おつたえ ください。</span><br><em>Ashita no uchiawase no shiryō o okurimashita to o-tsutae kudasai.</em></p><p class=\"ml\"><strong>Uketsuke :</strong> <span lang=\"ja\" class=\"jp\">かしこまりました。おつたえ いたします。</span><br><em>Kashikomarimashita. O-tsutae itashimasu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">よろしく おねがいいたします。しつれいいたします。</span><br><em>Yoroshiku onegai itashimasu. Shitsurei itashimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Uketsuke : Oui, société ABC, bonjour.<br>Stan : Ici Stan, de la société XYZ. M. Tanaka, du service commercial, est-il là ?<br>Uketsuke : Je suis désolée. M. Tanaka est en réunion en ce moment.<br>Stan : Je vois. Puis-je laisser un message ?<br>Uketsuke : Oui, je vous écoute.<br>Stan : Dites-lui, s’il vous plaît, que j’ai envoyé les documents pour la réunion de demain.<br>Uketsuke : Entendu. Je lui transmettrai.<br>Stan : Merci beaucoup. Au revoir.</p></details><h3>Accueillir un visiteur</h3><div class='box model'><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">いらっしゃいませ。おまちして おりました。</span><br><em>Irasshaimase. O-machi shite orimashita.</em></p><p class=\"ml\"><strong>Kyaku :</strong> <span lang=\"ja\" class=\"jp\">ABCの やまだです。</span><br><em>ABC no Yamada desu.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">かいぎしつへ ごあんないします。こちらへ どうぞ。おかけください。</span><br><em>Kaigishitsu e go-annai shimasu. Kochira e dōzo. O-kake kudasai.</em></p><p class=\"ml\"><strong>Kyaku :</strong> <span lang=\"ja\" class=\"jp\">ありがとうございます。</span><br><em>Arigatō gozaimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bienvenue. Nous vous attendions.<br>Kyaku : Yamada, de chez ABC.<br>Stan : Je vous conduis à la salle de réunion. Par ici. Asseyez-vous, je vous prie.<br>Kyaku : Merci.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>メール (Un e-mail professionnel)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ABCしょうじ たなかさま</span><br><em>ABC shōji Tanaka-sama</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">いつも おせわに なっております。XYZの スタンです。</span><br><em>Itsumo o-sewa ni natte orimasu. XYZ no Sutan desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">らいしゅうの うちあわせの けんで ごれんらくします。</span><br><em>Raishū no uchiawase no ken de go-renraku shimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">すいようびの ごご にじから は いかがでしょうか。</span><br><em>Suiyōbi no gogo ni-ji kara wa ikaga deshō ka.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">しりょうは あした おおくりします。</span><br><em>Shiryō wa ashita o-okuri shimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">ごつごうを おしえて いただけませんか。よろしく おねがいいたします。</span><br><em>Go-tsugō o oshiete itadakemasen ka. Yoroshiku onegai itashimasu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Monsieur Tanaka, société ABC. Merci pour votre collaboration habituelle. Ici Stan, de XYZ. Je vous contacte au sujet de la réunion de la semaine prochaine. Mercredi à partir de 14 h, est-ce que cela vous conviendrait ? Je vous enverrai les documents demain. Pourriez-vous me faire part de vos disponibilités ? Je vous remercie par avance.</p></details><p><em>… no ken de</em> : au sujet de … · <em>ikaga deshō ka</em> : est-ce que cela vous conviendrait ? · <em>go-tsugō</em> : vos disponibilités</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : la vie en entreprise",
+   "html": "<ul><li>On quitte le bureau avec <em>O-saki ni shitsurei shimasu</em> (« Je m’excuse de partir avant vous »), et les autres répondent <em>O-tsukaresama desu</em>.</li><li>Le <em>nomikai</em> (verre entre collègues après le travail) reste une occasion importante de créer des liens.</li><li>On échange les cartes de visite <strong>à deux mains</strong>, en les tournant vers l’autre ; on ne les range pas aussitôt.</li><li>Dans une salle de réunion ou un taxi, la place d’honneur (<em>kamiza</em>) est la plus éloignée de la porte : on y installe l’invité.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "しりょう (shiryō)",
+   "documents"
+  ],
+  [
+   "うちあわせ (uchiawase)",
+   "réunion de travail"
+  ],
+  [
+   "しめきり (shimekiri)",
+   "date limite"
+  ],
+  [
+   "ざんぎょう (zangyō)",
+   "heures supplémentaires"
+  ],
+  [
+   "しゅっちょう (shutchō)",
+   "déplacement professionnel"
+  ],
+  [
+   "ゆうきゅう (yūkyū)",
+   "congé payé"
+  ],
+  [
+   "ほうこく (hōkoku)",
+   "rapport, compte rendu"
+  ],
+  [
+   "ぶちょう (buchō)",
+   "directeur de département"
+  ],
+  [
+   "かちょう (kachō)",
+   "chef de service"
+  ],
+  [
+   "しゃちょう (shachō)",
+   "PDG"
+  ],
+  [
+   "〜と もうします (... to mōshimasu)",
+   "je m’appelle … (humble)"
+  ],
+  [
+   "〜は いらっしゃいますか (... wa irasshaimasu ka?)",
+   "… est-il là ?"
+  ],
+  [
+   "ただいま せきを はずして おります (Tadaima seki o hazushite orimasu.)",
+   "Il n’est pas à son bureau en ce moment."
+  ],
+  [
+   "でんごんを おねがいできますか (Dengon o onegai dekimasu ka?)",
+   "Puis-je laisser un message ?"
+  ],
+  [
+   "しつれいいたします (Shitsurei itashimasu.)",
+   "Au revoir (en raccrochant)."
+  ],
+  [
+   "おまちします (o-machi shimasu)",
+   "je vous attends (humble)"
+  ],
+  [
+   "ごれんらくします (go-renraku shimasu)",
+   "je vous contacterai (humble)"
+  ],
+  [
+   "おかけください (o-kake kudasai)",
+   "asseyez-vous, je vous prie"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Transforme en forme humble o- / go- + shimasu.",
+   "items": [
+    {
+     "k": "f",
+     "p": "machimasu → ___",
+     "a": [
+      "o-machi shimasu|omachi shimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "mochimasu → ___",
+     "a": [
+      "o-mochi shimasu|omochi shimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "okurimasu → ___",
+     "a": [
+      "o-okuri shimasu|ookuri shimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "renraku shimasu → ___",
+     "a": [
+      "go-renraku shimasu|gorenraku shimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "annai shimasu → ___",
+     "a": [
+      "go-annai shimasu|goannai shimasu"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remplace par le verbe keigo (respect ou humilité).",
+   "items": [
+    {
+     "k": "f",
+     "p": "Tanaka-sama wa imasu ka? → Tanaka-sama wa ___ ka?",
+     "a": [
+      "irasshaimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Sutan to iimasu. → Sutan to ___ .",
+     "a": [
+      "mōshimasu|moshimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Dō shimasu ka? (client) → Dō ___ ka?",
+     "a": [
+      "nasaimasu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Tanaka wa imasen. (collègue, devant un client) → Tanaka wa ___ .",
+     "a": [
+      "orimasen"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Kōhī o nomimasu ka? (client) → Kōhī o ___ ka?",
+     "a": [
+      "meshiagarimasu"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « メール » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Stan écrit à M. ___ .",
+     "a": [
+      "Tanaka"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "La réunion a lieu la semaine ___ .",
+     "a": [
+      "prochaine"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il propose le ___ .",
+     "a": [
+      "mercredi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "À partir de ___ h.",
+     "a": [
+      "14|2"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il enverra les documents ___ .",
+     "a": [
+      "demain"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais poli (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Veuillez patienter un instant.",
+     "a": [
+      "Shōshō o-machi kudasai."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Puis-je laisser un message ?",
+     "a": [
+      "Dengon o onegai dekimasu ka?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Asseyez-vous, je vous prie.",
+     "a": [
+      "O-kake kudasai.",
+      "Dōzo o-kake kudasai."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je vous contacterai.",
+     "a": [
+      "Go-renraku shimasu.",
+      "Go-renraku itashimasu."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris en rōmaji.",
+   "items": [
+    {
+     "k": "f",
+     "p": "date limite = ___",
+     "a": [
+      "shimekiri"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "déplacement professionnel = ___",
+     "a": [
+      "shutchō|shuccho|shutcho"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "heures supplémentaires = ___",
+     "a": [
+      "zangyō"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "congé payé = ___",
+     "a": [
+      "yūkyū"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "PDG = ___",
+     "a": [
+      "shachō"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets l’appel dans l’ordre.",
+   "order": [
+    "a. Mōshiwake gozaimasen. Tanaka wa kaigi-chū de gozaimasu.",
+    "b. Hai, ABC shōji de gozaimasu.",
+    "c. Dengon o onegai dekimasu ka?",
+    "d. XYZ no Sutan to mōshimasu. Tanaka-sama wa irasshaimasu ka?",
+    "e. Kashikomarimashita."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b d a c e"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris un e-mail professionnel en japonais (6 phrases au moins : formule d’ouverture, objet, proposition de rendez-vous, documents, formule de fin). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Itsumo o-sewa ni natte orimasu. …"
+    }
+   ]
+  }
+ ]
+}

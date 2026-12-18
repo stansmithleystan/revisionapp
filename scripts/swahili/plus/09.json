@@ -1,0 +1,107 @@
+{
+  "n": 9,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Aller vers, venir de : kwenda / kutoka</h3><ul><li><em>Ninaenda Bukavu.</em> (Je vais à Bukavu : pas de préposition avec un nom de ville.)</li><li><em>Ninatoka Goma.</em> (Je viens de Goma.)</li><li><em>Ninaenda kwa daktari.</em> (Je vais chez le médecin : <strong>kwa</strong> + personne = chez.)</li><li><em>Ninaenda sokoni / kanisani / shuleni.</em> (Je vais au marché / à l'église / à l'école : <strong>-ni</strong> = à.)</li></ul><h3>2. Emmener, déposer : kupeleka, kushusha</h3><ul><li><em>Nipeleke uwanja wa ndege.</em> (Emmène-moi à l'aéroport.)</li><li><em>Nishushe hapa.</em> (Dépose-moi ici.)</li><li><em>Utanipeleka kwa bei gani ?</em> (Tu m'emmènes pour combien ?)</li></ul><h3>3. Combien de temps, combien de distance ?</h3><ul><li><em>Ni mbali gani ?</em> (C'est à quelle distance ?)</li><li><em>Inachukua muda gani ?</em> (Ça prend combien de temps ?)</li><li><em>Dakika kumi kwa miguu.</em> (Dix minutes à pied.) · <em>Saa moja kwa gari.</em> (Une heure en voiture.)</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Transports</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>moto</td><td>moto-taxi</td></tr><tr><td>basi / bus</td><td>bus</td></tr><tr><td>boti</td><td>bateau</td></tr><tr><td>ndege</td><td>avion (aussi : oiseau)</td></tr><tr><td>uwanja wa ndege</td><td>aéroport</td></tr><tr><td>tiketi</td><td>billet</td></tr><tr><td>dereva</td><td>chauffeur</td></tr><tr><td>kupanda</td><td>monter (dans un véhicule)</td></tr><tr><td>kushuka</td><td>descendre</td></tr><tr><td>kupotea</td><td>se perdre</td></tr><tr><td>kona</td><td>virage, coin</td></tr><tr><td>daraja</td><td>pont</td></tr><tr><td>mpaka / frontière</td><td>frontière</td></tr><tr><td>polisi</td><td>police</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : avec un chauffeur de moto</h3><div class='box model'><p><strong>Stan :</strong> <em>Moto ! Nipeleke uwanja wa ndege.</em></p><p><strong>Dereva :</strong> <em>Sawa. Ni franga elfu tano.</em></p><p><strong>Stan :</strong> <em>Ni mingi sana ! Elfu tatu.</em></p><p><strong>Dereva :</strong> <em>Elfu ine, basi.</em></p><p><strong>Stan :</strong> <em>Sawa. Inachukua muda gani ?</em></p><p><strong>Dereva :</strong> <em>Dakika kumi na tano. Panda !</em></p><p><strong>Stan :</strong> <em>Pole pole, tafadhali ! Sitaki kuchelewa, lakini sitaki kufa !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Moto ! Emmène-moi à l'aéroport. · Le chauffeur : D'accord. C'est cinq mille francs. · Stan : C'est beaucoup trop ! Trois mille. · Le chauffeur : Quatre mille, voilà. · Stan : D'accord. Ça prend combien de temps ? · Le chauffeur : Quinze minutes. Monte ! · Stan : Doucement, s'il te plaît ! Je ne veux pas être en retard, mais je ne veux pas mourir !</p></details><p><em>basi</em> : bon, ça suffit, voilà · <em>kufa</em> : mourir</p><h3>Dialogue 2 : demander son chemin</h3><div class='box model'><p><strong>Stan :</strong> <em>Samahani, benki iko wapi ?</em></p><p><strong>Kijana :</strong> <em>Enda moja kwa moja mpaka kona ya pili.</em></p><p><strong>Stan :</strong> <em>Halafu ?</em></p><p><strong>Kijana :</strong> <em>Pinda kushoto. Benki iko mbele ya hoteli kubwa.</em></p><p><strong>Stan :</strong> <em>Ni mbali ?</em></p><p><strong>Kijana :</strong> <em>Hapana, dakika tano kwa miguu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Excuse-moi, où est la banque ? · Le jeune : Va tout droit jusqu'au deuxième virage. · Stan : Et ensuite ? · Le jeune : Tourne à gauche. La banque est devant le grand hôtel. · Stan : C'est loin ? · Le jeune : Non, cinq minutes à pied.</p></details><p><em>kupinda</em> : tourner · <em>-a pili</em> : deuxième</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Siku ya kwanza mjini</strong></p><p><em>Siku ya kwanza Goma, Stan alitaka kwenda benki peke yake. Alipanda moto mbele ya hoteli. Dereva alimuuliza : « Unaenda wapi ? » Stan alijibu : « Benki ya mjini. » Lakini dereva hakuelewa vizuri, na alimpeleka benki nyingine, mbali sana ! Stan alipotea. Aliuliza polisi mmoja njia. Polisi alimwonyesha njia na kusema : « Panda basi, shuka kwa daraja, halafu tembea dakika tano. » Mwishowe, Stan alifika saa sita, na benki ilikuwa imefungwa !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Le premier jour à Goma, Stan voulait aller à la banque tout seul. Il a pris une moto devant l'hôtel. Le chauffeur lui a demandé : « Tu vas où ? » Stan a répondu : « À la banque du centre-ville. » Mais le chauffeur n'a pas bien compris, et l'a emmené à une autre banque, très loin ! Stan s'est perdu. Il a demandé le chemin à un policier. Le policier lui a montré le chemin et a dit : « Prends le bus, descends au pont, puis marche cinq minutes. » Finalement, Stan est arrivé à midi, et la banque était fermée !</p></details><p><em>peke yake</em> : tout seul · <em>kuonyesha</em> : montrer · <em>imefungwa</em> : fermée</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : circuler dans l'est du Congo",
+      "html": "<ul><li>La <strong>moto-taxi</strong> est le moyen le plus rapide de circuler en ville. On négocie le prix <em>avant</em> de monter.</li><li>Entre Goma et le Rwanda (Gisenyi), et entre Bukavu et Cyangugu, il y a des <strong>frontières</strong> très fréquentées : beaucoup de gens les traversent chaque jour pour le commerce.</li><li>Pour indiquer un chemin, on utilise des repères (une église, un hôtel, un rond-point) plus que des noms de rue.</li><li>Dans les bus, on dit simplement <em>Shushe hapa !</em> ou <em>Simama hapa !</em> pour descendre.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["Ninaenda Bukavu", "Je vais à Bukavu"],
+    ["Ninatoka Goma", "Je viens de Goma"],
+    ["Ninaenda kwa daktari", "Je vais chez le médecin"],
+    ["sokoni", "au marché"],
+    ["shuleni", "à l'école"],
+    ["Nipeleke uwanja wa ndege", "Emmène-moi à l'aéroport"],
+    ["Nishushe hapa", "Dépose-moi ici"],
+    ["Inachukua muda gani ?", "Ça prend combien de temps ?"],
+    ["Ni mbali gani ?", "C'est à quelle distance ?"],
+    ["Dakika kumi kwa miguu", "Dix minutes à pied"],
+    ["basi", "bus ; bon, ça suffit"],
+    ["boti", "bateau"],
+    ["ndege", "avion ; oiseau"],
+    ["tiketi", "billet"],
+    ["kupanda", "monter (véhicule)"],
+    ["kushuka", "descendre"],
+    ["kupotea", "se perdre"],
+    ["kona", "virage, coin"],
+    ["daraja", "pont"],
+    ["polisi", "police"],
+    ["Pinda kushoto", "Tourne à gauche"],
+    ["-a pili", "deuxième"],
+    ["peke yake", "tout seul"],
+    ["kuonyesha", "montrer"],
+    ["imefungwa", "c'est fermé"]
+  ],
+  "ex": [
+    {
+      "t": "Complète avec kwa, -ni ou rien (—).",
+      "items": [
+        {"k": "f", "p": "Ninaenda ___ daktari. (chez le médecin)", "a": ["kwa"]},
+        {"k": "f", "p": "Ninaenda soko___ . (au marché)", "a": ["ni"]},
+        {"k": "f", "p": "Watoto wanaenda shule___ . (à l'école)", "a": ["ni"]},
+        {"k": "f", "p": "Tunaenda ___ rafiki yetu. (chez notre ami)", "a": ["kwa"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "Emmène-moi à l'aéroport.", "a": ["Nipeleke uwanja wa ndege.", "Nipeleke ku uwanja wa ndege."]},
+        {"k": "s", "p": "Dépose-moi ici.", "a": ["Nishushe hapa."]},
+        {"k": "s", "p": "Ça prend combien de temps ?", "a": ["Inachukua muda gani ?"]},
+        {"k": "s", "p": "Tourne à gauche.", "a": ["Pinda kushoto."]},
+        {"k": "s", "p": "Je me suis perdu.", "a": ["Nimepotea."]},
+        {"k": "s", "p": "Je vais à Bukavu.", "a": ["Ninaenda Bukavu.", "Ninakwenda Bukavu."]},
+        {"k": "s", "p": "un billet", "a": ["tiketi"]}
+      ]
+    },
+    {
+      "t": "Lecture « Siku ya kwanza mjini » : vrai ou faux ? Écris vrai ou faux.",
+      "items": [
+        {"k": "f", "p": "Stan voulait aller à la banque avec un ami. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Il a pris une moto devant l'hôtel. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Le chauffeur l'a emmené à la bonne banque. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Un policier lui a montré le chemin. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Quand il est arrivé, la banque était ouverte. → ___", "a": ["faux"]}
+      ]
+    },
+    {
+      "t": "Remets le dialogue avec le chauffeur dans l'ordre.",
+      "order": [
+        "a. Ni mingi sana ! Elfu tatu.",
+        "b. Moto ! Nipeleke uwanja wa ndege.",
+        "c. Dakika kumi na tano. Panda !",
+        "d. Sawa. Ni franga elfu tano.",
+        "e. Sawa. Inachukua muda gani ?",
+        "f. Elfu ine, basi."
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["b d a f e c"]}]
+    },
+    {
+      "t": "Explique en swahili comment aller de ton logement à un lieu de ta ville (8 phrases au moins : transport, directions, durée). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Kutoka nyumbani kwangu, …"}]
+    }
+  ]
+}

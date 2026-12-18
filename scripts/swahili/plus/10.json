@@ -1,0 +1,108 @@
+{
+  "n": 10,
+  "sections": [
+    {
+      "before": "Programme jour par jour",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. L'impératif négatif : usi-, msi-</h3><p>Pour dire « ne… pas » à l'impératif, on utilise le subjonctif négatif : <strong>usi-</strong> (tu) ou <strong>msi-</strong> (vous) + radical en <strong>-e</strong>.</p><table><thead><tr><th>Affirmatif</th><th>Négatif</th></tr></thead><tbody><tr><td>Sema ! (Parle !)</td><td>Usiseme ! (Ne parle pas !)</td></tr><tr><td>Kula ! (Mange !)</td><td>Usile ! (Ne mange pas !)</td></tr><tr><td>Nenda ! (Va !)</td><td>Usiende ! (Ne va pas !)</td></tr><tr><td>Ogopa ! (Aie peur !)</td><td>Usiogope ! (N'aie pas peur !)</td></tr><tr><td>Semeni ! (Parlez !)</td><td>Msiseme ! (Ne parlez pas !)</td></tr></tbody></table><h3>2. Dire à quelqu'un de faire : kuambia + subjonctif</h3><ul><li><em>Mwambie aje.</em> (Dis-lui de venir.)</li><li><em>Mama aliniambia nilale.</em> (Maman m'a dit de dormir.)</li><li><em>Nataka ufike mapema.</em> (Je veux que tu arrives tôt.)</li></ul><h3>3. Proposer : tu-… !</h3><ul><li><em>Twende !</em> (Allons-y !) · <em>Tule !</em> (Mangeons !) · <em>Tuanze !</em> (Commençons !)</li><li><em>Tuende sokoni ?</em> (On va au marché ?)</li></ul>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Consignes et services</h3><table><thead><tr><th>Swahili</th><th>Français</th></tr></thead><tbody><tr><td>fungua</td><td>ouvre</td></tr><tr><td>funga</td><td>ferme</td></tr><tr><td>washa</td><td>allume</td></tr><tr><td>zima</td><td>éteins</td></tr><tr><td>nipe</td><td>donne-moi</td></tr><tr><td>niambie</td><td>dis-moi</td></tr><tr><td>nisubiri</td><td>attends-moi</td></tr><tr><td>nipigie simu</td><td>appelle-moi</td></tr><tr><td>rudia</td><td>répète</td></tr><tr><td>andika</td><td>écris</td></tr><tr><td>soma</td><td>lis</td></tr><tr><td>kaa chini</td><td>assieds-toi</td></tr><tr><td>simama</td><td>lève-toi, arrête-toi</td></tr><tr><td>kuwa mwangalifu</td><td>fais attention</td></tr><tr><td>Samahani kwa kukusumbua</td><td>Désolé de te déranger</td></tr></tbody></table>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : demander un service au voisin</h3><div class='box model'><p><strong>Stan :</strong> <em>Samahani kwa kukusumbua, Papa. Unaweza kunisaidia ?</em></p><p><strong>Jirani :</strong> <em>Ndiyo, mwanangu. Niambie.</em></p><p><strong>Stan :</strong> <em>Umeme imekatika. Naomba unionyeshe wapi kuna jenereta.</em></p><p><strong>Jirani :</strong> <em>Njoo nami. Kuwa mwangalifu, usiguse waya !</em></p><p><strong>Stan :</strong> <em>Asante sana. Washa wewe, mimi siwezi.</em></p><p><strong>Jirani :</strong> <em>Haya, imewaka ! Usiogope.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Désolé de vous déranger, Papa. Vous pouvez m'aider ? · Le voisin : Oui, mon fils. Dis-moi. · Stan : Le courant est coupé. Je vous demande de me montrer où il y a le groupe électrogène. · Le voisin : Viens avec moi. Fais attention, ne touche pas les fils ! · Stan : Merci beaucoup. Allumez-le vous, moi je ne sais pas. · Le voisin : Voilà, c'est allumé ! N'aie pas peur.</p></details><p><em>jirani</em> : voisin · <em>kugusa</em> : toucher · <em>waya</em> : fil · <em>haya</em> : allez, voilà</p><h3>Dialogue 2 : en classe de swahili</h3><div class='box model'><p><strong>Mwalimu :</strong> <em>Kaeni chini ! Fungueni vitabu vyenu.</em></p><p><strong>Stan :</strong> <em>Mwalimu, rudia tafadhali, sikuelewa.</em></p><p><strong>Mwalimu :</strong> <em>Fungueni vitabu. Ukurasa wa kumi.</em></p><p><strong>Stan :</strong> <em>Asante. Niandike nini ?</em></p><p><strong>Mwalimu :</strong> <em>Andika sentensi tano. Usiandike kwa Kifransa !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>L'enseignant : Asseyez-vous ! Ouvrez vos livres. · Stan : Maître, répétez s'il vous plaît, je n'ai pas compris. · L'enseignant : Ouvrez les livres. Page dix. · Stan : Merci. Qu'est-ce que je dois écrire ? · L'enseignant : Écris cinq phrases. N'écris pas en français !</p></details><p><em>ukurasa</em> : page · <em>sentensi</em> : phrase · <em>Niandike nini ?</em> : que dois-je écrire ? (subjonctif)</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Ushauri wa bibi</strong></p><p><em>Kabla Stan hajasafiri kwenda Kongo, bibi yake alimpigia simu. Alimwambia : « Mwanangu, sikiliza ushauri wangu. Salimia watu wote, hasa wazee. Usile kwa mkono wa kushoto. Usinywe maji ya bomba bila kuchemsha. Kama mtu anakukaribisha, usikatae chakula. Beba zawadi kwa familia. Na kila jioni, nipigie simu ! » Stan alicheka, lakini aliandika ushauri wote kwa daftari lake.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Avant que Stan parte au Congo, sa grand-mère l'a appelé. Elle lui a dit : « Mon enfant, écoute mes conseils. Salue tout le monde, surtout les anciens. Ne mange pas avec la main gauche. Ne bois pas l'eau du robinet sans la faire bouillir. Si quelqu'un t'invite, ne refuse pas la nourriture. Emporte des cadeaux pour la famille. Et chaque soir, appelle-moi ! » Stan a ri, mais il a noté tous les conseils dans son cahier.</p></details><p><em>ushauri</em> : conseil · <em>hasa</em> : surtout · <em>bomba</em> : robinet · <em>bila</em> : sans · <em>kukataa</em> : refuser · <em>kubeba</em> : porter · <em>daftari</em> : cahier</p>"
+    },
+    {
+      "before": "Programme jour par jour",
+      "name": "Culture : la politesse",
+      "html": "<ul><li>On ne demande jamais un service sans saluer d'abord. <em>Samahani</em> (excuse-moi), <em>tafadhali</em> (s'il te plaît) et <em>naomba</em> (je demande) adoucissent une demande.</li><li>Avec un aîné, on préfère le subjonctif poli (<em>Naomba unisaidie</em>) à l'impératif direct (<em>Nisaidie !</em>).</li><li>On donne et on reçoit les objets <strong>de la main droite</strong> (ou des deux mains pour plus de respect).</li><li>Le mot <em>Pole</em> sert à compatir à tout : une fatigue, une maladie, un deuil, même une petite chute.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["Usiseme !", "Ne parle pas !"],
+    ["Usile !", "Ne mange pas !"],
+    ["Usiende !", "Ne va pas !"],
+    ["Usiogope !", "N'aie pas peur !"],
+    ["Msiseme !", "Ne parlez pas !"],
+    ["Mwambie aje", "Dis-lui de venir"],
+    ["Nataka ufike mapema", "Je veux que tu arrives tôt"],
+    ["Tule !", "Mangeons !"],
+    ["Tuanze !", "Commençons !"],
+    ["fungua", "ouvre"],
+    ["funga", "ferme"],
+    ["washa", "allume"],
+    ["zima", "éteins"],
+    ["nipe", "donne-moi"],
+    ["niambie", "dis-moi"],
+    ["nisubiri", "attends-moi"],
+    ["nipigie simu", "appelle-moi"],
+    ["rudia", "répète"],
+    ["kaa chini", "assieds-toi"],
+    ["kuwa mwangalifu", "fais attention"],
+    ["Samahani kwa kukusumbua", "Désolé de te déranger"],
+    ["jirani", "voisin"],
+    ["ushauri", "conseil"],
+    ["hasa", "surtout"],
+    ["bila", "sans"]
+  ],
+  "ex": [
+    {
+      "t": "Mets l'impératif au négatif.",
+      "items": [
+        {"k": "f", "p": "Sema ! → ___ !", "a": ["Usiseme"]},
+        {"k": "f", "p": "Kula ! → ___ !", "a": ["Usile"]},
+        {"k": "f", "p": "Nenda ! → ___ !", "a": ["Usiende"]},
+        {"k": "f", "p": "Andika ! → ___ !", "a": ["Usiandike"]},
+        {"k": "f", "p": "Semeni ! → ___ !", "a": ["Msiseme"]},
+        {"k": "f", "p": "Ogopa ! → ___ !", "a": ["Usiogope"]}
+      ]
+    },
+    {
+      "t": "Traduis en swahili.",
+      "items": [
+        {"k": "s", "p": "Ouvre la porte.", "a": ["Fungua mlango.", "Fungua mulango."]},
+        {"k": "s", "p": "Éteins la lumière.", "a": ["Zima taa.", "Zima umeme."]},
+        {"k": "s", "p": "Appelle-moi ce soir.", "a": ["Nipigie simu jioni.", "Nipigie simu leo jioni."]},
+        {"k": "s", "p": "Dis-lui de venir.", "a": ["Mwambie aje."]},
+        {"k": "s", "p": "Désolé de te déranger.", "a": ["Samahani kwa kukusumbua."]},
+        {"k": "s", "p": "Commençons !", "a": ["Tuanze !"]},
+        {"k": "s", "p": "Fais attention !", "a": ["Kuwa mwangalifu !"]}
+      ]
+    },
+    {
+      "t": "Lecture « Ushauri wa bibi » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Il faut saluer tout le monde, surtout les ___ .", "a": ["anciens|vieux|aînés|aines|personnes âgées"]},
+        {"k": "f", "p": "Il ne faut pas manger avec la main ___ .", "a": ["gauche"]},
+        {"k": "f", "p": "Il faut faire ___ l'eau du robinet.", "a": ["bouillir"]},
+        {"k": "f", "p": "Il ne faut pas ___ la nourriture.", "a": ["refuser"]},
+        {"k": "f", "p": "Stan a noté les conseils dans son ___ .", "a": ["cahier"]}
+      ]
+    },
+    {
+      "t": "Remets le dialogue de la classe dans l'ordre.",
+      "order": [
+        "a. Fungueni vitabu. Ukurasa wa kumi.",
+        "b. Andika sentensi tano.",
+        "c. Kaeni chini ! Fungueni vitabu vyenu.",
+        "d. Asante. Niandike nini ?",
+        "e. Mwalimu, rudia tafadhali, sikuelewa."
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["c e a d b"]}]
+    },
+    {
+      "t": "Écris en swahili cinq conseils pour un ami qui part au Congo (avec usi- et le subjonctif). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Rafiki yangu, sikiliza : …"}]
+    }
+  ]
+}

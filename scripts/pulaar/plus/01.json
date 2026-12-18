@@ -1,0 +1,110 @@
+{
+  "n": 1,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Les salutations en chaîne</h3><p>En pulaar, on ne s'arrête pas à « bonjour » : on enchaîne les questions, et chaque réponse est presque toujours <em>Jam tan</em> (la paix seulement).</p><table><thead><tr><th>Question</th><th>Réponse</th><th>Sens</th></tr></thead><tbody><tr><td>Jam waali ?</td><td>Jam tan.</td><td>As-tu passé la nuit en paix ?</td></tr><tr><td>Tanaa alaa ?</td><td>Tanaa alaa, jam tan.</td><td>Pas de mal ? · Pas de mal.</td></tr><tr><td>Hiɗa e jam ?</td><td>Mido e jam.</td><td>Tu vas bien ? · Je vais bien.</td></tr><tr><td>No ɓesngu ngu woni ?</td><td>Ɓe ngoni e jam.</td><td>Comment va la famille ? · Ils vont bien.</td></tr></tbody></table><h3>2. Et toi ? : Aan ?</h3><p>Les pronoms d'insistance servent à renvoyer la question : <strong>miin</strong> (moi), <strong>aan</strong> (toi), <strong>kanko</strong> (lui, elle).</p><ul><li><em>Mido e jam. Aan ?</em> (Je vais bien. Et toi ?)</li><li><em>Miin ko Stan. Aan, hol innde maa ?</em> (Moi, c'est Stan. Et toi, quel est ton nom ?)</li><li><em>Kanko ko sehil am.</em> (Lui, c'est mon ami.)</li></ul><h3>3. Parler une langue : haalude</h3><ul><li><em>Mido haalude pulaar seeɗa.</em> (Je parle un peu pulaar.)</li><li><em>Hiɗa haalude farayse ?</em> (Tu parles français ?)</li><li><em>Mido janngude pulaar.</em> (J'apprends le pulaar.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Langues, pays et villes</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>pulaar</td><td>la langue peule (du Fuuta)</td></tr><tr><td>farayse</td><td>le français</td></tr><tr><td>Farayse</td><td>la France</td></tr><tr><td>Senegaal</td><td>le Sénégal</td></tr><tr><td>Muritani</td><td>la Mauritanie</td></tr><tr><td>Ndakaaru</td><td>Dakar</td></tr><tr><td>haalude</td><td>parler</td></tr><tr><td>janngude</td><td>apprendre, étudier, lire</td></tr><tr><td>seeɗa</td><td>un peu</td></tr><tr><td>no feewi</td><td>beaucoup, très</td></tr></tbody></table><h3>Formules utiles</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>Tanaa alaa ?</td><td>Pas de mal ? (salutation)</td></tr><tr><td>Jam tan</td><td>La paix seulement (ça va)</td></tr><tr><td>Aan ?</td><td>Et toi ?</td></tr><tr><td>Mi weltiike</td><td>Je suis content</td></tr><tr><td>Haa jaŋngo</td><td>À demain</td></tr><tr><td>Ñalleen e jam</td><td>Bonne journée (passez la journée en paix)</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : à Paris, à une fête de la communauté</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Jam waali !</em></p><p><strong>Stan :</strong> <em>Jam tan. Hiɗa e jam ?</em></p><p><strong>Aïssata :</strong> <em>Mido e jam. Hol innde maa ?</em></p><p><strong>Stan :</strong> <em>Innde am ko Stan. Aan ?</em></p><p><strong>Aïssata :</strong> <em>Miin ko Aïssata. Ko toy njeyaa-ɗaa ?</em></p><p><strong>Stan :</strong> <em>Mi jeyaa ko Pari. Mido janngude pulaar.</em></p><p><strong>Aïssata :</strong> <em>Ina moƴƴi no feewi ! A jaraama.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Bonjour ! · Stan : Ça va. Tu vas bien ? · Aïssata : Je vais bien. Quel est ton nom ? · Stan : Je m'appelle Stan. Et toi ? · Aïssata : Moi, c'est Aïssata. D'où es-tu ? · Stan : Je suis de Paris. J'apprends le pulaar. · Aïssata : C'est très bien ! Merci.</p></details><h3>Dialogue 2 : saluer un aîné</h3><div class='box model'><p><strong>Stan :</strong> <em>Jam hiiri, Baaba Demba !</em></p><p><strong>Baaba Demba :</strong> <em>Jam tan, ɓiɗɗo am. Tanaa alaa ?</em></p><p><strong>Stan :</strong> <em>Tanaa alaa, jam tan. No ɓesngu ngu woni ?</em></p><p><strong>Baaba Demba :</strong> <em>Ɓe ngoni e jam. Hiɗa haalude pulaar !</em></p><p><strong>Stan :</strong> <em>Seeɗa tan. Mido janngude.</em></p><p><strong>Baaba Demba :</strong> <em>Alla yo hokku barke !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonsoir, Papa Demba ! · Papa Demba : Ça va, mon enfant. Pas de mal ? · Stan : Pas de mal, ça va. Comment va la famille ? · Papa Demba : Ils vont bien. Tu parles pulaar ! · Stan : Un peu seulement. J'apprends. · Papa Demba : Que Dieu te bénisse !</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Miin ko Aïssata</strong></p><p><em>Jam waali ! Innde am ko Aïssata Sall. Mi jeyaa ko Matam, e Fuuta Tooro. Jooni, mido Pari. Mi jogii duuɓi noogaas e jeenayi. Miin ko janngoowo. Mido haalude pulaar, farayse e wolof. Baaba am ko doktoor, neene am ko jaŋnginoowo. Mi weltiike no feewi ! Haa jaŋngo !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Bonjour ! Je m'appelle Aïssata Sall. Je suis de Matam, dans le Fuuta Tooro. Maintenant, j'habite à Paris. J'ai vingt-neuf ans. Je suis étudiante. Je parle pulaar, français et wolof. Mon père est médecin, ma mère est enseignante. Je suis très contente ! À demain !</p></details><p><em>jooni</em> : maintenant · <em>jaŋnginoowo</em> : enseignant</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : les Haalpulaar'en",
+      "html": "<ul><li>Les <strong>Haalpulaar'en</strong> (« ceux qui parlent pulaar ») vivent surtout le long du fleuve Sénégal, dans le <strong>Fuuta Tooro</strong>, entre le Sénégal et la Mauritanie. On les appelle aussi Toucouleurs.</li><li>Le peul (fulfulde, pulaar) se parle dans une vingtaine de pays, du Sénégal au Cameroun et au Soudan : c'est l'une des langues les plus étendues d'Afrique.</li><li>Les salutations sont longues et répétées. Répondre <em>Jam tan</em> à tout, c'est souhaiter la paix : même quand ça ne va pas très bien, on commence par là.</li><li>On appelle les aînés <em>Baaba</em> ou <em>Neene</em>, même hors de la famille.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["Tanaa alaa ?", "Pas de mal ? (salutation)"],
+    ["Tanaa alaa, jam tan", "Pas de mal, ça va"],
+    ["No ɓesngu ngu woni ?", "Comment va la famille ?"],
+    ["Ɓe ngoni e jam", "Ils vont bien"],
+    ["miin", "moi"],
+    ["aan", "toi"],
+    ["kanko", "lui, elle"],
+    ["Aan ?", "Et toi ?"],
+    ["haalude", "parler"],
+    ["Mido haalude pulaar seeɗa", "Je parle un peu pulaar"],
+    ["Hiɗa haalude farayse ?", "Tu parles français ?"],
+    ["Mido janngude pulaar", "J'apprends le pulaar"],
+    ["farayse", "le français"],
+    ["Senegaal", "le Sénégal"],
+    ["Muritani", "la Mauritanie"],
+    ["Ndakaaru", "Dakar"],
+    ["seeɗa", "un peu"],
+    ["jooni", "maintenant"],
+    ["Mi weltiike", "Je suis content"],
+    ["Ñalleen e jam", "Bonne journée"],
+    ["Kanko ko sehil am", "C'est mon ami"],
+    ["Alla yo hokku barke", "Que Dieu te bénisse"]
+  ],
+  "ex": [
+    {
+      "t": "Donne la réponse attendue.",
+      "items": [
+        {"k": "f", "p": "Jam waali ? → ___", "a": ["Jam tan"]},
+        {"k": "f", "p": "Hiɗa e jam ? → ___", "a": ["Mido e jam"]},
+        {"k": "f", "p": "Tanaa alaa ? → ___", "a": ["Tanaa alaa|Tanaa alaa, jam tan|Jam tan"]},
+        {"k": "f", "p": "No ɓesngu ngu woni ? → ___", "a": ["Ɓe ngoni e jam|Jam tan"]}
+      ]
+    },
+    {
+      "t": "Complète avec miin, aan ou kanko.",
+      "items": [
+        {"k": "f", "p": "Mido e jam. ___ ? (Et toi ?)", "a": ["Aan"]},
+        {"k": "f", "p": "___ ko Stan. (Moi, c'est Stan.)", "a": ["Miin"]},
+        {"k": "f", "p": "___ ko sehil am. (Lui, c'est mon ami.)", "a": ["Kanko"]}
+      ]
+    },
+    {
+      "t": "Traduis en pulaar.",
+      "items": [
+        {"k": "s", "p": "Je parle un peu pulaar.", "a": ["Mido haalude pulaar seeɗa."]},
+        {"k": "s", "p": "Tu parles français ?", "a": ["Hiɗa haalude farayse ?"]},
+        {"k": "s", "p": "J'apprends le pulaar.", "a": ["Mido janngude pulaar."]},
+        {"k": "s", "p": "Je suis content.", "a": ["Mi weltiike."]},
+        {"k": "s", "p": "maintenant", "a": ["jooni"]},
+        {"k": "s", "p": "Comment va la famille ?", "a": ["No ɓesngu ngu woni ?"]}
+      ]
+    },
+    {
+      "t": "Lecture « Miin ko Aïssata » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Aïssata est de ___ .", "a": ["Matam"]},
+        {"k": "f", "p": "Maintenant, elle habite à ___ .", "a": ["Paris"]},
+        {"k": "f", "p": "Elle a ___ ans. (en chiffres)", "a": ["29|vingt-neuf|vingt neuf"]},
+        {"k": "f", "p": "Elle parle pulaar, français et ___ .", "a": ["wolof"]},
+        {"k": "f", "p": "Son père est ___ .", "a": ["médecin|medecin|docteur"]}
+      ]
+    },
+    {
+      "t": "Remets le dialogue dans l'ordre.",
+      "order": [
+        "a. Innde am ko Stan. Aan ?",
+        "b. Jam waali !",
+        "c. Mido e jam. Hol innde maa ?",
+        "d. Jam tan. Hiɗa e jam ?",
+        "e. Miin ko Aïssata. Ko toy njeyaa-ɗaa ?"
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["b d c a e"]}]
+    },
+    {
+      "t": "Écris ta présentation en pulaar (6 phrases au moins : salutation, nom, origine, ville, âge, langues). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Jam waali ! Innde am ko…"}]
+    }
+  ]
+}

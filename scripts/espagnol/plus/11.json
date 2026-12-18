@@ -1,0 +1,313 @@
+{
+  "n": 11,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>Por / para : les cas les plus fréquents</h3><table><tr><th>por</th><th>para</th></tr><tr><td>cause : <em>por la crisis</em></td><td>but : <em>para ahorrar</em></td></tr><tr><td>prix, échange : <em>por 200 euros</em></td><td>destinataire : <em>para el cliente</em></td></tr><tr><td>moyen : <em>por correo, por teléfono</em></td><td>échéance : <em>para el lunes</em></td></tr><tr><td>pourcentage : <em>un 5 por ciento</em></td><td>opinion : <em>para mí</em></td></tr><tr><td>à travers : <em>por el centro</em></td><td>direction : <em>el tren para Madrid</em></td></tr></table><h3>Décrire des chiffres</h3><ul><li><em>Las ventas aumentaron un 8 %.</em> (Les ventes ont augmenté de 8 %.)</li><li><em>La facturación alcanzó los 3 millones de euros.</em> (Le chiffre d’affaires a atteint 3 millions d’euros.)</li><li><em>Los costes bajaron ligeramente.</em> (Les coûts ont légèrement baissé.)</li><li><em>Los beneficios se mantuvieron estables.</em> (Les bénéfices sont restés stables.)</li></ul><div class='box'><p><strong>Chiffres :</strong> en Espagne, le point sépare les milliers et la virgule les décimales, comme en France : <em>1.250,50 €</em>. Un milliard se dit <em>mil millones</em> (<em>un billón</em> = mille milliards !).</p></div>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>La empresa</h3><ul><li><em>la plantilla</em> : l’effectif, le personnel</li><li><em>el departamento de recursos humanos</em> : le service RH</li><li><em>la facturación</em> : le chiffre d’affaires</li><li><em>los beneficios / las pérdidas</em> : les bénéfices / les pertes</li><li><em>el accionista</em> : l’actionnaire</li><li><em>la sede</em> : le siège</li><li><em>la filial</em> : la filiale</li><li><em>el balance</em> : le bilan</li></ul><h3>Tendencias</h3><ul><li><em>aumentar / subir</em> : augmenter</li><li><em>disminuir / bajar</em> : diminuer, baisser</li><li><em>mantenerse estable</em> : rester stable</li><li><em>alcanzar</em> : atteindre</li><li><em>un X por ciento</em> : X pour cent</li><li><em>el trimestre</em> : le trimestre</li><li><em>ligeramente / considerablemente</em> : légèrement / considérablement</li></ul>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>En el banco</h3><p><em>la nómina</em> : la fiche de paie · <em>días hábiles</em> : jours ouvrés</p><div class='box model'><p><strong>Asesora :</strong> <em>Buenos días, ¿en qué puedo ayudarle?</em></p><p><strong>Stan :</strong> <em>Quería información sobre un préstamo para comprar un coche.</em></p><p><strong>Asesora :</strong> <em>¿Por qué importe, más o menos?</em></p><p><strong>Stan :</strong> <em>Unos quince mil euros, a pagar en cinco años.</em></p><p><strong>Asesora :</strong> <em>El tipo de interés es del seis por ciento. Necesitaré sus tres últimas nóminas.</em></p><p><strong>Stan :</strong> <em>¿Y cuánto tardan en darme una respuesta?</em></p><p><strong>Asesora :</strong> <em>Normalmente, unos cinco días hábiles.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Asesora : Bonjour, que puis-je faire pour vous ?<br>Stan : Je voudrais des informations sur un prêt pour acheter une voiture.<br>Asesora : Pour quel montant, à peu près ?<br>Stan : Environ quinze mille euros, à rembourser sur cinq ans.<br>Asesora : Le taux d’intérêt est de six pour cent. J’aurai besoin de vos trois dernières fiches de paie.<br>Stan : Et combien de temps faut-il pour avoir une réponse ?<br>Asesora : Normalement, environ cinq jours ouvrés.</p></details><h3>Reunión de resultados</h3><div class='box model'><p><strong>Directora :</strong> <em>¿Cómo ha ido el trimestre?</em></p><p><strong>Stan :</strong> <em>La facturación ha aumentado un ocho por ciento, sobre todo por las ventas online.</em></p><p><strong>Directora :</strong> <em>¿Y los impagos?</em></p><p><strong>Stan :</strong> <em>Han bajado ligeramente, pero hay que seguir mejorando el proceso de cobro.</em></p><p><strong>Directora :</strong> <em>Bien. Prepárame un informe para el lunes, por favor.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Directora : Comment s’est passé le trimestre ?<br>Stan : Le chiffre d’affaires a augmenté de huit pour cent, surtout grâce aux ventes en ligne.<br>Directora : Et les impayés ?<br>Stan : Ils ont légèrement baissé, mais il faut continuer à améliorer le processus de recouvrement.<br>Directora : Bien. Prépare-moi un rapport pour lundi, s’il te plaît.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Una empresa familiar</strong></p><p><em>Aceites Romero es una empresa familiar fundada en 1952 en Jaén, la provincia con más olivos del mundo. Hoy tiene una plantilla de ciento veinte empleados y exporta a más de treinta países. El año pasado, la facturación alcanzó los dieciocho millones de euros, un doce por ciento más que el año anterior. Sin embargo, los costes también aumentaron considerablemente por la sequía, que redujo la producción de aceitunas. Para el próximo año, la empresa quiere abrir una filial en Estados Unidos y vender más por internet. La directora general, nieta del fundador, dice: “Crecer está bien, pero la calidad es lo primero.”</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aceites Romero est une entreprise familiale fondée en 1952 à Jaén, la province qui compte le plus d’oliviers au monde. Aujourd’hui, elle emploie cent vingt personnes et exporte dans plus de trente pays. L’an dernier, le chiffre d’affaires a atteint dix-huit millions d’euros, soit douze pour cent de plus que l’année précédente. Cependant, les coûts ont aussi fortement augmenté à cause de la sécheresse, qui a réduit la production d’olives. Pour l’an prochain, l’entreprise veut ouvrir une filiale aux États-Unis et vendre davantage sur internet. La directrice générale, petite-fille du fondateur, déclare : « Grandir, c’est bien, mais la qualité passe avant tout. »</p></details><p><em>el olivo</em> : l’olivier · <em>la sequía</em> : la sécheresse · <em>la nieta</em> : la petite-fille</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la economía española",
+      "html": "<ul><li>L’Espagne est le <strong>premier producteur mondial d’huile d’olive</strong> (près de la moitié de la production mondiale).</li><li>Le <strong>tourisme</strong> représente environ 12 % du PIB : c’est l’un des pays les plus visités au monde.</li><li>Les grandes entreprises espagnoles sont connues dans le monde entier : Inditex (Zara), Santander, BBVA, Telefónica, Iberdrola.</li><li>Le tissu économique repose surtout sur des <strong>PME</strong> (<em>pymes</em>), souvent familiales.</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "el departamento de recursos humanos",
+      "le service RH"
+    ],
+    [
+      "los beneficios / las pérdidas",
+      "les bénéfices / les pertes"
+    ],
+    [
+      "el accionista",
+      "l’actionnaire"
+    ],
+    [
+      "la filial",
+      "la filiale"
+    ],
+    [
+      "el balance",
+      "le bilan"
+    ],
+    [
+      "mantenerse estable",
+      "rester stable"
+    ],
+    [
+      "alcanzar",
+      "atteindre"
+    ],
+    [
+      "un X por ciento",
+      "X pour cent"
+    ],
+    [
+      "el trimestre",
+      "le trimestre"
+    ],
+    [
+      "ligeramente / considerablemente",
+      "légèrement / considérablement"
+    ],
+    [
+      "mil millones",
+      "un milliard"
+    ],
+    [
+      "aumentar un 5 %",
+      "augmenter de 5 %"
+    ],
+    [
+      "para el lunes",
+      "pour lundi (échéance)"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Lectura « Una empresa familiar » : complète.",
+      "items": [
+        {
+          "k": "f",
+          "p": "La empresa se fundó en ___ .",
+          "a": [
+            "1952"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Tiene ___ empleados. (en chiffres)",
+          "a": [
+            "120"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Exporta a más de ___ países.",
+          "a": [
+            "treinta|30"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "La facturación aumentó un ___ %.",
+          "a": [
+            "12|doce"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Quiere abrir una filial en ___ .",
+          "a": [
+            "Estados Unidos|EEUU|EE UU"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Por ou para ?",
+      "items": [
+        {
+          "k": "f",
+          "p": "Lo compré ___ 200 euros.",
+          "a": [
+            "por"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "El informe es ___ el lunes.",
+          "a": [
+            "para"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Te llamo ___ teléfono.",
+          "a": [
+            "por"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ahorro ___ comprar un piso.",
+          "a": [
+            "para"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ mí, es la mejor opción.",
+          "a": [
+            "Para"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "No pudimos salir ___ la lluvia.",
+          "a": [
+            "por"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Décris la tendance : écris le verbe à l’indefinido.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Las ventas ___ (aumentar) un 8 %.",
+          "a": [
+            "aumentaron"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Los costes ___ (bajar) ligeramente.",
+          "a": [
+            "bajaron"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "La facturación ___ (alcanzar) 3 millones.",
+          "a": [
+            "alcanzó"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Los beneficios se ___ (mantener) estables.",
+          "a": [
+            "mantuvieron"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en espagnol.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Le chiffre d’affaires a augmenté de 8 %.",
+          "a": [
+            "La facturación aumentó un 8 %.",
+            "La facturación ha aumentado un 8 %.",
+            "La facturación aumentó un ocho por ciento.",
+            "La facturación ha aumentado un ocho por ciento."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "un milliard d’euros",
+          "a": [
+            "mil millones de euros"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je voudrais ouvrir un compte.",
+          "a": [
+            "Quería abrir una cuenta.",
+            "Quisiera abrir una cuenta.",
+            "Me gustaría abrir una cuenta.",
+            "Quiero abrir una cuenta."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Prépare-moi un rapport pour lundi.",
+          "a": [
+            "Prepárame un informe para el lunes."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris le mot espagnol.",
+      "items": [
+        {
+          "k": "f",
+          "p": "l’effectif = la ___",
+          "a": [
+            "plantilla"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "le siège = la ___",
+          "a": [
+            "sede"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "la filiale = la ___",
+          "a": [
+            "filial"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "les pertes = las ___",
+          "a": [
+            "pérdidas"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "le trimestre = el ___",
+          "a": [
+            "trimestre"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Remets la présentation des résultats dans l’ordre.",
+      "order": [
+        "a. Sin embargo, los costes también subieron.",
+        "b. Voy a presentar los resultados del año.",
+        "c. En resumen, ha sido un buen año.",
+        "d. La facturación aumentó un doce por ciento."
+      ],
+      "items": [
+        {
+          "k": "o",
+          "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+          "a": [
+            "b d a c"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Présente en espagnol une entreprise que tu connais (10 phrases au moins : activité, siège, effectif, chiffres, évolution, projets, avec por / para). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "La empresa … se fundó en …"
+        }
+      ]
+    }
+  ]
+}

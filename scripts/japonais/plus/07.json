@@ -1,0 +1,355 @@
+{
+ "n": 7,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Le désir de quelqu’un d’autre : 〜たがっています</h3><p><em>-tai</em> exprime <strong>ton</strong> envie. Pour celle d’une autre personne, on dit <em>-tagatte imasu</em> : <span lang=\"ja\" class=\"jp\">おとうとは にほんへ いきたがっています。</span> <em>Otōto wa Nihon e ikitagatte imasu.</em> (Mon petit frère a envie d’aller au Japon.)</p><h3>Ce qui change avec -たい</h3><ul><li>L’objet peut prendre <em>ga</em> au lieu de <em>o</em> : <em>sushi ga tabetai</em> / <em>sushi o tabetai</em>.</li><li>Au passé : <em>tabetakatta desu</em> (je voulais manger). Négatif passé : <em>tabetakunakatta desu</em>.</li><li>On ne demande pas <em>-tai desu ka</em> à un supérieur : c’est trop direct. Préfère <em>… wa ikaga desu ka?</em></li></ul><h3>Les dates</h3><p>Mois + <em>gatsu</em>, jour + <em>nichi</em>, mais les jours 1 à 10, 14, 20 et 24 sont irréguliers :</p><ul><li><span lang=\"ja\" class=\"jp\">ついたち</span> <em>tsuitachi</em> (le 1er)</li><li><span lang=\"ja\" class=\"jp\">ふつか</span> <em>futsuka</em> (le 2)</li><li><span lang=\"ja\" class=\"jp\">みっか</span> <em>mikka</em> (le 3)</li><li><span lang=\"ja\" class=\"jp\">よっか</span> <em>yokka</em> (le 4)</li><li><span lang=\"ja\" class=\"jp\">いつか</span> <em>itsuka</em> (le 5)</li><li><span lang=\"ja\" class=\"jp\">とおか</span> <em>tōka</em> (le 10)</li><li><span lang=\"ja\" class=\"jp\">はつか</span> <em>hatsuka</em> (le 20)</li></ul><div class='box'><p>Attention : <em>itsuka</em> veut dire « le 5 » mais aussi « un jour » (vu dans les cartes) ; le contexte fait la différence. <em>Shigatsu, shichigatsu, kugatsu</em> (avril, juillet, septembre) ne se disent pas <em>yon-, nana-, kyū-</em>.</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Projets de vie</h3><ul><li><span lang=\"ja\" class=\"jp\">しゅうしょく</span> <em>shūshoku</em> : trouver un emploi</li><li><span lang=\"ja\" class=\"jp\">けっこん</span> <em>kekkon</em> : mariage</li><li><span lang=\"ja\" class=\"jp\">そつぎょう</span> <em>sotsugyō</em> : fin des études, diplôme</li><li><span lang=\"ja\" class=\"jp\">いえを たてます</span> <em>ie o tatemasu</em> : faire construire une maison</li><li><span lang=\"ja\" class=\"jp\">うんてんめんきょ</span> <em>unten menkyo</em> : permis de conduire</li><li><span lang=\"ja\" class=\"jp\">しかく</span> <em>shikaku</em> : qualification, certificat</li><li><span lang=\"ja\" class=\"jp\">ちょきん</span> <em>chokin</em> : épargne</li><li><span lang=\"ja\" class=\"jp\">ボランティア</span> <em>borantia</em> : bénévolat</li></ul><h3>Inviter et répondre</h3><ul><li><span lang=\"ja\" class=\"jp\">いっしょに どうですか</span> <em>Issho ni dō desu ka?</em> : Ça te dit de venir avec moi ?</li><li><span lang=\"ja\" class=\"jp\">いいですね</span> <em>Ii desu ne.</em> : Bonne idée.</li><li><span lang=\"ja\" class=\"jp\">ざんねんですが…</span> <em>Zannen desu ga…</em> : C’est dommage, mais…</li><li><span lang=\"ja\" class=\"jp\">また さそって ください</span> <em>Mata sasotte kudasai.</em> : Réinvite-moi une autre fois.</li><li><span lang=\"ja\" class=\"jp\">なんじに しましょうか</span> <em>Nan-ji ni shimashō ka?</em> : On se voit à quelle heure ?</li><li><span lang=\"ja\" class=\"jp\">どこで あいましょうか</span> <em>Doko de aimashō ka?</em> : On se retrouve où ?</li></ul><h3>Les mois</h3><ul><li><span lang=\"ja\" class=\"jp\">いちがつ</span> <em>ichigatsu</em> : janvier</li><li><span lang=\"ja\" class=\"jp\">にがつ</span> <em>nigatsu</em> : février</li><li><span lang=\"ja\" class=\"jp\">さんがつ</span> <em>sangatsu</em> : mars</li><li><span lang=\"ja\" class=\"jp\">ごがつ</span> <em>gogatsu</em> : mai</li><li><span lang=\"ja\" class=\"jp\">ろくがつ</span> <em>rokugatsu</em> : juin</li><li><span lang=\"ja\" class=\"jp\">はちがつ</span> <em>hachigatsu</em> : août</li><li><span lang=\"ja\" class=\"jp\">じゅうがつ</span> <em>jūgatsu</em> : octobre</li><li><span lang=\"ja\" class=\"jp\">じゅういちがつ</span> <em>jūichigatsu</em> : novembre</li><li><span lang=\"ja\" class=\"jp\">じゅうにがつ</span> <em>jūnigatsu</em> : décembre</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Une invitation au festival</h3><p><em>natsumatsuri</em> : festival d’été · <em>yukata</em> : kimono d’été léger · <em>kimasu</em> (着ます) : porter (un vêtement)</p><div class='box model'><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">スタンさん、どようびに なつまつりが あります。いっしょに どうですか。</span><br><em>Sutan-san, doyōbi ni natsumatsuri ga arimasu. Issho ni dō desu ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">いいですね！ぜひ いきたいです。</span><br><em>Ii desu ne! Zehi ikitai desu.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">ゆかたを きませんか。</span><br><em>Yukata o kimasen ka?</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">ゆかたは ありませんが、かいたいです。</span><br><em>Yukata wa arimasen ga, kaitai desu.</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">じゃあ、きんようびに いっしょに かいに いきましょう。</span><br><em>Jā, kinyōbi ni issho ni kai ni ikimashō.</em></p><p class=\"ml\"><strong>Stan :</strong> <span lang=\"ja\" class=\"jp\">どこで あいましょうか。</span><br><em>Doko de aimashō ka?</em></p><p class=\"ml\"><strong>Yui :</strong> <span lang=\"ja\" class=\"jp\">えきの まえで ろくじに あいましょう。</span><br><em>Eki no mae de roku-ji ni aimashō.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Yui : Stan, samedi il y a le festival d’été. Ça te dit de venir avec moi ?<br>Stan : Bonne idée ! J’ai très envie d’y aller.<br>Yui : Tu ne veux pas mettre un yukata ?<br>Stan : Je n’en ai pas, mais je veux en acheter un.<br>Yui : Alors allons en acheter un ensemble vendredi.<br>Stan : On se retrouve où ?<br>Yui : Retrouvons-nous devant la gare à 18 h.</p></details><h3>Refuser poliment</h3><div class='box model'><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">こんばん、のみに いきませんか。</span><br><em>Konban, nomi ni ikimasen ka?</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">ざんねんですが、こんばんは ちょっと…</span><br><em>Zannen desu ga, konban wa chotto…</em></p><p class=\"ml\"><strong>A :</strong> <span lang=\"ja\" class=\"jp\">そうですか。じゃあ、また こんど。</span><br><em>Sō desu ka. Jā, mata kondo.</em></p><p class=\"ml\"><strong>B :</strong> <span lang=\"ja\" class=\"jp\">はい、また さそって ください。</span><br><em>Hai, mata sasotte kudasai.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>A : Ce soir, tu ne veux pas aller boire un verre ?<br>B : C’est dommage, mais ce soir c’est un peu…<br>A : Ah bon. Alors une prochaine fois.<br>B : Oui, réinvite-moi.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>わたしの ゆめ (Mon rêve)</strong></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">わたしは らいねんの さんがつに だいがくを そつぎょうします。</span><br><em>Watashi wa rainen no sangatsu ni daigaku o sotsugyō shimasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">そつぎょうしてから、にほんの かいしゃで はたらきたいです。</span><br><em>Sotsugyō shite kara, Nihon no kaisha de hatarakitai desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">だから、いま にほんごを べんきょうしています。</span><br><em>Dakara, ima nihongo o benkyō shite imasu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">じゅうにがつに にほんごの しけんを うける つもりです。</span><br><em>Jūnigatsu ni nihongo no shiken o ukeru tsumori desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">おかねを ちょきんして、きょうとに すみたいです。</span><br><em>O-kane o chokin shite, Kyōto ni sumitai desu.</em></p><p class=\"ml\"><span lang=\"ja\" class=\"jp\">いつか、にほんじんの ともだちと いっしょに ふじさんに のぼりたいです。</span><br><em>Itsuka, Nihon-jin no tomodachi to issho ni Fujisan ni noboritai desu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>En mars de l’année prochaine, je termine l’université. Après mon diplôme, je veux travailler dans une entreprise japonaise. C’est pourquoi j’étudie le japonais en ce moment. En décembre, j’ai l’intention de passer un examen de japonais. Je veux mettre de l’argent de côté et habiter à Kyoto. Un jour, je veux escalader le mont Fuji avec des amis japonais.</p></details><p><em>o-kane</em> : argent · <em>dakara</em> : c’est pourquoi</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : les fêtes de l’année",
+   "html": "<ul><li><strong>Nouvel An</strong> (<em>shōgatsu</em>, 1er–3 janvier) : la fête la plus importante ; on visite un sanctuaire (<em>hatsumōde</em>) et les enfants reçoivent de l’argent (<em>otoshidama</em>).</li><li><strong>Hanami</strong> (fin mars–avril) : pique-niques sous les cerisiers en fleurs.</li><li><strong>Golden Week</strong> (fin avril–début mai) : plusieurs jours fériés d’affilée, tout le pays voyage.</li><li><strong>Obon</strong> (mi-août) : on rentre dans sa ville natale honorer les ancêtres ; c’est la saison des <em>natsumatsuri</em> et des feux d’artifice.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "しゅうしょく (shūshoku)",
+   "trouver un emploi"
+  ],
+  [
+   "けっこん (kekkon)",
+   "mariage"
+  ],
+  [
+   "そつぎょう (sotsugyō)",
+   "fin des études, diplôme"
+  ],
+  [
+   "いえを たてます (ie o tatemasu)",
+   "faire construire une maison"
+  ],
+  [
+   "うんてんめんきょ (unten menkyo)",
+   "permis de conduire"
+  ],
+  [
+   "しかく (shikaku)",
+   "qualification, certificat"
+  ],
+  [
+   "ちょきん (chokin)",
+   "épargne"
+  ],
+  [
+   "ボランティア (borantia)",
+   "bénévolat"
+  ],
+  [
+   "いっしょに どうですか (Issho ni dō desu ka?)",
+   "Ça te dit de venir avec moi ?"
+  ],
+  [
+   "いいですね (Ii desu ne.)",
+   "Bonne idée."
+  ],
+  [
+   "ざんねんですが… (Zannen desu ga…)",
+   "C’est dommage, mais…"
+  ],
+  [
+   "また さそって ください (Mata sasotte kudasai.)",
+   "Réinvite-moi une autre fois."
+  ],
+  [
+   "なんじに しましょうか (Nan-ji ni shimashō ka?)",
+   "On se voit à quelle heure ?"
+  ],
+  [
+   "どこで あいましょうか (Doko de aimashō ka?)",
+   "On se retrouve où ?"
+  ],
+  [
+   "いちがつ (ichigatsu)",
+   "janvier"
+  ],
+  [
+   "にがつ (nigatsu)",
+   "février"
+  ],
+  [
+   "さんがつ (sangatsu)",
+   "mars"
+  ],
+  [
+   "ごがつ (gogatsu)",
+   "mai"
+  ],
+  [
+   "ろくがつ (rokugatsu)",
+   "juin"
+  ],
+  [
+   "はちがつ (hachigatsu)",
+   "août"
+  ],
+  [
+   "じゅうがつ (jūgatsu)",
+   "octobre"
+  ],
+  [
+   "じゅういちがつ (jūichigatsu)",
+   "novembre"
+  ],
+  [
+   "じゅうにがつ (jūnigatsu)",
+   "décembre"
+  ],
+  [
+   "ついたち (tsuitachi)",
+   "le 1er (du mois)"
+  ],
+  [
+   "はつか (hatsuka)",
+   "le 20 (du mois)"
+  ],
+  [
+   "〜たがっています (...-tagatte imasu)",
+   "(il/elle) a envie de …"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Lis la date et écris-la en chiffres (jour/mois).",
+   "items": [
+    {
+     "k": "f",
+     "p": "しがつ ついたち = ___",
+     "a": [
+      "1/4|1er avril|01/04"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "ごがつ いつか = ___",
+     "a": [
+      "5/5|05/05"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "しちがつ とおか = ___",
+     "a": [
+      "10/7|10/07"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "くがつ はつか = ___",
+     "a": [
+      "20/9|20/09"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "じゅうにがつ みっか = ___",
+     "a": [
+      "3/12|03/12"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Mets à la forme en -tai desu.",
+   "items": [
+    {
+     "k": "f",
+     "p": "ikimasu → ___",
+     "a": [
+      "ikitai desu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "tabemasu → ___",
+     "a": [
+      "tabetai desu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "kaimasu → ___",
+     "a": [
+      "kaitai desu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "sumimasu → ___",
+     "a": [
+      "sumitai desu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "noborimasu → ___",
+     "a": [
+      "noboritai desu"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Invite ou propose : -masen ka ou -mashō.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Issho ni eiga o ___ ka? (Tu ne veux pas voir un film ?)",
+     "a": [
+      "mimasen"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Eki no mae de ___ . (Retrouvons-nous.)",
+     "a": [
+      "aimashō|aimasho"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Nan-ji ni ___ ka? (On fixe quelle heure ?)",
+     "a": [
+      "shimashō|shimasho"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Konban, nomi ni ___ ka?",
+     "a": [
+      "ikimasen"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « わたしの ゆめ » : complète.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Il termine l’université en ___ .",
+     "a": [
+      "mars"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il veut travailler dans une entreprise ___ .",
+     "a": [
+      "japonaise"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il passe un examen en ___ .",
+     "a": [
+      "décembre|decembre"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il veut habiter à ___ .",
+     "a": [
+      "Kyoto|Kyōto"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Un jour, il veut gravir le mont ___ .",
+     "a": [
+      "Fuji"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en japonais (en rōmaji ou en kana).",
+   "items": [
+    {
+     "k": "s",
+     "p": "Ça te dit de venir avec moi ?",
+     "a": [
+      "Issho ni dō desu ka?",
+      "Issho ni ikimasen ka?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "C’est dommage, mais ce soir c’est un peu…",
+     "a": [
+      "Zannen desu ga, konban wa chotto…",
+      "Zannen desu ga konban wa chotto"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je veux passer le permis de conduire.",
+     "a": [
+      "Unten menkyo o toritai desu."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Mon petit frère a envie d’aller au Japon.",
+     "a": [
+      "Otōto wa Nihon e ikitagatte imasu.",
+      "Otōto wa Nihon ni ikitagatte imasu."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets l’invitation dans l’ordre.",
+   "order": [
+    "a. Ii desu ne! Zehi ikitai desu.",
+    "b. Doko de aimashō ka?",
+    "c. Doyōbi ni matsuri ga arimasu. Issho ni dō desu ka?",
+    "d. Eki no mae de roku-ji ni aimashō."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "c a b d"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Écris tes projets pour l’année prochaine en japonais (8 phrases au moins, avec -tai, tsumori, yotei et des dates). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Rainen, …"
+    }
+   ]
+  }
+ ]
+}

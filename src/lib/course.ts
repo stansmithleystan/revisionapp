@@ -4,17 +4,20 @@
  * Les écrans lisent le cours courant avec useCourse() ; chaque route le fournit avec <CourseContext.Provider>.
  */
 import { createContext, useContext } from 'react';
-import enData from '../data/anglais.json';
-import esData from '../data/espagnol.json';
-import jaData from '../data/japonais.json';
 import kanaData from '../data/kana.json';
-import lnData from '../data/lingala.json';
-import plData from '../data/pulaar.json';
-import swData from '../data/swahili.json';
 import { hasJapanese, nzEn, nzEs, nzEsAcc, nzJa, nzPl, nzPlVerb, nzSwVerb, sayJa, speakEn, speakIn, toVerb } from './anglais';
 import type { Exercise, LangData, Nz, Verb, Week } from './anglais';
 import type { Run } from './content';
 import { T } from './theme';
+
+/* Données des cours : chargées avec require pour que TypeScript ne déduise pas le type de ces gros fichiers
+   (l'inférence de type des JSON dépassait la mémoire de tsc). Ils sont produits par scripts/convert.py. */
+const enData: LangData = require('../data/anglais.json');
+const esData: LangData = require('../data/espagnol.json');
+const jaData: LangData = require('../data/japonais.json');
+const lnData: LangData = require('../data/lingala.json');
+const plData: LangData = require('../data/pulaar.json');
+const swData: LangData = require('../data/swahili.json');
 
 export type CourseColors = {
   /** Bandeau d'en-tête, recto des cartes. */
@@ -112,7 +115,7 @@ export const EN: Course = {
   lang: 'anglais',
   base: '/anglais',
   storageKey: 'en12',
-  ...make(enData as unknown as LangData),
+  ...make(enData),
   PHASES: {
     1: [
       'Les fondations',
@@ -124,12 +127,14 @@ export const EN: Course = {
       'Semaines 9 à 12 : anglais professionnel, parcours, téléphone et e-mails, entretien d’embauche.',
     ],
   },
-  TASKS: TASKS_BASE('Écouter l’épisode de la semaine avec la transcription, noter 3 expressions.'),
+  TASKS: TASKS_BASE(
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis écouter l’épisode de la semaine avec la transcription et noter 3 expressions.',
+  ),
   ROUTINE: [
-    ['10 min', 'Révision : cartes mémoire à voix haute'],
-    ['10 min', 'Grammaire : le point de la semaine, 5 phrases à toi'],
-    ['15 min', 'Écoute : podcast ou vidéo, puis transcription'],
-    ['10 min', 'Oral : préparer la mission, shadowing'],
+    ['10 min', 'Cartes mémoire à voix haute'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis écoute (podcast, transcription) ou mission orale'],
   ],
   FAM: {
     1: ['Les trois formes identiques', 'A – A – A : rien ne change. Le plus facile.'],
@@ -183,7 +188,7 @@ export const LN: Course = {
   lang: 'lingala',
   base: '/lingala',
   storageKey: 'ln12',
-  ...make(lnData as unknown as LangData),
+  ...make(lnData),
   PHASES: {
     1: [
       'Les fondations',
@@ -258,7 +263,7 @@ export const ES: Course = {
   lang: 'espagnol',
   base: '/espagnol',
   storageKey: 'es12',
-  ...make(esData as unknown as LangData),
+  ...make(esData),
   PHASES: {
     1: [
       'Les fondations',
@@ -273,12 +278,14 @@ export const ES: Course = {
       'Semaines 9 à 12 : impératif, subjonctif, argumenter, espagnol professionnel (téléphone, e-mails, recouvrement) et entretien d’embauche.',
     ],
   },
-  TASKS: TASKS_BASE('Faire l’écoute de la semaine (vidéo ou podcast en espagnol), noter 3 expressions.'),
+  TASKS: TASKS_BASE(
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis faire l’écoute de la semaine (vidéo ou podcast en espagnol) et noter 3 expressions.',
+  ),
   ROUTINE: [
-    ['10 min', 'Révision : cartes mémoire à voix haute'],
-    ['10 min', 'Grammaire : le point de la semaine, 5 phrases à toi'],
-    ['15 min', 'Écoute : vidéo ou podcast en espagnol'],
-    ['10 min', 'Oral : préparer la mission, shadowing'],
+    ['10 min', 'Cartes mémoire à voix haute'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis écoute en espagnol ou mission orale'],
   ],
   FAM: {
     1: [
@@ -354,7 +361,7 @@ export const JA: Course = {
   lang: 'japonais',
   base: '/japonais',
   storageKey: 'ja12',
-  ...make(jaData as unknown as LangData),
+  ...make(jaData),
   PHASES: {
     1: [
       'Les fondations',
@@ -369,12 +376,14 @@ export const JA: Course = {
       'Semaines 9 à 12 : le japonais familier, expliquer et nuancer, le keigo au travail, la grande conversation finale.',
     ],
   },
-  TASKS: TASKS_BASE('Écouter l’épisode ou la vidéo de la semaine, noter 3 expressions, faire 10 minutes de kana.'),
+  TASKS: TASKS_BASE(
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis écouter l’épisode de la semaine, noter 3 expressions et faire 10 minutes de kana.',
+  ),
   ROUTINE: [
     ['10 min', 'Kana et cartes mémoire à voix haute'],
-    ['10 min', 'Grammaire : le point de la semaine, 5 phrases à toi'],
-    ['15 min', 'Écoute : podcast ou vidéo en japonais facile, puis shadowing'],
-    ['10 min', 'Oral : préparer la mission de la semaine'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis écoute et shadowing ou mission orale'],
   ],
   FAM: {
     1: [
@@ -436,7 +445,7 @@ export const PL: Course = {
   lang: 'pulaar',
   base: '/pulaar',
   storageKey: 'pl12',
-  ...make(plData as unknown as LangData),
+  ...make(plData),
   PHASES: {
     1: [
       'Les fondations',
@@ -451,12 +460,14 @@ export const PL: Course = {
       'Semaines 9 à 12 : sentiments et santé, questions et téléphone, culture haalpulaar, grande conversation en famille.',
     ],
   },
-  TASKS: TASKS_BASE('Écouter la chanson, la radio ou la vidéo de la semaine, noter 3 expressions.'),
+  TASKS: TASKS_BASE(
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis écouter la chanson, la radio ou la vidéo de la semaine et noter 3 expressions.',
+  ),
   ROUTINE: [
-    ['10 min', 'Révision : cartes mémoire à voix haute'],
-    ['10 min', 'Grammaire : le point de la semaine, 5 phrases à toi'],
-    ['15 min', 'Écoute : chanson, radio ou vidéo en pulaar, puis répétition'],
-    ['10 min', 'Oral : préparer la mission, shadowing'],
+    ['10 min', 'Cartes mémoire à voix haute'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis écoute en pulaar ou mission orale'],
   ],
   FAM: {
     1: [
@@ -517,7 +528,7 @@ export const SW: Course = {
   lang: 'swahili',
   base: '/swahili',
   storageKey: 'sw12',
-  ...make(swData as unknown as LangData),
+  ...make(swData),
   PHASES: {
     1: [
       'Les fondations',
@@ -533,13 +544,13 @@ export const SW: Course = {
     ],
   },
   TASKS: TASKS_BASE(
-    'Écouter Radio Okapi en swahili, une vidéo de Goma ou de Bukavu ou une chanson, noter 3 expressions.',
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis écouter Radio Okapi en swahili, une vidéo de Goma ou de Bukavu ou une chanson.',
   ),
   ROUTINE: [
-    ['10 min', 'Vocabulaire de la semaine à voix haute'],
-    ['15 min', 'Grammaire : étudier ou revoir le point de la semaine'],
-    ['10 min', 'Exercices du jour'],
-    ['10 min', 'Écoute : Radio Okapi, vidéos de Goma ou Bukavu, musique, puis répétition'],
+    ['10 min', 'Cartes mémoire à voix haute'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis écoute (Radio Okapi, musique) ou mission orale'],
   ],
   FAM: {
     1: ['La journée', 'Tous réguliers : on retire ku-, on ajoute ni- et le temps. kusoma → ninasoma, nilisoma, nitasoma.'],

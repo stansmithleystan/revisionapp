@@ -1,0 +1,306 @@
+{
+ "n": 3,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>Wear, carry, put on</h3><ul><li><em>to wear</em> : porter un vêtement, des lunettes : <em>She’s wearing a red dress.</em></li><li><em>to carry</em> : porter quelque chose dans les mains ou les bras : <em>He’s carrying a box.</em></li><li><em>to put on / to take off</em> : mettre / enlever.</li></ul><h3>L’ordre des adjectifs</h3><p>Opinion → taille → âge → forme → couleur → origine → matière + nom : <em>a lovely little old red French car</em>. En pratique, retiens <strong>opinion, taille, couleur</strong> : <em>a nice big blue jacket</em>.</p><h3>Spéculer sur une photo</h3><ul><li><em>He might be a tourist.</em> (C’est peut-être un touriste.)</li><li><em>She must be tired.</em> (Elle doit être fatiguée (j’en suis presque sûr).)</li><li><em>They seem to be waiting for someone.</em> (Ils ont l’air d’attendre quelqu’un.)</li><li><em>It looks as if it’s going to rain.</em> (On dirait qu’il va pleuvoir.)</li></ul><div class='box'><p><strong>look + adjectif / look like + nom :</strong> <em>She looks happy.</em> (Elle a l’air heureuse.) · <em>She looks like her mother.</em> (Elle ressemble à sa mère.)</p></div>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>Décrire une personne</h3><ul><li><em>tall / short</em> : grand / petit</li><li><em>slim / overweight</em> : mince / en surpoids</li><li><em>curly / straight hair</em> : cheveux bouclés / raides</li><li><em>fair / dark hair</em> : cheveux blonds / bruns</li><li><em>a beard / a moustache</em> : une barbe / une moustache</li><li><em>in his twenties</em> : qui a la vingtaine</li><li><em>good-looking</em> : beau, belle</li><li><em>to wear</em> : porter (un vêtement)</li></ul><h3>Ce que font les gens</h3><ul><li><em>to wave</em> : faire un signe de la main</li><li><em>to smile</em> : sourire</li><li><em>to laugh</em> : rire</li><li><em>to shout</em> : crier</li><li><em>to queue (US: to wait in line)</em> : faire la queue</li><li><em>to carry</em> : porter (dans les bras)</li><li><em>to point at</em> : montrer du doigt</li></ul>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute, en jouant les deux rôles. Essaie de comprendre avant d'ouvrir la traduction.</p><h3>Looking for a friend</h3><div class='box model'><p><strong>Stan :</strong> <em>I’m at the station. Where are you?</em></p><p><strong>Lucy :</strong> <em>I’m here too! I’m standing next to the coffee shop.</em></p><p><strong>Stan :</strong> <em>I can’t see you. What are you wearing?</em></p><p><strong>Lucy :</strong> <em>A long green coat and a black hat. I’m carrying a big bag.</em></p><p><strong>Stan :</strong> <em>Oh, now I see you! I’m waving at you.</em></p><p><strong>Lucy :</strong> <em>The tall man with the beard? Ha, you look different!</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Je suis à la gare. Tu es où ?<br>Lucy : Moi aussi ! Je suis debout à côté du café.<br>Stan : Je ne te vois pas. Tu portes quoi ?<br>Lucy : Un long manteau vert et un chapeau noir. Je porte un gros sac.<br>Stan : Ah, je te vois ! Je te fais signe.<br>Lucy : Le grand avec la barbe ? Ha, tu as changé !</p></details><h3>Describing a photo</h3><div class='box model'><p><strong>Teacher :</strong> <em>What can you see in this picture?</em></p><p><strong>Student :</strong> <em>There’s a family on a beach. The father is playing with the kids.</em></p><p><strong>Teacher :</strong> <em>And the woman on the left?</em></p><p><strong>Student :</strong> <em>She’s reading a book. She looks relaxed. She might be the grandmother.</em></p><p><strong>Teacher :</strong> <em>What’s the weather like?</em></p><p><strong>Student :</strong> <em>It’s sunny, but it looks quite windy.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Teacher : Que vois-tu sur cette photo ?<br>Student : Il y a une famille sur une plage. Le père joue avec les enfants.<br>Teacher : Et la femme à gauche ?<br>Student : Elle lit un livre. Elle a l’air détendue. C’est peut-être la grand-mère.<br>Teacher : Quel temps fait-il ?<br>Student : Il fait beau, mais on dirait qu’il y a pas mal de vent.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>A Saturday afternoon in the park</strong></p><p><em>It’s a warm Saturday afternoon in Hyde Park. The sun is shining and the park is full of people. In the middle, a group of teenagers are playing football. One of them is shouting at the referee. On the right, an elderly couple are sitting on a bench. They’re feeding the ducks. Near the lake, a young woman in a yellow dress is painting. She looks very focused. In the background, people are queuing for ice cream. A little boy is crying because he dropped his cone. Everyone seems happy… except the little boy!</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>C’est un samedi après-midi chaud à Hyde Park. Le soleil brille et le parc est plein de monde. Au milieu, un groupe d’adolescents joue au football. L’un d’eux crie sur l’arbitre. À droite, un couple âgé est assis sur un banc. Ils nourrissent les canards. Près du lac, une jeune femme en robe jaune peint. Elle a l’air très concentrée. À l’arrière-plan, des gens font la queue pour une glace. Un petit garçon pleure parce qu’il a fait tomber son cornet. Tout le monde semble heureux… sauf le petit garçon !</p></details><p><em>a bench</em> : un banc · <em>a duck</em> : un canard · <em>to drop</em> : laisser tomber</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : la météo, sujet national",
+   "html": "<ul><li>Au Royaume-Uni, parler du temps est un <strong>rituel social</strong> : <em>Lovely day, isn’t it?</em> ou <em>Awful weather today!</em> ouvre n’importe quelle conversation.</li><li>Les Britanniques mesurent la température en <strong>degrés Celsius</strong>, mais les Américains en <strong>Fahrenheit</strong> : 68 °F ≈ 20 °C.</li><li>On s’habille souvent « en couches » (<em>layers</em>) car le temps change vite.</li><li>Les tailles de vêtements diffèrent : une taille 38 française correspond à une taille 10 au Royaume-Uni et 6 aux États-Unis.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "tall / short",
+   "grand / petit"
+  ],
+  [
+   "slim / overweight",
+   "mince / en surpoids"
+  ],
+  [
+   "curly / straight hair",
+   "cheveux bouclés / raides"
+  ],
+  [
+   "fair / dark hair",
+   "cheveux blonds / bruns"
+  ],
+  [
+   "a beard / a moustache",
+   "une barbe / une moustache"
+  ],
+  [
+   "in his twenties",
+   "qui a la vingtaine"
+  ],
+  [
+   "good-looking",
+   "beau, belle"
+  ],
+  [
+   "to wear",
+   "porter (un vêtement)"
+  ],
+  [
+   "to wave",
+   "faire un signe de la main"
+  ],
+  [
+   "to smile",
+   "sourire"
+  ],
+  [
+   "to laugh",
+   "rire"
+  ],
+  [
+   "to shout",
+   "crier"
+  ],
+  [
+   "to queue (US: to wait in line)",
+   "faire la queue"
+  ],
+  [
+   "to carry",
+   "porter (dans les bras)"
+  ],
+  [
+   "to point at",
+   "montrer du doigt"
+  ],
+  [
+   "He might be…",
+   "Il est peut-être…"
+  ],
+  [
+   "She must be…",
+   "Elle doit être… (déduction)"
+  ],
+  [
+   "to look like + nom",
+   "ressembler à"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "Reading “A Saturday afternoon in the park”: complete in English.",
+   "items": [
+    {
+     "k": "f",
+     "p": "The teenagers are playing ___ .",
+     "a": [
+      "football|soccer"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The elderly couple are feeding the ___ .",
+     "a": [
+      "ducks"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The young woman is wearing a ___ dress.",
+     "a": [
+      "yellow"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "She is ___ near the lake.",
+     "a": [
+      "painting"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "The little boy is crying because he dropped his ___ .",
+     "a": [
+      "cone|ice cream|ice-cream"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Present continuous: complete with the verb.",
+   "items": [
+    {
+     "k": "f",
+     "p": "She ___ (wear) a black coat.",
+     "a": [
+      "is wearing|’s wearing"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "They ___ (wait) for the bus.",
+     "a": [
+      "are waiting|’re waiting"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "He ___ (smile) at the camera.",
+     "a": [
+      "is smiling|’s smiling"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "I ___ (not / work) today.",
+     "a": [
+      "am not working|’m not working"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Wear, carry, look or look like?",
+   "items": [
+    {
+     "k": "f",
+     "p": "He’s ___ a heavy suitcase.",
+     "a": [
+      "carrying"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "She’s ___ glasses.",
+     "a": [
+      "wearing"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "You ___ tired.",
+     "a": [
+      "look"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "He ___ his father.",
+     "a": [
+      "looks like"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Put the adjectives in order: write the two adjectives.",
+   "items": [
+    {
+     "k": "f",
+     "p": "a (blue / big) car → a ___ car",
+     "a": [
+      "big blue"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "a (old / beautiful) house → a ___ house",
+     "a": [
+      "beautiful old"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "a (black / small) dog → a ___ dog",
+     "a": [
+      "small black"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Translate into English.",
+   "items": [
+    {
+     "k": "s",
+     "p": "Elle ressemble à sa mère.",
+     "a": [
+      "She looks like her mother.",
+      "She looks like her mum.",
+      "She looks like her mom."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Il a l’air fatigué.",
+     "a": [
+      "He looks tired."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "C’est peut-être un touriste.",
+     "a": [
+      "He might be a tourist.",
+      "Maybe he’s a tourist.",
+      "He may be a tourist."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Ils font la queue.",
+     "a": [
+      "They’re queuing.",
+      "They are queuing.",
+      "They’re waiting in line.",
+      "They are waiting in line."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Put the photo description in order (general → details → opinion).",
+   "order": [
+    "a. In the foreground, a man is reading.",
+    "b. This photo shows a busy café.",
+    "c. I think it’s a nice, relaxing place.",
+    "d. In the background, a waiter is carrying drinks."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "b a d c"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Describe a photo from your phone in English (8 sentences at least: place, people, clothes, actions, weather, your opinion). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "In this picture, I can see …"
+    }
+   ]
+  }
+ ]
+}
