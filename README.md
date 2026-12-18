@@ -57,9 +57,13 @@ La progression est enregistrée dans le navigateur, propre à chaque appareil.
 | `src/components/` | Rendu des cours (`Blocks`), QCM AMF (`Quiz`), exercices à trous (`FrQuiz`), boutons et barres, écran de chargement (`Splash`), bouton de retour vers la catégorie ou l’accueil (`HomeLink`) |
 | `src/lib/` | AMF : `content.ts`, `progress.tsx` ; Français : `francais.ts`, `frProgress.tsx` ; Ve République : `ve.ts`, `veProgress.tsx` (jeux dans `src/components/VeGames.tsx`) ; langues : `course.ts` (description de chaque cours : programme, textes, voix, couleurs), `anglais.ts` (types et correction communs), `enProgress.tsx` (progression, une par cours) ; palette du thème clair (`theme.ts`, reprise par `colors.ts`) |
 | `src/data/` | `content.json` (AMF), `francais.json`, `ve.json`, `anglais.json`, `lingala.json`, `espagnol.json`, `japonais.json`, `kana.json`, `pulaar.json` et `swahili.json`, au format natif (générés) |
+| `assets/music/`, `src/lib/music.tsx` | Bande son : un morceau par catégorie et par langue (`accueil`, `finance`, `culture`, `grammaire`, `en`, `es`, `ln`, `sw`, `pl`, `ja`), joué en boucle par `Music` (monté dans `_layout.tsx`). Plus bas dans les leçons et exercices, coupé pendant la lecture à voix haute, bouton ♪ en haut à droite (choix mémorisé). Sur le web, la musique démarre au premier geste |
 | `scripts/` | `source-amf.json`, `source-francais.json` (contenus d'origine, en HTML), `francais-detail/` (leçons de français détaillées, qui remplacent celles du même numéro), `source-ve-republique.json` (chapitres et cours de l’artefact), `anglais/`, `lingala/`, `espagnol/`, `japonais/`, `pulaar/` et `swahili/` (semaines, verbes, exercices et kana des artefacts de langue) et `convert.py` qui produit les JSON de `src/data/` ; `make_icons.py` qui dessine les icônes (nécessite Pillow) |
 
 ## Modifier le contenu
+
+La bande son est composée et synthétisée par `scripts/music/compose.py` (Python seul, plus `afconvert` de macOS pour l'encodage AAC) : `python3 scripts/music/compose.py <dossier-temporaire>` réécrit `assets/music/*.m4a`.
+
 
 Éditer `scripts/source-amf.json` (cours en HTML, questions `q`, options `o`, index de la bonne réponse `a`, explication `e`) ou `scripts/source-francais.json` (leçons en HTML, phrases à trou `t` avec `___`, dictées), puis :
 

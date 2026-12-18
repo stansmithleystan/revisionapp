@@ -5,6 +5,7 @@ import { IntroDone, Screen3D } from '../components/anim';
 import { Splash } from '../components/Splash';
 import { StatusBar } from 'expo-status-bar';
 import { useColors } from '../lib/colors';
+import { Music } from '../lib/music';
 import { EN, ES, JA, LN, PL, SW } from '../lib/course';
 import { LangProgressProvider } from '../lib/enProgress';
 import { FrProgressProvider } from '../lib/frProgress';
@@ -152,6 +153,8 @@ export default function RootLayout() {
                         <Stack.Screen name="swahili/verbes" options={{ title: 'Conjugaison', ...swHeader }} />
                         <Stack.Screen name="swahili/revision" options={{ title: 'Révision', ...swHeader }} />
                       </Stack>
+                      {/* Bande son et bouton ♪ (masqués pendant l'écran de chargement). */}
+                      {!loading && <Music />}
                       {loading && <Splash onDone={done} />}
                     </View>
                   </IntroDone.Provider>

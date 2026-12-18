@@ -1,5 +1,6 @@
 import * as Speech from 'expo-speech';
 import type { Block } from './content';
+import { setSpeaking } from './music';
 
 // ---------- Types ----------
 /** Une carte : [langue étudiée, français]. */
@@ -287,9 +288,15 @@ export const modelAnswer = (it: ExItem) =>
 /** Voix dans une langue (« en-GB », « es-ES »). Renvoie une promesse résolue à la fin de la lecture. */
 export const speakIn = (language: string) => (text: string) => {
   Speech.stop();
-  return new Promise<void>((resolve) =>
-    Speech.speak(text, { language, rate: 0.9, onDone: resolve, onStopped: resolve, onError: () => resolve() }),
-  );
+  // La bande son se tait pendant la lecture.
+  setSpeaking(true);
+  return new Promise<void>((resolve) => {
+    const end = () => {
+      setSpeaking(false);
+      resolve();
+    };
+    Speech.speak(text, { language, rate: 0.9, onDone: end, onStopped: end, onError: end });
+  });
 };
 export const speakEn = speakIn('en-GB');
 export const stopSpeech = () => {
