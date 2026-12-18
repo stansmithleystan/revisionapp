@@ -5,9 +5,11 @@ import { stopSpeech } from '../../lib/anglais';
 import { useCourse, useEnColors } from '../../lib/course';
 import { toReview, useEnProgress } from '../../lib/enProgress';
 import { T } from '../../lib/theme';
+import { column, useBleed } from '../../lib/screen';
 
 /** Révision globale : les cartes « À revoir » de toutes les semaines commencées. */
 export function LangRevision() {
+  const bleed = useBleed(20);
   const e = useEnColors();
   const C = useCourse();
   const { state } = useEnProgress();
@@ -15,8 +17,8 @@ export function LangRevision() {
   const [initial] = useState(() => toReview(state, C));
   useEffect(() => stopSpeech, []); // coupe la voix en quittant l'écran
   return (
-    <ScrollView contentContainerStyle={{ paddingBottom: 48 }}>
-      <View style={[styles.head, { backgroundColor: e.deep }]}>
+    <ScrollView contentContainerStyle={[{ paddingBottom: 48 }, column]}>
+      <View style={[styles.head, { backgroundColor: e.deep }, bleed]}>
         <Text style={styles.h1}>Révision globale</Text>
         <Text style={[styles.sub, { color: e.onDeep }]}>Les cartes à revoir de toutes les semaines commencées.</Text>
       </View>

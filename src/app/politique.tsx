@@ -21,6 +21,7 @@ import {
 } from '../lib/ve';
 import { useVeProgress } from '../lib/veProgress';
 import { T } from '../lib/theme';
+import { column, useBleed } from '../lib/screen';
 
 const PRESIDENTS: [string, string][] = [
   ['1959', 'de Gaulle'],
@@ -35,6 +36,7 @@ const PRESIDENTS: [string, string][] = [
 const TOTAL = allCards().length;
 
 export default function VeRepublique() {
+  const bleed = useBleed(0);
   const c = useColors();
   const v = useVeColors();
   const router = useRouter();
@@ -57,9 +59,9 @@ export default function VeRepublique() {
     ]);
 
   return (
-    <ScrollView contentContainerStyle={{ paddingBottom: 32 }}>
+    <ScrollView contentContainerStyle={[{ paddingBottom: 32 }, column]}>
       {focused && <StatusBar style="dark" />}
-      <View style={[styles.header, { backgroundColor: v.head, paddingTop: insets.top }]}>
+      <View style={[styles.header, { backgroundColor: v.head, paddingTop: insets.top }, bleed]}>
         <View style={styles.tri}>
           <View style={{ flex: 1, backgroundColor: '#2a5bd7' }} />
           <View style={{ flex: 1, backgroundColor: '#fff' }} />

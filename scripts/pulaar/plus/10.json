@@ -9,17 +9,17 @@
     {
       "after": "Vocabulaire",
       "name": "Vocabulaire en plus",
-      "html": "<h3>Téléphone et messages</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>noddude</td><td>appeler</td></tr><tr><td>Noddam</td><td>Appelle-moi</td></tr><tr><td>nelde</td><td>envoyer</td></tr><tr><td>mesaas</td><td>message</td></tr><tr><td>nimero</td><td>numéro</td></tr><tr><td>kredi</td><td>crédit (téléphone)</td></tr><tr><td>salminde</td><td>saluer</td></tr><tr><td>nanude</td><td>entendre, comprendre</td></tr><tr><td>winndude</td><td>écrire</td></tr><tr><td>jaabaade</td><td>répondre</td></tr><tr><td>kabaaru</td><td>nouvelle(s)</td></tr><tr><td>Ko honɗum kabaaru ?</td><td>Quelles nouvelles ?</td></tr></tbody></table>"
+      "html": "<h3>Téléphone et messages</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>noddude</td><td>appeler</td></tr><tr><td>Noddam</td><td>Appelle-moi</td></tr><tr><td>neldude</td><td>envoyer</td></tr><tr><td>mesaas</td><td>message</td></tr><tr><td>nimero</td><td>numéro</td></tr><tr><td>kredi</td><td>crédit (téléphone)</td></tr><tr><td>salminde</td><td>saluer</td></tr><tr><td>nanude</td><td>entendre, comprendre</td></tr><tr><td>windude</td><td>écrire</td></tr><tr><td>jaabaade</td><td>répondre</td></tr><tr><td>kabaaru</td><td>nouvelle(s)</td></tr><tr><td>Ko honɗum kabaaru ?</td><td>Quelles nouvelles ?</td></tr></tbody></table>"
     },
     {
       "after": "Phrases utiles",
       "name": "Dialogues",
-      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : un appel de Matam</h3><div class='box model'><p><strong>Baaba Demba :</strong> <em>Alloo, Stan ? Ko Baaba Demba.</em></p><p><strong>Stan :</strong> <em>Jam hiiri, Baaba ! Hiɗa e jam ?</em></p><p><strong>Baaba Demba :</strong> <em>Jam tan. Ko honɗum kabaaru Pari ?</em></p><p><strong>Stan :</strong> <em>Jam tan. Mbele hiɗa nanude ?</em></p><p><strong>Baaba Demba :</strong> <em>Seeɗa… Rezo alaa no feewi.</em></p><p><strong>Stan :</strong> <em>Mi neldat ma mesaas. Salminam ɓesngu ngu !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba : Allô, Stan ? C'est Papa Demba. · Stan : Bonsoir, Papa ! Tu vas bien ? · Papa Demba : Ça va. Quelles nouvelles de Paris ? · Stan : Tout va bien. Est-ce que tu entends ? · Papa Demba : Un peu… Il n'y a presque pas de réseau. · Stan : Je t'enverrai un message. Salue la famille pour moi !</p></details><h3>Dialogue 2 : quand viendras-tu ?</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ndey ngar-ataa Matam ?</em></p><p><strong>Stan :</strong> <em>Ko hitaande garoore mi arata.</em></p><p><strong>Aïssata :</strong> <em>Mbele a yahat e laana ndiwoowa ?</em></p><p><strong>Stan :</strong> <em>Eey. Noddam hade yahude !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Quand viendras-tu à Matam ? · Stan : C'est l'année prochaine que je viendrai. · Aïssata : Est-ce que tu iras en avion ? · Stan : Oui. Appelle-moi avant de partir !</p></details>"
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : un appel de Matam</h3><div class='box model'><p><strong>Baaba Demba :</strong> <em>Alloo, Stan ? Ko Baaba Demba.</em></p><p><strong>Stan :</strong> <em>Jam hiiri, Baaba ! Hiɗa e jam ?</em></p><p><strong>Baaba Demba :</strong> <em>Jam tan. Ko honɗum kabaaru Pari ?</em></p><p><strong>Stan :</strong> <em>Jam tan. Mbele hiɗa nanude ?</em></p><p><strong>Baaba Demba :</strong> <em>Seeɗa… Rezo alaa no feewi.</em></p><p><strong>Stan :</strong> <em>Mi neldat ma mesaas. Salminam ɓesngu ngu !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba : Allô, Stan ? C'est Papa Demba. · Stan : Bonsoir, Papa ! Tu vas bien ? · Papa Demba : Ça va. Quelles nouvelles de Paris ? · Stan : Tout va bien. Est-ce que tu entends ? · Papa Demba : Un peu… Il n'y a presque pas de réseau. · Stan : Je t'enverrai un message. Salue la famille pour moi !</p></details><h3>Dialogue 2 : quand viendras-tu ?</h3><div class='box model'><p><strong>Aïssata :</strong> <em>Ndey ngarataa Matam ?</em></p><p><strong>Stan :</strong> <em>Ko hitaande garoore mi arata.</em></p><p><strong>Aïssata :</strong> <em>Mbele a yahat e laana ndiwoowa ?</em></p><p><strong>Stan :</strong> <em>Eey. Noddam hade yahude !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : Quand viendras-tu à Matam ? · Stan : C'est l'année prochaine que je viendrai. · Aïssata : Est-ce que tu iras en avion ? · Stan : Oui. Appelle-moi avant de partir !</p></details>"
     },
     {
       "after": "Dialogues",
       "name": "Lecture",
-      "html": "<p>Lis ces messages, puis réponds aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mesaasji Aïssata</strong></p><p><em>Aïssata : « Jam waali Stan ! Hiɗa e jam ? Ko aset mi yahata Matam. Maama ina ñawi seeɗa. »</em></p><p><em>Stan : « Jam tan. Alla hokku mo cellal ! Salminam ɓesngu ngu. Mi neldat ceede ngam lekki. »</em></p><p><em>Aïssata : « A jaraama ! Noddam dewo, hade artude Pari. »</em></p><p><em>Stan : « Eey, mi noddat ma dewo e waktu jeetati. »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : « Bonjour Stan ! Tu vas bien ? C'est samedi que je pars à Matam. Grand-mère est un peu malade. » · Stan : « Ça va. Que Dieu lui donne la santé ! Salue la famille pour moi. J'enverrai de l'argent pour les médicaments. » · Aïssata : « Merci ! Appelle-moi dimanche, avant mon retour à Paris. » · Stan : « Oui, je t'appellerai dimanche à 8 h. »</p></details>"
+      "html": "<p>Lis ces messages, puis réponds aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mesaasji Aïssata</strong></p><p><em>Aïssata : « Jam waali Stan ! Hiɗa e jam ? Ko aset mi yahata Matam. Maama ñawii seeɗa. »</em></p><p><em>Stan : « Jam tan. Alla hokku mo cellal ! Salminam ɓesngu ngu. Mi neldat ceede ngam lekki. »</em></p><p><em>Aïssata : « A jaraama ! Noddam dewo, hade artude Pari. »</em></p><p><em>Stan : « Eey, mi noddat ma dewo e waktu jeetati. »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Aïssata : « Bonjour Stan ! Tu vas bien ? C'est samedi que je pars à Matam. Grand-mère est un peu malade. » · Stan : « Ça va. Que Dieu lui donne la santé ! Salue la famille pour moi. J'enverrai de l'argent pour les médicaments. » · Aïssata : « Merci ! Appelle-moi dimanche, avant mon retour à Paris. » · Stan : « Oui, je t'appellerai dimanche à 8 h. »</p></details>"
     },
     {
       "after": "Écoute de la semaine",
@@ -57,7 +57,7 @@
       "appeler"
     ],
     [
-      "nelde",
+      "neldude",
       "envoyer"
     ],
     [
@@ -69,7 +69,7 @@
       "saluer"
     ],
     [
-      "winndude",
+      "windude",
       "écrire"
     ],
     [
@@ -192,7 +192,7 @@
           "k": "s",
           "p": "écrire",
           "a": [
-            "winndude"
+            "windude"
           ]
         }
       ]

@@ -8,6 +8,7 @@ import { dicteeById, useFrColors } from '../../../lib/francais';
 import type { Dictee } from '../../../lib/francais';
 import { useFrProgress } from '../../../lib/frProgress';
 import { T } from '../../../lib/theme';
+import { column } from '../../../lib/screen';
 
 const SERIF = Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' });
 
@@ -77,7 +78,7 @@ function DicteeRun({ d, onRestart }: { d: Dictee; onRestart: () => void }) {
   };
 
   return (
-    <ScrollView ref={scroll} contentContainerStyle={styles.pad}>
+    <ScrollView ref={scroll} contentContainerStyle={[styles.pad, column]}>
       <Text style={[styles.title, { color: c.ink }]}>{d.title}</Text>
       {!checked && (
         <Text style={[styles.hint, { color: c.mute }]}>

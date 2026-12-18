@@ -6,6 +6,7 @@ import { useColors } from '../../lib/colors';
 import { useCourse, useEnColors } from '../../lib/course';
 import { useEnProgress } from '../../lib/enProgress';
 import { T } from '../../lib/theme';
+import { column, useBleed } from '../../lib/screen';
 
 /** Un kana : [signe, lecture en rōmaji (variantes séparées par « / »), série]. « - » marque une case vide. */
 type Kana = [string, string, string];
@@ -25,6 +26,7 @@ const keyOf = (k: Kana) => `kana:${k[0]}`;
 
 /** Japonais : les hiragana et katakana en tableaux, et un quiz de lecture. */
 export function LangKana() {
+  const bleed = useBleed(20);
   const c = useColors();
   const e = useEnColors();
   const { kana = [] } = useCourse();
@@ -38,11 +40,11 @@ export function LangKana() {
   ];
   return (
     <ScrollView
-      contentContainerStyle={{ paddingBottom: 48 }}
+      contentContainerStyle={[{ paddingBottom: 48 }, column]}
       automaticallyAdjustKeyboardInsets
       keyboardShouldPersistTaps="handled"
     >
-      <View style={[styles.head, { backgroundColor: e.deep }]}>
+      <View style={[styles.head, { backgroundColor: e.deep }, bleed]}>
         <Text style={styles.h1}>Hiragana et katakana</Text>
         <Text style={[styles.sub, { color: e.onDeep }]}>
           Les {total} kana du japonais. Commence par les hiragana de base (semaine 1), puis les katakana (semaine 2).

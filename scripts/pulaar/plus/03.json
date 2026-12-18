@@ -9,7 +9,7 @@
     {
       "after": "Vocabulaire",
       "name": "Vocabulaire en plus",
-      "html": "<h3>La journée au village</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>juulde</td><td>prier</td></tr><tr><td>remude</td><td>cultiver</td></tr><tr><td>durude</td><td>faire paître (le bétail)</td></tr><tr><td>soodude</td><td>acheter</td></tr><tr><td>yeeyude</td><td>vendre</td></tr><tr><td>fooftaade</td><td>se reposer</td></tr><tr><td>yaltude</td><td>sortir</td></tr><tr><td>naatude</td><td>entrer</td></tr><tr><td>juuɗe</td><td>les mains</td></tr><tr><td>ngesa</td><td>le champ</td></tr><tr><td>law</td><td>tôt</td></tr><tr><td>yaawi</td><td>c'est rapide, vite</td></tr><tr><td>haalude e</td><td>parler avec</td></tr></tbody></table>"
+      "html": "<h3>La journée au village</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>juulde</td><td>prier</td></tr><tr><td>remde</td><td>cultiver</td></tr><tr><td>durude</td><td>faire paître (le bétail)</td></tr><tr><td>soodude</td><td>acheter</td></tr><tr><td>yeeyude</td><td>vendre</td></tr><tr><td>fooftaade</td><td>se reposer</td></tr><tr><td>yaltude</td><td>sortir</td></tr><tr><td>naatude</td><td>entrer</td></tr><tr><td>juuɗe</td><td>les mains</td></tr><tr><td>ngesa</td><td>le champ</td></tr><tr><td>law</td><td>tôt</td></tr><tr><td>yaawi</td><td>c'est rapide, vite</td></tr><tr><td>haalude e</td><td>parler avec</td></tr></tbody></table>"
     },
     {
       "after": "Phrases utiles",
@@ -19,7 +19,7 @@
     {
       "after": "Dialogues",
       "name": "Lecture",
-      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Ñalnde Baaba Demba</strong></p><p><em>Baaba Demba ko remoowo. Ñalnde fof, o ummoto law, e waktu joy. O juulat, o yarat attaaya. Caggal ɗuum, o yahat ngesa e koyɗe. O remat haa bottaari. Kikiiɗe, o fooftoto les lekki mawki. Hiirnde, o artat galle, o haalat e sehilaaɓe mum. O fukkoto e waktu sappo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba est cultivateur. Chaque jour, il se lève tôt, à 5 h. Il prie, il boit du thé. Ensuite, il va au champ à pied. Il cultive jusqu'au déjeuner. L'après-midi, il se repose sous un grand arbre. Le soir, il rentre à la maison, il parle avec ses amis. Il se couche à 10 h.</p></details><p><em>haa</em> : jusqu'à · <em>sehilaaɓe</em> : amis (pluriel de sehil)</p>"
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Ñalnde Baaba Demba</strong></p><p><em>Baaba Demba ko demoowo. Ñalnde fof, o ummoto law, e waktu joy. O juulat, o yarat attaaya. Caggal ɗuum, o yahat ngesa e koyɗe. O remat haa bottaari. Kikiiɗe, o fooftoto les lekki mawki. Hiirnde, o artat galle, o haalat e sehilaaɓe mum. O fukkoto e waktu sappo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Demba est cultivateur. Chaque jour, il se lève tôt, à 5 h. Il prie, il boit du thé. Ensuite, il va au champ à pied. Il cultive jusqu'au déjeuner. L'après-midi, il se repose sous un grand arbre. Le soir, il rentre à la maison, il parle avec ses amis. Il se couche à 10 h.</p></details><p><em>haa</em> : jusqu'à · <em>sehilaaɓe</em> : amis (pluriel de sehil)</p>"
     },
     {
       "after": "Écoute de la semaine",
@@ -38,7 +38,7 @@
     ["caggal bottaari", "après le déjeuner"],
     ["e waktu jeegom", "à 6 heures"],
     ["juulde", "prier"],
-    ["remude", "cultiver"],
+    ["remde", "cultiver"],
     ["durude", "faire paître"],
     ["soodude", "acheter"],
     ["yeeyude", "vendre"],

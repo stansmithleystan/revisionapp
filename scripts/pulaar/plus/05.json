@@ -4,12 +4,12 @@
     {
       "after": "Grammaire",
       "name": "Pour aller plus loin",
-      "html": "<h3>1. Le passé avec « tu » et « il »</h3><p>Au singulier, la forme du verbe ne change pas : seul le pronom change.</p><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>mi yahii / a yahii / o yahii</td><td>je suis / tu es / il est allé</td></tr><tr><td>mi ñaamii / a ñaamii / o ñaamii</td><td>j'ai / tu as / il a mangé</td></tr><tr><td>mi ummiike / a ummiike / o ummiike</td><td>je me suis / tu t'es / il s'est levé</td></tr></tbody></table><ul><li><em>A yahii luumo ?</em> (Tu es allé au marché ?) → <em>Eey, mi yahii.</em> / <em>Alaa, mi yahaani.</em></li><li><em>O arii haŋki.</em> (Il est venu hier.)</li></ul><h3>2. Pas encore : tawo</h3><ul><li><em>Mi ñaamaani tawo.</em> (Je n'ai pas encore mangé.)</li><li><em>O araani tawo.</em> (Il n'est pas encore arrivé.)</li><li><em>A ñaamii ? — Alaa, tawo.</em> (Tu as mangé ? — Non, pas encore.)</li></ul><h3>3. Raconter dans l'ordre</h3><p>Enchaîne avec <strong>adan</strong> (d'abord), <strong>caggal ɗuum</strong> (ensuite), <strong>ndeen</strong> (alors), <strong>sakket</strong> (à la fin) :</p><ul><li><em>Adan, mi yahii luumo. Caggal ɗuum, mi soodii liingu. Sakket, mi artii galle.</em></li></ul>"
+      "html": "<h3>1. Le passé avec « tu » et « il »</h3><p>Au singulier, la forme du verbe ne change pas : seul le pronom change.</p><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>mi yahii / a yahii / o yahii</td><td>je suis / tu es / il est allé</td></tr><tr><td>mi ñaamii / a ñaamii / o ñaamii</td><td>j'ai / tu as / il a mangé</td></tr><tr><td>mi ummiike / a ummiike / o ummiike</td><td>je me suis / tu t'es / il s'est levé</td></tr></tbody></table><ul><li><em>A yahii luumo ?</em> (Tu es allé au marché ?) → <em>Eey, mi yahii.</em> / <em>Alaa, mi yahaani.</em></li><li><em>O arii haŋki.</em> (Il est venu hier.)</li></ul><h3>2. Pas encore : tawo</h3><ul><li><em>Mi ñaamaani tawo.</em> (Je n'ai pas encore mangé.)</li><li><em>O araani tawo.</em> (Il n'est pas encore arrivé.)</li><li><em>A ñaamii ? — Alaa, tawo.</em> (Tu as mangé ? — Non, pas encore.)</li></ul><h3>3. Raconter dans l'ordre</h3><p>Enchaîne avec <strong>adan</strong> (d'abord), <strong>caggal ɗuum</strong> (ensuite), <strong>ndeen</strong> (alors), <strong>e timmoode</strong> (à la fin) :</p><ul><li><em>Adan, mi yahii luumo. Caggal ɗuum, mi soodii liingu. E timmoode, mi artii galle.</em></li></ul>"
     },
     {
       "after": "Vocabulaire",
       "name": "Vocabulaire en plus",
-      "html": "<h3>Sorties et fêtes</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>fijde</td><td>jouer</td></tr><tr><td>yimde</td><td>chanter</td></tr><tr><td>amde</td><td>danser</td></tr><tr><td>ƴeewtaade</td><td>rendre visite</td></tr><tr><td>hawrude</td><td>rencontrer</td></tr><tr><td>dewgal</td><td>le mariage</td></tr><tr><td>juulde</td><td>la fête religieuse ; prier</td></tr><tr><td>sakket</td><td>à la fin</td></tr><tr><td>tawo</td><td>pas encore</td></tr><tr><td>ñalnde aset</td><td>samedi</td></tr><tr><td>ñalnde dewo</td><td>dimanche</td></tr></tbody></table>"
+      "html": "<h3>Sorties et fêtes</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>fijde</td><td>jouer</td></tr><tr><td>yimde</td><td>chanter</td></tr><tr><td>amde</td><td>danser</td></tr><tr><td>ƴeewtaade</td><td>rendre visite</td></tr><tr><td>hawrude</td><td>rencontrer</td></tr><tr><td>dewgal</td><td>le mariage</td></tr><tr><td>juulde</td><td>la fête religieuse ; prier</td></tr><tr><td>e timmoode</td><td>à la fin</td></tr><tr><td>tawo</td><td>pas encore</td></tr><tr><td>ñalnde aset</td><td>samedi</td></tr><tr><td>ñalnde dewo</td><td>dimanche</td></tr></tbody></table>"
     },
     {
       "after": "Phrases utiles",
@@ -19,7 +19,7 @@
     {
       "after": "Dialogues",
       "name": "Lecture",
-      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Dewgal Kummba</strong></p><p><em>Yontere ɓennunde, mi yahii dewgal Kummba e Matam. Adan, mi ummiike law, mi lootiike, mi ɓorniike. Caggal ɗuum, mi yahii e kaar. Yimɓe heewɓe ngarii. Awluɓe njimii, sukaaɓe ngamii. Mi ñaamii maaro e teew. Mi hawrii sehilaaɓe am. Sakket, mi artii galle jamma. Mi tampii no feewi, kono mi weltiike !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, je suis allé au mariage de Coumba à Matam. D'abord, je me suis levé tôt, je me suis lavé, je me suis habillé. Ensuite, je suis parti en car. Beaucoup de gens sont venus. Les griots ont chanté, les jeunes ont dansé. J'ai mangé du riz et de la viande. J'ai rencontré mes amis. À la fin, je suis rentré à la maison la nuit. J'étais très fatigué, mais j'étais content !</p></details><p><em>heewɓe</em> : nombreux · <em>awluɓe</em> : les griots (chanteurs)</p>"
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Dewgal Kumba</strong></p><p><em>Yontere ɓennunde, mi yahii dewgal Kumba e Matam. Adan, mi ummiike law, mi lootiike, mi ɓorniike. Caggal ɗuum, mi yahii e kaar. Yimɓe heewɓe ngarii. Awluɓe njimii, sukaaɓe ngamii. Mi ñaamii maaro e teew. Mi hawrii sehilaaɓe am. E timmoode, mi artii galle jamma. Mi tampii no feewi, kono mi weltiike !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, je suis allé au mariage de Coumba à Matam. D'abord, je me suis levé tôt, je me suis lavé, je me suis habillé. Ensuite, je suis parti en car. Beaucoup de gens sont venus. Les griots ont chanté, les jeunes ont dansé. J'ai mangé du riz et de la viande. J'ai rencontré mes amis. À la fin, je suis rentré à la maison la nuit. J'étais très fatigué, mais j'étais content !</p></details><p><em>heewɓe</em> : nombreux · <em>awluɓe</em> : les griots (chanteurs)</p>"
     },
     {
       "after": "Écoute de la semaine",
@@ -37,7 +37,7 @@
     ["O araani tawo", "Il n'est pas encore arrivé"],
     ["Alaa, tawo", "Non, pas encore"],
     ["caggal ɗuum", "ensuite"],
-    ["sakket", "à la fin"],
+    ["e timmoode", "à la fin"],
     ["fijde", "jouer"],
     ["yimde", "chanter"],
     ["amde", "danser"],
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "t": "Lecture « Dewgal Kummba » : complète les phrases en français.",
+      "t": "Lecture « Dewgal Kumba » : complète les phrases en français.",
       "items": [
         {"k": "f", "p": "Le mariage était à ___ .", "a": ["Matam"]},
         {"k": "f", "p": "Il y est allé en ___ .", "a": ["car|bus"]},
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "t": "Raconte ton dernier week-end en pulaar (6 phrases au moins, avec adan, caggal ɗuum et sakket). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "t": "Raconte ton dernier week-end en pulaar (6 phrases au moins, avec adan, caggal ɗuum et e timmoode). Pas de correction automatique : relis-toi ou fais-toi corriger.",
       "free": true,
       "items": [{"k": "free", "p": "Aset, adan mi…"}]
     }

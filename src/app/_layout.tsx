@@ -87,7 +87,7 @@ export default function RootLayout() {
                   <LangProgressProvider course={PL}>
                     <LangProgressProvider course={SW}>
                   <IntroDone.Provider value={!loading}>
-                    {/* Sur le web, l'app tient dans une colonne de téléphone centrée ; sur mobile, elle prend tout l'écran. */}
+                    {/* Sur le web, l'app prend la largeur de la fenêtre (plafonnée et centrée sur très grand écran) ; sur mobile, tout l'écran. */}
                     <View style={web ? webFrame : { flex: 1 }}>
                       <StatusBar style="dark" />
                       <Stack

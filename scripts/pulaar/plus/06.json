@@ -1,106 +1,278 @@
 {
-  "n": 6,
-  "sections": [
-    {
-      "after": "Grammaire",
-      "name": "Pour aller plus loin",
-      "html": "<h3>1. Être poli : tiiɗno</h3><p><strong>Tiiɗno</strong> (s'il te plaît) adoucit un impératif. Avec plusieurs personnes : <strong>tiiɗnee</strong>.</p><ul><li><em>Tiiɗno, dar ɗoo.</em> (S'il te plaît, arrête-toi ici.)</li><li><em>Tiiɗno, yah seeɗa seeɗa.</em> (S'il te plaît, va doucement.)</li><li><em>Tiiɗnee, njooɗee.</em> (S'il vous plaît, asseyez-vous.)</li></ul><h3>2. Où va… ? : ina yahude</h3><p>On réutilise « ina + infinitif » (en train de) pour demander la destination d'un véhicule :</p><ul><li><em>Kaar oo ina yahude Matam ?</em> (Ce car va à Matam ?)</li><li><em>Eey, ina yahude Matam.</em> / <em>Alaa, ina yahude Ndakaaru.</em></li><li><em>Hiɗa yahude toy ?</em> (Où vas-tu ?) → <em>Mido yahude garaas.</em> (Je vais à la gare routière.)</li></ul><h3>3. Combien ? : jelu</h3><ul><li><em>Biye ina jelu ?</em> (Le billet coûte combien ?)</li></ul>"
-    },
-    {
-      "after": "Vocabulaire",
-      "name": "Vocabulaire en plus",
-      "html": "<h3>En ville et en voyage</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>biye</td><td>billet (du français)</td></tr><tr><td>banke</td><td>banque</td></tr><tr><td>farmasi</td><td>pharmacie</td></tr><tr><td>lekkol</td><td>école</td></tr><tr><td>jumaa</td><td>mosquée</td></tr><tr><td>laawol</td><td>chemin, route</td></tr><tr><td>yaltude</td><td>sortir, partir</td></tr><tr><td>yottaade</td><td>arriver (à destination)</td></tr><tr><td>jillaade</td><td>voyager</td></tr><tr><td>jooɗaade</td><td>s'asseoir</td></tr><tr><td>tiiɗno</td><td>s'il te plaît</td></tr><tr><td>seeɗa seeɗa</td><td>doucement, petit à petit</td></tr></tbody></table>"
-    },
-    {
-      "after": "Phrases utiles",
-      "name": "Dialogues",
-      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : à la gare routière</h3><div class='box model'><p><strong>Stan :</strong> <em>Jam waali ! Kaar oo ina yahude Matam ?</em></p><p><strong>Dorewo :</strong> <em>Eey, ina yahude Matam. Naat !</em></p><p><strong>Stan :</strong> <em>Biye ina jelu ?</em></p><p><strong>Dorewo :</strong> <em>Ujunaaje sappo.</em></p><p><strong>Stan :</strong> <em>Mi jaɓii. Tiiɗno, wota yejjit : mi yahat Matam.</em></p><p><strong>Dorewo :</strong> <em>Wota hulu !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonjour ! Ce car va à Matam ? · Le chauffeur : Oui, il va à Matam. Monte ! · Stan : Le billet coûte combien ? · Le chauffeur : Dix mille. · Stan : D'accord. S'il te plaît, n'oublie pas : je vais à Matam. · Le chauffeur : N'aie pas peur !</p></details><p><em>dorewo</em> : chauffeur</p><h3>Dialogue 2 : demander le chemin</h3><div class='box model'><p><strong>Stan :</strong> <em>Yaafo, hol to farmasi woni ?</em></p><p><strong>Debbo :</strong> <em>Yah ko feewi, haa tufnde.</em></p><p><strong>Stan :</strong> <em>Caggal ɗuum ?</em></p><p><strong>Debbo :</strong> <em>Waylo ñaamo. Farmasi ina woni sara banke.</em></p><p><strong>Stan :</strong> <em>Ina woɗɗi ?</em></p><p><strong>Debbo :</strong> <em>Alaa, ina ɓadii.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Pardon, où est la pharmacie ? · La femme : Va tout droit, jusqu'au carrefour. · Stan : Et ensuite ? · La femme : Tourne à droite. La pharmacie est à côté de la banque. · Stan : C'est loin ? · La femme : Non, c'est tout près.</p></details>"
-    },
-    {
-      "after": "Dialogues",
-      "name": "Lecture",
-      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Jillol Ndakaaru haa Matam</strong></p><p><em>Haŋki, mi jillii Ndakaaru haa Matam. Mi yahii garaas subaka law. Mi soodii biye, mi naatii kaar. Kaar oo yaltii e waktu jeeɗiɗi. Laawol ngol ina woɗɗi no feewi ! Mi ɗaaniike nder kaar. Hiirnde, mi yottiike Matam. Aïssata e baaba mum ina ngoni e garaas. Mi weltiike no feewi !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Hier, j'ai voyagé de Dakar à Matam. Je suis allé à la gare routière tôt le matin. J'ai acheté un billet, je suis monté dans le car. Le car est parti à 7 h. La route est très longue ! J'ai dormi dans le car. Le soir, je suis arrivé à Matam. Aïssata et son père étaient à la gare. J'étais très content !</p></details><p><em>jillol</em> : le voyage · <em>haa</em> : jusqu'à</p>"
-    },
-    {
-      "after": "Écoute de la semaine",
-      "name": "Culture : la route du Fuuta",
-      "html": "<ul><li>De Dakar, on rejoint le Fuuta (Podor, Matam) en car ou en <strong>« sept-places »</strong> (taxi-brousse) : comptez une dizaine d'heures.</li><li>La <strong>gare routière</strong> (<em>garaas</em>) est très animée : rabatteurs, vendeurs, cars qui partent quand ils sont pleins.</li><li>Le long du fleuve, on traverse en <strong>pirogue</strong> (<em>laana</em>) entre la rive sénégalaise et la rive mauritanienne : beaucoup de familles ont des parents des deux côtés.</li><li>En arrivant dans un village, on va d'abord saluer le chef de famille ou l'aîné qui vous accueille.</li></ul>"
-    }
+ "n": 6,
+ "sections": [
+  {
+   "after": "Grammaire",
+   "name": "Pour aller plus loin",
+   "html": "<h3>1. Être poli : tiiɗno</h3><p><strong>Tiiɗno</strong> (s'il te plaît) adoucit un impératif. Avec plusieurs personnes : <strong>tiiɗnee</strong>.</p><ul><li><em>Tiiɗno, dar ɗoo.</em> (S'il te plaît, arrête-toi ici.)</li><li><em>Tiiɗno, yah seeɗa seeɗa.</em> (S'il te plaît, va doucement.)</li><li><em>Tiiɗnee, njooɗee.</em> (S'il vous plaît, asseyez-vous.)</li></ul><h3>2. Où va… ? : ina yahude</h3><p>On réutilise « ina + infinitif » (en train de) pour demander la destination d'un véhicule :</p><ul><li><em>Kaar oo ina yahude Matam ?</em> (Ce car va à Matam ?)</li><li><em>Eey, ina yahude Matam.</em> / <em>Alaa, ina yahude Ndakaaru.</em></li><li><em>Hiɗa yahude toy ?</em> (Où vas-tu ?) → <em>Mido yahude garaas.</em> (Je vais à la gare routière.)</li></ul><h3>3. Combien ? : jelu</h3><ul><li><em>Biye ina jelu ?</em> (Le billet coûte combien ?)</li></ul>"
+  },
+  {
+   "after": "Vocabulaire",
+   "name": "Vocabulaire en plus",
+   "html": "<h3>En ville et en voyage</h3><table><thead><tr><th>Pulaar</th><th>Français</th></tr></thead><tbody><tr><td>biye</td><td>billet (du français)</td></tr><tr><td>banke</td><td>banque</td></tr><tr><td>farmasi</td><td>pharmacie</td></tr><tr><td>lekkol</td><td>école</td></tr><tr><td>jumaa</td><td>mosquée</td></tr><tr><td>laawol</td><td>chemin, route</td></tr><tr><td>yaltude</td><td>sortir, partir</td></tr><tr><td>yottaade</td><td>arriver (à destination)</td></tr><tr><td>jooɗaade</td><td>s'asseoir</td></tr><tr><td>tiiɗno</td><td>s'il te plaît</td></tr><tr><td>seeɗa seeɗa</td><td>doucement, petit à petit</td></tr></tbody></table>"
+  },
+  {
+   "after": "Phrases utiles",
+   "name": "Dialogues",
+   "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : à la gare routière</h3><div class='box model'><p><strong>Stan :</strong> <em>Jam waali ! Kaar oo ina yahude Matam ?</em></p><p><strong>Chauffeur :</strong> <em>Eey, ina yahude Matam. Naat !</em></p><p><strong>Stan :</strong> <em>Biye ina jelu ?</em></p><p><strong>Chauffeur :</strong> <em>Ujunaaje sappo.</em></p><p><strong>Stan :</strong> <em>Mi jaɓii. Tiiɗno, wota yejjit : mi yahat Matam.</em></p><p><strong>Chauffeur :</strong> <em>Wota hulu !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonjour ! Ce car va à Matam ? · Le chauffeur : Oui, il va à Matam. Monte ! · Stan : Le billet coûte combien ? · Le chauffeur : Dix mille. · Stan : D'accord. S'il te plaît, n'oublie pas : je vais à Matam. · Le chauffeur : N'aie pas peur !</p></details><h3>Dialogue 2 : demander le chemin</h3><div class='box model'><p><strong>Stan :</strong> <em>Yaafo, hol to farmasi woni ?</em></p><p><strong>Debbo :</strong> <em>Yah ko feewi, haa tufnde.</em></p><p><strong>Stan :</strong> <em>Caggal ɗuum ?</em></p><p><strong>Debbo :</strong> <em>Waylo ñaamo. Farmasi ina woni sara banke.</em></p><p><strong>Stan :</strong> <em>Ina woɗɗi ?</em></p><p><strong>Debbo :</strong> <em>Alaa, ina ɓadii.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Pardon, où est la pharmacie ? · La femme : Va tout droit, jusqu'au carrefour. · Stan : Et ensuite ? · La femme : Tourne à droite. La pharmacie est à côté de la banque. · Stan : C'est loin ? · La femme : Non, c'est tout près.</p></details>"
+  },
+  {
+   "after": "Dialogues",
+   "name": "Lecture",
+   "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Ndakaaru haa Matam</strong></p><p><em>Haŋki, mi yahii Matam e kaar. Mi yahii garaas subaka law. Mi soodii biye, mi naatii kaar. Kaar oo yaltii e waktu jeeɗiɗi. Laawol ngol ina woɗɗi no feewi ! Mi ɗaaniike nder kaar. Hiirnde, mi yottiike Matam. Aïssata e baaba mum ina ngoni e garaas. Mi weltiike no feewi !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Hier, je suis allé à Matam en car. Je suis allé à la gare routière tôt le matin. J'ai acheté un billet, je suis monté dans le car. Le car est parti à 7 h. La route est très longue ! J'ai dormi dans le car. Le soir, je suis arrivé à Matam. Aïssata et son père étaient à la gare. J'étais très content !</p></details><p><em>haa</em> : jusqu'à</p>"
+  },
+  {
+   "after": "Écoute de la semaine",
+   "name": "Culture : la route du Fuuta",
+   "html": "<ul><li>De Dakar, on rejoint le Fuuta (Podor, Matam) en car ou en <strong>« sept-places »</strong> (taxi-brousse) : comptez une dizaine d'heures.</li><li>La <strong>gare routière</strong> (<em>garaas</em>) est très animée : rabatteurs, vendeurs, cars qui partent quand ils sont pleins.</li><li>Le long du fleuve, on traverse en <strong>pirogue</strong> (<em>laana</em>) entre la rive sénégalaise et la rive mauritanienne : beaucoup de familles ont des parents des deux côtés.</li><li>En arrivant dans un village, on va d'abord saluer le chef de famille ou l'aîné qui vous accueille.</li></ul>"
+  }
+ ],
+ "cards": [
+  [
+   "tiiɗno",
+   "s'il te plaît"
   ],
-  "cards": [
-    ["tiiɗno", "s'il te plaît"],
-    ["tiiɗnee", "s'il vous plaît"],
-    ["Tiiɗno, dar ɗoo", "S'il te plaît, arrête-toi ici"],
-    ["Kaar oo ina yahude Matam ?", "Ce car va à Matam ?"],
-    ["Mido yahude garaas", "Je vais à la gare routière"],
-    ["Biye ina jelu ?", "Le billet coûte combien ?"],
-    ["biye", "billet"],
-    ["banke", "banque"],
-    ["farmasi", "pharmacie"],
-    ["yottaade", "arriver (à destination)"],
-    ["Mi yottiike", "Je suis arrivé"],
-    ["jooɗaade", "s'asseoir"],
-    ["seeɗa seeɗa", "doucement"],
-    ["dorewo", "chauffeur"],
-    ["jillol", "le voyage"],
-    ["Ina woɗɗi ?", "C'est loin ?"],
-    ["Ina ɓadii", "C'est tout près"]
+  [
+   "tiiɗnee",
+   "s'il vous plaît"
   ],
-  "ex": [
-    {
-      "t": "Rends la demande polie avec tiiɗno ou tiiɗnee.",
-      "items": [
-        {"k": "s", "p": "S'il te plaît, arrête-toi ici.", "a": ["Tiiɗno, dar ɗoo."]},
-        {"k": "s", "p": "S'il te plaît, viens.", "a": ["Tiiɗno, ar.", "Tiiɗno, ar !"]},
-        {"k": "s", "p": "S'il vous plaît, venez.", "a": ["Tiiɗnee, ngaree.", "Tiiɗnee, ngaree !"]},
-        {"k": "s", "p": "S'il te plaît, va doucement.", "a": ["Tiiɗno, yah seeɗa seeɗa."]}
-      ]
-    },
-    {
-      "t": "Complète (ina yahude, jelu, toy, ina ɓadii).",
-      "items": [
-        {"k": "f", "p": "Kaar oo ___ Matam ? (va à)", "a": ["ina yahude"]},
-        {"k": "f", "p": "Biye ina ___ ? (combien)", "a": ["jelu"]},
-        {"k": "f", "p": "Hiɗa yahude ___ ? (où)", "a": ["toy"]},
-        {"k": "f", "p": "Farmasi ___ . (c'est tout près)", "a": ["ina ɓadii"]}
-      ]
-    },
-    {
-      "t": "Traduis en pulaar.",
-      "items": [
-        {"k": "s", "p": "Où est la pharmacie ?", "a": ["Hol to farmasi woni ?"]},
-        {"k": "s", "p": "Tourne à droite.", "a": ["Waylo ñaamo."]},
-        {"k": "s", "p": "C'est loin ?", "a": ["Ina woɗɗi ?"]},
-        {"k": "s", "p": "Je suis arrivé.", "a": ["Mi yottiike."]},
-        {"k": "s", "p": "N'aie pas peur !", "a": ["Wota hulu !"]},
-        {"k": "s", "p": "le billet", "a": ["biye"]}
-      ]
-    },
-    {
-      "t": "Lecture « Jillol Ndakaaru haa Matam » : complète les phrases en français.",
-      "items": [
-        {"k": "f", "p": "Il a voyagé de Dakar à ___ .", "a": ["Matam"]},
-        {"k": "f", "p": "Il a voyagé en ___ .", "a": ["car|bus"]},
-        {"k": "f", "p": "Le car est parti à ___ heures. (en chiffres)", "a": ["7|sept"]},
-        {"k": "f", "p": "Pendant le trajet, il a ___ .", "a": ["dormi"]},
-        {"k": "f", "p": "Il est arrivé le ___ .", "a": ["soir"]}
-      ]
-    },
-    {
-      "t": "Remets le dialogue de la gare dans l'ordre.",
-      "order": [
-        "a. Biye ina jelu ?",
-        "b. Eey, ina yahude Matam. Naat !",
-        "c. Jam waali ! Kaar oo ina yahude Matam ?",
-        "d. Mi jaɓii.",
-        "e. Ujunaaje sappo."
-      ],
-      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["c b a e d"]}]
-    },
-    {
-      "t": "Explique en pulaar le chemin de chez toi à un lieu proche (5 phrases au moins, avec yah ko feewi, waylo et tiiɗno). Pas de correction automatique : relis-toi ou fais-toi corriger.",
-      "free": true,
-      "items": [{"k": "free", "p": "Tiiɗno, yah ko feewi…"}]
-    }
+  [
+   "Tiiɗno, dar ɗoo",
+   "S'il te plaît, arrête-toi ici"
+  ],
+  [
+   "Kaar oo ina yahude Matam ?",
+   "Ce car va à Matam ?"
+  ],
+  [
+   "Mido yahude garaas",
+   "Je vais à la gare routière"
+  ],
+  [
+   "Biye ina jelu ?",
+   "Le billet coûte combien ?"
+  ],
+  [
+   "biye",
+   "billet"
+  ],
+  [
+   "banke",
+   "banque"
+  ],
+  [
+   "farmasi",
+   "pharmacie"
+  ],
+  [
+   "yottaade",
+   "arriver (à destination)"
+  ],
+  [
+   "Mi yottiike",
+   "Je suis arrivé"
+  ],
+  [
+   "jooɗaade",
+   "s'asseoir"
+  ],
+  [
+   "seeɗa seeɗa",
+   "doucement"
+  ],
+  [
+   "Ina woɗɗi ?",
+   "C'est loin ?"
+  ],
+  [
+   "Ina ɓadii",
+   "C'est tout près"
   ]
+ ],
+ "ex": [
+  {
+   "t": "Rends la demande polie avec tiiɗno ou tiiɗnee.",
+   "items": [
+    {
+     "k": "s",
+     "p": "S'il te plaît, arrête-toi ici.",
+     "a": [
+      "Tiiɗno, dar ɗoo."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "S'il te plaît, viens.",
+     "a": [
+      "Tiiɗno, ar.",
+      "Tiiɗno, ar !"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "S'il vous plaît, venez.",
+     "a": [
+      "Tiiɗnee, ngaree.",
+      "Tiiɗnee, ngaree !"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "S'il te plaît, va doucement.",
+     "a": [
+      "Tiiɗno, yah seeɗa seeɗa."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Complète (ina yahude, jelu, toy, ina ɓadii).",
+   "items": [
+    {
+     "k": "f",
+     "p": "Kaar oo ___ Matam ? (va à)",
+     "a": [
+      "ina yahude"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Biye ina ___ ? (combien)",
+     "a": [
+      "jelu"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Hiɗa yahude ___ ? (où)",
+     "a": [
+      "toy"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Farmasi ___ . (c'est tout près)",
+     "a": [
+      "ina ɓadii"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Traduis en pulaar.",
+   "items": [
+    {
+     "k": "s",
+     "p": "Où est la pharmacie ?",
+     "a": [
+      "Hol to farmasi woni ?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Tourne à droite.",
+     "a": [
+      "Waylo ñaamo."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "C'est loin ?",
+     "a": [
+      "Ina woɗɗi ?"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "Je suis arrivé.",
+     "a": [
+      "Mi yottiike."
+     ]
+    },
+    {
+     "k": "s",
+     "p": "N'aie pas peur !",
+     "a": [
+      "Wota hulu !"
+     ]
+    },
+    {
+     "k": "s",
+     "p": "le billet",
+     "a": [
+      "biye"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Lecture « Ndakaaru haa Matam » : complète les phrases en français.",
+   "items": [
+    {
+     "k": "f",
+     "p": "Il a voyagé de Dakar à ___ .",
+     "a": [
+      "Matam"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il a voyagé en ___ .",
+     "a": [
+      "car|bus"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Le car est parti à ___ heures. (en chiffres)",
+     "a": [
+      "7|sept"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Pendant le trajet, il a ___ .",
+     "a": [
+      "dormi"
+     ]
+    },
+    {
+     "k": "f",
+     "p": "Il est arrivé le ___ .",
+     "a": [
+      "soir"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Remets le dialogue de la gare dans l'ordre.",
+   "order": [
+    "a. Biye ina jelu ?",
+    "b. Eey, ina yahude Matam. Naat !",
+    "c. Jam waali ! Kaar oo ina yahude Matam ?",
+    "d. Mi jaɓii.",
+    "e. Ujunaaje sappo."
+   ],
+   "items": [
+    {
+     "k": "o",
+     "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+     "a": [
+      "c b a e d"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Explique en pulaar le chemin de chez toi à un lieu proche (5 phrases au moins, avec yah ko feewi, waylo et tiiɗno). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+   "free": true,
+   "items": [
+    {
+     "k": "free",
+     "p": "Tiiɗno, yah ko feewi…"
+    }
+   ]
+  }
+ ]
 }

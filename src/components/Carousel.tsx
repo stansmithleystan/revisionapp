@@ -1,13 +1,13 @@
-import { useContext, useState } from 'react';
-import { useRouter } from 'expo-router';
+import { useContext, useEffect, useRef, useState } from 'react';
+import { useIsFocused, useRouter } from 'expo-router';
 import type { Href } from 'expo-router';
-import { Animated, StyleSheet, Text, View } from 'react-native';
+import { Animated, FlatList, Platform, StyleSheet, Text, View } from 'react-native';
 import type { NativeScrollEvent, NativeSyntheticEvent } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AnimatedBar, FadeIn, IntroDone, PressScale } from './anim';
 import { Character3D } from './Character3D';
 import type { CarouselItem } from '../lib/sections';
-import { useAppSize } from '../lib/screen';
+import { CONTENT_MAX_WIDTH, useAppSize, useWide } from '../lib/screen';
 import { T } from '../lib/theme';
 
 const AnimatedFlatList = Animated.FlatList<CarouselItem>;
@@ -20,13 +20,16 @@ export function Carousel({ items, head }: { items: CarouselItem[]; head: React.R
   const router = useRouter();
   const insets = useSafeAreaInsets();
   const { width, height } = useAppSize();
+  const wide = useWide();
+  const focused = useIsFocused();
+  const list = useRef<FlatList<CarouselItem>>(null);
   // Les cartes n'apparaissent qu'une fois l'écran de chargement parti.
   const intro = useContext(IntroDone);
   const [scrollX] = useState(() => new Animated.Value(0));
   const [index, setIndex] = useState(0);
 
   // Géométrie du carrousel : la carte centrale occupe ~78 % de la largeur, les voisines dépassent sur les bords.
-  const CARD_W = Math.min(340, Math.round(width * 0.78));
+  const CARD_W = wide ? 380 : Math.min(340, Math.round(width * 0.78));
   const GAP = 14;
   const STEP = CARD_W + GAP;
   const SIDE = (width - CARD_W) / 2;
@@ -35,6 +38,26 @@ export function Carousel({ items, head }: { items: CarouselItem[]; head: React.R
   const CHAR_H = Math.min(200, Math.max(130, CARD_H - 200));
   const cur = items[index] ?? items[0];
   const pick = (x: number) => setIndex(Math.max(0, Math.min(items.length - 1, Math.round(x / STEP))));
+  // Sur ordinateur : flèches à cliquer et touches ← → du clavier pour passer d'une carte à l'autre.
+  const go = (i: number) => {
+    const k = Math.max(0, Math.min(items.length - 1, i));
+    list.current?.scrollToOffset({ offset: k * STEP, animated: true });
+    setIndex(k);
+  };
+  useEffect(() => {
+    if (Platform.OS !== 'web' || typeof window === 'undefined' || !focused) return;
+    const to = (i: number) => {
+      const k = Math.max(0, Math.min(items.length - 1, i));
+      list.current?.scrollToOffset({ offset: k * STEP, animated: true });
+      setIndex(k);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'ArrowRight') to(index + 1);
+      else if (e.key === 'ArrowLeft') to(index - 1);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [index, items.length, STEP, focused]);
 
   return (
     <View style={[styles.root, { paddingTop: insets.top + 18, paddingBottom: insets.bottom + 18 }]}>
@@ -45,6 +68,7 @@ export function Carousel({ items, head }: { items: CarouselItem[]; head: React.R
 
         <FadeIn delay={150} from={40} tilt={0} style={{ height: CARD_H + 30 }}>
           <AnimatedFlatList
+            ref={list}
             data={items}
             keyExtractor={(s) => s.href}
             horizontal
@@ -140,6 +164,18 @@ export function Carousel({ items, head }: { items: CarouselItem[]; head: React.R
               );
             }}
           />
+          {wide && items.length > 1 ? (
+            <>
+              <Arrow dir={-1} disabled={index === 0} onPress={() => go(index - 1)} left={SIDE - 70} top={CARD_H / 2 - 10} />
+              <Arrow
+                dir={1}
+                disabled={index === items.length - 1}
+                onPress={() => go(index + 1)}
+                left={width - SIDE + 14}
+                top={CARD_H / 2 - 10}
+              />
+            </>
+          ) : null}
         </FadeIn>
 
         {/* Points : celui de la carte centrale s'allonge. */}
@@ -162,13 +198,40 @@ export function Carousel({ items, head }: { items: CarouselItem[]; head: React.R
           <PressScale
             onPress={() => router.push(cur.href as Href)}
             accessibilityRole="button"
-            style={[styles.cta, { backgroundColor: cur.color }]}
+            style={[styles.cta, { backgroundColor: cur.color, width: Math.min(420, width - 48) }]}
           >
             <Text style={styles.ctaText}>Ouvrir : {cur.title}</Text>
           </PressScale>
         </FadeIn>
       </View>
     </View>
+  );
+}
+
+/** Flèche ronde à côté du carrousel (grand écran seulement). */
+function Arrow({
+  dir,
+  disabled,
+  onPress,
+  left,
+  top,
+}: {
+  dir: 1 | -1;
+  disabled: boolean;
+  onPress: () => void;
+  left: number;
+  top: number;
+}) {
+  return (
+    <PressScale
+      onPress={onPress}
+      disabled={disabled}
+      accessibilityRole="button"
+      accessibilityLabel={dir < 0 ? 'Carte précédente' : 'Carte suivante'}
+      style={[styles.arrow, { left, top }, disabled && { opacity: 0.3 }]}
+    >
+      <Text style={styles.arrowText}>{dir < 0 ? '←' : '→'}</Text>
+    </PressScale>
   );
 }
 
@@ -183,7 +246,7 @@ const styles = StyleSheet.create({
     alignSelf: 'center',
     opacity: 0.1,
   },
-  head: { paddingHorizontal: 24, marginBottom: 18 },
+  head: { paddingHorizontal: 24, marginBottom: 18, width: '100%', maxWidth: CONTENT_MAX_WIDTH, alignSelf: 'center' },
   card: {
     borderRadius: 32,
     borderWidth: 1.5,
@@ -223,7 +286,7 @@ const styles = StyleSheet.create({
   dots: { flexDirection: 'row', justifyContent: 'center', gap: 14, marginTop: 6 },
   dot: { width: 8, height: 8, borderRadius: 4 },
   cta: {
-    marginHorizontal: 24,
+    alignSelf: 'center',
     minHeight: 56,
     borderRadius: 18,
     alignItems: 'center',
@@ -234,4 +297,20 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 10 },
   },
   ctaText: { color: T.onAccent, fontWeight: '900', fontSize: 16 },
+  arrow: {
+    position: 'absolute',
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: T.card,
+    borderWidth: 1.5,
+    borderColor: T.line,
+    alignItems: 'center',
+    justifyContent: 'center',
+    shadowColor: '#000',
+    shadowOpacity: 0.12,
+    shadowRadius: 10,
+    shadowOffset: { width: 0, height: 4 },
+  },
+  arrowText: { color: T.ink, fontSize: 24, fontWeight: '900' },
 });

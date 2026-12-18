@@ -9,7 +9,7 @@
     {
       "after": "Vocabulaire",
       "name": "Vocabulaire en plus",
-      "html": "<h3>La famille élargie</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mobali na ngai</td><td>mon mari</td></tr><tr><td>mwasi na ngai</td><td>ma femme</td></tr><tr><td>tata leki</td><td>oncle paternel (plus jeune que le père)</td></tr><tr><td>tata mokolo</td><td>oncle paternel (plus âgé que le père)</td></tr><tr><td>mama leki</td><td>tante maternelle (plus jeune que la mère)</td></tr><tr><td>tata mwasi</td><td>tante paternelle</td></tr><tr><td>mwana ya ndeko</td><td>neveu, nièce</td></tr><tr><td>mwana ya noko</td><td>cousin(e) (enfant de l'oncle maternel)</td></tr><tr><td>mokilo</td><td>beau-père, belle-mère, belle-famille (une personne)</td></tr><tr><td>mpasa</td><td>jumeaux</td></tr></tbody></table><h3>Le caractère</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>azali na mayele</td><td>il / elle est intelligent(e)</td></tr><tr><td>moto ya kimia</td><td>une personne calme</td></tr><tr><td>moto ya nkanda</td><td>une personne colérique</td></tr><tr><td>moto ya soni</td><td>une personne timide</td></tr><tr><td>moto ya lokuta</td><td>un menteur</td></tr><tr><td>moto ya mosala</td><td>un travailleur</td></tr><tr><td>moto ya masano</td><td>un blagueur</td></tr><tr><td>nsuki</td><td>cheveux</td></tr></tbody></table>"
+      "html": "<h3>La famille élargie</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mobali na ngai</td><td>mon mari</td></tr><tr><td>mwasi na ngai</td><td>ma femme</td></tr><tr><td>tata leki</td><td>oncle paternel (plus jeune que le père)</td></tr><tr><td>tata mokolo</td><td>oncle paternel (plus âgé que le père)</td></tr><tr><td>mama leki</td><td>tante maternelle (plus jeune que la mère)</td></tr><tr><td>tata mwasi</td><td>tante paternelle</td></tr><tr><td>mwana ya ndeko</td><td>neveu, nièce</td></tr><tr><td>mwana ya noko</td><td>cousin(e) (enfant de l'oncle maternel)</td></tr><tr><td>mokilo</td><td>beau-père, belle-mère, belle-famille (une personne)</td></tr><tr><td>mpasa</td><td>jumeaux</td></tr></tbody></table><h3>Le caractère</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>azali na mayele</td><td>il / elle est intelligent(e)</td></tr><tr><td>moto ya kimia</td><td>une personne calme</td></tr><tr><td>moto ya nkanda</td><td>une personne colérique</td></tr><tr><td>moto ya nsoni</td><td>une personne timide</td></tr><tr><td>moto ya lokuta</td><td>un menteur</td></tr><tr><td>moto ya mosala</td><td>un travailleur</td></tr><tr><td>moto ya masano</td><td>un blagueur</td></tr><tr><td>nsuki</td><td>cheveux</td></tr></tbody></table>"
     },
     {
       "after": "Phrases utiles",
@@ -101,7 +101,7 @@
       "personne calme"
     ],
     [
-      "moto ya soni",
+      "moto ya nsoni",
       "personne timide"
     ],
     [
@@ -286,7 +286,7 @@
       ]
     },
     {
-      "t": "Décris la personne : choisis le bon mot (kimia, soni, mosala, lokuta, masano).",
+      "t": "Décris la personne : choisis le bon mot (kimia, nsoni, mosala, lokuta, masano).",
       "items": [
         {
           "k": "f",
@@ -299,7 +299,7 @@
           "k": "f",
           "p": "Elle ne parle pas aux inconnus : azali moto ya ___ .",
           "a": [
-            "soni"
+            "nsoni|soni"
           ]
         },
         {

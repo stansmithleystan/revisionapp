@@ -8,6 +8,7 @@ import { SET_PASS, useFrColors } from '../lib/francais';
 import type { FrQuestion } from '../lib/francais';
 import { useFrProgress } from '../lib/frProgress';
 import { Button, ProgressBar } from './ui';
+import { column } from '../lib/screen';
 
 const SERIF = Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' });
 
@@ -70,7 +71,7 @@ function QuizRun({
             ? 'C’est en bonne voie : relisez la leçon et refaites vos erreurs.'
             : 'Relisez la leçon avant de recommencer.';
     return (
-      <ScrollView ref={scroll} contentContainerStyle={styles.pad}>
+      <ScrollView ref={scroll} contentContainerStyle={[styles.pad, column]}>
         <FadeIn duration={420}>
           <Text style={[styles.qtitle, { color: c.ink }]}>{title}</Text>
           <Text style={[styles.score, { color: c.ink }]}>
@@ -149,7 +150,7 @@ function QuizRun({
   };
 
   return (
-    <ScrollView ref={scroll} contentContainerStyle={styles.pad}>
+    <ScrollView ref={scroll} contentContainerStyle={[styles.pad, column]}>
       <FadeIn key={i} duration={420} axis="y" tilt={-70}>
         <View style={styles.qhead}>
           <Text style={[styles.qtitle, { color: c.ink, flex: 1 }]}>{title}</Text>

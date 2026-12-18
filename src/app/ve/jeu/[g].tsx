@@ -5,6 +5,7 @@ import { Chrono, Duel, Flash, VeQuiz } from '../../../components/VeGames';
 import { useColors } from '../../../lib/colors';
 import { cardsOf, isDue, openChapters, shuffle } from '../../../lib/ve';
 import { useVeProgress } from '../../../lib/veProgress';
+import { column } from '../../../lib/screen';
 
 const TITLES: Record<string, string> = {
   revision: 'Révision du jour',
@@ -20,7 +21,7 @@ export default function JeuVe() {
   return (
     <>
       <Stack.Screen options={{ title: TITLES[g] ?? 'Jeu' }} />
-      <ScrollView contentContainerStyle={styles.pad}>
+      <ScrollView contentContainerStyle={[styles.pad, column]}>
         <Text style={[styles.title, { color: c.ink }]}>{TITLES[g] ?? 'Jeu'}</Text>
         <Game key={round} g={g} restart={() => setRound((r) => r + 1)} />
       </ScrollView>
