@@ -1,0 +1,338 @@
+{
+  "n": 7,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Avoir besoin, avoir envie : kozala na mposa ya</h3><p><strong>Mposa</strong> veut dire « désir, besoin ». On l'utilise avec <strong>kozala na</strong> :</p><ul><li><em>Nazali na mposa ya kopema.</em> (J'ai besoin de me reposer.)</li><li><em>Nazali na mposa ya mbongo.</em> (J'ai besoin d'argent.)</li><li><em>Ozali na mposa ya eloko ?</em> (Tu as besoin de quelque chose ?)</li></ul><h3>2. Quand je… : ntango + futur</h3><p>Pour parler du futur, les deux verbes se mettent au futur :</p><ul><li><em>Ntango nakosilisa kelasi, nakoluka mosala.</em> (Quand je finirai l'école, je chercherai du travail.)</li><li><em>Ntango okokoma, betela ngai.</em> (Quand tu arriveras, appelle-moi.)</li></ul><h3>3. Si j'avais… : soki + passé</h3><p>Pour une hypothèse irréelle, on met les deux verbes au passé en <strong>-aki</strong> :</p><ul><li><em>Soki nazalaki na mbongo, nalingaki kosomba ndako.</em> (Si j'avais de l'argent, j'achèterais une maison.)</li><li><em>Soki nayebaki, nalingaki koya.</em> (Si j'avais su, je serais venu.)</li></ul><div class='box'><p><strong>Comparer :</strong> <em>Soki okoya, tokolya elongo</em> (si tu viens, on mangera ensemble : c'est possible) ≠ <em>Soki oyaki, tolingaki kolya elongo</em> (si tu étais venu, on aurait mangé ensemble : ce n'est pas arrivé).</p></div>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Études et métiers</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>université</td><td>université</td></tr><tr><td>diplôme</td><td>diplôme</td></tr><tr><td>koleka examen</td><td>réussir un examen</td></tr><tr><td>kokweya examen</td><td>rater un examen</td></tr><tr><td>motekisi</td><td>vendeur, commerçant</td></tr><tr><td>mosali ya leta</td><td>fonctionnaire</td></tr><tr><td>mokambi</td><td>dirigeant, responsable</td></tr><tr><td>mobateli</td><td>gardien</td></tr><tr><td>molambi</td><td>cuisinier</td></tr><tr><td>moyembi</td><td>chanteur</td></tr><tr><td>mosali ya maboko</td><td>artisan, ouvrier</td></tr><tr><td>kofungola business</td><td>ouvrir une affaire</td></tr><tr><td>kobomba mbongo</td><td>économiser</td></tr><tr><td>mabele</td><td>terre, terrain</td></tr><tr><td>kotonga ndako</td><td>construire une maison</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : après l'examen</h3><div class='box model'><p><strong>Grâce :</strong> <em>Junior, olekaki examen ?</em></p><p><strong>Junior :</strong> <em>Ee ! Nazwaki diplôme na ngai !</em></p><p><strong>Grâce :</strong> <em>Felicitations ! Sikoyo okosala nini ?</em></p><p><strong>Junior :</strong> <em>Nakoluka mosala na banque. Nazali na mposa ya kozwa mbongo.</em></p><p><strong>Grâce :</strong> <em>Mpe ndoto na yo ?</em></p><p><strong>Junior :</strong> <em>Ntango nakobomba mbongo ekoki, nakofungola business na ngai.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Grâce : Junior, tu as réussi l'examen ? · Junior : Oui ! J'ai eu mon diplôme ! · Grâce : Félicitations ! Maintenant, tu vas faire quoi ? · Junior : Je vais chercher du travail dans une banque. J'ai besoin de gagner de l'argent. · Grâce : Et ton rêve ? · Junior : Quand j'aurai économisé assez d'argent, j'ouvrirai ma propre affaire.</p></details><h3>Dialogue 2 : si j'étais riche…</h3><div class='box model'><p><strong>Patrick :</strong> <em>Soki ozalaki na mbongo mingi, olingaki kosala nini ?</em></p><p><strong>Stan :</strong> <em>Nalingaki kosomba mabele na Kinshasa mpe kotonga ndako monene.</em></p><p><strong>Patrick :</strong> <em>Mpo na nini na Kinshasa ?</em></p><p><strong>Stan :</strong> <em>Mpo libota na ngai ezali kuna. Mpe yo ?</em></p><p><strong>Patrick :</strong> <em>Ngai, nalingaki kosunga bana ya quartier mpo bakende kelasi.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Patrick : Si tu avais beaucoup d'argent, qu'est-ce que tu ferais ? · Stan : J'achèterais un terrain à Kinshasa et je construirais une grande maison. · Patrick : Pourquoi à Kinshasa ? · Stan : Parce que ma famille est là-bas. Et toi ? · Patrick : Moi, j'aiderais les enfants du quartier pour qu'ils aillent à l'école.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mikano ya Grâce</strong></p><p><em>Grâce azali na mbula ntuku mibale na misato. Mbula ekoya, akosilisa université na ye na Paris. Nsima ya diplôme, akoluka mosala na entreprise moko ya Falansé, mpo na kozwa expérience. Kasi ndoto na ye ezali kozonga na Kinshasa. Na mbula mitano, alingi kofungola eteyelo ya minoko : kuna, bana bakoyekola lifalanse, lingelesi mpe lingala. Mpo na yango, esengeli abomba mbongo mpe ayekola kokamba bato. Alobaka : « Soki Nzambe alingi, ndoto na ngai ekokokisama. »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Grâce a vingt-trois ans. L'année prochaine, elle finira ses études à l'université à Paris. Après le diplôme, elle cherchera du travail dans une entreprise française, pour acquérir de l'expérience. Mais son rêve est de rentrer à Kinshasa. Dans cinq ans, elle veut ouvrir une école de langues : là-bas, les enfants apprendront le français, l'anglais et le lingala. Pour cela, elle doit économiser de l'argent et apprendre à diriger des gens. Elle dit : « Si Dieu le veut, mon rêve se réalisera. »</p></details><p><em>mikano</em> : projets (pluriel de <em>mokano</em>) · <em>minoko</em> : langues · <em>kokamba</em> : diriger, conduire · <em>kokokisama</em> : se réaliser</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : études et débrouille",
+      "html": "<ul><li>En RDC, l'examen de fin d'études secondaires s'appelle l'<strong>Exétat</strong> (examen d'État) : ses résultats sont un grand événement familial.</li><li>Beaucoup de jeunes diplômés ont plusieurs activités en même temps : un travail, un petit commerce, des cours. C'est la culture de la <strong>débrouille</strong> (<em>kobeta libanga</em>).</li><li>Pour la diaspora, un projet très courant est d'<strong>acheter une parcelle</strong> (<em>mabele</em>) et de construire au pays, petit à petit.</li><li>On termine souvent une phrase sur l'avenir par <em>Soki Nzambe alingi</em> (si Dieu le veut).</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "mposa",
+      "désir, besoin"
+    ],
+    [
+      "Nazali na mposa ya kopema",
+      "J'ai besoin de me reposer"
+    ],
+    [
+      "Ozali na mposa ya eloko ?",
+      "Tu as besoin de quelque chose ?"
+    ],
+    [
+      "Ntango okokoma, betela ngai",
+      "Quand tu arriveras, appelle-moi"
+    ],
+    [
+      "Soki nazalaki na mbongo…",
+      "Si j'avais de l'argent…"
+    ],
+    [
+      "Soki nayebaki, nalingaki koya",
+      "Si j'avais su, je serais venu"
+    ],
+    [
+      "koleka examen",
+      "réussir un examen"
+    ],
+    [
+      "kokweya examen",
+      "rater un examen"
+    ],
+    [
+      "Felicitations !",
+      "Félicitations !"
+    ],
+    [
+      "motekisi",
+      "vendeur, commerçant"
+    ],
+    [
+      "mosali ya leta",
+      "fonctionnaire"
+    ],
+    [
+      "mokambi",
+      "dirigeant, responsable"
+    ],
+    [
+      "mobateli",
+      "gardien"
+    ],
+    [
+      "molambi",
+      "cuisinier"
+    ],
+    [
+      "kofungola business",
+      "ouvrir une affaire"
+    ],
+    [
+      "mabele",
+      "terre, terrain"
+    ],
+    [
+      "kotonga ndako",
+      "construire une maison"
+    ],
+    [
+      "mokano / mikano",
+      "projet"
+    ],
+    [
+      "kokamba",
+      "diriger, conduire"
+    ],
+    [
+      "entreprise",
+      "entreprise"
+    ],
+    [
+      "expérience",
+      "expérience"
+    ],
+    [
+      "kuna",
+      "là-bas"
+    ],
+    [
+      "Mpo libota na ngai ezali kuna",
+      "Parce que ma famille est là-bas"
+    ],
+    [
+      "ekoki",
+      "assez ; c'est possible"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Complète (mposa, ntango, soki, nalingaki).",
+      "items": [
+        {
+          "k": "f",
+          "p": "Nazali na ___ ya kopema. (J'ai besoin de me reposer.)",
+          "a": [
+            "mposa"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ okokoma, betela ngai. (Quand tu arriveras…)",
+          "a": [
+            "Ntango"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ nazalaki na mbongo, nalingaki kosomba ndako. (Si j'avais…)",
+          "a": [
+            "Soki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Soki nayebaki, ___ koya. (je serais venu)",
+          "a": [
+            "nalingaki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ozali na ___ ya eloko ? (Tu as besoin de quelque chose ?)",
+          "a": [
+            "mposa"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Mets les deux verbes au futur.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Ntango ngai ___ (kosilisa) kelasi, ___ (koluka) mosala.",
+          "a": [
+            "nakosilisa",
+            "nakoluka"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ntango biso ___ (kokoma), ___ (kolya).",
+          "a": [
+            "tokokoma",
+            "tokolya"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ntango ye ___ (kozwa) mbongo, ___ (kotonga) ndako.",
+          "a": [
+            "akozwa",
+            "akotonga"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "réussir un examen",
+          "a": [
+            "koleka examen"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "construire une maison",
+          "a": [
+            "kotonga ndako"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "un fonctionnaire",
+          "a": [
+            "mosali ya leta"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "un terrain",
+          "a": [
+            "mabele"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "là-bas",
+          "a": [
+            "kuna"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "J'ai besoin d'argent.",
+          "a": [
+            "Nazali na mposa ya mbongo."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Lecture « Mikano ya Grâce » : complète les phrases en français.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Grâce finira l'université l'année ___ .",
+          "a": [
+            "prochaine"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Après le diplôme, elle cherchera du travail pour avoir de l'___ .",
+          "a": [
+            "expérience|experience"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Son rêve est de rentrer à ___ .",
+          "a": [
+            "Kinshasa"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Dans ___ ans, elle veut ouvrir une école. (en chiffres)",
+          "a": [
+            "5|cinq"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "C'est une école de ___ .",
+          "a": [
+            "langues"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis ces phrases en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Si j'avais de l'argent, j'achèterais un terrain.",
+          "a": [
+            "Soki nazalaki na mbongo, nalingaki kosomba mabele."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Quand tu arriveras, appelle-moi.",
+          "a": [
+            "Ntango okokoma, betela ngai."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Tu as réussi l'examen ?",
+          "a": [
+            "Olekaki examen ?",
+            "Oleki examen ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je vais chercher du travail.",
+          "a": [
+            "Nakoluka mosala.",
+            "Nakei koluka mosala."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Si Dieu le veut.",
+          "a": [
+            "Soki Nzambe alingi."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris en lingala tes projets pour les cinq prochaines années (10 phrases au moins, avec le futur, ntango, mposa et une phrase en soki + passé). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Na mbula mitano, nakozala…"
+        }
+      ]
+    }
+  ]
+}

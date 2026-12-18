@@ -1,0 +1,366 @@
+{
+  "n": 5,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. J'étais en train de : nazalaki ko- + verbe</h3><p>Pour décrire une action <strong>en cours dans le passé</strong> (le décor d'une histoire), on met <strong>kozala</strong> au passé : <strong>nazalaki</strong> + infinitif.</p><ul><li><em>Nazalaki kolya ntango abetelaki ngai.</em> (J'étais en train de manger quand il m'a appelé.)</li><li><em>Mbula ezalaki kobeta.</em> (Il pleuvait.)</li><li><em>Tozalaki kobina tii butu.</em> (On était en train de danser jusqu'à la nuit.)</li></ul><h3>2. Ntango : quand (dans un récit)</h3><p><strong>Ntango</strong> + passé introduit le moment d'une action : <em>Ntango nakomaki, bato nyonso bazalaki kozela ngai.</em> (Quand je suis arrivé, tout le monde m'attendait.)</p><h3>3. La première fois : mbala ya liboso</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mbala moko</td><td>une fois</td></tr><tr><td>mbala mibale</td><td>deux fois</td></tr><tr><td>mbala ya liboso</td><td>la première fois</td></tr><tr><td>mbala ya suka</td><td>la dernière fois</td></tr><tr><td>mbala mingi</td><td>souvent, beaucoup de fois</td></tr></tbody></table><ul><li><em>Ezalaki mbala ya liboso namoni Kinshasa.</em> (C'était la première fois que je voyais Kinshasa.)</li><li><em>Mbala ya suka, tolyaki na malewa.</em> (La dernière fois, on a mangé au malewa.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Fêtes, sport et église</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>libala</td><td>mariage</td></tr><tr><td>feti / fête</td><td>fête</td></tr><tr><td>anniversaire</td><td>anniversaire</td></tr><tr><td>mopira</td><td>ballon ; le football</td></tr><tr><td>kobeta mopira</td><td>jouer au football</td></tr><tr><td>kolonga</td><td>gagner</td></tr><tr><td>kolongama</td><td>perdre (être battu)</td></tr><tr><td>kosakana</td><td>jouer, s'amuser</td></tr><tr><td>kokutana</td><td>se rencontrer</td></tr><tr><td>kosepela</td><td>se réjouir, s'amuser</td></tr><tr><td>kolata kitoko</td><td>bien s'habiller</td></tr><tr><td>mbula</td><td>pluie (aussi : année)</td></tr><tr><td>Mbula ezalaki kobeta</td><td>Il pleuvait</td></tr><tr><td>moi</td><td>soleil</td></tr><tr><td>molunge</td><td>chaleur</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : lundi matin au travail</h3><div class='box model'><p><strong>Patrick :</strong> <em>Mbote ! Week-end na yo ezalaki ndenge nini ?</em></p><p><strong>Stan :</strong> <em>Ezalaki kitoko mingi ! Mokolo ya motoba, nakendeki na libala ya ndeko na ngai.</em></p><p><strong>Patrick :</strong> <em>Ah bon ? Bobinaki ?</em></p><p><strong>Stan :</strong> <em>Tobinaki tii ngonga misato ya butu ! Mpe yo ?</em></p><p><strong>Patrick :</strong> <em>Ngai, natalaki match ya Vita Club. Kasi tolongamaki…</em></p><p><strong>Stan :</strong> <em>Mawa ! Lomingo osalaki nini ?</em></p><p><strong>Patrick :</strong> <em>Nakendeki na losambo, nsima napemaki.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Patrick : Salut ! Comment s'est passé ton week-end ? · Stan : C'était super ! Samedi, je suis allé au mariage de ma sœur. · Patrick : Ah bon ? Vous avez dansé ? · Stan : On a dansé jusqu'à trois heures du matin ! Et toi ? · Patrick : Moi, j'ai regardé le match de Vita Club. Mais on a perdu… · Stan : Dommage ! Et dimanche, tu as fait quoi ? · Patrick : Je suis allé au culte, ensuite je me suis reposé.</p></details><h3>Dialogue 2 : un orage</h3><div class='box model'><p><strong>Grâce :</strong> <em>Oyaki te na feti lobi ?</em></p><p><strong>Junior :</strong> <em>Te. Nazalaki kokende, kasi mbula ebandaki kobeta makasi.</em></p><p><strong>Grâce :</strong> <em>Ya solo, mbula ebetaki mingi !</em></p><p><strong>Junior :</strong> <em>Nazongaki na ndako mpe nalalaki. Feti ezalaki malamu ?</em></p><p><strong>Grâce :</strong> <em>Ee, tosepelaki mingi. Mbala ekoya, okoya !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Grâce : Tu n'es pas venu à la fête hier ? · Junior : Non. J'étais en train d'y aller, mais il a commencé à pleuvoir fort. · Grâce : C'est vrai, il a beaucoup plu ! · Junior : Je suis rentré à la maison et j'ai dormi. La fête était bien ? · Grâce : Oui, on s'est beaucoup amusés. La prochaine fois, tu viendras !</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Week-end ya Patrick</strong></p><p><em>Mokolo ya motoba na ntongo, Patrick alamukaki na ngonga mwambe. Molunge ezalaki makasi. Liboso, akendeki na zando na mama na ye mpo na kosomba biloko ya feti. Nsima ya midi, abetaki mopira na baninga na ye na terrain ya quartier. Ekipe na ye elongaki : misato na moko ! Na butu, ntango azalaki kolata kitoko mpo na kokende na anniversaire ya Grâce, mbula ebandaki kobeta. Akendeki kaka na taxi. Na feti, akutanaki na baninga mingi. Lomingo, alalaki tii midi.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Samedi matin, Patrick s'est réveillé à huit heures. Il faisait très chaud. D'abord, il est allé au marché avec sa mère pour acheter des choses pour la fête. L'après-midi, il a joué au foot avec ses amis sur le terrain du quartier. Son équipe a gagné : trois à un ! Le soir, alors qu'il était en train de s'habiller pour aller à l'anniversaire de Grâce, il a commencé à pleuvoir. Il y est quand même allé en taxi. À la fête, il a rencontré beaucoup d'amis. Dimanche, il a dormi jusqu'à midi.</p></details><p><em>ekipe</em> : équipe · <em>kaka</em> : quand même, seulement</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : le week-end à Kinshasa",
+      "html": "<ul><li>Le samedi est souvent le jour des <strong>mariages</strong> et des <strong>deuils</strong> (<em>matanga</em>) : on y va en famille, bien habillé.</li><li>Le football est une passion : les deux grands clubs de Kinshasa sont l'<strong>AS Vita Club</strong> (vert et noir) et le <strong>DCMP</strong> (Daring Club Motema Pembe, vert et blanc). Le match entre les deux est le grand derby de la ville.</li><li>Le dimanche matin, les rues se remplissent de familles qui vont à l'église. L'après-midi, on rend visite à la famille.</li><li>Les soirées se passent souvent dans les <strong>nganda</strong> (bars-terrasses) avec de la musique.</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "nazalaki kolya",
+      "j'étais en train de manger"
+    ],
+    [
+      "Mbula ezalaki kobeta",
+      "Il pleuvait"
+    ],
+    [
+      "Mbula ebandaki kobeta",
+      "Il a commencé à pleuvoir"
+    ],
+    [
+      "ntango nakomaki",
+      "quand je suis arrivé"
+    ],
+    [
+      "mbala moko",
+      "une fois"
+    ],
+    [
+      "mbala ya liboso",
+      "la première fois"
+    ],
+    [
+      "mbala ya suka",
+      "la dernière fois"
+    ],
+    [
+      "Mbala ekoya",
+      "La prochaine fois"
+    ],
+    [
+      "libala",
+      "mariage"
+    ],
+    [
+      "mopira",
+      "ballon ; football"
+    ],
+    [
+      "kobeta mopira",
+      "jouer au football"
+    ],
+    [
+      "kolonga",
+      "gagner"
+    ],
+    [
+      "kolongama",
+      "perdre (être battu)"
+    ],
+    [
+      "kosakana",
+      "jouer, s'amuser"
+    ],
+    [
+      "kokutana",
+      "se rencontrer"
+    ],
+    [
+      "kosepela",
+      "se réjouir, s'amuser"
+    ],
+    [
+      "kolata kitoko",
+      "bien s'habiller"
+    ],
+    [
+      "moi",
+      "soleil"
+    ],
+    [
+      "molunge",
+      "chaleur"
+    ],
+    [
+      "Molunge ezali makasi",
+      "Il fait très chaud"
+    ],
+    [
+      "Mawa !",
+      "Dommage !"
+    ],
+    [
+      "Ah bon ?",
+      "Ah bon ?"
+    ],
+    [
+      "Tosepelaki mingi",
+      "On s'est beaucoup amusés"
+    ],
+    [
+      "Tolongamaki",
+      "On a perdu"
+    ],
+    [
+      "ekipe",
+      "équipe"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Mets au passé progressif (nazalaki ko-…).",
+      "items": [
+        {
+          "k": "f",
+          "p": "Ngai ___ kolya ntango abetelaki ngai. (j'étais en train de)",
+          "a": [
+            "nazalaki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Biso ___ kobina. (nous étions en train de)",
+          "a": [
+            "tozalaki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Mbula ___ kobeta. (il pleuvait)",
+          "a": [
+            "ezalaki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Bango ___ kozela ngai. (ils m'attendaient)",
+          "a": [
+            "bazalaki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Yo ___ kosala nini ? (que faisais-tu ?)",
+          "a": [
+            "ozalaki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ye ___ kolata bilamba. (il était en train de s'habiller)",
+          "a": [
+            "azalaki"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "la première fois",
+          "a": [
+            "mbala ya liboso"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "la dernière fois",
+          "a": [
+            "mbala ya suka"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "jouer au football",
+          "a": [
+            "kobeta mopira"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "le mariage",
+          "a": [
+            "libala"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Il fait très chaud.",
+          "a": [
+            "Molunge ezali makasi.",
+            "Molunge makasi."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Dommage !",
+          "a": [
+            "Mawa !"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Lecture « Week-end ya Patrick » : complète les phrases en français.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Samedi, Patrick s'est réveillé à ___ heures. (en chiffres)",
+          "a": [
+            "8|huit"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Il est allé au marché avec sa ___ .",
+          "a": [
+            "mère|mere|maman"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "L'après-midi, il a joué au ___ .",
+          "a": [
+            "foot|football"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Le score : son équipe a gagné ___ à un. (en chiffres)",
+          "a": [
+            "3|trois"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Le soir, il est allé à l'anniversaire de ___ .",
+          "a": [
+            "Grâce|Grace"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Dimanche, il a dormi jusqu'à ___ .",
+          "a": [
+            "midi"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Choisis le bon temps : passé récent (-i) pour aujourd'hui, passé (-aki) pour avant.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Lelo na ntongo, ___ (kolya) mampa.",
+          "a": [
+            "nalei|nalii"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Lobi eleki, ___ (kokende) na libala.",
+          "a": [
+            "nakendeki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Mposo eleki, biso ___ (kolonga) match.",
+          "a": [
+            "tolongaki"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Lelo, Mama ___ (koya) na ngonga zomi.",
+          "a": [
+            "ayei|aye"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Mbula eleki, bango ___ (kokutana) na Paris.",
+          "a": [
+            "bakutanaki"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis ces phrases en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Quand je suis arrivé, tout le monde m'attendait.",
+          "a": [
+            "Ntango nakomaki, bato nyonso bazalaki kozela ngai."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "On s'est beaucoup amusés.",
+          "a": [
+            "Tosepelaki mingi."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Samedi, je suis allé à un mariage.",
+          "a": [
+            "Mokolo ya motoba, nakendeki na libala."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "C'était la première fois.",
+          "a": [
+            "Ezalaki mbala ya liboso."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "On a perdu.",
+          "a": [
+            "Tolongamaki."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Raconte par écrit en lingala une fête ou un match dont tu te souviens (10 phrases au moins, avec nazalaki ko-, ntango et mbala ya liboso). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Mbala ya liboso…"
+        }
+      ]
+    }
+  ]
+}

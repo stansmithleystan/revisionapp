@@ -1,0 +1,120 @@
+{
+  "n": 4,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Je voudrais : nalingaki</h3><p>Pour demander poliment, on met <strong>kolinga</strong> au passé : <strong>nalingaki</strong> (je voudrais). C'est plus doux que <em>nalingi</em> (je veux).</p><ul><li><em>Nalingaki mai ya malili.</em> (Je voudrais de l'eau fraîche.)</li><li><em>Nalingaki kolya fumbwa.</em> (Je voudrais manger du fumbwa.)</li><li><em>Tolingaki mesa ya bato minei.</em> (Nous voudrions une table pour quatre.)</li></ul><h3>2. Il n'y en a plus : ezali lisusu te</h3><ul><li><em>Mampa ezali lisusu te.</em> (Il n'y a plus de pain.)</li><li><em>Ntaba esili.</em> (La chèvre est finie : il n'y en a plus.) : <strong>kosila</strong> = finir, s'épuiser.</li><li><em>Ezali naino ?</em> (Il y en a encore ?) → <em>Ee, ezali naino.</em></li></ul><h3>3. Situer sa maison : ezali na + lieu</h3><ul><li><em>Ndako na ngai ezali na Lingwala.</em> (Ma maison est à Lingwala.)</li><li><em>Zando ezali pene na ndako.</em> (Le marché est près de la maison.)</li><li><em>Lopitalo ezali mosika te.</em> (L'hôpital n'est pas loin.)</li></ul><div class='box'><p><strong>Rappel :</strong> pour les choses, le préfixe sujet est souvent <strong>e-</strong> : <em>ezali, esili, ekoki</em>.</p></div>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Les plats congolais</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>fufu</td><td>boule de farine de manioc ou de maïs</td></tr><tr><td>kwanga</td><td>pain de manioc (cuit dans des feuilles)</td></tr><tr><td>pondu</td><td>feuilles de manioc pilées</td></tr><tr><td>fumbwa</td><td>feuilles de fumbwa, à l'arachide</td></tr><tr><td>liboke</td><td>papillote (de poisson) cuite dans des feuilles</td></tr><tr><td>makemba</td><td>bananes plantains</td></tr><tr><td>ntaba</td><td>chèvre (viande de chèvre)</td></tr><tr><td>makayabu</td><td>poisson salé</td></tr><tr><td>mbika</td><td>graines de courge</td></tr><tr><td>mafuta</td><td>huile</td></tr><tr><td>mungwa</td><td>sel</td></tr><tr><td>sukali</td><td>sucre</td></tr></tbody></table><h3>Dans la maison</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>salo</td><td>salon</td></tr><tr><td>suku / basuku</td><td>chambre(s)</td></tr><tr><td>esika ya kosukola</td><td>salle de bain</td></tr><tr><td>mwinda</td><td>lumière, lampe</td></tr><tr><td>kongenga</td><td>briller, éclairer</td></tr><tr><td>nkinga</td><td>vélo</td></tr><tr><td>nzete</td><td>arbre</td></tr></tbody></table><p><em>Mwinda ekati</em> : il y a une coupure de courant (le courant est coupé).</p>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : au malewa (petit restaurant)</h3><div class='box model'><p><strong>Mama Nicole :</strong> <em>Boyei malamu ! Bolingi kolya nini ?</em></p><p><strong>Stan :</strong> <em>Bozali na nini lelo ?</em></p><p><strong>Mama Nicole :</strong> <em>Tozali na liboke ya mbisi, ntaba, pondu mpe fumbwa.</em></p><p><strong>Stan :</strong> <em>Nalingaki ntaba na makemba, soki olingi.</em></p><p><strong>Mama Nicole :</strong> <em>Bolimbisi, ntaba esili. Liboke ezali naino.</em></p><p><strong>Stan :</strong> <em>Malamu, pesa ngai liboke na kwanga. Mpe mai ya malili.</em></p><p><strong>Mama Nicole :</strong> <em>Ee. Bilei ekoya mbangu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman Nicole : Bienvenue ! Que voulez-vous manger ? · Stan : Qu'est-ce que vous avez aujourd'hui ? · Maman Nicole : Nous avons de la papillote de poisson, de la chèvre, du pondu et du fumbwa. · Stan : Je voudrais de la chèvre avec des bananes plantains, s'il vous plaît. · Maman Nicole : Désolée, il n'y a plus de chèvre. Il reste de la papillote. · Stan : D'accord, donnez-moi la papillote avec du kwanga. Et de l'eau fraîche. · Maman Nicole : Oui. Le repas arrive vite.</p></details><h3>Dialogue 2 : visiter un logement</h3><div class='box model'><p><strong>Patrick :</strong> <em>Ndako oyo ezali na basuku boni ?</em></p><p><strong>Mokolo ya ndako :</strong> <em>Ezali na basuku mibale, salo moko mpe kuku.</em></p><p><strong>Patrick :</strong> <em>Mai mpe mwinda ezali ?</em></p><p><strong>Mokolo ya ndako :</strong> <em>Ee, kasi mbala mosusu mwinda ekatanaka.</em></p><p><strong>Patrick :</strong> <em>Zando ezali mosika ?</em></p><p><strong>Mokolo ya ndako :</strong> <em>Te, ezali pene : miniti mitano na makolo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Patrick : Cette maison a combien de chambres ? · Le propriétaire : Elle a deux chambres, un salon et une cuisine. · Patrick : Il y a l'eau et l'électricité ? · Le propriétaire : Oui, mais parfois le courant est coupé. · Patrick : Le marché est loin ? · Le propriétaire : Non, il est près : cinq minutes à pied.</p></details><p><em>mokolo ya ndako</em> : propriétaire · <em>na makolo</em> : à pied</p>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Quartier na ngai</strong></p><p><em>Nafandaka na Limete, na ndako moke ya basuku mibale. Na lopango na biso, ezali na nzete monene ya manga. Pene na ndako, ezali na butiki ya Papa Moussa : atekaka mampa, sukali mpe mafuta. Zando ezali mosika moke : esengeli kozwa taxi. Na ntongo, nalingaka kolya mampa na kafe. Na midi, nalyaka na malewa ya Mama Nicole : bilei na ye ezali elengi mingi ! Pondu na ye ezali na makayabu. Na butu, mbala mingi mwinda ekatanaka, bongo tozalaka na mwinda ya telefone.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>J'habite à Limete, dans une petite maison de deux chambres. Dans notre cour, il y a un grand manguier. Près de la maison, il y a la boutique de Papa Moussa : il vend du pain, du sucre et de l'huile. Le marché est un peu loin : il faut prendre un taxi. Le matin, j'aime manger du pain avec du café. À midi, je mange au malewa de Maman Nicole : sa cuisine est très bonne ! Son pondu est au poisson salé. Le soir, le courant est souvent coupé, alors on s'éclaire avec la lampe du téléphone.</p></details>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : à table au Congo",
+      "html": "<ul><li>Le repas de base est un féculent (<strong>fufu</strong>, <strong>kwanga</strong>, riz ou plantain) avec une sauce : légumes (pondu, fumbwa, ngai-ngai), poisson ou viande.</li><li>On mange souvent le fufu <strong>avec la main droite</strong> : on en prend une petite boule qu'on trempe dans la sauce. On se lave les mains avant, souvent avec une bassine d'eau qu'on fait passer.</li><li>Le <strong>malewa</strong> est un petit restaurant populaire, souvent tenu par une « maman », où l'on mange bien pour pas cher.</li><li>Quand on arrive pendant un repas, on t'invite presque toujours : <em>Yaka tolya !</em> (Viens, on mange !). Refuser poliment : <em>Matondo, natondi.</em> (Merci, je suis rassasié.)</li></ul>"
+    }
+  ],
+  "cards": [
+    ["nalingaki", "je voudrais"],
+    ["Nalingaki mai ya malili", "Je voudrais de l'eau fraîche"],
+    ["Mampa ezali lisusu te", "Il n'y a plus de pain"],
+    ["Esili", "C'est fini, il n'y en a plus"],
+    ["Ezali naino ?", "Il y en a encore ?"],
+    ["Ndako na ngai ezali na …", "Ma maison est à …"],
+    ["Ezali mosika te", "Ce n'est pas loin"],
+    ["fufu", "boule de farine de manioc ou de maïs"],
+    ["kwanga", "pain de manioc"],
+    ["fumbwa", "feuilles de fumbwa à l'arachide"],
+    ["liboke", "papillote cuite dans des feuilles"],
+    ["makemba", "bananes plantains"],
+    ["ntaba", "chèvre"],
+    ["makayabu", "poisson salé"],
+    ["mafuta", "huile"],
+    ["mungwa", "sel"],
+    ["sukali", "sucre"],
+    ["salo", "salon"],
+    ["mwinda", "lumière, électricité"],
+    ["Mwinda ekati", "Il y a une coupure de courant"],
+    ["nzete", "arbre"],
+    ["na makolo", "à pied"],
+    ["mokolo ya ndako", "propriétaire"],
+    ["Yaka tolya !", "Viens, on mange !"],
+    ["Natondi", "Je suis rassasié"],
+    ["elengi", "bon, délicieux"]
+  ],
+  "ex": [
+    {
+      "t": "Complète (nalingaki, esili, lisusu, naino, mosika).",
+      "items": [
+        {"k": "f", "p": "___ mai ya malili, soki olingi. (Je voudrais…)", "a": ["Nalingaki"]},
+        {"k": "f", "p": "Mampa ezali ___ te. (Il n'y a plus de pain.)", "a": ["lisusu"]},
+        {"k": "f", "p": "Ntaba ___ . (La chèvre est finie.)", "a": ["esili"]},
+        {"k": "f", "p": "Liboke ezali ___ ? (Il reste de la papillote ?)", "a": ["naino"]},
+        {"k": "f", "p": "Zando ezali ___ te. (Le marché n'est pas loin.)", "a": ["mosika"]}
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {"k": "s", "p": "bananes plantains", "a": ["makemba"]},
+        {"k": "s", "p": "le sel", "a": ["mungwa"]},
+        {"k": "s", "p": "l'huile", "a": ["mafuta"]},
+        {"k": "s", "p": "poisson salé", "a": ["makayabu"]},
+        {"k": "s", "p": "à pied", "a": ["na makolo"]},
+        {"k": "s", "p": "Il y a une coupure de courant.", "a": ["Mwinda ekati.", "Mwinda ekatani."]},
+        {"k": "s", "p": "Viens, on mange !", "a": ["Yaka tolya !"]}
+      ]
+    },
+    {
+      "t": "Lecture « Quartier na ngai » : vrai ou faux ? Écris vrai ou faux.",
+      "items": [
+        {"k": "f", "p": "La maison a trois chambres. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Il y a un manguier dans la cour. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Papa Moussa vend du pain, du sucre et de l'huile. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Le marché est juste à côté de la maison. → ___", "a": ["faux"]},
+        {"k": "f", "p": "Le pondu de Maman Nicole est au poisson salé. → ___", "a": ["vrai"]},
+        {"k": "f", "p": "Le soir, il n'y a jamais de coupure de courant. → ___", "a": ["faux"]}
+      ]
+    },
+    {
+      "t": "Remets le dialogue du restaurant dans l'ordre.",
+      "order": [
+        "a. Bolimbisi, ntaba esili. Liboke ezali naino.",
+        "b. Boyei malamu ! Bolingi kolya nini ?",
+        "c. Nalingaki ntaba na makemba, soki olingi.",
+        "d. Bozali na nini lelo ?",
+        "e. Malamu, pesa ngai liboke na kwanga.",
+        "f. Tozali na liboke, ntaba, pondu mpe fumbwa."
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["b d f c a e"]}]
+    },
+    {
+      "t": "Traduis ces phrases en lingala.",
+      "items": [
+        {"k": "s", "p": "Nous voudrions une table pour quatre.", "a": ["Tolingaki mesa ya bato minei."]},
+        {"k": "s", "p": "Ma maison est près du marché.", "a": ["Ndako na ngai ezali pene na zando."]},
+        {"k": "s", "p": "Il y a encore du fufu ?", "a": ["Fufu ezali naino ?"]},
+        {"k": "s", "p": "Merci, je suis rassasié.", "a": ["Matondo, natondi."]},
+        {"k": "s", "p": "Le repas est délicieux.", "a": ["Bilei ezali elengi."]}
+      ]
+    },
+    {
+      "t": "Décris ton logement et ton quartier en lingala (8 phrases au moins : pièces, ce qu'il y a près de chez toi, ton plat préféré). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Nafandaka na…"}]
+    }
+  ]
+}

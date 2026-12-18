@@ -198,12 +198,14 @@ export const LN: Course = {
       'Semaines 9 à 12 : sentiments et santé, téléphone et connecteurs, lingala de Kinshasa, grande conversation en famille.',
     ],
   },
-  TASKS: TASKS_BASE('Écouter la chanson ou la vidéo de la semaine, noter 3 expressions.'),
+  TASKS: TASKS_BASE(
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis écouter la chanson de la semaine.',
+  ),
   ROUTINE: [
-    ['10 min', 'Révision : cartes mémoire à voix haute'],
-    ['10 min', 'Grammaire : le point de la semaine, 5 phrases à toi'],
-    ['15 min', 'Écoute : chanson ou vidéo en lingala, puis répétition'],
-    ['10 min', 'Oral : préparer la mission, shadowing'],
+    ['10 min', 'Cartes mémoire à voix haute (une soixantaine par semaine)'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis la mission orale'],
   ],
   FAM: {
     1: ['La journée', 'Les verbes de la routine : kosala → nasali → nakosala. Tous réguliers.'],

@@ -1,0 +1,365 @@
+{
+  "n": 1,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Les mots pour poser une question</h3><p>Le mot interrogatif se place le plus souvent <strong>à la fin</strong> de la phrase, là où serait la réponse.</p><table><thead><tr><th>Lingala</th><th>Français</th><th>Exemple</th></tr></thead><tbody><tr><td>nani</td><td>qui</td><td><em>Ye nani ?</em> (Qui est-ce ?)</td></tr><tr><td>nini</td><td>quoi, que</td><td><em>Ozali kosala nini ?</em> (Que fais-tu ?)</td></tr><tr><td>wapi</td><td>où</td><td><em>Mama azali wapi ?</em> (Où est maman ?)</td></tr><tr><td>boni</td><td>combien ; comment</td><td><em>Bana boni ?</em> (Combien d'enfants ?) · <em>Boni ?</em> (Comment ça va ?)</td></tr><tr><td>ntango nini</td><td>quand</td><td><em>Okoya ntango nini ?</em> (Tu viens quand ?)</td></tr><tr><td>ndenge nini</td><td>comment, de quelle manière</td><td><em>Ndenge nini ?</em> (Comment ?)</td></tr><tr><td>mpo na nini</td><td>pourquoi</td><td><em>Mpo na nini ?</em> (Pourquoi ?)</td></tr></tbody></table><div class='box'><p><strong>Astuce :</strong> pour une question fermée (oui / non), on garde la phrase affirmative et on monte la voix à la fin : <em>Ozali malamu ?</em> Réponses : <strong>ee</strong> (oui), <strong>te</strong> ou <strong>te, te</strong> (non).</p></div><h3>2. Les nombres de 11 à 30</h3><p>On compte par dizaines : <strong>zomi</strong> (10) + <strong>na</strong> (et) + l'unité. Les dizaines se disent <strong>ntuku</strong> + nombre.</p><table><thead><tr><th>Nombre</th><th>Lingala</th></tr></thead><tbody><tr><td>11</td><td>zomi na moko</td></tr><tr><td>12</td><td>zomi na mibale</td></tr><tr><td>15</td><td>zomi na mitano</td></tr><tr><td>19</td><td>zomi na libwa</td></tr><tr><td>20</td><td>ntuku mibale</td></tr><tr><td>21</td><td>ntuku mibale na moko</td></tr><tr><td>30</td><td>ntuku misato</td></tr></tbody></table><h3>3. Mpe, pe : « et, aussi »</h3><ul><li><em>Nazali malamu, mpe yo ?</em> (Je vais bien, et toi ?)</li><li><em>Ngai mpe nazali moyekoli.</em> (Moi aussi, je suis étudiant.)</li><li>Pour relier deux noms, on dit plutôt <strong>na</strong> : <em>tata na mama</em> (papa et maman).</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Pays, langues et origines</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mboka</td><td>pays, village, chez soi</td></tr><tr><td>engumba</td><td>ville</td></tr><tr><td>Kongo</td><td>le Congo</td></tr><tr><td>Mputu</td><td>l'Europe (et par extension l'étranger)</td></tr><tr><td>Falansé</td><td>la France</td></tr><tr><td>lokota / nkota</td><td>langue</td></tr><tr><td>lifalanse</td><td>le français</td></tr><tr><td>lingelesi</td><td>l'anglais</td></tr><tr><td>kolobá</td><td>parler</td></tr><tr><td>koyeba</td><td>savoir, connaître</td></tr><tr><td>koyekola</td><td>apprendre</td></tr></tbody></table><h3>Petits mots de la conversation</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>ee</td><td>oui</td></tr><tr><td>te</td><td>non ; ne… pas</td></tr><tr><td>solo</td><td>vrai, vraiment</td></tr><tr><td>moke</td><td>un peu</td></tr><tr><td>mingi</td><td>beaucoup</td></tr><tr><td>lisusu</td><td>encore, de nouveau</td></tr><tr><td>Bolimbisi</td><td>Excusez-moi (à plusieurs)</td></tr><tr><td>Bolamuki malamu ?</td><td>Vous avez bien dormi ? (salut du matin)</td></tr><tr><td>Mbote na bino</td><td>Bonjour à vous</td></tr><tr><td>Boyei malamu</td><td>Soyez les bienvenus</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : à une fête de la communauté, à Paris</h3><div class='box model'><p><strong>Grâce :</strong> <em>Mbote ! Kombo na ngai Grâce. Mpe yo, kombo na yo nani ?</em></p><p><strong>Stan :</strong> <em>Mbote Grâce. Kombo na ngai Stan. Nasepeli koyeba yo.</em></p><p><strong>Grâce :</strong> <em>Ngai mpe. Outi wapi ?</em></p><p><strong>Stan :</strong> <em>Nauti Paris, kasi tata na ngai auti Kinshasa.</em></p><p><strong>Grâce :</strong> <em>Ah, malamu ! Oyebi kolobá lingala ?</em></p><p><strong>Stan :</strong> <em>Moke kaka. Nazali koyekola.</em></p><p><strong>Grâce :</strong> <em>Olobi malamu ! Ozali na mbula boni ?</em></p><p><strong>Stan :</strong> <em>Nazali na mbula ntuku mibale na mitano.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Grâce : Salut ! Je m'appelle Grâce. Et toi, comment tu t'appelles ? · Stan : Salut Grâce. Je m'appelle Stan. Enchanté. · Grâce : Moi aussi. Tu viens d'où ? · Stan : Je viens de Paris, mais mon père vient de Kinshasa. · Grâce : Ah, bien ! Tu sais parler lingala ? · Stan : Un peu seulement. J'apprends. · Grâce : Tu parles bien ! Tu as quel âge ? · Stan : J'ai vingt-cinq ans.</p></details><h3>Dialogue 2 : saluer un aîné</h3><div class='box model'><p><strong>Stan :</strong> <em>Mbote na yo, Papa.</em></p><p><strong>Papa Albert :</strong> <em>Mbote mwana na ngai. Sango nini ?</em></p><p><strong>Stan :</strong> <em>Sango te, Papa. Ozali malamu ?</em></p><p><strong>Papa Albert :</strong> <em>Nazali malamu, matondo. Mama na yo azali malamu ?</em></p><p><strong>Stan :</strong> <em>Ee, azali malamu. Apesi yo mbote.</em></p><p><strong>Papa Albert :</strong> <em>Matondo. Kende malamu.</em></p><p><strong>Stan :</strong> <em>Tikala malamu, Papa. Tokomonana.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonjour à vous, Papa. · Papa Albert : Bonjour mon enfant. Quoi de neuf ? · Stan : Rien de neuf, Papa. Vous allez bien ? · Papa Albert : Je vais bien, merci. Ta mère va bien ? · Stan : Oui, elle va bien. Elle vous passe le bonjour. · Papa Albert : Merci. Va bien (au revoir). · Stan : Restez bien, Papa. À bientôt.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction et souligne les mots connus. Relis-le à voix haute, puis réponds aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Nazali Grâce</strong></p><p><em>Mbote na bino ! Kombo na ngai Grâce Mbuyi. Nazali na mbula ntuku mibale na misato. Nauti Kinshasa, na quartier ya Lingwala, kasi sikoyo nafandaka na Paris. Nazali moyekoli na université. Nayekolaka lifalanse mpe lingelesi. Tata na ngai azali moteyi, mama na ngai azali mosombisi na zando. Nazali na bandeko minei : yaya moko mpe baleki misato. Nalobaka lingala na libota na ngai, mpe lifalanse na baninga na ngai. Nasepeli mingi koyeba bino !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Bonjour à vous ! Je m'appelle Grâce Mbuyi. J'ai vingt-trois ans. Je viens de Kinshasa, du quartier de Lingwala, mais maintenant j'habite à Paris. Je suis étudiante à l'université. J'étudie le français et l'anglais. Mon père est enseignant, ma mère est commerçante au marché. J'ai quatre frères et sœurs : un aîné et trois cadets. Je parle lingala avec ma famille, et français avec mes amis. Je suis très contente de vous connaître !</p></details><p><em>sikoyo</em> : maintenant · <em>moteyi</em> : enseignant · <em>mosombisi</em> : commerçant(e)</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : saluer au Congo",
+      "html": "<p>Au Congo, la salutation est un moment important : on ne passe pas devant quelqu'un sans dire <em>mbote</em>, et on prend le temps de demander des nouvelles de la famille.</p><ul><li>On appelle les aînés <strong>Papa</strong> ou <strong>Mama</strong>, même s'ils ne sont pas de la famille : <em>Mbote Mama !</em> Un jeune homme un peu plus âgé que toi est un <strong>yaya</strong>.</li><li>On salue une personne âgée en premier, souvent en lui serrant la main droite et en touchant son avant-bras droit avec la main gauche, en signe de respect.</li><li>Avec un aîné, on utilise volontiers le pluriel de politesse : <em>Bozali malamu ?</em> (Vous allez bien ?).</li><li>Le matin, on demande <em>Olamuki malamu ?</em> (Tu as bien dormi ?) ; on répond <em>Ee, nalamuki malamu.</em></li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "nani",
+      "qui"
+    ],
+    [
+      "nini",
+      "quoi"
+    ],
+    [
+      "wapi",
+      "où"
+    ],
+    [
+      "ntango nini",
+      "quand"
+    ],
+    [
+      "ndenge nini",
+      "comment"
+    ],
+    [
+      "mpo na nini",
+      "pourquoi"
+    ],
+    [
+      "ee",
+      "oui"
+    ],
+    [
+      "te",
+      "non ; ne… pas"
+    ],
+    [
+      "zomi na moko",
+      "11"
+    ],
+    [
+      "zomi na mibale",
+      "12"
+    ],
+    [
+      "zomi na mitano",
+      "15"
+    ],
+    [
+      "ntuku mibale",
+      "20"
+    ],
+    [
+      "ntuku misato",
+      "30"
+    ],
+    [
+      "Ngai mpe",
+      "Moi aussi"
+    ],
+    [
+      "mboka",
+      "pays, village, chez soi"
+    ],
+    [
+      "engumba",
+      "ville"
+    ],
+    [
+      "Mputu",
+      "l'Europe, l'étranger"
+    ],
+    [
+      "lokota",
+      "langue"
+    ],
+    [
+      "lifalanse",
+      "le français"
+    ],
+    [
+      "Oyebi kolobá lingala ?",
+      "Tu sais parler lingala ?"
+    ],
+    [
+      "Moke kaka",
+      "Un peu seulement"
+    ],
+    [
+      "sikoyo",
+      "maintenant"
+    ],
+    [
+      "Olamuki malamu ?",
+      "Tu as bien dormi ?"
+    ],
+    [
+      "Boyei malamu",
+      "Soyez les bienvenus"
+    ],
+    [
+      "Apesi yo mbote",
+      "Il / elle te passe le bonjour"
+    ],
+    [
+      "Bozali malamu ?",
+      "Vous allez bien ?"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Complète avec le bon mot interrogatif (nani, nini, wapi, boni, ntango nini, mpo na nini).",
+      "items": [
+        {
+          "k": "f",
+          "p": "Kombo na yo ___ ? (Comment tu t'appelles ?)",
+          "a": [
+            "nani"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ofandaka ___ ? (Où habites-tu ?)",
+          "a": [
+            "wapi"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ozali kosala ___ ? (Que fais-tu ?)",
+          "a": [
+            "nini"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ozali na mbula ___ ? (Quel âge as-tu ?)",
+          "a": [
+            "boni"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Okoya ___ ? (Tu viens quand ?)",
+          "a": [
+            "ntango nini"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ ozali koyekola lingala ? (Pourquoi apprends-tu le lingala ?)",
+          "a": [
+            "Mpo na nini"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ye ___ ? (Qui est-ce ?)",
+          "a": [
+            "nani"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris le nombre en lingala.",
+      "items": [
+        {
+          "k": "f",
+          "p": "11 = ___",
+          "a": [
+            "zomi na moko"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "14 = ___",
+          "a": [
+            "zomi na minei"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "18 = ___",
+          "a": [
+            "zomi na mwambe"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "20 = ___",
+          "a": [
+            "ntuku mibale"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "23 = ___",
+          "a": [
+            "ntuku mibale na misato"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "30 = ___",
+          "a": [
+            "ntuku misato"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Lecture « Nazali Grâce » : complète les phrases en français.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Grâce a ___ ans. (en chiffres)",
+          "a": [
+            "23|vingt-trois|vingt trois"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Elle vient du quartier de ___ , à Kinshasa.",
+          "a": [
+            "Lingwala"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Maintenant, elle habite à ___ .",
+          "a": [
+            "Paris"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Son père est ___ .",
+          "a": [
+            "enseignant|professeur|prof"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Elle a ___ frères et sœurs. (en chiffres)",
+          "a": [
+            "4|quatre"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Avec ses amis, elle parle ___ .",
+          "a": [
+            "français|le français|francais"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Remets le dialogue dans l'ordre.",
+      "order": [
+        "a. Nauti Paris, kasi tata na ngai auti Kinshasa.",
+        "b. Mbote ! Kombo na ngai Grâce. Kombo na yo nani ?",
+        "c. Outi wapi ?",
+        "d. Kombo na ngai Stan. Nasepeli koyeba yo.",
+        "e. Moke kaka. Nazali koyekola.",
+        "f. Ah, malamu ! Oyebi kolobá lingala ?"
+      ],
+      "items": [
+        {
+          "k": "o",
+          "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+          "a": [
+            "b d c a f e"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Moi aussi, je suis étudiant.",
+          "a": [
+            "Ngai mpe nazali moyekoli.",
+            "Ngai pe nazali moyekoli."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Tu sais parler lingala ?",
+          "a": [
+            "Oyebi kolobá lingala ?",
+            "Oyebi koloba lingala ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Un peu seulement.",
+          "a": [
+            "Moke kaka."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Où est maman ?",
+          "a": [
+            "Mama azali wapi ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Tu as bien dormi ?",
+          "a": [
+            "Olamuki malamu ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Soyez les bienvenus.",
+          "a": [
+            "Boyei malamu."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris en lingala ta propre présentation (6 phrases au moins : nom, âge, origine, ville, études ou travail, langues). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Mbote na bino ! Kombo na ngai…"
+        }
+      ]
+    }
+  ]
+}

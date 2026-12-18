@@ -1,0 +1,375 @@
+{
+  "n": 2,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Les jours de la semaine</h3><p>Les jours se comptent à partir du lundi : <strong>mokolo ya</strong> (le jour de) + un ordinal. Seul le dimanche a un nom à lui : <strong>lomingo</strong>.</p><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mokolo ya liboso</td><td>lundi</td></tr><tr><td>mokolo ya mibale</td><td>mardi</td></tr><tr><td>mokolo ya misato</td><td>mercredi</td></tr><tr><td>mokolo ya minei</td><td>jeudi</td></tr><tr><td>mokolo ya mitano</td><td>vendredi</td></tr><tr><td>mokolo ya motoba</td><td>samedi</td></tr><tr><td>lomingo</td><td>dimanche</td></tr></tbody></table><p>À Kinshasa, on entend aussi souvent les noms français : <em>lundi, mardi, samedi</em>…</p><h3>2. Devoir : esengeli</h3><p>Pour dire « il faut » ou « je dois », on utilise <strong>esengeli</strong> + subjonctif (préfixe + radical + <strong>-a</strong>) ou + infinitif.</p><ul><li><em>Esengeli nalamuka na ntongo.</em> (Je dois me lever tôt.)</li><li><em>Esengeli tokende sikoyo.</em> (Nous devons partir maintenant.)</li><li><em>Esengeli kosala mingi.</em> (Il faut beaucoup travailler.)</li><li>Négatif : <em>Esengeli te.</em> (Ce n'est pas nécessaire.)</li></ul><h3>3. Avant de, après : liboso ya / nsima ya + infinitif</h3><ul><li><em>Liboso ya kolya, nasukolaka maboko.</em> (Avant de manger, je me lave les mains.)</li><li><em>Nsima ya mosala, nazongaka na ndako.</em> (Après le travail, je rentre à la maison.)</li><li><em>Nsima ya kolya, nakendeke kotambola.</em> (Après avoir mangé, je vais me promener.)</li></ul><div class='box'><p><strong>Le saviez-vous :</strong> à l'habituel, <em>kokende</em> donne souvent <strong>nakendeke</strong> à l'oral (à côté de <em>nakendaka</em>).</p></div>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>À la maison</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>kokomba ndako</td><td>balayer la maison</td></tr><tr><td>kosukola biloko</td><td>faire la vaisselle</td></tr><tr><td>kosukola bilamba</td><td>faire la lessive</td></tr><tr><td>kobongisa mbeto</td><td>faire le lit</td></tr><tr><td>kotoka mai</td><td>puiser de l'eau</td></tr><tr><td>kotala televizio</td><td>regarder la télévision</td></tr><tr><td>kosamba / kosukola nzoto</td><td>se laver (prendre une douche)</td></tr></tbody></table><h3>Le travail et les études</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mosala</td><td>travail</td></tr><tr><td>biro</td><td>bureau</td></tr><tr><td>kelasi</td><td>école, classe</td></tr><tr><td>kokende na mosala</td><td>aller au travail</td></tr><tr><td>kokende kelasi</td><td>aller à l'école</td></tr><tr><td>kozela</td><td>attendre</td></tr><tr><td>kotanga mokanda</td><td>lire un livre, une lettre</td></tr><tr><td>kokoma</td><td>écrire (aussi : arriver)</td></tr><tr><td>mbangu</td><td>vite</td></tr><tr><td>malembe</td><td>lentement, doucement</td></tr><tr><td>na ntongo makasi</td><td>très tôt le matin</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : deux collègues comparent leur journée</h3><div class='box model'><p><strong>Patrick :</strong> <em>Olamukaka ngonga boni ?</em></p><p><strong>Stan :</strong> <em>Nalamukaka na ngonga motoba na ndambo. Mpe yo ?</em></p><p><strong>Patrick :</strong> <em>Ngai, na ngonga mitano ! Esengeli nakende mosika na mosala.</em></p><p><strong>Stan :</strong> <em>Okendeke na mosala ndenge nini ?</em></p><p><strong>Patrick :</strong> <em>Na taxi-bus. Ezalaka na embouteillage mingi.</em></p><p><strong>Stan :</strong> <em>Ozongaka na ndako ntango nini ?</em></p><p><strong>Patrick :</strong> <em>Na mpokwa, ngonga nsambo. Nalembaka mingi !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Patrick : Tu te lèves à quelle heure ? · Stan : Je me lève à six heures et demie. Et toi ? · Patrick : Moi, à cinq heures ! Je dois aller loin pour le travail. · Stan : Tu vas au travail comment ? · Patrick : En taxi-bus. Il y a beaucoup d'embouteillages. · Stan : Tu rentres à la maison quand ? · Patrick : Le soir, à sept heures. Je suis très fatigué !</p></details><h3>Dialogue 2 : le matin à la maison</h3><div class='box model'><p><strong>Mama :</strong> <em>Bana, bolamuka ! Ezali ngonga motoba.</em></p><p><strong>Junior :</strong> <em>Mama, nazali na mpongi naino…</em></p><p><strong>Mama :</strong> <em>Telema ! Esengeli osukola nzoto mpe olata bilamba.</em></p><p><strong>Junior :</strong> <em>Tokolya nini ?</em></p><p><strong>Mama :</strong> <em>Mampa na thé. Liboso ya kolya, sukola maboko.</em></p><p><strong>Junior :</strong> <em>Ee Mama. Nakokende kelasi na ngonga nsambo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman : Les enfants, réveillez-vous ! Il est six heures. · Junior : Maman, j'ai encore sommeil… · Maman : Lève-toi ! Tu dois te laver et t'habiller. · Junior : Qu'est-ce qu'on va manger ? · Maman : Du pain et du thé. Avant de manger, lave-toi les mains. · Junior : Oui maman. J'irai à l'école à sept heures.</p></details><p><em>mpongi</em> : sommeil · <em>kozala na mpongi</em> : avoir sommeil</p>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mokolo ya Mama Thérèse</strong></p><p><em>Mama Thérèse afandaka na Matete, na Kinshasa. Azali mosombisi ya ndunda na zando ya Gambela. Mokolo na mokolo, alamukaka na ngonga minei na ntongo. Liboso ya kobima, asambelaka mpe abongisaka bilei ya bana. Na ngonga mitano, azwaka taxi-bus mpo na kokende na zando. Atekaka ndunda tii na ngonga minei ya nsima ya midi. Na mpokwa, azongaka na ndako, alambaka mpe atalaka bana na ye. Alalaka na ngonga libwa. Mokolo ya lomingo, asalaka te : akendaka na losambo mpe apemaka.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman Thérèse habite à Matete, à Kinshasa. Elle vend des légumes au marché de Gambela. Chaque jour, elle se lève à quatre heures du matin. Avant de sortir, elle prie et prépare la nourriture des enfants. À cinq heures, elle prend le taxi-bus pour aller au marché. Elle vend des légumes jusqu'à quatre heures de l'après-midi. Le soir, elle rentre à la maison, cuisine et s'occupe de ses enfants. Elle se couche à neuf heures. Le dimanche, elle ne travaille pas : elle va au culte et se repose.</p></details><p><em>ndunda</em> : légumes · <em>koteka</em> : vendre · <em>kosambela</em> : prier · <em>losambo</em> : prière, culte</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : une journée à Kinshasa",
+      "html": "<p>Kinshasa compte plus de quinze millions d'habitants. Beaucoup de Kinois vivent loin de leur travail, dans des communes comme Masina, Kimbanseke ou Matete, et travaillent dans le centre (la Gombe).</p><ul><li>La journée commence très tôt : on part souvent avant six heures pour éviter les <strong>embouteillages</strong>.</li><li>On se déplace en <strong>taxi-bus</strong> (minibus jaunes et bleus), en taxi partagé ou à moto (<em>wewa</em>).</li><li>Le dimanche est souvent consacré au <strong>culte</strong> (<em>losambo</em>) et à la famille.</li><li>À la question <em>Ozali kosala nini ?</em>, les Kinois aiment répondre avec humour : <em>Nazali kobeta libanga</em> (« je casse des cailloux », c'est-à-dire « je me débrouille »).</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "mokolo ya mibale",
+      "mardi"
+    ],
+    [
+      "mokolo ya misato",
+      "mercredi"
+    ],
+    [
+      "mokolo ya minei",
+      "jeudi"
+    ],
+    [
+      "mokolo ya motoba",
+      "samedi"
+    ],
+    [
+      "esengeli",
+      "il faut, devoir"
+    ],
+    [
+      "Esengeli nakende",
+      "Je dois partir"
+    ],
+    [
+      "Esengeli te",
+      "Ce n'est pas nécessaire"
+    ],
+    [
+      "Liboso ya kolya",
+      "Avant de manger"
+    ],
+    [
+      "Nsima ya mosala",
+      "Après le travail"
+    ],
+    [
+      "kokomba ndako",
+      "balayer la maison"
+    ],
+    [
+      "kosukola biloko",
+      "faire la vaisselle"
+    ],
+    [
+      "kosukola bilamba",
+      "faire la lessive"
+    ],
+    [
+      "kobongisa mbeto",
+      "faire le lit"
+    ],
+    [
+      "kosukola nzoto",
+      "se laver, se doucher"
+    ],
+    [
+      "mosala",
+      "travail"
+    ],
+    [
+      "kelasi",
+      "école, classe"
+    ],
+    [
+      "kokende kelasi",
+      "aller à l'école"
+    ],
+    [
+      "kozela",
+      "attendre"
+    ],
+    [
+      "kokoma",
+      "écrire (aussi : arriver)"
+    ],
+    [
+      "mbangu",
+      "vite"
+    ],
+    [
+      "malembe",
+      "lentement, doucement"
+    ],
+    [
+      "mpongi",
+      "sommeil"
+    ],
+    [
+      "Nazali na mpongi",
+      "J'ai sommeil"
+    ],
+    [
+      "Olamukaka ngonga boni ?",
+      "Tu te lèves à quelle heure ?"
+    ],
+    [
+      "koteka",
+      "vendre"
+    ],
+    [
+      "kosambela",
+      "prier"
+    ],
+    [
+      "losambo",
+      "prière, culte"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Écris le jour en lingala.",
+      "items": [
+        {
+          "k": "f",
+          "p": "lundi = ___",
+          "a": [
+            "mokolo ya liboso"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "mercredi = ___",
+          "a": [
+            "mokolo ya misato"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "jeudi = ___",
+          "a": [
+            "mokolo ya minei"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "samedi = ___",
+          "a": [
+            "mokolo ya motoba"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "dimanche = ___",
+          "a": [
+            "lomingo"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Complète avec esengeli, liboso ya ou nsima ya.",
+      "items": [
+        {
+          "k": "f",
+          "p": "___ nalamuka na ntongo. (Je dois me lever tôt.)",
+          "a": [
+            "Esengeli"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ kolya, nasukolaka maboko. (Avant de manger…)",
+          "a": [
+            "Liboso ya"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ mosala, nazongaka na ndako. (Après le travail…)",
+          "a": [
+            "Nsima ya"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ tokende sikoyo. (Nous devons partir maintenant.)",
+          "a": [
+            "Esengeli"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ kolala, natangaka mokanda. (Avant de dormir…)",
+          "a": [
+            "Liboso ya"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Esengeli ___ . (Ce n'est pas nécessaire.)",
+          "a": [
+            "te"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "faire la vaisselle",
+          "a": [
+            "kosukola biloko"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "faire la lessive",
+          "a": [
+            "kosukola bilamba"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "balayer la maison",
+          "a": [
+            "kokomba ndako"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "aller à l'école",
+          "a": [
+            "kokende kelasi",
+            "kokende na kelasi"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "J'ai sommeil.",
+          "a": [
+            "Nazali na mpongi."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Tu te lèves à quelle heure ?",
+          "a": [
+            "Olamukaka ngonga boni ?",
+            "Olamukaka na ngonga boni ?"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Lecture « Mokolo ya Mama Thérèse » : complète les phrases en français.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Mama Thérèse habite à ___ .",
+          "a": [
+            "Matete"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Elle se lève à ___ heures du matin. (en chiffres)",
+          "a": [
+            "4|quatre"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Avant de sortir, elle ___ et prépare la nourriture des enfants.",
+          "a": [
+            "prie"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Pour aller au marché, elle prend le ___ .",
+          "a": [
+            "taxi-bus|taxi bus|taxibus"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Elle se couche à ___ heures. (en chiffres)",
+          "a": [
+            "9|neuf"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Le dimanche, elle va au ___ et se repose.",
+          "a": [
+            "culte"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Mets le verbe au présent habituel (-aka).",
+      "items": [
+        {
+          "k": "f",
+          "p": "Ngai ___ (kolamuka) na ngonga motoba.",
+          "a": [
+            "nalamukaka"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Mama ___ (koteka) ndunda na zando.",
+          "a": [
+            "atekaka"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Biso ___ (kozela) taxi-bus.",
+          "a": [
+            "tozelaka"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Bana ___ (kokende) kelasi na ngonga nsambo.",
+          "a": [
+            "bakendaka|bakendeke"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Yo ___ (kosukola) bilamba lomingo ?",
+          "a": [
+            "osukolaka"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris ta journée type en lingala (8 phrases au moins, avec des heures, liboso ya, nsima ya et esengeli). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Mokolo na mokolo, nalamukaka na ngonga…"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "n": 3,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Les classes de noms en un tableau</h3><p>Le début du mot (le préfixe) change au pluriel. Retiens ces six paires : elles couvrent la plupart des noms.</p><table><thead><tr><th>Singulier</th><th>Pluriel</th><th>Exemples</th></tr></thead><tbody><tr><td>mo-</td><td>ba-</td><td>moto → bato (personne), moyekoli → bayekoli</td></tr><tr><td>mo-</td><td>mi-</td><td>motuka → mituka (voiture), mokolo → mikolo (jour)</td></tr><tr><td>li-</td><td>ma-</td><td>liloba → maloba (mot), likambo → makambo (affaire), lisu → miso*</td></tr><tr><td>e-</td><td>bi-</td><td>eloko → biloko (chose), elamba → bilamba (vêtement)</td></tr><tr><td>lo-</td><td>ma- / n-</td><td>loboko → maboko (bras), lokota → nkota (langue)</td></tr><tr><td>n- / m-</td><td>ba- + nom</td><td>ndako → bandako (maison), mbwa → bambwa (chien)</td></tr></tbody></table><p>* <em>lisu → miso</em> est une exception à connaître par cœur.</p><h3>2. Ya nani ? : à qui ?</h3><ul><li><em>Motuka oyo ya nani ?</em> (À qui est cette voiture ?) → <em>Ya tata na ngai.</em> (À mon père.)</li><li><em>Mwana oyo ya nani ?</em> (De qui est cet enfant ?) → <em>Ya ndeko na ngai.</em></li></ul><h3>3. Décrire quelqu'un : azali na + nom</h3><p>Pour les traits physiques, on dit souvent « il a » + nom + adjectif :</p><ul><li><em>Azali na nsuki molai.</em> (Elle a les cheveux longs.)</li><li><em>Azali na miso minene.</em> (Il a de grands yeux.)</li><li><em>Akokani na mama na ye.</em> (Elle ressemble à sa mère.) : <strong>kokokana na</strong> = ressembler à.</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>La famille élargie</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mobali na ngai</td><td>mon mari</td></tr><tr><td>mwasi na ngai</td><td>ma femme</td></tr><tr><td>tata leki</td><td>oncle paternel (plus jeune que le père)</td></tr><tr><td>tata mokolo</td><td>oncle paternel (plus âgé que le père)</td></tr><tr><td>mama leki</td><td>tante maternelle (plus jeune que la mère)</td></tr><tr><td>tata mwasi</td><td>tante paternelle</td></tr><tr><td>mwana ya ndeko</td><td>neveu, nièce</td></tr><tr><td>mwana ya noko</td><td>cousin(e) (enfant de l'oncle maternel)</td></tr><tr><td>mokilo</td><td>beau-père, belle-mère, belle-famille (une personne)</td></tr><tr><td>mpasa</td><td>jumeaux</td></tr></tbody></table><h3>Le caractère</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>azali na mayele</td><td>il / elle est intelligent(e)</td></tr><tr><td>moto ya kimia</td><td>une personne calme</td></tr><tr><td>moto ya nkanda</td><td>une personne colérique</td></tr><tr><td>moto ya soni</td><td>une personne timide</td></tr><tr><td>moto ya lokuta</td><td>un menteur</td></tr><tr><td>moto ya mosala</td><td>un travailleur</td></tr><tr><td>moto ya masano</td><td>un blagueur</td></tr><tr><td>nsuki</td><td>cheveux</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : regarder les photos de famille</h3><div class='box model'><p><strong>Grâce :</strong> <em>Ye nani na foto oyo ?</em></p><p><strong>Stan :</strong> <em>Ye nkoko na ngai, mama ya tata na ngai.</em></p><p><strong>Grâce :</strong> <em>Azali kitoko ! Mpe mobali oyo molai ?</em></p><p><strong>Stan :</strong> <em>Ye tata leki. Azali moto ya masano mingi.</em></p><p><strong>Grâce :</strong> <em>Akokani na tata na yo !</em></p><p><strong>Stan :</strong> <em>Ee, bato nyonso balobaka bongo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Grâce : Qui est-ce sur cette photo ? · Stan : C'est ma grand-mère, la mère de mon père. · Grâce : Elle est belle ! Et cet homme grand ? · Stan : C'est mon oncle (le petit frère de mon père). C'est un grand blagueur. · Grâce : Il ressemble à ton père ! · Stan : Oui, tout le monde le dit.</p></details><h3>Dialogue 2 : combien d'enfants ?</h3><div class='box model'><p><strong>Mama Nicole :</strong> <em>Ozali na bandeko boni ?</em></p><p><strong>Stan :</strong> <em>Tozali bana minei : basi mibale mpe mibali mibale.</em></p><p><strong>Mama Nicole :</strong> <em>Ozali mwana ya boni ?</em></p><p><strong>Stan :</strong> <em>Nazali mwana ya misato. Leki na ngai azali na mbula zomi na mitano.</em></p><p><strong>Mama Nicole :</strong> <em>Nzambe apambola libota na bino !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Maman Nicole : Tu as combien de frères et sœurs ? · Stan : Nous sommes quatre enfants : deux filles et deux garçons. · Maman Nicole : Tu es le combientième ? · Stan : Je suis le troisième. Mon petit frère a quinze ans. · Maman Nicole : Que Dieu bénisse votre famille !</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Libota ya Kabeya</strong></p><p><em>Libota ya Kabeya efandaka na Bandal, na Kinshasa. Tata Kabeya azali monganga na lopitalo. Azali moto ya kimia mpe ya mosala. Mwasi na ye, Mama Odette, azali moteyi. Azali na nsuki molai mpe azali na mayele mingi. Bazali na bana mitano. Mwana ya liboso, Junior, azali na mbula ntuku mibale ; azali moyekoli na université. Bana mibale ya nsima bazali mpasa : Mbo mpe Ngonda. Bazali na mbula zomi na mibale. Nkoko ya bana, mama ya Tata Kabeya, afandaka elongo na bango. Mokolo ya lomingo, libota mobimba eliaka elongo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La famille Kabeya habite à Bandal, à Kinshasa. Papa Kabeya est médecin à l'hôpital. C'est une personne calme et travailleuse. Sa femme, Maman Odette, est enseignante. Elle a les cheveux longs et elle est très intelligente. Ils ont cinq enfants. L'aîné, Junior, a vingt ans ; il est étudiant à l'université. Les deux derniers enfants sont des jumeaux : Mbo et Ngonda. Ils ont douze ans. La grand-mère des enfants, la mère de Papa Kabeya, habite avec eux. Le dimanche, toute la famille mange ensemble.</p></details><p><em>elongo</em> : ensemble · <em>mobimba</em> : entier, tout</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la famille élargie",
+      "html": "<p>Au Congo, la famille ne s'arrête pas aux parents et aux enfants.</p><ul><li>Les cousins sont souvent appelés <strong>bandeko</strong> (frères et sœurs), et les oncles du côté du père sont des « papas » : <em>tata leki</em>, <em>tata mokolo</em>.</li><li>Le <strong>noko</strong> (oncle maternel) a un rôle important dans beaucoup de familles, notamment pour le mariage de ses neveux et nièces.</li><li>Les jumeaux portent souvent des noms traditionnels (par exemple <em>Mbo</em> et <em>Ngonda</em>), et l'enfant qui naît après eux aussi.</li><li>On montre son respect aux aînés de la famille en les servant en premier et en ne les appelant pas par leur prénom seul.</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "likambo / makambo",
+      "affaire, problème"
+    ],
+    [
+      "elamba / bilamba",
+      "vêtement"
+    ],
+    [
+      "mokolo / mikolo",
+      "jour"
+    ],
+    [
+      "Ya nani ?",
+      "À qui ?"
+    ],
+    [
+      "Motuka oyo ya nani ?",
+      "À qui est cette voiture ?"
+    ],
+    [
+      "kokokana na",
+      "ressembler à"
+    ],
+    [
+      "Akokani na mama na ye",
+      "Elle ressemble à sa mère"
+    ],
+    [
+      "Azali na nsuki molai",
+      "Elle a les cheveux longs"
+    ],
+    [
+      "nsuki",
+      "cheveux"
+    ],
+    [
+      "mobali na ngai",
+      "mon mari"
+    ],
+    [
+      "mwasi na ngai",
+      "ma femme"
+    ],
+    [
+      "tata leki",
+      "oncle paternel (plus jeune)"
+    ],
+    [
+      "tata mokolo",
+      "oncle paternel (plus âgé)"
+    ],
+    [
+      "tata mwasi",
+      "tante paternelle"
+    ],
+    [
+      "mwana ya ndeko",
+      "neveu, nièce"
+    ],
+    [
+      "mpasa",
+      "jumeaux"
+    ],
+    [
+      "azali na mayele",
+      "il / elle est intelligent(e)"
+    ],
+    [
+      "moto ya kimia",
+      "personne calme"
+    ],
+    [
+      "moto ya soni",
+      "personne timide"
+    ],
+    [
+      "moto ya lokuta",
+      "menteur"
+    ],
+    [
+      "moto ya masano",
+      "blagueur"
+    ],
+    [
+      "elongo",
+      "ensemble"
+    ],
+    [
+      "mobimba",
+      "entier, tout"
+    ],
+    [
+      "Ozali mwana ya boni ?",
+      "Tu es le combientième enfant ?"
+    ],
+    [
+      "Nzambe apambola yo",
+      "Que Dieu te bénisse"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Écris le pluriel.",
+      "items": [
+        {
+          "k": "f",
+          "p": "moyekoli → ___",
+          "a": [
+            "bayekoli"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "mokolo → ___",
+          "a": [
+            "mikolo"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "likambo → ___",
+          "a": [
+            "makambo"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "elamba → ___",
+          "a": [
+            "bilamba"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "loboko → ___",
+          "a": [
+            "maboko"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "ndako → ___",
+          "a": [
+            "bandako"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "lisu → ___",
+          "a": [
+            "miso"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "mon mari",
+          "a": [
+            "mobali na ngai"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "ma femme",
+          "a": [
+            "mwasi na ngai"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "jumeaux",
+          "a": [
+            "mpasa"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "À qui est cette voiture ?",
+          "a": [
+            "Motuka oyo ya nani ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Elle ressemble à sa mère.",
+          "a": [
+            "Akokani na mama na ye."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Il est intelligent.",
+          "a": [
+            "Azali na mayele."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Elle a les cheveux longs.",
+          "a": [
+            "Azali na nsuki molai."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Lecture « Libota ya Kabeya » : complète les phrases en français.",
+      "items": [
+        {
+          "k": "f",
+          "p": "Papa Kabeya est ___ .",
+          "a": [
+            "médecin|medecin|docteur"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Maman Odette est ___ .",
+          "a": [
+            "enseignante|professeur|prof|institutrice"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Ils ont ___ enfants. (en chiffres)",
+          "a": [
+            "5|cinq"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Junior a ___ ans. (en chiffres)",
+          "a": [
+            "20|vingt"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Mbo et Ngonda sont des ___ .",
+          "a": [
+            "jumeaux|jumelles"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "La ___ habite avec eux.",
+          "a": [
+            "grand-mère|grand mère|grand-mere"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Décris la personne : choisis le bon mot (kimia, soni, mosala, lokuta, masano).",
+      "items": [
+        {
+          "k": "f",
+          "p": "Il ne se fâche jamais : azali moto ya ___ .",
+          "a": [
+            "kimia"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Elle ne parle pas aux inconnus : azali moto ya ___ .",
+          "a": [
+            "soni"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Il travaille du matin au soir : azali moto ya ___ .",
+          "a": [
+            "mosala"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Il fait toujours rire : azali moto ya ___ .",
+          "a": [
+            "masano"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Elle ne dit jamais la vérité : azali moto ya ___ .",
+          "a": [
+            "lokuta"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Décris ta famille en lingala (8 phrases au moins : qui, quel âge, quel métier, quel caractère, à qui chacun ressemble). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Libota na ngai…"
+        }
+      ]
+    }
+  ]
+}

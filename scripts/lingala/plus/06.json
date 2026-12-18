@@ -1,0 +1,338 @@
+{
+  "n": 6,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Faire faire : le suffixe -isa</h3><p>En ajoutant <strong>-isa</strong> (ou <strong>-esa</strong>) au radical, on obtient « faire + verbe ». Tu en connais déjà : <em>kitisa ngai awa</em> (fais-moi descendre ici).</p><table><thead><tr><th>Verbe</th><th>Avec -isa</th></tr></thead><tbody><tr><td>kokita (descendre)</td><td>kokitisa (faire descendre, baisser)</td></tr><tr><td>kozonga (revenir)</td><td>kozongisa (rendre, ramener)</td></tr><tr><td>koyeba (savoir)</td><td>koyebisa (faire savoir, informer)</td></tr><tr><td>kolala (dormir)</td><td>kolalisa (faire dormir, coucher)</td></tr><tr><td>kokota (entrer)</td><td>kokotisa (faire entrer)</td></tr><tr><td>komata (monter)</td><td>komatisa (faire monter)</td></tr></tbody></table><h3>2. Pour quelqu'un, vers quelque chose : le suffixe -ela</h3><p>Avec <strong>-ela</strong> (ou <strong>-ena</strong>), l'action se fait <strong>pour</strong> ou <strong>vers</strong> quelqu'un.</p><ul><li><em>kosomba</em> → <em>kosombela</em> : <em>Nasombeli yo mampa.</em> (Je t'ai acheté du pain.)</li><li><em>kobeta</em> → <em>kobetela</em> : <em>Betela ngai.</em> (Appelle-moi.)</li><li><em>kokoma</em> (écrire) → <em>kokomela</em> : <em>Nakokomela yo.</em> (Je t'écrirai.)</li><li><em>kozela</em> → <em>kozelela</em> : <em>Tozali kozelela yo.</em> (Nous t'attendons.)</li></ul><h3>3. La durée : combien de temps ?</h3><ul><li><em>Ekozwa ngonga boni ?</em> (Ça prend combien de temps ?)</li><li><em>Ekozwa miniti ntuku misato.</em> (Ça prend trente minutes.)</li><li><em>Tokokoma nsima ya ngonga moko.</em> (Nous arriverons dans une heure.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>En ville et sur la route</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>balabala</td><td>rue, avenue</td></tr><tr><td>nzela</td><td>chemin, route</td></tr><tr><td>taxi-bus</td><td>minibus collectif</td></tr><tr><td>esika ya kotelema</td><td>arrêt (de bus, de taxi)</td></tr><tr><td>embouteillage</td><td>embouteillage</td></tr><tr><td>ndege</td><td>avion (aussi : oiseau)</td></tr><tr><td>masuwa</td><td>bateau</td></tr><tr><td>shofele / chauffeur</td><td>chauffeur</td></tr><tr><td>receveur</td><td>receveur (qui encaisse dans le taxi-bus)</td></tr><tr><td>mbongo ya transport</td><td>prix du trajet</td></tr><tr><td>komata</td><td>monter</td></tr><tr><td>kokota</td><td>entrer</td></tr><tr><td>kobaluka</td><td>tourner</td></tr><tr><td>kotelema</td><td>s'arrêter, se lever</td></tr><tr><td>kobunga nzela</td><td>se perdre</td></tr><tr><td>mobembo</td><td>voyage</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : dans le taxi-bus</h3><div class='box model'><p><strong>Receveur :</strong> <em>Victoire ! Victoire ! Matonge !</em></p><p><strong>Stan :</strong> <em>Okokende tii na Victoire ?</em></p><p><strong>Receveur :</strong> <em>Ee, mata ! Mbongo ya transport : francs nkama mitano.</em></p><p><strong>Stan :</strong> <em>Ekozwa ngonga boni ?</em></p><p><strong>Receveur :</strong> <em>Soki embouteillage ezali te, miniti ntuku mibale.</em></p><p><strong>Stan :</strong> <em>Malamu. Kitisa ngai na rond-point Victoire, soki olingi.</em></p><p><strong>Receveur :</strong> <em>Ee, nakoyebisa yo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Le receveur : Victoire ! Victoire ! Matonge ! · Stan : Vous allez jusqu'à Victoire ? · Le receveur : Oui, monte ! Le trajet : cinq cents francs. · Stan : Ça prend combien de temps ? · Le receveur : S'il n'y a pas d'embouteillage, vingt minutes. · Stan : D'accord. Faites-moi descendre au rond-point Victoire, s'il vous plaît. · Le receveur : Oui, je te préviendrai.</p></details><h3>Dialogue 2 : perdu dans le quartier</h3><div class='box model'><p><strong>Stan :</strong> <em>Bolimbisi Mama, nabungi nzela. Eglise ya Saint-Joseph ezali wapi ?</em></p><p><strong>Mama :</strong> <em>Ezali mosika te. Kende semba tii na balabala ya mibale.</em></p><p><strong>Stan :</strong> <em>Nsima nabaluka wapi ?</em></p><p><strong>Mama :</strong> <em>Baluka na loboko ya mobali. Eglise ezali liboso ya zando.</em></p><p><strong>Stan :</strong> <em>Matondo mingi, Mama !</em></p><p><strong>Mama :</strong> <em>Likambo te. Kende malamu !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Excusez-moi Madame, je me suis perdu. Où est l'église Saint-Joseph ? · La dame : Ce n'est pas loin. Va tout droit jusqu'à la deuxième rue. · Stan : Ensuite, je tourne où ? · La dame : Tourne à droite. L'église est devant le marché. · Stan : Merci beaucoup, Madame ! · La dame : Pas de problème. Bonne route !</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mobembo ya liboso na Kinshasa</strong></p><p><em>Mbula eleki, Stan asalaki mobembo na ye ya liboso na Kinshasa. Ndege ekitaki na aéroport ya Ndjili na ngonga libwa ya butu. Noko na ye azalaki kozela ye. Bazwaki motuka mpo na kokende na Bandal. Nzela ezalaki molai : ezwaki ngonga mibale mpo na embouteillage ! Na mokolo ya mibale, Stan amekaki kokende na Gombe ye moko na taxi-bus. Abungaki nzela, kasi moto moko asungaki ye mpe ayebisaki ye esika ya kokita. Na mpokwa, azongaki na ndako mpe ayebisaki noko na ye : « Kinshasa ezali monene mingi ! »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>L'année dernière, Stan a fait son premier voyage à Kinshasa. L'avion a atterri à l'aéroport de Ndjili à neuf heures du soir. Son oncle l'attendait. Ils ont pris une voiture pour aller à Bandal. Le trajet était long : il a pris deux heures à cause des embouteillages ! Le deuxième jour, Stan a essayé d'aller à la Gombe tout seul en taxi-bus. Il s'est perdu, mais quelqu'un l'a aidé et lui a dit où descendre. Le soir, il est rentré à la maison et a dit à son oncle : « Kinshasa est vraiment immense ! »</p></details><p><em>komeka</em> : essayer · <em>ye moko</em> : lui-même, tout seul · <em>kosunga</em> : aider</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : se déplacer à Kinshasa",
+      "html": "<ul><li>Dans les taxi-bus, le <strong>receveur</strong> crie la destination par la porte (<em>« Victoire ! Kintambo ! »</em>) : c'est à toi de demander si le bus passe par ton arrêt.</li><li>Les vieux bus très bondés sont surnommés <strong>esprit de mort</strong>, avec l'humour kinois.</li><li>Les grands repères de la ville : le <strong>boulevard du 30 Juin</strong> (centre-ville, la Gombe), le <strong>rond-point Victoire</strong> (quartier animé de Matonge), le <strong>Grand Marché</strong>, l'aéroport de <strong>Ndjili</strong>.</li><li>Pour indiquer un chemin, les Kinois utilisent des repères (une église, une pharmacie, un arbre) plus que des noms de rue.</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "kokitisa",
+      "faire descendre, baisser"
+    ],
+    [
+      "kozongisa",
+      "rendre, ramener"
+    ],
+    [
+      "koyebisa",
+      "informer, dire à"
+    ],
+    [
+      "Nakoyebisa yo",
+      "Je te préviendrai"
+    ],
+    [
+      "kosombela",
+      "acheter pour quelqu'un"
+    ],
+    [
+      "Nakokomela yo",
+      "Je t'écrirai"
+    ],
+    [
+      "Ekozwa ngonga boni ?",
+      "Ça prend combien de temps ?"
+    ],
+    [
+      "Ekozwa miniti ntuku misato",
+      "Ça prend trente minutes"
+    ],
+    [
+      "nsima ya ngonga moko",
+      "dans une heure"
+    ],
+    [
+      "balabala",
+      "rue, avenue"
+    ],
+    [
+      "nzela",
+      "chemin, route"
+    ],
+    [
+      "esika ya kotelema",
+      "arrêt (bus, taxi)"
+    ],
+    [
+      "ndege",
+      "avion ; oiseau"
+    ],
+    [
+      "masuwa",
+      "bateau"
+    ],
+    [
+      "mbongo ya transport",
+      "prix du trajet"
+    ],
+    [
+      "komata",
+      "monter"
+    ],
+    [
+      "Mata !",
+      "Monte !"
+    ],
+    [
+      "kokota",
+      "entrer"
+    ],
+    [
+      "kobaluka",
+      "tourner"
+    ],
+    [
+      "Baluka na loboko ya mobali",
+      "Tourne à droite"
+    ],
+    [
+      "kobunga nzela",
+      "se perdre"
+    ],
+    [
+      "komeka",
+      "essayer"
+    ],
+    [
+      "kosunga",
+      "aider"
+    ],
+    [
+      "ye moko",
+      "lui-même, tout seul"
+    ],
+    [
+      "Okokende tii na … ?",
+      "Vous allez jusqu'à … ?"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Ajoute -isa ou -ela au verbe pour compléter la phrase.",
+      "items": [
+        {
+          "k": "f",
+          "p": "___ ngai awa ! (kokita → fais-moi descendre ici)",
+          "a": [
+            "Kitisa"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ ngai mbongo na ngai ! (kozonga → rends-moi mon argent)",
+          "a": [
+            "Zongisa"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Mama ___ bana bilamba. (kosomba, passé récent → a acheté pour)",
+          "a": [
+            "asombeli"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ ngai message ! (kokoma, impératif → écris-moi)",
+          "a": [
+            "Komela"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ ye ete nakoya. (koyeba, impératif → dis-lui que je viendrai)",
+          "a": [
+            "Yebisa"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "la rue",
+          "a": [
+            "balabala"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "l'avion",
+          "a": [
+            "ndege"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "se perdre",
+          "a": [
+            "kobunga nzela"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Monte !",
+          "a": [
+            "Mata !"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Ça prend combien de temps ?",
+          "a": [
+            "Ekozwa ngonga boni ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Tourne à droite.",
+          "a": [
+            "Baluka na loboko ya mobali."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Nous arriverons dans une heure.",
+          "a": [
+            "Tokokoma nsima ya ngonga moko."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Lecture « Mobembo ya liboso na Kinshasa » : complète les phrases en français.",
+      "items": [
+        {
+          "k": "f",
+          "p": "L'avion a atterri à l'aéroport de ___ .",
+          "a": [
+            "Ndjili|N'djili"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "C'est son ___ qui l'attendait.",
+          "a": [
+            "oncle"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Le trajet a pris ___ heures. (en chiffres)",
+          "a": [
+            "2|deux"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Le deuxième jour, il a pris le ___ seul.",
+          "a": [
+            "taxi-bus|taxi bus|taxibus"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Il s'est ___ , mais quelqu'un l'a aidé.",
+          "a": [
+            "perdu"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Remets le dialogue du taxi-bus dans l'ordre.",
+      "order": [
+        "a. Ekozwa ngonga boni ?",
+        "b. Okokende tii na Victoire ?",
+        "c. Malamu. Kitisa ngai na rond-point, soki olingi.",
+        "d. Ee, mata ! Francs nkama mitano.",
+        "e. Soki embouteillage ezali te, miniti ntuku mibale."
+      ],
+      "items": [
+        {
+          "k": "o",
+          "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)",
+          "a": [
+            "b d a e c"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis ces phrases en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Excusez-moi, je me suis perdu.",
+          "a": [
+            "Bolimbisi, nabungi nzela.",
+            "Limbisa ngai, nabungi nzela."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Va tout droit jusqu'à la deuxième rue.",
+          "a": [
+            "Kende semba tii na balabala ya mibale."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je t'ai acheté du pain.",
+          "a": [
+            "Nasombeli yo mampa."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je te préviendrai.",
+          "a": [
+            "Nakoyebisa yo."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je t'écrirai.",
+          "a": [
+            "Nakokomela yo."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Explique par écrit en lingala comment aller de chez toi à ton travail ou à ton école (8 phrases au moins : transport, durée, directions). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Mpo na kokende na mosala, nazwaka…"
+        }
+      ]
+    }
+  ]
+}

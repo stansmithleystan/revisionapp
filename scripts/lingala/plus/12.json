@@ -1,0 +1,115 @@
+{
+  "n": 12,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Raconter sa vie : naître, grandir, vivre</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>kobotama → nabotamaki</td><td>naître → je suis né(e)</td></tr><tr><td>kokola → nakolaki</td><td>grandir → j'ai grandi</td></tr><tr><td>kofanda → nafandaki</td><td>habiter → j'habitais</td></tr><tr><td>kobala → nabalaki</td><td>se marier → je me suis marié(e)</td></tr><tr><td>kobota → nabotaki</td><td>avoir un enfant → j'ai eu un enfant</td></tr></tbody></table><ul><li><em>Nabotamaki na Paris na mbula 2000.</em> (Je suis né à Paris en 2000.)</li><li><em>Nakolaki na libota ya bato mingi.</em> (J'ai grandi dans une grande famille.)</li><li><em>Bankoko na ngai babotamaki na Bandundu.</em> (Mes grands-parents sont nés au Bandundu.)</li></ul><h3>2. Bénir et souhaiter : le subjonctif de souhait</h3><p>Avec le subjonctif (préfixe + radical + <strong>-a</strong>), on formule des vœux :</p><ul><li><em>Nzambe apambola yo.</em> (Que Dieu te bénisse.)</li><li><em>Nzambe abatela bino.</em> (Que Dieu vous protège.) : <strong>kobatela</strong> = protéger, garder.</li><li><em>Bozala malamu.</em> (Portez-vous bien.)</li><li><em>Mobembo malamu, ozonga malamu.</em> (Bon voyage, reviens bien.)</li></ul><h3>3. Remercier en famille</h3><ul><li><em>Matondo mingi na bino.</em> (Merci beaucoup à vous.)</li><li><em>Bosali ngai malamu.</em> (Vous avez été bons avec moi.)</li><li><em>Nakobosana bino te.</em> (Je ne vous oublierai pas.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Racines et pays</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>kobotama</td><td>naître</td></tr><tr><td>kokola</td><td>grandir</td></tr><tr><td>mokili</td><td>le monde</td></tr><tr><td>ekolo</td><td>nation, peuple</td></tr><tr><td>lokota ya mboka</td><td>langue du pays, langue maternelle</td></tr><tr><td>mokanda ya mobembo</td><td>passeport</td></tr><tr><td>libaku</td><td>chance, occasion</td></tr><tr><td>mabonza</td><td>cadeaux, offrandes</td></tr><tr><td>kopesa lokumu</td><td>respecter, honorer</td></tr><tr><td>kobatela</td><td>protéger, garder</td></tr><tr><td>kozonga na mboka</td><td>rentrer au pays</td></tr><tr><td>Nazali kokanisa mboka</td><td>Le pays me manque (je pense au pays)</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : rencontrer la grand-mère</h3><div class='box model'><p><strong>Nkoko :</strong> <em>Mwana na ngai, oyei ! Boyei malamu na mboka !</em></p><p><strong>Stan :</strong> <em>Matondo Nkoko. Nasepeli mingi komona yo.</em></p><p><strong>Nkoko :</strong> <em>Eh Nzambe, olobaka lingala ! Oyekolaki wapi ?</em></p><p><strong>Stan :</strong> <em>Nayekolaki na Paris, malembe malembe. Nalingaki kolobela yo na lokota ya mboka.</em></p><p><strong>Nkoko :</strong> <em>Otondisi motema na ngai na esengo. Tata na yo ayekolisaki yo ?</em></p><p><strong>Stan :</strong> <em>Moke. Kasi mingi mingi nayekolaki ngai moko.</em></p><p><strong>Nkoko :</strong> <em>Nzambe apambola yo, mwana na ngai.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La grand-mère : Mon enfant, tu es venu ! Bienvenue au pays ! · Stan : Merci Grand-mère. Je suis très content de te voir. · La grand-mère : Mon Dieu, tu parles lingala ! Où l'as-tu appris ? · Stan : Je l'ai appris à Paris, petit à petit. Je voulais te parler dans la langue du pays. · La grand-mère : Tu remplis mon cœur de joie. C'est ton père qui te l'a appris ? · Stan : Un peu. Mais surtout, j'ai appris tout seul. · La grand-mère : Que Dieu te bénisse, mon enfant.</p></details><p><em>kolobela</em> : parler à · <em>kotondisa</em> : remplir · <em>koyekolisa</em> : enseigner</p><h3>Dialogue 2 : le départ</h3><div class='box model'><p><strong>Tata Albert :</strong> <em>Ozongi na Paris lobi ?</em></p><p><strong>Stan :</strong> <em>Ee, ndege ekopumbwa na ngonga libwa.</em></p><p><strong>Tata Albert :</strong> <em>Mobembo malamu, ozonga malamu. Kobosana biso te !</em></p><p><strong>Stan :</strong> <em>Nakobosana bino te. Matondo mingi na bino : bosali ngai malamu.</em></p><p><strong>Tata Albert :</strong> <em>Mbula ekoya, okoya lisusu ?</em></p><p><strong>Stan :</strong> <em>Soki Nzambe alingi, nakoya elongo na baboti na ngai.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Albert : Tu rentres à Paris demain ? · Stan : Oui, l'avion décolle à neuf heures. · Papa Albert : Bon voyage, reviens bien. Ne nous oublie pas ! · Stan : Je ne vous oublierai pas. Je vous remercie beaucoup : vous avez été bons avec moi. · Papa Albert : L'année prochaine, tu reviendras ? · Stan : Si Dieu le veut, je viendrai avec mes parents.</p></details><p><em>kopumbwa</em> : sauter ; s'envoler, décoller (avion)</p>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis cette lettre une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Mokanda epai ya Nkoko</strong></p><p><em>Nkoko na ngai ya bolingo,</em></p><p><em>Nazongi na Paris malamu. Ndege ekomaki na ngonga motoba ya ntongo. Mikolo zomi oyo nafandaki na Kinshasa ezalaki mikolo ya esengo mingi na bomoi na ngai. Nayebaki bandeko oyo nayebaki bango te, nalyaki pondu na yo, mpe nayokaki masolo ya bankoko na biso. Sikoyo nayebi esika nauti. Nakokoba koyekola lingala mokolo na mokolo, mpo mbala ekoya tobeta lisolo molai. Nazali kokanisa mboka mingi !</em></p><p><em>Nzambe abatela yo. Mwana na yo, Stan.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Ma chère grand-mère, je suis bien rentré à Paris. L'avion est arrivé à six heures du matin. Les dix jours que j'ai passés à Kinshasa ont été parmi les plus heureux de ma vie. J'ai rencontré des membres de la famille que je ne connaissais pas, j'ai mangé ton pondu, et j'ai écouté les histoires de nos ancêtres. Maintenant, je sais d'où je viens. Je vais continuer à apprendre le lingala chaque jour, pour que la prochaine fois nous ayons une longue conversation. Le pays me manque déjà ! Que Dieu te protège. Ton enfant, Stan.</p></details><p><em>bomoi</em> : la vie · <em>masolo</em> : histoires, conversations · <em>epai ya</em> : chez, à (quelqu'un)</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la visite au pays",
+      "html": "<ul><li>Arriver au pays, c'est d'abord <strong>saluer toute la famille</strong>, en commençant par les plus âgés. On prévoit du temps : chaque visite se fait assis, avec une boisson, et dure.</li><li>Les <strong>cadeaux</strong> (<em>mabonza</em>) sont attendus : vêtements, téléphones, médicaments, ou une enveloppe pour les aînés.</li><li>Parler lingala, même imparfaitement, touche énormément : c'est un signe de respect et d'attachement aux <strong>racines</strong>.</li><li>Au départ, on reçoit souvent des bénédictions (<em>Nzambe abatela yo</em>) et des colis à remettre à la famille de l'étranger.</li></ul><div class='box'><p><strong>Pour continuer après les 12 semaines :</strong> écoute des vocaux et des chansons chaque jour, parle avec un proche une fois par semaine, et reprends les cartes des semaines 1 à 12 dans la révision.</p></div>"
+    }
+  ],
+  "cards": [
+    ["kobotama", "naître"],
+    ["Nabotamaki na …", "Je suis né(e) à …"],
+    ["kokola", "grandir"],
+    ["Nakolaki na …", "J'ai grandi à …"],
+    ["kobala", "se marier"],
+    ["Nzambe apambola yo", "Que Dieu te bénisse"],
+    ["Nzambe abatela bino", "Que Dieu vous protège"],
+    ["kobatela", "protéger, garder"],
+    ["Bozala malamu", "Portez-vous bien"],
+    ["Mobembo malamu, ozonga malamu", "Bon voyage, reviens bien"],
+    ["Matondo mingi na bino", "Merci beaucoup à vous"],
+    ["Bosali ngai malamu", "Vous avez été bons avec moi"],
+    ["Nakobosana bino te", "Je ne vous oublierai pas"],
+    ["Kobosana biso te !", "Ne nous oublie pas !"],
+    ["lokota ya mboka", "langue du pays"],
+    ["mokanda ya mobembo", "passeport"],
+    ["mabonza", "cadeaux"],
+    ["kopesa lokumu", "respecter, honorer"],
+    ["kozonga na mboka", "rentrer au pays"],
+    ["Nazali kokanisa mboka mingi", "Le pays me manque beaucoup"],
+    ["bomoi", "la vie"],
+    ["masolo", "histoires, conversations"],
+    ["Boyei malamu na mboka !", "Bienvenue au pays !"],
+    ["koyekolisa", "enseigner"],
+    ["Nayekolaki ngai moko", "J'ai appris tout seul"]
+  ],
+  "ex": [
+    {
+      "t": "Raconte une vie : mets le verbe au passé (-aki).",
+      "items": [
+        {"k": "f", "p": "Ngai ___ (kobotama) na Paris.", "a": ["nabotamaki"]},
+        {"k": "f", "p": "Tata na ngai ___ (kokola) na Kinshasa.", "a": ["akolaki"]},
+        {"k": "f", "p": "Baboti na ngai ___ (kobala) na mbula 1995.", "a": ["babalaki"]},
+        {"k": "f", "p": "Biso ___ (kofanda) na Lyon liboso.", "a": ["tofandaki"]},
+        {"k": "f", "p": "Bankoko na ngai ___ (kobotama) na Bandundu.", "a": ["babotamaki"]}
+      ]
+    },
+    {
+      "t": "Formule le vœu en lingala.",
+      "items": [
+        {"k": "s", "p": "Que Dieu te bénisse.", "a": ["Nzambe apambola yo."]},
+        {"k": "s", "p": "Que Dieu vous protège.", "a": ["Nzambe abatela bino."]},
+        {"k": "s", "p": "Portez-vous bien.", "a": ["Bozala malamu."]},
+        {"k": "s", "p": "Bon voyage, reviens bien.", "a": ["Mobembo malamu, ozonga malamu."]},
+        {"k": "s", "p": "Je ne vous oublierai pas.", "a": ["Nakobosana bino te."]}
+      ]
+    },
+    {
+      "t": "Lecture « Mokanda epai ya Nkoko » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "L'avion est arrivé à ___ heures du matin. (en chiffres)", "a": ["6|six"]},
+        {"k": "f", "p": "Stan est resté ___ jours à Kinshasa. (en chiffres)", "a": ["10|dix"]},
+        {"k": "f", "p": "Il a mangé le ___ de sa grand-mère.", "a": ["pondu"]},
+        {"k": "f", "p": "Il a écouté les histoires des ___ .", "a": ["ancêtres|ancetres"]},
+        {"k": "f", "p": "Il va continuer à apprendre le lingala chaque ___ .", "a": ["jour"]}
+      ]
+    },
+    {
+      "t": "Révision générale : mets le verbe kosala au bon temps.",
+      "items": [
+        {"k": "f", "p": "En ce moment : Ngai ___ .", "a": ["nazali kosala"]},
+        {"k": "f", "p": "D'habitude : Ngai ___ mokolo na mokolo.", "a": ["nasalaka"]},
+        {"k": "f", "p": "Aujourd'hui (fini) : Ngai ___ mingi lelo.", "a": ["nasali"]},
+        {"k": "f", "p": "Hier : Ngai ___ lobi.", "a": ["nasalaki"]},
+        {"k": "f", "p": "Demain : Ngai ___ lobi.", "a": ["nakosala"]},
+        {"k": "f", "p": "Si j'avais su : Soki nayebaki, ___ yango te.", "a": ["nalingaki kosala"]}
+      ]
+    },
+    {
+      "t": "Traduis ces phrases en lingala.",
+      "items": [
+        {"k": "s", "p": "Je suis né à Paris, mais mon père est né à Kinshasa.", "a": ["Nabotamaki na Paris, kasi tata na ngai abotamaki na Kinshasa."]},
+        {"k": "s", "p": "Merci beaucoup à vous.", "a": ["Matondo mingi na bino."]},
+        {"k": "s", "p": "Le pays me manque.", "a": ["Nazali kokanisa mboka.", "Nazali kokanisa mboka mingi."]},
+        {"k": "s", "p": "J'ai appris tout seul.", "a": ["Nayekolaki ngai moko."]},
+        {"k": "s", "p": "L'année prochaine, je reviendrai avec mes parents.", "a": ["Mbula ekoya, nakoya elongo na baboti na ngai.", "Mbula ekoya, nakozonga elongo na baboti na ngai."]}
+      ]
+    },
+    {
+      "t": "Écris en lingala une lettre à un membre de ta famille au pays (12 phrases au moins : ta vie, tes racines, ce que tu as appris, tes projets, un vœu pour finir). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "… na ngai ya bolingo,"}]
+    }
+  ]
+}

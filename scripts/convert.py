@@ -312,11 +312,32 @@ def main_ve():
     print(f"{OUT_VE.relative_to(ROOT)} : {len(d['CH'])} chapitres, {sum(len(c['qa']) for c in d['CH'])} questions")
 
 
+def merge_plus(src, weeks, ex):
+    """Contenu ajouté à un cours (dossier plus/, un fichier NN.json par semaine) :
+    sections insérées après la section dont le nom commence par « after », cartes et exercices ajoutés à la fin."""
+    for f in sorted((src / "plus").glob("*.json")) if (src / "plus").is_dir() else []:
+        p = json.loads(f.read_text("utf-8"))
+        w = next(x for x in weeks if x["n"] == p["n"])
+        for s in p.get("sections", []):
+            secs = w["sections"]
+            i = next(i for i, x in enumerate(secs) if x["name"].startswith(s["after"]))
+            while i + 1 < len(secs) and secs[i + 1].get("plus") and secs[i + 1]["after"] == s["after"]:
+                i += 1
+            secs.insert(i + 1, {"name": s["name"], "html": s["html"], "plus": 1, "after": s["after"]})
+        known = {c[0] for c in w["cards"]}
+        dup = [c[0] for c in p.get("cards", []) if c[0] in known]
+        if dup:
+            raise SystemExit(f"{f.name} : cartes déjà présentes {dup}")
+        w["cards"] += p.get("cards", [])
+        ex.setdefault(str(p["n"]), []).extend(p.get("ex", []))
+
+
 def main_en(src=SRC_EN, out=OUT_EN):
     """Cours de langue en 12 semaines (anglais, lingala) : leçons en blocs natifs, exercices interactifs, cartes et verbes."""
     weeks = json.loads((src / "weeks.json").read_text("utf-8"))["weeks"]
     verbs = json.loads((src / "verbs.json").read_text("utf-8"))
     ex = json.loads((src / "ex.json").read_text("utf-8"))
+    merge_plus(src, weeks, ex)
     out_weeks = []
     for w in weeks:
         secs = []

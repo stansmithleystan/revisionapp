@@ -1,0 +1,120 @@
+{
+  "n": 8,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Un par un, chacun : le nombre répété</h3><p>En répétant le nombre, on exprime la répartition :</p><ul><li><em>moko moko</em> : un par un, chacun un · <em>Bana bazwaki mampa moko moko.</em> (Les enfants ont reçu un pain chacun.)</li><li><em>mibale mibale</em> : deux par deux · <em>Bokota mibale mibale.</em> (Entrez deux par deux.)</li><li><em>Ntalo ya moko moko ezali boni ?</em> (Combien coûte chacun ?)</li></ul><h3>2. Cher, pas cher</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>Ezali ntalo</td><td>C'est cher</td></tr><tr><td>Ntalo ezali makasi</td><td>Le prix est élevé</td></tr><tr><td>Ezali ntalo moke</td><td>C'est bon marché</td></tr><tr><td>Ntalo ekiti</td><td>Le prix a baissé</td></tr><tr><td>Ntalo emati</td><td>Le prix a augmenté</td></tr></tbody></table><h3>3. Montrer : kolakisa</h3><ul><li><em>Lakisa ngai oyo ya motane.</em> (Montre-moi la rouge.)</li><li><em>Lakisa ngai mosusu.</em> (Montre-m'en une autre.)</li><li><em>mosusu</em> (un autre), <em>misusu / basusu / bisusu</em> (d'autres) : <em>Ozali na bisusu ?</em> (Tu en as d'autres ?)</li></ul><h3>4. Les couleurs</h3><p>On dit souvent la couleur avec <strong>ya</strong> : <em>simisi ya mpembe</em> (une chemise blanche).</p><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mpembe</td><td>blanc</td></tr><tr><td>moindo</td><td>noir</td></tr><tr><td>motane</td><td>rouge</td></tr><tr><td>langi ya mai</td><td>bleu (couleur de l'eau)</td></tr><tr><td>langi ya matiti</td><td>vert (couleur de l'herbe)</td></tr><tr><td>langi</td><td>couleur</td></tr></tbody></table>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Fruits et légumes</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>mbuma</td><td>fruit</td></tr><tr><td>ndunda</td><td>légumes</td></tr><tr><td>manga</td><td>mangue</td></tr><tr><td>lilala / malala</td><td>orange(s)</td></tr><tr><td>bitabe</td><td>bananes (douces)</td></tr><tr><td>nanasi</td><td>ananas</td></tr><tr><td>payipayi</td><td>papaye</td></tr><tr><td>nguba</td><td>arachides, cacahuètes</td></tr><tr><td>tomati</td><td>tomate</td></tr><tr><td>litungulu / matungulu</td><td>oignon(s)</td></tr><tr><td>mbala</td><td>patate douce</td></tr><tr><td>loso</td><td>riz</td></tr></tbody></table><h3>Vêtements</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>simisi</td><td>chemise</td></tr><tr><td>patalo</td><td>pantalon</td></tr><tr><td>sapato</td><td>chaussures</td></tr><tr><td>liputa</td><td>pagne</td></tr><tr><td>kitambala</td><td>foulard, foulard de tête</td></tr><tr><td>ekoti</td><td>chapeau</td></tr><tr><td>kolata</td><td>porter, s'habiller</td></tr><tr><td>komeka</td><td>essayer</td></tr></tbody></table><p><em>Nakoki komeka yango ?</em> : Je peux l'essayer ?</p>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : acheter des fruits</h3><div class='box model'><p><strong>Stan :</strong> <em>Mbote Mama ! Manga ntalo boni ?</em></p><p><strong>Mama :</strong> <em>Moko moko francs nkama mibale.</em></p><p><strong>Stan :</strong> <em>Ezali ntalo ! Lobi ezalaki francs nkama moko.</em></p><p><strong>Mama :</strong> <em>Ntalo emati, mwana na ngai. Ozali kozwa boni ?</em></p><p><strong>Stan :</strong> <em>Nakozwa zomi. Kitisa moke : nkoto moko na nkama mitano.</em></p><p><strong>Mama :</strong> <em>Pesa nkoto moko na nkama nsambo, nakobakisela yo lilala moko.</em></p><p><strong>Stan :</strong> <em>Malamu, Mama. Oyo mbongo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Bonjour Madame ! Combien coûtent les mangues ? · La vendeuse : Deux cents francs chacune. · Stan : C'est cher ! Hier c'était cent francs. · La vendeuse : Le prix a augmenté, mon fils. Tu en prends combien ? · Stan : J'en prendrai dix. Baisse un peu : mille cinq cents. · La vendeuse : Donne mille sept cents, je t'ajoute une orange. · Stan : D'accord, Madame. Voici l'argent.</p></details><p><em>kobakisa</em> : ajouter · <em>kobakisela</em> : ajouter pour quelqu'un</p><h3>Dialogue 2 : acheter une chemise</h3><div class='box model'><p><strong>Stan :</strong> <em>Lakisa ngai simisi oyo ya mpembe.</em></p><p><strong>Motekisi :</strong> <em>Oyo ? Ezali kitoko mingi. Olingi taille nini ?</em></p><p><strong>Stan :</strong> <em>Medium. Nakoki komeka yango ?</em></p><p><strong>Motekisi :</strong> <em>Ee, meka !</em></p><p><strong>Stan :</strong> <em>Ezali moke mpo na ngai. Ozali na mosusu, ya langi ya mai ?</em></p><p><strong>Motekisi :</strong> <em>Ee, tala oyo. Ekoki yo malamu.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Stan : Montre-moi cette chemise blanche. · Le vendeur : Celle-ci ? Elle est très belle. Tu veux quelle taille ? · Stan : Medium. Je peux l'essayer ? · Le vendeur : Oui, essaie ! · Stan : Elle est petite pour moi. Tu en as une autre, en bleu ? · Le vendeur : Oui, regarde celle-ci. Elle te va bien.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Na Zando monene</strong></p><p><em>Mokolo ya motoba, Mama Odette akendeki na Zando monene ya Kinshasa elongo na mwana na ye Ngonda. Zando ezalaki na bato ebele. Liboso, basombaki ndunda : tomati, matungulu mpe pondu. Nsima, Mama Odette alingaki kosomba liputa mpo na libala ya ndeko na ye. Motekisi alobaki : « Nkoto ntuku mitano. » Mama Odette azongisaki : « Ezali ntalo makasi ! Nakopesa yo nkoto ntuku misato. » Babetaki lisolo mingi, mpe na nsuka basukisaki na nkoto ntuku minei. Ngonda asombelaki leki na ye sapato ya moindo. Bazongaki na ndako na esengo.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Samedi, Maman Odette est allée au Grand Marché de Kinshasa avec sa fille Ngonda. Le marché était plein de monde. D'abord, elles ont acheté des légumes : des tomates, des oignons et du pondu. Ensuite, Maman Odette voulait acheter un pagne pour le mariage de sa sœur. Le vendeur a dit : « Cinquante mille. » Maman Odette a répondu : « C'est trop cher ! Je te donne trente mille. » Ils ont beaucoup discuté, et finalement ils se sont arrêtés à quarante mille. Ngonda a acheté des chaussures noires pour son petit frère. Elles sont rentrées à la maison contentes.</p></details><p><em>kosukisa</em> : terminer, conclure</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : l'art du marchandage",
+      "html": "<ul><li>Au marché, le premier prix annoncé n'est presque jamais le prix final : on discute avec le sourire, sans s'énerver.</li><li>On paie en <strong>francs congolais</strong> (FC), mais beaucoup de prix importants (loyer, téléphone, voyage) se disent en <strong>dollars</strong>. Les billets en dollars abîmés sont souvent refusés.</li><li>Les vendeuses fidélisent leurs clients : en devenant un client régulier (<em>kiliya</em>), tu obtiens un meilleur prix ou un petit cadeau en plus, le <strong>matabisi</strong>.</li><li>Le <strong>pagne</strong> (<em>liputa</em>, souvent wax) se vend en coupons de six yards (environ 5,5 m) ; on choisit le même tissu pour toute la famille lors des mariages et des deuils.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["moko moko", "un par un, chacun"],
+    ["mibale mibale", "deux par deux"],
+    ["Ntalo ya moko moko ezali boni ?", "Combien coûte chacun ?"],
+    ["Ezali ntalo", "C'est cher"],
+    ["Ezali ntalo moke", "C'est bon marché"],
+    ["Ntalo emati", "Le prix a augmenté"],
+    ["Ntalo ekiti", "Le prix a baissé"],
+    ["Lakisa ngai", "Montre-moi"],
+    ["mosusu", "un autre"],
+    ["Ozali na bisusu ?", "Tu en as d'autres ?"],
+    ["mpembe", "blanc"],
+    ["moindo", "noir"],
+    ["motane", "rouge"],
+    ["langi", "couleur"],
+    ["manga", "mangue"],
+    ["lilala / malala", "orange(s)"],
+    ["nguba", "arachides"],
+    ["tomati", "tomate"],
+    ["simisi", "chemise"],
+    ["patalo", "pantalon"],
+    ["sapato", "chaussures"],
+    ["liputa", "pagne"],
+    ["Nakoki komeka yango ?", "Je peux l'essayer ?"],
+    ["Ekoki yo malamu", "Ça te va bien"],
+    ["kobakisa", "ajouter"],
+    ["matabisi", "petit cadeau en plus, pourboire"]
+  ],
+  "ex": [
+    {
+      "t": "Écris le prix en lingala.",
+      "items": [
+        {"k": "f", "p": "200 FC = francs ___", "a": ["nkama mibale"]},
+        {"k": "f", "p": "1 500 FC = francs ___", "a": ["nkoto moko na nkama mitano"]},
+        {"k": "f", "p": "3 000 FC = francs ___", "a": ["nkoto misato"]},
+        {"k": "f", "p": "40 000 FC = francs ___", "a": ["nkoto ntuku minei"]},
+        {"k": "f", "p": "750 FC = francs ___", "a": ["nkama nsambo na ntuku mitano"]}
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {"k": "s", "p": "C'est cher !", "a": ["Ezali ntalo !", "Ntalo makasi !", "Ezali ntalo makasi !"]},
+        {"k": "s", "p": "Le prix a augmenté.", "a": ["Ntalo emati."]},
+        {"k": "s", "p": "Montre-moi la rouge.", "a": ["Lakisa ngai oyo ya motane."]},
+        {"k": "s", "p": "Je peux l'essayer ?", "a": ["Nakoki komeka yango ?"]},
+        {"k": "s", "p": "une chemise blanche", "a": ["simisi ya mpembe"]},
+        {"k": "s", "p": "Tu en as d'autres ?", "a": ["Ozali na bisusu ?"]},
+        {"k": "s", "p": "Ça te va bien.", "a": ["Ekoki yo malamu."]}
+      ]
+    },
+    {
+      "t": "Écris la couleur ou le vêtement en lingala.",
+      "items": [
+        {"k": "f", "p": "noir = ___", "a": ["moindo"]},
+        {"k": "f", "p": "blanc = ___", "a": ["mpembe"]},
+        {"k": "f", "p": "rouge = ___", "a": ["motane"]},
+        {"k": "f", "p": "pagne = ___", "a": ["liputa"]},
+        {"k": "f", "p": "chaussures = ___", "a": ["sapato"]},
+        {"k": "f", "p": "pantalon = ___", "a": ["patalo"]}
+      ]
+    },
+    {
+      "t": "Lecture « Na Zando monene » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Maman Odette va au marché avec sa fille ___ .", "a": ["Ngonda"]},
+        {"k": "f", "p": "Elle veut un pagne pour le ___ de sa sœur.", "a": ["mariage"]},
+        {"k": "f", "p": "Le vendeur demande ___ mille francs. (en chiffres)", "a": ["50|cinquante"]},
+        {"k": "f", "p": "Elles se mettent d'accord sur ___ mille francs. (en chiffres)", "a": ["40|quarante"]},
+        {"k": "f", "p": "Ngonda achète des chaussures ___ pour son petit frère.", "a": ["noires"]}
+      ]
+    },
+    {
+      "t": "Remets la négociation dans l'ordre.",
+      "order": [
+        "a. Ntalo emati, mwana na ngai.",
+        "b. Manga ntalo boni ?",
+        "c. Malamu, Mama. Oyo mbongo.",
+        "d. Ezali ntalo ! Lobi ezalaki nkama moko.",
+        "e. Moko moko francs nkama mibale.",
+        "f. Pesa nkoto moko na nkama nsambo, nakobakisela yo lilala."
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["b e d a f c"]}]
+    },
+    {
+      "t": "Écris en lingala un dialogue au marché (10 répliques au moins : demander le prix, négocier, comparer, payer). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "— Mbote Mama ! … ntalo boni ?"}]
+    }
+  ]
+}

@@ -123,7 +123,7 @@ function Lesson({
             ) : (
               <Blocks
                 blocks={s.blocks}
-                accent={e.deep}
+                accent={e.blue}
                 quoteBar={e.blue}
                 warn={e.red}
                 model={e.ok}

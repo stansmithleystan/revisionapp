@@ -1,0 +1,116 @@
+{
+  "n": 10,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Où, quand : esika oyo, ntango oyo</h3><p>Pour relier une phrase à un lieu ou à un moment, on utilise <strong>esika oyo</strong> (l'endroit où) et <strong>ntango oyo</strong> (le moment où).</p><ul><li><em>Ndako esika oyo nafandaka ezali pene na zando.</em> (La maison où j'habite est près du marché.)</li><li><em>Ntango oyo abetelaki, nazalaki na mosala.</em> (Au moment où il a appelé, j'étais au travail.)</li></ul><h3>2. Demander si : kotuna soki</h3><p>Pour rapporter une question, on utilise <strong>kotuna</strong> (demander) + <strong>soki</strong> (si) ou le mot interrogatif.</p><ul><li><em>Atuni soki okoya.</em> (Il demande si tu viendras.)</li><li><em>Atunaki ngai wapi ofandaka.</em> (Il m'a demandé où tu habites.)</li><li><em>Tuna ye ntango nini akokoma.</em> (Demande-lui quand il arrivera.)</li></ul><h3>3. Comme, de la même façon : lokola, ndenge</h3><ul><li><em>Asalaka lokola tata na ye.</em> (Il fait comme son père.)</li><li><em>Sala ndenge nalobi.</em> (Fais comme j'ai dit.)</li><li><em>Ndenge moko.</em> (De la même façon, pareil.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Le téléphone et internet</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>nimero</td><td>numéro</td></tr><tr><td>unités / crédit</td><td>crédit de téléphone</td></tr><tr><td>kotinda unités</td><td>envoyer du crédit</td></tr><tr><td>kozwa foto</td><td>prendre une photo</td></tr><tr><td>vocal</td><td>message vocal</td></tr><tr><td>groupe ya libota</td><td>groupe (WhatsApp) de la famille</td></tr><tr><td>kotinda mbongo</td><td>envoyer de l'argent</td></tr><tr><td>kozongisa eyano</td><td>répondre</td></tr><tr><td>eyano</td><td>réponse</td></tr><tr><td>motuna / mituna</td><td>question(s)</td></tr><tr><td>kotuna</td><td>demander, poser une question</td></tr><tr><td>kobosana</td><td>oublier</td></tr><tr><td>kokanisa</td><td>penser, se souvenir</td></tr><tr><td>kotikala</td><td>rester</td></tr></tbody></table><h3>Les rendez-vous</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>rendez-vous</td><td>rendez-vous</td></tr><tr><td>kotya rendez-vous</td><td>fixer un rendez-vous</td></tr><tr><td>kobongola ngonga</td><td>changer l'heure</td></tr><tr><td>kowangana</td><td>annuler, refuser</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : un appel de Kinshasa</h3><div class='box model'><p><strong>Noko :</strong> <em>Allô, Stan ? Ngai noko na yo.</em></p><p><strong>Stan :</strong> <em>Ah, mbote noko ! Ozali malamu ?</em></p><p><strong>Noko :</strong> <em>Ee, malamu. Mama na yo atunaki soki okoya na Noël.</em></p><p><strong>Stan :</strong> <em>Nayebi naino te. Nakoyebisa ye mposo ekoya.</em></p><p><strong>Noko :</strong> <em>Malamu. Nayoki yo malamu te, réseau ezali mabe…</em></p><p><strong>Stan :</strong> <em>Nakotinda yo vocal na WhatsApp !</em></p><p><strong>Noko :</strong> <em>Ee, sala bongo. Kobosana te kotinda foto !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>L'oncle : Allô, Stan ? C'est ton oncle. · Stan : Ah, bonjour tonton ! Tu vas bien ? · L'oncle : Oui, bien. Ta mère a demandé si tu viendras à Noël. · Stan : Je ne sais pas encore. Je lui dirai la semaine prochaine. · L'oncle : D'accord. Je ne t'entends pas bien, le réseau est mauvais… · Stan : Je t'enverrai un vocal sur WhatsApp ! · L'oncle : Oui, fais comme ça. N'oublie pas d'envoyer des photos !</p></details><h3>Dialogue 2 : changer un rendez-vous</h3><div class='box model'><p><strong>Grâce :</strong> <em>Stan, rendez-vous na biso ya lobi ekoki te.</em></p><p><strong>Stan :</strong> <em>Mpo na nini ?</em></p><p><strong>Grâce :</strong> <em>Mokonzi na ngai alobi ete esengeli natikala na mosala.</em></p><p><strong>Stan :</strong> <em>Likambo te. Tobongola ngonga ? Mokolo ya motoba ?</em></p><p><strong>Grâce :</strong> <em>Ee, mokolo ya motoba na ngonga mitano. Esika oyo tokutanaka ?</em></p><p><strong>Stan :</strong> <em>Ee, liboso ya café. Tokomonana !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Grâce : Stan, notre rendez-vous de demain ne va pas être possible. · Stan : Pourquoi ? · Grâce : Mon chef a dit que je dois rester au travail. · Stan : Pas de problème. On change l'heure ? Samedi ? · Grâce : Oui, samedi à cinq heures. À l'endroit où on se retrouve d'habitude ? · Stan : Oui, devant le café. À bientôt !</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis ces messages du groupe WhatsApp de la famille, puis réponds aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Groupe « Libota Nakavua »</strong></p><p><strong>Tata Albert :</strong> <em>Mbote na bino nyonso ! Mokolo ya motoba ekoya, ezali anniversaire ya Mama Rose : akokoka mbula ntuku nsambo.</em></p><p><strong>Grâce :</strong> <em>Ah esengo ! Tokosala feti wapi ?</em></p><p><strong>Tata Albert :</strong> <em>Na ndako ya noko, na Bandal, na ngonga misato ya nsima ya midi.</em></p><p><strong>Junior :</strong> <em>Ngai nakomema musique. Nani akosomba gâteau ?</em></p><p><strong>Grâce :</strong> <em>Ngai ! Kasi botinda ngai mbongo moke, soki bolingi.</em></p><p><strong>Stan :</strong> <em>Ngai nazali na Paris, nakoki koya te. Nakotinda mbongo na Grâce mpe nakobetela Mama Rose na vidéo.</em></p><p><strong>Tata Albert :</strong> <em>Malamu mingi. Bobosana te : likambo oyo ezali surprise. Boyebisa ye te !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Papa Albert : Bonjour à vous tous ! Samedi prochain, c'est l'anniversaire de Maman Rose : elle aura soixante-dix ans. · Grâce : Ah, quelle joie ! On fait la fête où ? · Papa Albert : Chez l'oncle, à Bandal, à trois heures de l'après-midi. · Junior : Moi, j'apporterai la musique. Qui va acheter le gâteau ? · Grâce : Moi ! Mais envoyez-moi un peu d'argent, s'il vous plaît. · Stan : Moi, je suis à Paris, je ne peux pas venir. J'enverrai de l'argent à Grâce et j'appellerai Maman Rose en vidéo. · Papa Albert : Très bien. N'oubliez pas : c'est une surprise. Ne lui dites rien !</p></details><p><em>kokoka mbula</em> : atteindre (un âge)</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la famille sur WhatsApp",
+      "html": "<ul><li>Les familles congolaises, entre Kinshasa, l'Europe et ailleurs, vivent beaucoup sur les <strong>groupes WhatsApp</strong> : nouvelles, photos, annonces de mariages et de deuils, cotisations.</li><li>Les <strong>vocaux</strong> sont plus utilisés que les messages écrits : c'est une excellente source d'écoute pour toi. Demande à un proche de t'en envoyer en lingala !</li><li>On écrit le lingala de façon libre, souvent en mélangeant avec le français : <em>Mbote, bozali bien ?</em></li><li>Envoyer du <strong>crédit</strong> (<em>unités</em>) ou de l'argent par téléphone (mobile money) fait partie des petites attentions courantes.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["esika oyo", "l'endroit où"],
+    ["ntango oyo", "le moment où"],
+    ["Atuni soki okoya", "Il demande si tu viendras"],
+    ["Tuna ye", "Demande-lui"],
+    ["kotuna", "demander, poser une question"],
+    ["motuna / mituna", "question(s)"],
+    ["eyano", "réponse"],
+    ["kozongisa eyano", "répondre"],
+    ["Ndenge moko", "Pareil, de la même façon"],
+    ["Sala ndenge nalobi", "Fais comme j'ai dit"],
+    ["nimero", "numéro"],
+    ["kotinda unités", "envoyer du crédit"],
+    ["kozwa foto", "prendre une photo"],
+    ["kotinda mbongo", "envoyer de l'argent"],
+    ["Nakotinda yo vocal", "Je t'enverrai un vocal"],
+    ["kobosana", "oublier"],
+    ["kokanisa", "penser, se souvenir"],
+    ["kotikala", "rester"],
+    ["kotya rendez-vous", "fixer un rendez-vous"],
+    ["Tobongola ngonga ?", "On change l'heure ?"],
+    ["Ekoki te", "Ce n'est pas possible"],
+    ["Likambo te", "Pas de problème"],
+    ["Boyebisa ye te !", "Ne lui dites rien !"],
+    ["komema", "apporter, emmener"]
+  ],
+  "ex": [
+    {
+      "t": "Complète (esika oyo, ntango oyo, soki, lokola, ndenge).",
+      "items": [
+        {"k": "f", "p": "Ndako ___ nafandaka ezali pene na zando. (où)", "a": ["esika oyo"]},
+        {"k": "f", "p": "___ abetelaki, nazalaki na mosala. (au moment où)", "a": ["Ntango oyo"]},
+        {"k": "f", "p": "Atuni ___ okoya. (si)", "a": ["soki"]},
+        {"k": "f", "p": "Asalaka ___ tata na ye. (comme)", "a": ["lokola"]},
+        {"k": "f", "p": "Sala ___ nalobi. (comme)", "a": ["ndenge"]}
+      ]
+    },
+    {
+      "t": "Rapporte la question avec kotuna (passé -aki, « il / elle »).",
+      "items": [
+        {"k": "s", "p": "Mama → « Okoya ? » (Maman a demandé si tu viendras.)", "a": ["Mama atunaki soki okoya.", "Mama atuni soki okoya."]},
+        {"k": "s", "p": "Tata → « Ofandaka wapi ? » (Papa a demandé où tu habites.)", "a": ["Tata atunaki wapi ofandaka.", "Tata atunaki ofandaka wapi."]},
+        {"k": "s", "p": "Noko → « Okokoma ntango nini ? » (L'oncle a demandé quand tu arriveras.)", "a": ["Noko atunaki ntango nini okokoma.", "Noko atunaki okokoma ntango nini."]}
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {"k": "s", "p": "oublier", "a": ["kobosana"]},
+        {"k": "s", "p": "rester", "a": ["kotikala"]},
+        {"k": "s", "p": "une réponse", "a": ["eyano"]},
+        {"k": "s", "p": "envoyer de l'argent", "a": ["kotinda mbongo"]},
+        {"k": "s", "p": "Je t'enverrai un vocal.", "a": ["Nakotinda yo vocal."]},
+        {"k": "s", "p": "N'oublie pas !", "a": ["Kobosana te !"]},
+        {"k": "s", "p": "On change l'heure ?", "a": ["Tobongola ngonga ?"]}
+      ]
+    },
+    {
+      "t": "Lecture « Libota Nakavua » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Maman Rose va avoir ___ ans. (en chiffres)", "a": ["70|soixante-dix|soixante dix"]},
+        {"k": "f", "p": "La fête aura lieu chez l'oncle, à ___ .", "a": ["Bandal"]},
+        {"k": "f", "p": "Junior apportera la ___ .", "a": ["musique"]},
+        {"k": "f", "p": "C'est ___ qui achètera le gâteau.", "a": ["Grâce|Grace"]},
+        {"k": "f", "p": "Stan appellera Maman Rose en ___ .", "a": ["vidéo|video"]},
+        {"k": "f", "p": "La fête est une ___ .", "a": ["surprise"]}
+      ]
+    },
+    {
+      "t": "Remets la conversation dans l'ordre.",
+      "order": [
+        "a. Mpo na nini ?",
+        "b. Ee, liboso ya café. Tokomonana !",
+        "c. Rendez-vous na biso ya lobi ekoki te.",
+        "d. Likambo te. Tobongola ngonga ? Mokolo ya motoba ?",
+        "e. Mokonzi na ngai alobi ete esengeli natikala na mosala.",
+        "f. Ee, na ngonga mitano. Esika oyo tokutanaka ?"
+      ],
+      "items": [{"k": "o", "p": "Écris les lettres dans le bon ordre (par exemple : a b c…)", "a": ["c a e d f b"]}]
+    },
+    {
+      "t": "Écris en lingala un message vocal (à lire à voix haute) pour ta famille : donne des nouvelles, pose deux questions et fixe un rendez-vous d'appel. Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Mbote na bino nyonso ! …"}]
+    }
+  ]
+}

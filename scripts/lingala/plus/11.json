@@ -1,0 +1,115 @@
+{
+  "n": 11,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. Le redoublement : insister ou adoucir</h3><p>En répétant un mot, on change sa force :</p><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>malembe malembe</td><td>tout doucement, petit à petit</td></tr><tr><td>mbangu mbangu</td><td>très vite, en vitesse</td></tr><tr><td>moke moke</td><td>petit à petit</td></tr><tr><td>mingi mingi</td><td>surtout</td></tr><tr><td>sikoyo sikoyo</td><td>tout de suite</td></tr><tr><td>pene pene</td><td>tout près</td></tr></tbody></table><ul><li><em>Yaka sikoyo sikoyo !</em> (Viens tout de suite !)</li><li><em>Nalingaka rumba, mingi mingi ya kala.</em> (J'aime la rumba, surtout l'ancienne.)</li></ul><h3>2. Ne… plus : lisusu te</h3><ul><li><em>Nalingi lisusu te.</em> (Je n'en veux plus.)</li><li><em>Afandaka lisusu awa te.</em> (Il n'habite plus ici.)</li><li><em>Nakosala yango lisusu te.</em> (Je ne le referai plus.)</li></ul><h3>3. Les interjections de Kinshasa</h3><table><thead><tr><th>Lingala</th><th>Sens</th></tr></thead><tbody><tr><td>Eh Nzambe !</td><td>Oh mon Dieu ! (surprise, inquiétude)</td></tr><tr><td>Mama na ngai !</td><td>Oh là là ! (surprise)</td></tr><tr><td>Yo mpe !</td><td>Toi alors ! (reproche amical)</td></tr><tr><td>Ozali serieux ?</td><td>Tu es sérieux ?</td></tr><tr><td>Ah, tika !</td><td>Laisse tomber !</td></tr><tr><td>Kaka bongo</td><td>C'est tout, voilà</td></tr></tbody></table>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Musique et fête</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>rumba</td><td>rumba congolaise</td></tr><tr><td>seben</td><td>partie rapide et dansante d'une chanson</td></tr><tr><td>atalaku</td><td>animateur qui crie des slogans pendant le seben</td></tr><tr><td>moyembi / bayembi</td><td>chanteur(s)</td></tr><tr><td>mobini / babini</td><td>danseur(s)</td></tr><tr><td>koyemba</td><td>chanter</td></tr><tr><td>kobeta gitare</td><td>jouer de la guitare</td></tr><tr><td>kobeta ngoma</td><td>jouer du tambour</td></tr><tr><td>orchestre</td><td>groupe de musique</td></tr><tr><td>concert</td><td>concert</td></tr><tr><td>libanga</td><td>pierre ; dédicace chantée (nom cité dans une chanson)</td></tr></tbody></table><h3>Expressions de la rue</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>kobeta libanga</td><td>se débrouiller (« casser la pierre »)</td></tr><tr><td>moziki</td><td>tontine, cotisation entre amis</td></tr><tr><td>Esili kala</td><td>C'est déjà fait, c'est réglé</td></tr><tr><td>Ezali makambo te</td><td>Ce n'est rien, ce n'est pas grave</td></tr><tr><td>Nazali na yo</td><td>Je suis avec toi, je te soutiens</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : sortir à Matonge</h3><div class='box model'><p><strong>Junior :</strong> <em>Eza boye, Stan ! Lelo na butu, ozo sala nini ?</em></p><p><strong>Stan :</strong> <em>Nazali na programme te. Bongo ?</em></p><p><strong>Junior :</strong> <em>Orchestre moko azo beta concert na Matonge. Tokende ?</em></p><p><strong>Stan :</strong> <em>Ya solo ? Nalingaka rumba mingi mingi !</em></p><p><strong>Junior :</strong> <em>Lata kitoko, ezali concert ya basapeurs !</em></p><p><strong>Stan :</strong> <em>Mama na ngai ! Nazali na costume te…</em></p><p><strong>Junior :</strong> <em>Ezali makambo te, nakodefisa yo moko.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Junior : Ça va, Stan ! Ce soir, tu fais quoi ? · Stan : Je n'ai pas de programme. Pourquoi ? · Junior : Un groupe donne un concert à Matonge. On y va ? · Stan : C'est vrai ? J'adore la rumba ! · Junior : Habille-toi bien, c'est un concert de sapeurs ! · Stan : Oh là là ! Je n'ai pas de costume… · Junior : Ce n'est pas grave, je t'en prête un.</p></details><p><em>kodefisa</em> : prêter · <em>kodefa</em> : emprunter</p><h3>Dialogue 2 : une nouvelle étonnante</h3><div class='box model'><p><strong>Grâce :</strong> <em>Yoka likambo esalemaki ! Patrick abali !</em></p><p><strong>Junior :</strong> <em>Eh Nzambe ! Ozali serieux ?</em></p><p><strong>Grâce :</strong> <em>Ee, mposo eleki, na mboka.</em></p><p><strong>Junior :</strong> <em>Ayebisaki biso te ! Yo mpe, oyebaki ?</em></p><p><strong>Grâce :</strong> <em>Te, nayebaki te. Ah, tika ! Tokosala ye feti.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Grâce : Écoute ce qui s'est passé ! Patrick s'est marié ! · Junior : Oh mon Dieu ! Tu es sérieuse ? · Grâce : Oui, la semaine dernière, au pays. · Junior : Il ne nous l'a pas dit ! Et toi, tu savais ? · Grâce : Non, je ne savais pas. Ah, laisse tomber ! On lui fera une fête.</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Rumba, libanga ya Kongo</strong></p><p><em>Rumba ya Kongo ebandaki na mbula 1940-1950 na Léopoldville, oyo sikoyo ezali Kinshasa. Bayembi lokola Wendo Kolosoy, Franco mpe Tabu Ley Rochereau bakomisaki yango ebele. Nsima, Papa Wemba, Koffi Olomide mpe Fally Ipupa bakobaki nzela yango. Na mbula 2021, UNESCO ekotisaki rumba ya Kongo na liste ya biloko ya bonkoko ya mokili mobimba. Na Kinshasa, rumba ezali bisika nyonso : na nganda, na mabala, na matanga. Bato bayembaka, babinaka mpe basepelaka elongo. Ezali lokola motema ya mboka.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La rumba congolaise a commencé dans les années 1940-1950 à Léopoldville, qui est aujourd'hui Kinshasa. Des chanteurs comme Wendo Kolosoy, Franco et Tabu Ley Rochereau l'ont rendue très populaire. Ensuite, Papa Wemba, Koffi Olomide et Fally Ipupa ont continué sur cette voie. En 2021, l'UNESCO a inscrit la rumba congolaise sur la liste du patrimoine immatériel de l'humanité. À Kinshasa, la rumba est partout : dans les nganda, aux mariages, aux deuils. Les gens chantent, dansent et se réjouissent ensemble. C'est comme le cœur du pays.</p></details><p><em>kokoba</em> : continuer · <em>bonkoko</em> : héritage des ancêtres · <em>mokili</em> : le monde</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la Sape et le lingala des chansons",
+      "html": "<ul><li>La <strong>Sape</strong> (Société des ambianceurs et des personnes élégantes) est un art de l'élégance : costumes de créateurs, couleurs audacieuses, démarche étudiée. Papa Wemba en était le grand ambassadeur.</li><li>Le lingala doit une grande partie de son rayonnement à la <strong>musique</strong> : on le chante et on le danse dans toute l'Afrique centrale et au-delà.</li><li>Dans les chansons, les <strong>libanga</strong> (dédicaces) citent les noms d'amis, de sponsors ou de proches : c'est un honneur d'être cité.</li><li>Les <strong>atalaku</strong> animent le seben avec des cris et des slogans qui deviennent parfois des expressions de la rue.</li></ul>"
+    }
+  ],
+  "cards": [
+    ["mbangu mbangu", "très vite"],
+    ["moke moke", "petit à petit"],
+    ["mingi mingi", "surtout"],
+    ["sikoyo sikoyo", "tout de suite"],
+    ["pene pene", "tout près"],
+    ["Nalingi lisusu te", "Je n'en veux plus"],
+    ["Afandaka lisusu awa te", "Il n'habite plus ici"],
+    ["Eh Nzambe !", "Oh mon Dieu !"],
+    ["Mama na ngai !", "Oh là là !"],
+    ["Yo mpe !", "Toi alors !"],
+    ["Ozali serieux ?", "Tu es sérieux ?"],
+    ["Ah, tika !", "Laisse tomber !"],
+    ["Kaka bongo", "C'est tout, voilà"],
+    ["rumba", "rumba congolaise"],
+    ["seben", "partie rapide et dansante d'une chanson"],
+    ["atalaku", "animateur du seben"],
+    ["moyembi", "chanteur"],
+    ["koyemba", "chanter"],
+    ["kobeta gitare", "jouer de la guitare"],
+    ["libanga", "pierre ; dédicace chantée"],
+    ["moziki", "tontine entre amis"],
+    ["Ezali makambo te", "Ce n'est pas grave"],
+    ["Nazali na yo", "Je suis avec toi"],
+    ["kodefisa", "prêter"],
+    ["kodefa", "emprunter"],
+    ["mokili", "le monde"]
+  ],
+  "ex": [
+    {
+      "t": "Complète avec la forme redoublée qui convient (malembe malembe, mbangu mbangu, mingi mingi, sikoyo sikoyo, moke moke).",
+      "items": [
+        {"k": "f", "p": "Yaka ___ ! (tout de suite)", "a": ["sikoyo sikoyo"]},
+        {"k": "f", "p": "Nalingaka rumba, ___ ya kala. (surtout)", "a": ["mingi mingi"]},
+        {"k": "f", "p": "Tokokoma ___ . (petit à petit)", "a": ["moke moke|malembe malembe"]},
+        {"k": "f", "p": "Asalaki ___ mpo na kokende. (très vite)", "a": ["mbangu mbangu"]},
+        {"k": "f", "p": "Loba ___ , nazali koyekola. (tout doucement)", "a": ["malembe malembe"]}
+      ]
+    },
+    {
+      "t": "Mets la phrase avec « ne… plus » (lisusu te).",
+      "items": [
+        {"k": "s", "p": "Nalingi. → Je n'en veux plus.", "a": ["Nalingi lisusu te."]},
+        {"k": "s", "p": "Afandaka awa. → Il n'habite plus ici.", "a": ["Afandaka lisusu awa te.", "Afandaka awa lisusu te."]},
+        {"k": "s", "p": "Nakosala yango. → Je ne le referai plus.", "a": ["Nakosala yango lisusu te."]},
+        {"k": "s", "p": "Azali kobela. → Il n'est plus malade.", "a": ["Azali kobela lisusu te."]}
+      ]
+    },
+    {
+      "t": "Quelle interjection ? Écris-la en lingala.",
+      "items": [
+        {"k": "s", "p": "Tu apprends une nouvelle inquiétante. (Oh mon Dieu !)", "a": ["Eh Nzambe !"]},
+        {"k": "s", "p": "Ton ami a encore oublié ton anniversaire. (Toi alors !)", "a": ["Yo mpe !"]},
+        {"k": "s", "p": "Tu doutes de ce qu'on te dit. (Tu es sérieux ?)", "a": ["Ozali serieux ?"]},
+        {"k": "s", "p": "Tu veux qu'on arrête d'en parler. (Laisse tomber !)", "a": ["Ah, tika !", "Tika !"]},
+        {"k": "s", "p": "Ce n'est pas grave.", "a": ["Ezali makambo te.", "Likambo te."]}
+      ]
+    },
+    {
+      "t": "Lecture « Rumba, libanga ya Kongo » : complète les phrases en français.",
+      "items": [
+        {"k": "f", "p": "Avant, Kinshasa s'appelait ___ .", "a": ["Léopoldville|Leopoldville"]},
+        {"k": "f", "p": "L'UNESCO a inscrit la rumba en ___ . (en chiffres)", "a": ["2021"]},
+        {"k": "f", "p": "Un chanteur des débuts cité dans le texte : Wendo ___ .", "a": ["Kolosoy"]},
+        {"k": "f", "p": "À Kinshasa, on entend la rumba dans les nganda, aux mariages et aux ___ .", "a": ["deuils|matanga"]},
+        {"k": "f", "p": "Le texte compare la rumba au ___ du pays.", "a": ["cœur|coeur"]}
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {"k": "s", "p": "chanter", "a": ["koyemba"]},
+        {"k": "s", "p": "jouer de la guitare", "a": ["kobeta gitare"]},
+        {"k": "s", "p": "se débrouiller", "a": ["kobeta libanga"]},
+        {"k": "s", "p": "Je suis avec toi.", "a": ["Nazali na yo."]},
+        {"k": "s", "p": "Je t'en prête un.", "a": ["Nakodefisa yo moko."]},
+        {"k": "s", "p": "Écoute ce qui s'est passé !", "a": ["Yoka likambo esalemaki !"]}
+      ]
+    },
+    {
+      "t": "Raconte en lingala, avec des formes parlées de Kinshasa (eza, nazo, kaka, mingi mingi…), une soirée ou un concert (10 phrases au moins). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [{"k": "free", "p": "Eza boye ! Lobi na butu…"}]
+    }
+  ]
+}

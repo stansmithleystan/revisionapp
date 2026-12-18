@@ -1,0 +1,359 @@
+{
+  "n": 9,
+  "sections": [
+    {
+      "after": "Grammaire",
+      "name": "Pour aller plus loin",
+      "html": "<h3>1. L'un l'autre : le suffixe -ana</h3><p>Avec <strong>-ana</strong>, l'action est réciproque. Tu connais déjà <em>Tokomonana</em> (on se verra).</p><table><thead><tr><th>Verbe</th><th>Avec -ana</th></tr></thead><tbody><tr><td>kolinga (aimer)</td><td>kolingana (s'aimer)</td></tr><tr><td>kosunga (aider)</td><td>kosungana (s'entraider)</td></tr><tr><td>komona (voir)</td><td>komonana (se voir)</td></tr><tr><td>koyeba (connaître)</td><td>koyebana (se connaître)</td></tr><tr><td>kobunda (se battre)</td><td>kobundana (se disputer)</td></tr><tr><td>kolimbisa (pardonner)</td><td>kolimbisana (se pardonner)</td></tr></tbody></table><ul><li><em>Tosengeli kosungana.</em> (Nous devons nous entraider.)</li><li><em>Bayebani banda kala.</em> (Ils se connaissent depuis longtemps.)</li></ul><h3>2. Ressentir : koyoka</h3><p><strong>Koyoka</strong> veut dire « entendre », mais aussi « sentir, ressentir » :</p><ul><li><em>Ozali koyoka ndenge nini lelo ?</em> (Comment te sens-tu aujourd'hui ?)</li><li><em>Nazali koyoka malamu.</em> (Je me sens bien.) · <em>Nazali koyoka malamu te.</em> (Je ne me sens pas bien.)</li><li><em>Nazali koyoka malili.</em> (J'ai froid.) · <em>Nazali koyoka molunge.</em> (J'ai chaud.)</li></ul><h3>3. Depuis : banda</h3><ul><li><em>Nazali kobela banda lobi.</em> (Je suis malade depuis hier.)</li><li><em>Banda ntango nini ?</em> (Depuis quand ?) → <em>Banda mikolo misato.</em> (Depuis trois jours.)</li></ul>"
+    },
+    {
+      "after": "Vocabulaire",
+      "name": "Vocabulaire en plus",
+      "html": "<h3>Le corps (suite)</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>monoko</td><td>bouche</td></tr><tr><td>lino / mino</td><td>dent(s)</td></tr><tr><td>litoi / matoi</td><td>oreille(s)</td></tr><tr><td>zolo</td><td>nez</td></tr><tr><td>kingo</td><td>cou</td></tr><tr><td>mokongo</td><td>dos</td></tr><tr><td>ntolo</td><td>poitrine</td></tr><tr><td>mosapi / misapi</td><td>doigt(s)</td></tr></tbody></table><h3>Maladies et soins</h3><table><thead><tr><th>Lingala</th><th>Français</th></tr></thead><tbody><tr><td>malaria</td><td>paludisme</td></tr><tr><td>kokosola</td><td>tousser</td></tr><tr><td>kosanza</td><td>vomir</td></tr><tr><td>pulupulu</td><td>diarrhée</td></tr><tr><td>mpota</td><td>plaie, blessure</td></tr><tr><td>kozoka</td><td>se blesser</td></tr><tr><td>tonga</td><td>aiguille ; piqûre</td></tr><tr><td>kotala monganga</td><td>consulter un médecin</td></tr><tr><td>pharmacie</td><td>pharmacie</td></tr><tr><td>malili</td><td>froid, fraîcheur</td></tr></tbody></table>"
+    },
+    {
+      "after": "Phrases utiles",
+      "name": "Dialogues",
+      "html": "<p>Lis chaque dialogue à voix haute deux fois, puis cache la traduction et redis-le de mémoire.</p><h3>Dialogue 1 : chez le médecin</h3><div class='box model'><p><strong>Monganga :</strong> <em>Mbote. Ozali koyoka ndenge nini ?</em></p><p><strong>Stan :</strong> <em>Nazali koyoka malamu te. Moto ezali kosala ngai pasi mpe nazali na fièvre.</em></p><p><strong>Monganga :</strong> <em>Banda ntango nini ?</em></p><p><strong>Stan :</strong> <em>Banda mikolo mibale. Nazali mpe kokosola.</em></p><p><strong>Monganga :</strong> <em>Tokotala soki ezali malaria. Okomela nkisi oyo mbala misato na mokolo.</em></p><p><strong>Stan :</strong> <em>Matondo monganga.</em></p><p><strong>Monganga :</strong> <em>Mela mai mingi mpe pema malamu. Okobika.</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Le médecin : Bonjour. Comment te sens-tu ? · Stan : Je ne me sens pas bien. J'ai mal à la tête et j'ai de la fièvre. · Le médecin : Depuis quand ? · Stan : Depuis deux jours. Je tousse aussi. · Le médecin : On va vérifier si c'est le paludisme. Tu prendras ce médicament trois fois par jour. · Stan : Merci docteur. · Le médecin : Bois beaucoup d'eau et repose-toi bien. Tu vas guérir.</p></details><h3>Dialogue 2 : une dispute et une réconciliation</h3><div class='box model'><p><strong>Grâce :</strong> <em>Ozali na nkanda na ngai ?</em></p><p><strong>Junior :</strong> <em>Ee… Olobaki ete okoya, kasi oyaki te.</em></p><p><strong>Grâce :</strong> <em>Limbisa ngai. Mama azalaki kobela, nazalaki na ye na lopitalo.</em></p><p><strong>Junior :</strong> <em>Ah, nayebaki te ! Azali malamu sikoyo ?</em></p><p><strong>Grâce :</strong> <em>Ee, abiki. Tolimbisana ?</em></p><p><strong>Junior :</strong> <em>Ee, tolimbisani. Tozali baninga !</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>Grâce : Tu es fâché contre moi ? · Junior : Oui… Tu avais dit que tu viendrais, mais tu n'es pas venue. · Grâce : Pardonne-moi. Maman était malade, j'étais avec elle à l'hôpital. · Junior : Ah, je ne savais pas ! Elle va bien maintenant ? · Grâce : Oui, elle est guérie. On se pardonne ? · Junior : Oui, on s'est pardonné. On est amis !</p></details>"
+    },
+    {
+      "after": "Dialogues",
+      "name": "Lecture",
+      "html": "<p>Lis le texte une première fois sans traduction, puis à voix haute. Réponds ensuite aux questions de lecture dans les exercices.</p><div class='box model'><p><strong>Nkoko azali kobela</strong></p><p><em>Mposo eleki, nkoko ya Junior abelaki. Azalaki na fièvre makasi mpe azalaki kokosola butu mobimba. Mokolo ya mibale, Junior amemaki ye na lopitalo. Monganga atalaki ye mpe alobaki ete ezali malaria. Apesaki ye nkisi mpe tonga moko. Nkoko afandaki na lopitalo mikolo misato. Bandeko nyonso bayaki kotala ye : basusu bamemelaki ye mbuma, basusu basambelaki elongo na ye. Lelo, nkoko azongi na ndako. Azali koyoka malamu, kasi naino azali na makasi te. Alobi : « Na libota, tosengeli kosungana. Matondo na bino nyonso ! »</em></p></div><details class='answers'><summary>Voir la traduction</summary><p>La semaine dernière, la grand-mère de Junior est tombée malade. Elle avait une forte fièvre et toussait toute la nuit. Le deuxième jour, Junior l'a emmenée à l'hôpital. Le médecin l'a examinée et a dit que c'était le paludisme. Il lui a donné des médicaments et une piqûre. La grand-mère est restée trois jours à l'hôpital. Toute la famille est venue la voir : certains lui ont apporté des fruits, d'autres ont prié avec elle. Aujourd'hui, la grand-mère est rentrée à la maison. Elle se sent bien, mais elle n'a pas encore de forces. Elle dit : « En famille, nous devons nous entraider. Merci à vous tous ! »</p></details><p><em>komema</em> : emmener, porter · <em>komemela</em> : apporter à quelqu'un · <em>makasi</em> : force</p>"
+    },
+    {
+      "after": "Écoute de la semaine",
+      "name": "Culture : la maladie, une affaire de famille",
+      "html": "<ul><li>Quand quelqu'un est malade, la famille se mobilise : on va le voir, on lui apporte à manger, on participe aux frais. Ne pas rendre visite serait mal vu.</li><li>Le <strong>paludisme</strong> (malaria) est très courant : une fièvre est souvent d'abord soupçonnée d'être un palu.</li><li>À côté de la médecine moderne, beaucoup utilisent aussi des remèdes traditionnels à base de plantes (<em>nkisi ya bankoko</em>, les remèdes des ancêtres).</li><li>Pour souhaiter un bon rétablissement : <em>Nzambe abikisa yo</em> (que Dieu te guérisse) ou <em>Bobiki malamu</em> (bon rétablissement, poli).</li></ul>"
+    }
+  ],
+  "cards": [
+    [
+      "kolingana",
+      "s'aimer (l'un l'autre)"
+    ],
+    [
+      "kosungana",
+      "s'entraider"
+    ],
+    [
+      "koyebana",
+      "se connaître"
+    ],
+    [
+      "kobundana",
+      "se disputer"
+    ],
+    [
+      "Tolimbisana",
+      "Pardonnons-nous"
+    ],
+    [
+      "Ozali koyoka ndenge nini ?",
+      "Comment te sens-tu ?"
+    ],
+    [
+      "Nazali koyoka malamu te",
+      "Je ne me sens pas bien"
+    ],
+    [
+      "Nazali koyoka malili",
+      "J'ai froid"
+    ],
+    [
+      "Banda ntango nini ?",
+      "Depuis quand ?"
+    ],
+    [
+      "Banda mikolo misato",
+      "Depuis trois jours"
+    ],
+    [
+      "monoko",
+      "bouche"
+    ],
+    [
+      "lino / mino",
+      "dent(s)"
+    ],
+    [
+      "litoi / matoi",
+      "oreille(s)"
+    ],
+    [
+      "zolo",
+      "nez"
+    ],
+    [
+      "mokongo",
+      "dos"
+    ],
+    [
+      "kokosola",
+      "tousser"
+    ],
+    [
+      "kosanza",
+      "vomir"
+    ],
+    [
+      "mpota",
+      "plaie, blessure"
+    ],
+    [
+      "kozoka",
+      "se blesser"
+    ],
+    [
+      "tonga",
+      "aiguille ; piqûre"
+    ],
+    [
+      "malaria",
+      "paludisme"
+    ],
+    [
+      "mbala misato na mokolo",
+      "trois fois par jour"
+    ],
+    [
+      "Ozali na nkanda na ngai ?",
+      "Tu es fâché contre moi ?"
+    ],
+    [
+      "komema",
+      "emmener, porter"
+    ],
+    [
+      "Bobiki malamu",
+      "Bon rétablissement"
+    ]
+  ],
+  "ex": [
+    {
+      "t": "Mets le verbe à la forme réciproque (-ana).",
+      "items": [
+        {
+          "k": "f",
+          "p": "Tosengeli ___ . (kosunga → nous entraider)",
+          "a": [
+            "kosungana"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Bango ___ mingi. (kolinga, présent -i → ils s'aiment beaucoup)",
+          "a": [
+            "balingani"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Biso ___ banda kala. (koyeba, -i → nous nous connaissons)",
+          "a": [
+            "toyebani"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Bana bazali ___ . (kobunda → les enfants se disputent)",
+          "a": [
+            "kobundana"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "___ lobi ! (komona, futur réciproque → on se verra demain)",
+          "a": [
+            "Tokomonana"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "la bouche",
+          "a": [
+            "monoko"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "le dos",
+          "a": [
+            "mokongo"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "tousser",
+          "a": [
+            "kokosola"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Comment te sens-tu ?",
+          "a": [
+            "Ozali koyoka ndenge nini ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "J'ai froid.",
+          "a": [
+            "Nazali koyoka malili."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Depuis quand ?",
+          "a": [
+            "Banda ntango nini ?"
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je suis malade depuis hier.",
+          "a": [
+            "Nazali kobela banda lobi."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Lecture « Nkoko azali kobela » : complète les phrases en français.",
+      "items": [
+        {
+          "k": "f",
+          "p": "La grand-mère avait une forte ___ .",
+          "a": [
+            "fièvre|fievre"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Le médecin a dit que c'était le ___ .",
+          "a": [
+            "paludisme|palu|malaria"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Elle est restée ___ jours à l'hôpital. (en chiffres)",
+          "a": [
+            "3|trois"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Certains lui ont apporté des ___ .",
+          "a": [
+            "fruits"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "Elle dit qu'en famille, il faut s'___ .",
+          "a": [
+            "entraider"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Chez le médecin : complète le dialogue (koyoka, banda, mbala, kokosola, pema).",
+      "items": [
+        {
+          "k": "f",
+          "p": "— Ozali ___ ndenge nini ?",
+          "a": [
+            "koyoka"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "— Nazali na fièvre ___ lobi.",
+          "a": [
+            "banda"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "— Nazali mpe ___ .",
+          "a": [
+            "kokosola"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "— Mela nkisi oyo ___ misato na mokolo.",
+          "a": [
+            "mbala"
+          ]
+        },
+        {
+          "k": "f",
+          "p": "— ___ malamu, okobika.",
+          "a": [
+            "Pema"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Traduis ces phrases en lingala.",
+      "items": [
+        {
+          "k": "s",
+          "p": "Nous devons nous entraider.",
+          "a": [
+            "Tosengeli kosungana.",
+            "Esengeli tosungana."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Je ne me sens pas bien.",
+          "a": [
+            "Nazali koyoka malamu te."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Pardonne-moi.",
+          "a": [
+            "Limbisa ngai."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Tu vas guérir.",
+          "a": [
+            "Okobika."
+          ]
+        },
+        {
+          "k": "s",
+          "p": "Bois beaucoup d'eau.",
+          "a": [
+            "Mela mai mingi."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Écris en lingala le récit d'une fois où tu as été malade (8 phrases au moins : symptômes, depuis quand, médecin, médicaments, comment tu te sens maintenant). Pas de correction automatique : relis-toi ou fais-toi corriger.",
+      "free": true,
+      "items": [
+        {
+          "k": "free",
+          "p": "Mbala moko, nabelaki…"
+        }
+      ]
+    }
+  ]
+}
