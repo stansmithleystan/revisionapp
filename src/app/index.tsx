@@ -1,4 +1,4 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { Linking, StyleSheet, Text, View } from 'react-native';
 import { Carousel } from '../components/Carousel';
 import { CATEGORIES, useSections } from '../lib/sections';
 import type { CarouselItem } from '../lib/sections';
@@ -36,6 +36,26 @@ export default function Accueil() {
           </View>
           <Text style={styles.h1}>Que veux-tu réviser ?</Text>
           <Text style={styles.lead}>Fais glisser les cartes, puis touche une catégorie pour l’ouvrir.</Text>
+          {/* Crédits de la bande son (licence CC BY 4.0 : l'auteur doit être cité). */}
+          <Text style={styles.credit}>
+            Musiques :{' '}
+            <Text
+              style={styles.link}
+              accessibilityRole="link"
+              onPress={() => Linking.openURL('https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/')}
+            >
+              Geoff Harvey (Purple Planet Music)
+            </Text>
+            , licence{' '}
+            <Text
+              style={styles.link}
+              accessibilityRole="link"
+              onPress={() => Linking.openURL('https://creativecommons.org/licenses/by/4.0/deed.fr')}
+            >
+              CC BY 4.0
+            </Text>
+            .
+          </Text>
         </>
       }
     />
@@ -48,4 +68,6 @@ const styles = StyleSheet.create({
   logo: { color: T.ink, fontSize: 15, fontWeight: '900', letterSpacing: 0.5 },
   h1: { color: T.ink, fontSize: 34, fontWeight: '900', letterSpacing: -0.8 },
   lead: { color: T.mute, fontSize: 15, lineHeight: 21, marginTop: 6 },
+  credit: { color: T.mute, fontSize: 12, lineHeight: 17, marginTop: 6 },
+  link: { textDecorationLine: 'underline' },
 });

@@ -1,6 +1,7 @@
 /**
- * Bande son : une boucle par catégorie et une par langue (fichiers de assets/music, composés par
- * scripts/music/compose.py). La musique suit la page ouverte, change en fondu, joue moins fort dans
+ * Bande son : un morceau par catégorie et un par langue (fichiers de assets/music) : des enregistrements de
+ * Geoff Harvey (Purple Planet Music) sous licence CC BY 4.0, préparés par scripts/music/real.py (crédits sur l'accueil).
+ * Les anciennes boucles synthétisées se refont avec scripts/music/compose.py. La musique suit la page ouverte, change en fondu, joue moins fort dans
  * les leçons et les exercices, et se coupe le temps d'une lecture à voix haute.
  * Un bouton ♪ l'active ou la coupe ; le choix est mémorisé sur l'appareil.
  */
@@ -23,6 +24,7 @@ const TRACKS = {
   ln: require('../../assets/music/ln.m4a'),
   sw: require('../../assets/music/sw.m4a'),
   pl: require('../../assets/music/pl.m4a'),
+  lr: require('../../assets/music/lr.m4a'),
   ja: require('../../assets/music/ja.m4a'),
 } as const;
 type TrackId = keyof typeof TRACKS;
@@ -46,8 +48,7 @@ const BY_BASE: Record<string, TrackId> = {
   anglais: 'en',
   espagnol: 'es',
   lingala: 'ln',
-  // Laari : même rumba congolaise que le lingala.
-  laari: 'ln',
+  laari: 'lr',
   swahili: 'sw',
   pulaar: 'pl',
   japonais: 'ja',
