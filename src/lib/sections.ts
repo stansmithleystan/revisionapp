@@ -71,7 +71,7 @@ export const CATEGORIES: { id: CategoryId; title: string; badge: string; color: 
     color: SECTION.en,
     deep: T.headEn,
     kind: 'en',
-    desc: 'Anglais, espagnol, créole, lingala, laari, swahili, pulaar, japonais et coréen, chacun en 12 semaines.',
+    desc: 'Anglais, coréen, créole, espagnol, japonais, laari, lingala, pulaar et swahili, chacun en 12 semaines.',
   },
 ];
 
@@ -159,10 +159,10 @@ export function useSections(): Section[] {
     },
     course(EN , 'En', 'Anglais en 12 semaines', 'De A2 à B1 : leçons, exercices corrigés, cartes mémoire et verbes irréguliers.'),
     course(
-      ES ,
-      'Es',
-      'Espagnol en 12 semaines',
-      'De débutant à A2-B1 : leçons, exercices corrigés, cartes mémoire et 89 verbes irréguliers.',
+      KO,
+      '한',
+      'Coréen en 12 semaines',
+      'Du hangeul à la conversation : leçons, exercices corrigés, cartes mémoire à écouter et conjugaison.',
     ),
     course(
       CR,
@@ -171,28 +171,10 @@ export function useSections(): Section[] {
       'Le créole de Guadeloupe et de Martinique, du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
     ),
     course(
-      LN ,
-      'Ln',
-      'Lingala en 12 semaines',
-      'Du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
-    ),
-    course(
-      LR,
-      'Lr',
-      'Laari en 12 semaines',
-      'Le laari (kikongo) de Brazzaville, du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
-    ),
-    course(
-      SW ,
-      'Sw',
-      'Swahili en 12 semaines',
-      'Le swahili de l’est du Congo : leçons, exercices corrigés, cartes mémoire et conjugaison.',
-    ),
-    course(
-      PL ,
-      'Pl',
-      'Pulaar en 12 semaines',
-      'Pulaar du Fuuta Tooro, du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
+      ES ,
+      'Es',
+      'Espagnol en 12 semaines',
+      'De débutant à A2-B1 : leçons, exercices corrigés, cartes mémoire et 89 verbes irréguliers.',
     ),
     course(
       JA ,
@@ -201,10 +183,28 @@ export function useSections(): Section[] {
       'Du grand débutant au JLPT N5 : kana, leçons, exercices corrigés, cartes mémoire et conjugaison.',
     ),
     course(
-      KO,
-      '한',
-      'Coréen en 12 semaines',
-      'Du hangeul à la conversation : leçons, exercices corrigés, cartes mémoire à écouter et conjugaison.',
+      LR,
+      'Lr',
+      'Laari en 12 semaines',
+      'Le laari (kikongo) de Brazzaville, du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
+    ),
+    course(
+      LN ,
+      'Ln',
+      'Lingala en 12 semaines',
+      'Du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
+    ),
+    course(
+      PL ,
+      'Pl',
+      'Pulaar en 12 semaines',
+      'Pulaar du Fuuta Tooro, du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
+    ),
+    course(
+      SW ,
+      'Sw',
+      'Swahili en 12 semaines',
+      'Le swahili de l’est du Congo : leçons, exercices corrigés, cartes mémoire et conjugaison.',
     ),
   ];
 }

@@ -12,14 +12,14 @@ const CHIPS = [
   { label: 'Français', color: SECTION.fr },
   { label: 'Ve République', color: SECTION.ve },
   { label: 'Anglais', color: SECTION.en },
-  { label: 'Espagnol', color: SECTION.es },
+  { label: 'Coréen', color: SECTION.ko },
   { label: 'Créole', color: SECTION.cr },
-  { label: 'Lingala', color: SECTION.ln },
+  { label: 'Espagnol', color: SECTION.es },
+  { label: 'Japonais', color: SECTION.ja },
   { label: 'Laari', color: SECTION.lr },
+  { label: 'Lingala', color: SECTION.ln },
   { label: 'Pulaar', color: SECTION.pl },
   { label: 'Swahili', color: SECTION.sw },
-  { label: 'Japonais', color: SECTION.ja },
-  { label: 'Coréen', color: SECTION.ko },
 ];
 /** Faces du prisme 3D : une par section. */
 const FACES = [
@@ -27,14 +27,14 @@ const FACES = [
   ['Fr', SECTION.fr],
   ['Ve', SECTION.ve],
   ['En', SECTION.en],
-  ['Es', SECTION.es],
+  ['한', SECTION.ko],
   ['Cr', SECTION.cr],
-  ['Ln', SECTION.ln],
+  ['Es', SECTION.es],
+  ['日本', SECTION.ja],
   ['Lr', SECTION.lr],
+  ['Ln', SECTION.ln],
   ['Pl', SECTION.pl],
   ['Sw', SECTION.sw],
-  ['日本', SECTION.ja],
-  ['한', SECTION.ko],
 ] as const;
 
 /**
