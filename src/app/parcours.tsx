@@ -17,10 +17,12 @@ import {
 import { useColors } from '../lib/colors';
 import { useProgress } from '../lib/progress';
 import { T } from '../lib/theme';
+import { column, useBleed } from '../lib/screen';
 
 const TOTAL_Q = allQuestions().length;
 
 export default function Parcours() {
+  const bleed = useBleed(20);
   const c = useColors();
   const router = useRouter();
   const { state } = useProgress();
@@ -33,8 +35,8 @@ export default function Parcours() {
   const nErr = Object.keys(state.err).length;
 
   return (
-    <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: 40 }}>
-      <View style={styles.hero}>
+    <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={[{ paddingBottom: 40 }, column]}>
+      <View style={[styles.hero, bleed]}>
         <Text style={styles.heroTitle}>Ta ligne de révision AMF, de l’essentiel au secondaire</Text>
         <Text style={styles.heroText}>
           Les 12 thèmes, classés selon leur poids à l’examen. Les questions de catégorie A comptent double dans le

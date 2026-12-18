@@ -10,9 +10,11 @@ import { useCourse } from '../../lib/course';
 import { useColors } from '../../lib/colors';
 import { checksOf, currentWeek, toReview, useEnProgress, weekDone, weekPct } from '../../lib/enProgress';
 import { T } from '../../lib/theme';
+import { column, useBleed } from '../../lib/screen';
 
 /** Accueil d'un cours de langue en 12 semaines (anglais ou lingala, selon useCourse). */
 export function LangHome() {
+  const bleed = useBleed(20);
   const c = useColors();
   const C = useCourse();
   const { PHASES, ROUTINE, verbs, weekByN, weeks } = C;
@@ -32,9 +34,9 @@ export function LangHome() {
   const kanaTotal = C.kana?.filter((x) => x[0] !== '-').length ?? 0;
 
   return (
-    <ScrollView contentContainerStyle={{ paddingBottom: 32 }}>
+    <ScrollView contentContainerStyle={[{ paddingBottom: 32 }, column]}>
       {focused && <StatusBar style="dark" />}
-      <View style={[styles.hero, { backgroundColor: e.deep, paddingTop: insets.top + 12 }]}>
+      <View style={[styles.hero, { backgroundColor: e.deep, paddingTop: insets.top + 12 }, bleed]}>
         <HomeLink />
         <View style={styles.topRow}>
           <Text style={styles.brand}>{C.name} · 12 semaines</Text>

@@ -10,11 +10,13 @@ import { colorOf, getTheme, order, palette, priorityOf } from '../lib/content';
 import { useColors } from '../lib/colors';
 import { useProgress } from '../lib/progress';
 import { T } from '../lib/theme';
+import { column, useBleed } from '../lib/screen';
 
 /** Seuil de réussite au QCM pour considérer une station comme acquise. */
 const PASS = 80;
 
 export default function Accueil() {
+  const bleed = useBleed(20);
   const c = useColors();
   const router = useRouter();
   const insets = useSafeAreaInsets();
@@ -43,10 +45,10 @@ export default function Accueil() {
     : null;
 
   return (
-    <ScrollView contentContainerStyle={{ paddingBottom: 32 }}>
+    <ScrollView contentContainerStyle={[{ paddingBottom: 32 }, column]}>
       {/* Texte clair sur le bandeau, seulement quand l'accueil est affiché. */}
       {focused && <StatusBar style="dark" />}
-      <View style={[styles.hero, { paddingTop: insets.top + 16 }]}>
+      <View style={[styles.hero, { paddingTop: insets.top + 16 }, bleed]}>
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
           <View>
             <HomeLink />

@@ -8,6 +8,7 @@ import { useColors } from '../../../lib/colors';
 import { cardsOf, chapters, coursOf, eventsOf, isDue, shuffle, useVeColors } from '../../../lib/ve';
 import type { Chapter } from '../../../lib/ve';
 import { useVeProgress } from '../../../lib/veProgress';
+import { column } from '../../../lib/screen';
 
 const TABS = [
   ['cours', 'Cours'],
@@ -45,7 +46,7 @@ export default function ChapitreVe() {
   return (
     <>
       <Stack.Screen options={{ title: ch.t }} />
-      <ScrollView ref={scroll} contentContainerStyle={styles.pad} keyboardShouldPersistTaps="handled">
+      <ScrollView ref={scroll} contentContainerStyle={[styles.pad, column]} keyboardShouldPersistTaps="handled">
         <Text style={[styles.yr, { color: v.red }]}>{ch.t}</Text>
         <Text style={[styles.title, { color: c.ink }]}>{ch.n}</Text>
         <Text style={{ color: c.mute, fontSize: 15 }}>{ch.who}</Text>

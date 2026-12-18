@@ -8,8 +8,10 @@ import { categoryLabel, colorOf, getTheme, onColorOf, order, palette, priorityOf
 import { useColors } from '../../lib/colors';
 import { useProgress } from '../../lib/progress';
 import { T } from '../../lib/theme';
+import { column, useBleed } from '../../lib/screen';
 
 export default function ThemeScreen() {
+  const bleed = useBleed(20);
   const params = useLocalSearchParams<{ n: string; s?: string }>();
   const n = Number(params.n);
   const t = getTheme(n);
@@ -56,8 +58,8 @@ export default function ThemeScreen() {
           headerShadowVisible: false,
         }}
       />
-      <ScrollView ref={scroll} contentContainerStyle={{ paddingBottom: 60 }}>
-        <View style={[styles.head, { backgroundColor: col }]}>
+      <ScrollView ref={scroll} contentContainerStyle={[{ paddingBottom: 60 }, column]}>
+        <View style={[styles.head, { backgroundColor: col }, bleed]}>
           <Text style={[styles.meta, { color: on }]}>
             Priorité {priorityOf(n)} sur 12 · {WEIGHT[n][0]} questions · {categoryLabel(n)}
           </Text>

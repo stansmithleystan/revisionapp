@@ -8,11 +8,13 @@ import type { Verb } from '../../lib/anglais';
 import { useColors } from '../../lib/colors';
 import { useEnProgress } from '../../lib/enProgress';
 import { T } from '../../lib/theme';
+import { column, useBleed } from '../../lib/screen';
 
 type Tab = 'table' | 'fam' | 'quiz';
 
 /** Fiche des verbes du cours courant : tableau, familles et quiz. */
 export function LangVerbs() {
+  const bleed = useBleed(20);
   const c = useColors();
   const e = useEnColors();
   const { verbs, verbsTitle, verbsIntro, FAM } = useCourse();
@@ -24,7 +26,7 @@ export function LangVerbs() {
     ['quiz', 'Quiz'],
   ];
   const head = (
-    <View style={[styles.head, { backgroundColor: e.deep }]}>
+    <View style={[styles.head, { backgroundColor: e.deep }, bleed]}>
       <Text style={styles.h1}>{verbsTitle}</Text>
       <Text style={[styles.sub, { color: e.onDeep }]}>
         {verbs.length} {verbsIntro}
@@ -47,7 +49,7 @@ export function LangVerbs() {
   if (tab === 'table') return <Table head={head} />;
   return (
     <ScrollView
-      contentContainerStyle={{ paddingBottom: 48 }}
+      contentContainerStyle={[{ paddingBottom: 48 }, column]}
       automaticallyAdjustKeyboardInsets
       keyboardShouldPersistTaps="handled"
     >
@@ -95,7 +97,7 @@ function Table({ head }: { head: React.ReactElement }) {
       keyExtractor={(v) => v.inf}
       keyboardShouldPersistTaps="handled"
       automaticallyAdjustKeyboardInsets
-      contentContainerStyle={{ paddingBottom: 48 }}
+      contentContainerStyle={[{ paddingBottom: 48 }, column]}
       ListHeaderComponent={
         <>
           {head}

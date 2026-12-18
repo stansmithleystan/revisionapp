@@ -9,6 +9,7 @@ import { useColors } from '../lib/colors';
 import { useProgress } from '../lib/progress';
 import { Button, ProgressBar } from './ui';
 import { T } from '../lib/theme';
+import { column } from '../lib/screen';
 
 type Props = {
   questions: Question[];
@@ -90,7 +91,7 @@ function QuizRun({
     const themesSeen = order.filter((t) => by[t]);
 
     return (
-      <ScrollView ref={scroll} contentContainerStyle={styles.pad}>
+      <ScrollView ref={scroll} contentContainerStyle={[styles.pad, column]}>
         <FadeIn duration={420}>
           <Text style={[styles.meta, { color: c.mute }]}>Résultat</Text>
           <Text style={[styles.score, { color: pct >= 80 ? palette.green : palette.red }]}>{pct} %</Text>
@@ -191,7 +192,7 @@ function QuizRun({
   };
 
   return (
-    <ScrollView ref={scroll} contentContainerStyle={styles.pad}>
+    <ScrollView ref={scroll} contentContainerStyle={[styles.pad, column]}>
       <FadeIn key={i} duration={420} axis="y" tilt={-70}>
         <View style={styles.qhead}>
           <Text style={[styles.meta, { color: c.mute }]}>

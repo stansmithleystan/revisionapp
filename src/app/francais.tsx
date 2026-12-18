@@ -12,10 +12,12 @@ import { dictees, faultsIn, lessonMark, lessons, SET_PASS, sets, useFrColors } f
 import type { FrColors } from '../lib/francais';
 import { useFrProgress } from '../lib/frProgress';
 import { T } from '../lib/theme';
+import { column, useBleed } from '../lib/screen';
 
 type Tab = 'lecons' | 'exercices';
 
 export default function Francais() {
+  const bleed = useBleed(16);
   const c = useColors();
   const f = useFrColors();
   const router = useRouter();
@@ -29,9 +31,9 @@ export default function Francais() {
   const nWrong = Object.keys(state.wrong).length;
 
   return (
-    <ScrollView contentContainerStyle={{ paddingBottom: 32 }}>
+    <ScrollView contentContainerStyle={[{ paddingBottom: 32 }, column]}>
       {focused && <StatusBar style="dark" />}
-      <View style={[styles.header, { paddingTop: insets.top + 12, backgroundColor: f.navy }]}>
+      <View style={[styles.header, { paddingTop: insets.top + 12, backgroundColor: f.navy }, bleed]}>
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
           <View>
             <HomeLink />

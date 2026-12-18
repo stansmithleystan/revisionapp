@@ -13,11 +13,13 @@ import { useColors } from '../../lib/colors';
 import { useCourse, useEnColors } from '../../lib/course';
 import { checksOf, exScore, useEnProgress, weekDone, weekPct } from '../../lib/enProgress';
 import { T } from '../../lib/theme';
+import { column, useBleed } from '../../lib/screen';
 
 type Tab = 'lesson' | 'cards' | 'track';
 
 /** Une semaine d'un cours de langue : leçon, cartes mémoire, suivi. */
 export function LangWeek() {
+  const bleed = useBleed(20);
   const { n: raw } = useLocalSearchParams<{ n: string }>();
   const n = Number(raw);
   const w = useCourse().weekByN(n);
@@ -47,12 +49,12 @@ export function LangWeek() {
   return (
     <ScrollView
       ref={scroll}
-      contentContainerStyle={{ paddingBottom: 48 }}
+      contentContainerStyle={[{ paddingBottom: 48 }, column]}
       automaticallyAdjustKeyboardInsets
       keyboardShouldPersistTaps="handled"
     >
       <Stack.Screen options={{ title: `Semaine ${n}` }} />
-      <View style={[styles.head, { backgroundColor: e.deep }]}>
+      <View style={[styles.head, { backgroundColor: e.deep }, bleed]}>
         <Text style={styles.h1}>
           Semaine {n} : {w.title}
         </Text>

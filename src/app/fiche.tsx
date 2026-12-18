@@ -5,16 +5,18 @@ import { Blocks } from '../components/Blocks';
 import { annexSections, introSections } from '../lib/content';
 import { useColors } from '../lib/colors';
 import { T } from '../lib/theme';
+import { column, useBleed } from '../lib/screen';
 
 const SECTIONS = [...introSections, ...annexSections];
 
 export default function Fiche() {
+  const bleed = useBleed(20);
   const c = useColors();
   const scroll = useRef<ScrollViewInstance>(null);
   const ys = useRef<number[]>([]);
   return (
-    <ScrollView ref={scroll} contentContainerStyle={{ paddingBottom: 60 }}>
-      <View style={[styles.head, { backgroundColor: T.headAmf }]}>
+    <ScrollView ref={scroll} contentContainerStyle={[{ paddingBottom: 60 }, column]}>
+      <View style={[styles.head, { backgroundColor: T.headAmf }, bleed]}>
         <Text style={styles.meta}>À relire la veille de l’examen</Text>
         <Text style={styles.title}>L’examen, les formules et les chiffres clés</Text>
       </View>

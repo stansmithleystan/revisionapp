@@ -4,6 +4,7 @@ import { Quiz } from '../components/Quiz';
 import { allQuestions, drawExam } from '../lib/content';
 import type { Question } from '../lib/content';
 import { useColors } from '../lib/colors';
+import { column } from '../lib/screen';
 
 const CHOICES = [
   { k: 30, title: 'Mini examen', sub: '30 questions, environ 30 minutes' },
@@ -18,7 +19,7 @@ export default function Exam() {
   if (run) return <Quiz key={run.id} questions={run.qs} feedback={false} reshuffle />;
 
   return (
-    <ScrollView contentContainerStyle={styles.pad}>
+    <ScrollView contentContainerStyle={[styles.pad, column]}>
       <Text style={[styles.text, { color: c.ink }]}>
         Les questions sont tirées dans tous les thèmes, en proportion de leur poids à l’examen. La correction arrive
         seulement à la fin, avec ton score par thème. Le vrai examen compte 120 questions en 2 heures, soit 1 minute par

@@ -7,6 +7,7 @@ import { Button } from '../../../components/ui';
 import { useColors } from '../../../lib/colors';
 import { lessonById, lessons, SET_PASS, sets, useFrColors } from '../../../lib/francais';
 import { useFrProgress } from '../../../lib/frProgress';
+import { column } from '../../../lib/screen';
 
 export default function Lecon() {
   const { id: raw } = useLocalSearchParams<{ id: string }>();
@@ -40,7 +41,7 @@ export default function Lecon() {
   return (
     <>
       <Stack.Screen options={{ title: l.id === 0 ? 'Méthode' : l.id === 12 ? 'Fiche mémo' : `Leçon ${l.id}` }} />
-      <ScrollView ref={scroll} contentContainerStyle={styles.pad}>
+      <ScrollView ref={scroll} contentContainerStyle={[styles.pad, column]}>
         <Text style={[styles.title, { color: c.ink }]}>{l.title}</Text>
         <Blocks blocks={l.blocks} serif accent={f.heading} quoteBar={f.yellow} strikeColor={f.red} compactTables />
 

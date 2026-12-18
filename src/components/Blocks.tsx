@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { useAppSize } from '../lib/screen';
+import { useContentWidth } from '../lib/screen';
 import type { Block, FormulaPart, Run } from '../lib/content';
 import { useColors } from '../lib/colors';
 import type { Colors } from '../lib/colors';
@@ -125,7 +125,7 @@ function headPeriod(head: Run[][]): number {
 }
 
 function Table({ head: head0, rows: rows0, c, look }: { head: Run[][]; rows: Run[][][]; c: Colors; look: Look }) {
-  const { width } = useAppSize();
+  const width = useContentWidth();
   let head = head0;
   let rows = rows0;
   const period = look.compactTables ? headPeriod(head0) : 0;
