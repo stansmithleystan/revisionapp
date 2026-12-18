@@ -6,7 +6,7 @@ import { Splash } from '../components/Splash';
 import { StatusBar } from 'expo-status-bar';
 import { useColors } from '../lib/colors';
 import { Music } from '../lib/music';
-import { EN, ES, JA, LN, PL, SW } from '../lib/course';
+import { EN, ES, JA, LN, LR, PL, SW } from '../lib/course';
 import { LangProgressProvider } from '../lib/enProgress';
 import { FrProgressProvider } from '../lib/frProgress';
 import { VeProgressProvider } from '../lib/veProgress';
@@ -71,6 +71,11 @@ export default function RootLayout() {
     headerTintColor: T.ink,
     headerShadowVisible: false,
   };
+  const lrHeader = {
+    headerStyle: { backgroundColor: T.headLr },
+    headerTintColor: T.ink,
+    headerShadowVisible: false,
+  };
   const veHeader = {
     headerStyle: { backgroundColor: T.headVe },
     headerTintColor: T.ink,
@@ -86,6 +91,7 @@ export default function RootLayout() {
                 <LangProgressProvider course={JA}>
                   <LangProgressProvider course={PL}>
                     <LangProgressProvider course={SW}>
+                    <LangProgressProvider course={LR}>
                   <IntroDone.Provider value={!loading}>
                     {/* Sur le web, l'app prend la largeur de la fenêtre (plafonnée et centrée sur très grand écran) ; sur mobile, tout l'écran. */}
                     <View style={web ? webFrame : { flex: 1 }}>
@@ -115,6 +121,7 @@ export default function RootLayout() {
                         <Stack.Screen name="lingala" options={{ headerShown: false, title: 'Lingala' }} />
                         <Stack.Screen name="pulaar" options={{ headerShown: false, title: 'Pulaar' }} />
                         <Stack.Screen name="swahili" options={{ headerShown: false, title: 'Swahili' }} />
+                        <Stack.Screen name="laari" options={{ headerShown: false, title: 'Laari' }} />
                         {/* Certification AMF */}
                         <Stack.Screen name="parcours" options={{ title: 'Parcours' }} />
                         <Stack.Screen name="examen" options={{ title: 'Examen blanc' }} />
@@ -152,12 +159,17 @@ export default function RootLayout() {
                         <Stack.Screen name="swahili/semaine/[n]" options={{ title: 'Semaine', ...swHeader }} />
                         <Stack.Screen name="swahili/verbes" options={{ title: 'Conjugaison', ...swHeader }} />
                         <Stack.Screen name="swahili/revision" options={{ title: 'Révision', ...swHeader }} />
+                        {/* Laari en 12 semaines */}
+                        <Stack.Screen name="laari/semaine/[n]" options={{ title: 'Semaine', ...lrHeader }} />
+                        <Stack.Screen name="laari/verbes" options={{ title: 'Conjugaison', ...lrHeader }} />
+                        <Stack.Screen name="laari/revision" options={{ title: 'Révision', ...lrHeader }} />
                       </Stack>
                       {/* Bande son et bouton ♪ (masqués pendant l'écran de chargement). */}
                       {!loading && <Music />}
                       {loading && <Splash onDone={done} />}
                     </View>
                   </IntroDone.Provider>
+                    </LangProgressProvider>
                     </LangProgressProvider>
                   </LangProgressProvider>
                 </LangProgressProvider>

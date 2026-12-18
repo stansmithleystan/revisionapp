@@ -10,6 +10,7 @@
 - scripts/pulaar/{weeks,verbs,ex}.json -> src/data/pulaar.json (pulaar en 12 semaines, même format que le lingala)
 - scripts/swahili/{weeks,verbs,ex}.json -> src/data/swahili.json (swahili de l'est du Congo ; weeks.json est produit
   par scripts/swahili/build_weeks.py à partir du document source)
+- scripts/laari/{weeks,verbs,ex}.json -> src/data/laari.json (laari de Brazzaville en 12 semaines, même format que le lingala)
 
 Usage : python3 scripts/convert.py
 """
@@ -39,6 +40,8 @@ SRC_PL = ROOT / "scripts" / "pulaar"
 OUT_PL = ROOT / "src" / "data" / "pulaar.json"
 SRC_SW = ROOT / "scripts" / "swahili"
 OUT_SW = ROOT / "src" / "data" / "swahili.json"
+SRC_LR = ROOT / "scripts" / "laari"
+OUT_LR = ROOT / "src" / "data" / "laari.json"
 
 
 # ---------- Formules LaTeX -> morceaux affichables ----------
@@ -385,6 +388,7 @@ if __name__ == "__main__":
     main_en(SRC_JA, OUT_JA)
     main_en(SRC_PL, OUT_PL)
     main_en(SRC_SW, OUT_SW)
+    main_en(SRC_LR, OUT_LR)
     # Japonais : le tableau des kana (signe, lecture en rōmaji, série) pour l'écran Kana.
     kana = json.loads((SRC_JA / "kana.json").read_text("utf-8"))
     (ROOT / "src/data/kana.json").write_text(json.dumps(kana, ensure_ascii=False, separators=(",", ":")), "utf-8")

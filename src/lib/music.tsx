@@ -46,6 +46,8 @@ const BY_BASE: Record<string, TrackId> = {
   anglais: 'en',
   espagnol: 'es',
   lingala: 'ln',
+  // Laari : même rumba congolaise que le lingala.
+  laari: 'ln',
   swahili: 'sw',
   pulaar: 'pl',
   japonais: 'ja',

@@ -30,6 +30,7 @@ export const T = {
   indigo: '#3A49A8', // indigo (Japonais)
   earth: '#8E4A1C', // terre du Fuuta (Pulaar)
   olive: '#5E7A12', // vert des collines du Kivu (Swahili)
+  forest: '#1F7A3F', // vert de la forêt du Pool (Laari)
   // Fonds teintés (réponses justes, fausses, à revoir)
   tealBg: '#DDF3F0',
   roseBg: '#FCE4EC',
@@ -45,6 +46,7 @@ export const T = {
   headJa: '#E4E7F8',
   headPl: '#F6E6D6',
   headSw: '#ECF1DA',
+  headLr: '#DFF0E3',
 } as const;
 
 /**
@@ -65,6 +67,8 @@ export const COUNTRY = {
   sw: { main: '#007AAA', accent: '#1EB53A', tint: '#DDEFF6' },
   // Sénégal : vert, bordure jaune.
   pl: { main: '#00853F', accent: '#FDEF42', tint: '#DDF0E5' },
+  // Congo-Brazzaville : vert, bordure rouge.
+  lr: { main: '#009543', accent: '#DC241F', tint: '#DDF2E6' },
   // Japon : rouge, bordure blanche.
   ja: { main: '#BC002D', accent: '#FFFFFF', tint: '#F6DEE4' },
 } as const;
@@ -80,4 +84,5 @@ export const SECTION = {
   ja: T.indigo,
   pl: T.earth,
   sw: T.olive,
+  lr: T.forest,
 } as const;

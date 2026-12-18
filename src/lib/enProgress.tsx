@@ -101,6 +101,7 @@ const contexts = {
   ja: createContext<Ctx | null>(null),
   pl: createContext<Ctx | null>(null),
   sw: createContext<Ctx | null>(null),
+  lr: createContext<Ctx | null>(null),
 };
 
 /** Progression d'un cours de langue, sauvegardée sur le téléphone sous `course.storageKey`. */
