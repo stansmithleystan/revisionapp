@@ -7,7 +7,7 @@
  */
 import * as THREE from 'three';
 
-export type CharacterKind = 'amf' | 'fr' | 've' | 'en' | 'es' | 'ln' | 'ja' | 'pl' | 'sw' | 'lr';
+export type CharacterKind = 'amf' | 'fr' | 've' | 'en' | 'es' | 'ln' | 'ja' | 'pl' | 'sw' | 'lr' | 'ko' | 'cr';
 
 type Look = {
   skin: number;
@@ -18,7 +18,7 @@ type Look = {
   pants: number;
   shoes: number;
   /** Chapeau : aucun, béret, casquette ou chapeau conique peul (tengaade). */
-  hat?: { kind: 'beret' | 'cap' | 'tengaade' | 'headwrap' | 'fedora'; color: number };
+  hat?: { kind: 'beret' | 'cap' | 'tengaade' | 'headwrap' | 'fedora' | 'madras'; color: number };
 };
 
 const LOOKS: Record<CharacterKind, Look> = {
@@ -81,6 +81,18 @@ const LOOKS: Record<CharacterKind, Look> = {
     pants: 0xe8579a,
     shoes: 0x120c0a,
     hat: { kind: 'fedora', color: 0x1b1d24 },
+  },
+  // Hanbok : veste (jeogori) rose à ruban rouge, longue jupe (chima) bleu nuit, chignon.
+  ko: { skin: 0xf1cfb0, hair: 0x15100e, hairStyle: 'bun', top: 0xf4a6c4, pants: 0x27347a, shoes: 0xf2f3f7 },
+  // Robe créole en madras (carreaux rouges, jaunes et verts) et coiffe madras nouée.
+  cr: {
+    skin: 0x7a4a2c,
+    hair: 0x120c0a,
+    hairStyle: 'short',
+    top: 0xf5c400,
+    pants: 0xd7263d,
+    shoes: 0x3a2a1a,
+    hat: { kind: 'madras', color: 0xd7263d },
   },
 };
 
@@ -254,6 +266,47 @@ export function build(kind: CharacterKind): Rig {
       band.position.y = y;
       body.add(band);
     });
+  }
+  if (kind === 'ko') {
+    // Chima : longue jupe évasée de la poitrine aux pieds ; col blanc (dongjeong) et ruban rouge (otgoreum).
+    const chima = new THREE.Mesh(new THREE.ConeGeometry(0.55, 1.25, 28, 1, true), mat(0x27347a, 0.5));
+    chima.material.side = THREE.DoubleSide;
+    chima.position.y = 0.72;
+    const collar = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.3, 0.03), mat(0xf2f3f7, 0.5));
+    collar.position.set(0.05, 1.58, 0.26);
+    collar.rotation.z = 0.5;
+    const ribbon = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.42, 0.03), mat(0xd12e63, 0.4));
+    ribbon.position.set(0.1, 1.28, 0.28);
+    ribbon.rotation.z = 0.12;
+    const knot = new THREE.Mesh(new THREE.SphereGeometry(0.06, 10, 8), mat(0xd12e63, 0.4));
+    knot.position.set(0.08, 1.48, 0.28);
+    body.add(chima, collar, ribbon, knot);
+  }
+  if (kind === 'cr') {
+    // Grande jupe évasée rouge, bandes de madras jaunes et vertes, jupon blanc qui dépasse.
+    const skirt = new THREE.Mesh(new THREE.ConeGeometry(0.62, 1.0, 28, 1, true), mat(0xd7263d, 0.5));
+    skirt.material.side = THREE.DoubleSide;
+    skirt.position.y = 0.72;
+    const lace = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.64, 0.06, 28, 1, true), mat(0xf2f3f7, 0.6));
+    lace.material.side = THREE.DoubleSide;
+    lace.position.y = 0.2;
+    body.add(skirt, lace);
+    [
+      [0.42, 0xf5c400],
+      [0.62, 0x00843d],
+      [0.86, 0xf5c400],
+    ].forEach(([y, c]) => {
+      const band = new THREE.Mesh(new THREE.TorusGeometry(0.62 - (y - 0.22) * 0.62, 0.025, 6, 28), mat(c, 0.5));
+      band.rotation.x = Math.PI / 2;
+      band.position.y = y;
+      body.add(band);
+    });
+    // Collier choux (grosses perles dorées).
+    for (let k = 0; k < 5; k++) {
+      const bead = new THREE.Mesh(new THREE.SphereGeometry(0.035, 8, 6), mat(0xf5b700, 0.3));
+      bead.position.set((k - 2) * 0.07, 1.62 - Math.abs(k - 2) * -0.02 - 0.04, 0.27);
+      body.add(bead);
+    }
   }
   if (kind === 'lr') {
     // Plastron de chemise blanche, nœud papillon jaune, pochette verte et deux boutons dorés.
@@ -476,6 +529,23 @@ export function build(kind: CharacterKind): Rig {
     head.add(brim, crown, ribbon);
   }
 
+  if (L.hat?.kind === 'madras') {
+    // Coiffe madras (tèt maré) : foulard à carreaux noué, avec ses pointes dressées sur le dessus.
+    const wrap = new THREE.Mesh(new THREE.SphereGeometry(0.33, 20, 14, 0, Math.PI * 2, 0, Math.PI / 1.9), mat(L.hat.color, 0.6));
+    wrap.position.y = 0.32;
+    wrap.scale.set(1, 1.2, 1);
+    const stripe = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.03, 6, 24), mat(0xf5c400, 0.5));
+    stripe.rotation.x = Math.PI / 2;
+    stripe.position.y = 0.42;
+    head.add(wrap, stripe);
+    [-1, 1].forEach((side) => {
+      const tip = new THREE.Mesh(new THREE.ConeGeometry(0.07, 0.28, 8), mat(side < 0 ? L.hat!.color : 0x00843d, 0.6));
+      tip.position.set(side * 0.1, 0.78, 0.02);
+      tip.rotation.z = -side * 0.35;
+      head.add(tip);
+    });
+  }
+
   root.position.y = -1.25;
   return { root, body, head, armL, armR, legL: legs[0], legR: legs[1] };
 }
@@ -579,6 +649,37 @@ export function pose(kind: CharacterKind, r: Rig, t: number) {
       r.armL.rotation.x = -0.15;
       r.armR.rotation.z = 0.25 + Math.max(0, s(t * 0.9)) * 1.9 + s(t * 7) * 0.12;
       r.head.rotation.z = -s(t * 4) * 0.04;
+      break;
+    }
+    case 'ko': {
+      // Salut coréen (inclinaison les mains jointes), puis un cœur avec les doigts près du visage.
+      const cyc = t % 6;
+      if (cyc < 2.5) {
+        const bow = Math.sin((Math.min(cyc, 2) / 2) * Math.PI);
+        r.body.rotation.x = bow * 0.3;
+        r.head.rotation.x = bow * 0.3;
+        r.armL.rotation.set(-0.35, 0, 0.25);
+        r.armR.rotation.set(-0.35, 0, -0.25);
+      } else {
+        r.armR.rotation.x = -2.2;
+        r.armR.rotation.z = -0.35 + s(t * 4) * 0.05;
+        r.head.rotation.z = 0.12;
+        r.head.rotation.y = s(t * 1.5) * 0.15;
+        r.body.position.y = Math.abs(s(t * 3)) * 0.03;
+      }
+      break;
+    }
+    case 'cr': {
+      // Biguine : hanches qui ondulent, une main tient la jupe, l'autre se lève, petits pas de côté.
+      r.body.rotation.z = s(t * 4) * 0.1;
+      r.body.rotation.y = s(t * 2) * 0.3;
+      r.body.position.y = -Math.abs(s(t * 4)) * 0.04;
+      r.armL.rotation.z = -0.6 + s(t * 4) * 0.15;
+      r.armL.rotation.x = 0.2;
+      r.armR.rotation.z = 2.2 + s(t * 4 + 1) * 0.3;
+      r.legL.rotation.x = s(t * 4) * 0.2;
+      r.legR.rotation.x = -s(t * 4) * 0.2;
+      r.head.rotation.z = -s(t * 4) * 0.1;
       break;
     }
     case 'lr': {

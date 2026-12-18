@@ -25,6 +25,8 @@ const TRACKS = {
   sw: require('../../assets/music/sw.m4a'),
   pl: require('../../assets/music/pl.m4a'),
   lr: require('../../assets/music/lr.m4a'),
+  ko: require('../../assets/music/ko.m4a'),
+  cr: require('../../assets/music/cr.m4a'),
   ja: require('../../assets/music/ja.m4a'),
 } as const;
 type TrackId = keyof typeof TRACKS;
@@ -49,6 +51,8 @@ const BY_BASE: Record<string, TrackId> = {
   espagnol: 'es',
   lingala: 'ln',
   laari: 'lr',
+  coreen: 'ko',
+  creole: 'cr',
   swahili: 'sw',
   pulaar: 'pl',
   japonais: 'ja',

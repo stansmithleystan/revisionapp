@@ -130,6 +130,24 @@ export const nzSwVerb: Nz = (x) =>
     .trim()
     .replace(/^(mimi|mi) /, '');
 
+// ---------- Coréen ----------
+/** Un passage contient-il du hangeul ? */
+export const hasKorean = (x: string) => /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]/.test(x);
+/** Ce qu'il faut lire d'un texte coréen : les morceaux en hangeul, sans la romanisation (« 가요 / gayo » → « 가요 »). */
+export const sayKo = (x: string) =>
+  x
+    .replace(/\s*\([^)]*\)/g, '')
+    .split(/ · | \/ /)
+    .filter(hasKorean)
+    .join(', ') || x;
+
+// ---------- Créole ----------
+/** Créole, exercices et quiz de verbes : accents, ponctuation et espaces facultatifs. */
+export const nzCr: Nz = (x) =>
+  noAcc(x || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+
 // ---------- Japonais ----------
 /** Lecture en rōmaji de chaque hiragana (les katakana sont d'abord ramenés aux hiragana). */
 const KR: Record<string, string> = {

@@ -11,6 +11,8 @@
 - scripts/swahili/{weeks,verbs,ex}.json -> src/data/swahili.json (swahili de l'est du Congo ; weeks.json est produit
   par scripts/swahili/build_weeks.py à partir du document source)
 - scripts/laari/{weeks,verbs,ex}.json -> src/data/laari.json (laari de Brazzaville en 12 semaines, même format que le lingala)
+- scripts/coreen/{weeks,verbs,ex}.json -> src/data/coreen.json (coréen en 12 semaines, hangeul et romanisation)
+- scripts/creole/{weeks,verbs,ex}.json -> src/data/creole.json (créole de Guadeloupe et de Martinique en 12 semaines)
 
 Usage : python3 scripts/convert.py
 """
@@ -42,6 +44,10 @@ SRC_SW = ROOT / "scripts" / "swahili"
 OUT_SW = ROOT / "src" / "data" / "swahili.json"
 SRC_LR = ROOT / "scripts" / "laari"
 OUT_LR = ROOT / "src" / "data" / "laari.json"
+SRC_KO = ROOT / "scripts" / "coreen"
+OUT_KO = ROOT / "src" / "data" / "coreen.json"
+SRC_CR = ROOT / "scripts" / "creole"
+OUT_CR = ROOT / "src" / "data" / "creole.json"
 
 
 # ---------- Formules LaTeX -> morceaux affichables ----------
@@ -389,6 +395,8 @@ if __name__ == "__main__":
     main_en(SRC_PL, OUT_PL)
     main_en(SRC_SW, OUT_SW)
     main_en(SRC_LR, OUT_LR)
+    main_en(SRC_KO, OUT_KO)
+    main_en(SRC_CR, OUT_CR)
     # Japonais : le tableau des kana (signe, lecture en rōmaji, série) pour l'écran Kana.
     kana = json.loads((SRC_JA / "kana.json").read_text("utf-8"))
     (ROOT / "src/data/kana.json").write_text(json.dumps(kana, ensure_ascii=False, separators=(",", ":")), "utf-8")

@@ -1,11 +1,11 @@
 /**
- * Les cours de langue en 12 semaines (anglais, lingala, laari, espagnol, japonais, pulaar, swahili) partagent les mêmes écrans.
+ * Les cours de langue en 12 semaines (anglais, lingala, laari, espagnol, japonais, coréen, créole, pulaar, swahili) partagent les mêmes écrans.
  * Chaque cours est décrit ici : données, programme, textes propres à la langue, voix et couleurs.
  * Les écrans lisent le cours courant avec useCourse() ; chaque route le fournit avec <CourseContext.Provider>.
  */
 import { createContext, useContext } from 'react';
 import kanaData from '../data/kana.json';
-import { hasJapanese, nzEn, nzEs, nzEsAcc, nzJa, nzPl, nzPlVerb, nzSwVerb, sayJa, speakEn, speakIn, toVerb } from './anglais';
+import { hasJapanese, hasKorean, nzCr, nzEn, nzEs, nzEsAcc, nzJa, nzPl, nzPlVerb, nzSwVerb, sayJa, sayKo, speakEn, speakIn, toVerb } from './anglais';
 import type { Exercise, LangData, Nz, Verb, Week } from './anglais';
 import type { Run } from './content';
 import { T } from './theme';
@@ -19,6 +19,8 @@ const lnData: LangData = require('../data/lingala.json');
 const plData: LangData = require('../data/pulaar.json');
 const swData: LangData = require('../data/swahili.json');
 const lrData: LangData = require('../data/laari.json');
+const koData: LangData = require('../data/coreen.json');
+const crData: LangData = require('../data/creole.json');
 
 export type CourseColors = {
   /** Bandeau d'en-tête, recto des cartes. */
@@ -33,13 +35,13 @@ export type CourseColors = {
 };
 
 export type Course = {
-  id: 'en' | 'ln' | 'es' | 'ja' | 'pl' | 'sw' | 'lr';
+  id: 'en' | 'ln' | 'es' | 'ja' | 'pl' | 'sw' | 'lr' | 'ko' | 'cr';
   /** « Anglais », « Lingala », « Espagnol ». */
   name: string;
   /** « anglais », « lingala » : pour « Français → anglais ». */
   lang: string;
   /** Racine des routes. */
-  base: '/anglais' | '/lingala' | '/espagnol' | '/japonais' | '/pulaar' | '/swahili' | '/laari';
+  base: '/anglais' | '/lingala' | '/espagnol' | '/japonais' | '/pulaar' | '/swahili' | '/laari' | '/coreen' | '/creole';
   /** Clé de sauvegarde de la progression. */
   storageKey: string;
   weeks: Week[];
@@ -327,6 +329,174 @@ export const LR: Course = {
   colors: {
     deep: T.headLr,
     blue: T.forest,
+    red: T.coral,
+    ok: T.mint,
+    soft: T.raised,
+    onDeep: T.soft,
+    kicker: T.amber,
+  },
+};
+
+export const KO: Course = {
+  id: 'ko',
+  name: 'Coréen',
+  lang: 'coréen',
+  base: '/coreen',
+  storageKey: 'ko12',
+  ...make(koData),
+  PHASES: {
+    1: [
+      'Les fondations',
+      'Semaines 1 à 4 : le hangeul, se présenter, le présent poli, la famille, situer et décrire : lire, écrire et parler de soi.',
+    ],
+    2: [
+      'L’autonomie',
+      'Semaines 5 à 8 : négation et questions, raconter au passé, parler de ses projets au futur, commander au restaurant et au marché.',
+    ],
+    3: [
+      'La fluidité',
+      'Semaines 9 à 12 : sentiments et santé, se déplacer et téléphoner, les niveaux de politesse, grande conversation entre amis.',
+    ],
+  },
+  TASKS: TASKS_BASE(
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis écouter la chanson, le drama ou la vidéo de la semaine et noter 3 expressions.',
+  ),
+  ROUTINE: [
+    ['10 min', 'Cartes mémoire à voix haute'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis écoute (drama, chanson) ou mission orale'],
+  ],
+  FAM: {
+    1: [
+      'La journée',
+      'Les verbes de la routine, presque tous en 하다 : 공부하다 → 공부해요 (présent) → 공부했어요 (passé).',
+    ],
+    2: ['Se déplacer', 'Aller, venir, monter, descendre, attendre. Attention : 걷다 → 걸어요 (ㄷ devient ㄹ).'],
+    3: [
+      'Parler et penser',
+      'Dire, écouter, savoir, apprendre. Irréguliers : 듣다 → 들어요, 묻다 → 물어요, 모르다 → 몰라요, 쓰다 → 써요.',
+    ],
+    4: [
+      'Maison, repas, achats',
+      'Manger, boire, acheter, ouvrir, donner, recevoir. Contractions : 마셔요, 줘요, 빌려요.',
+    ],
+    5: [
+      'Sentiments et loisirs',
+      'Aimer, rire, jouer, aider, et les adjectifs d’émotion. Irréguliers ㅡ (아파요) et ㅂ (더워요, 어려워요, mais 도와요).',
+    ],
+    6: [
+      'Les plus fréquents',
+      'Les verbes indispensables : 하다 → 해요, 있다 / 없다, 이다 → 이에요 / 예요, 보다 → 봐요, 되다 → 돼요.',
+    ],
+  },
+  famOrder: [6, 1, 2, 3, 4, 5],
+  famIntro:
+    'Apprends une famille à la fois : le modèle d’abord, puis la liste. Ordre conseillé : famille 6, puis 1, 2, 3, 4 et 5.',
+  kicker: 'Du débutant à la conversation · 45 minutes par jour, 6 jours sur 7',
+  cube: ['안녕', '감사', '사랑', '친구', '한글', '화이팅'],
+  verbsTitle: 'Conjugaison',
+  verbsBand: 'présent et passé polis, 6 familles par thème, et un quiz.',
+  verbsIntro: 'verbes, avec leur présent poli et leur passé poli (en hangeul et en romanisation) et leur traduction.',
+  verbForms: ['Présent poli', 'Passé poli'],
+  verbSearch: 'Chercher un verbe (coréen, romanisation ou français)',
+  verbQuizNote:
+    'Écris le présent poli (-요) et le passé poli (-았어요 / -었어요), en hangeul ou en romanisation (ex. 가요 ou gayo).',
+  verbRules: [
+    'Règles à retenir',
+    'Dictionnaire : radical + 다 (가다). Présent poli : radical + 아요 (dernière voyelle ㅏ ou ㅗ), 어요 (autres), 해요 (하다). Passé : 았어요 / 었어요 / 했어요. Contractions : 가요, 와요, 봐요, 마셔요, 배워요. Futur : -(으)ㄹ 거예요 (갈 거예요, 먹을 거예요). Négation : 안 + verbe. Irréguliers : ㅡ tombe (아파요), ㅂ → 우 (더워요), ㄷ → ㄹ (들어요), 르 → ㄹㄹ (몰라요, 불러요).',
+  ],
+  notesExample: '✗ 저는 학생예요 → ✓ 저는 학생이에요',
+  lastWeekDone: 'Programme terminé : 수고했어요, 화이팅 !',
+  speak: speakIn('ko-KR'),
+  speakLabel: '▶ Écouter le modèle en coréen',
+  nz: nzEn,
+  say: sayKo,
+  speakRun: (r) => hasKorean(r.s),
+  colors: {
+    deep: T.headKo,
+    blue: T.cobalt,
+    red: T.rose,
+    ok: T.mint,
+    soft: T.raised,
+    onDeep: T.soft,
+    kicker: T.amber,
+  },
+};
+
+export const CR: Course = {
+  id: 'cr',
+  name: 'Créole',
+  lang: 'créole',
+  base: '/creole',
+  storageKey: 'cr12',
+  ...make(crData),
+  PHASES: {
+    1: [
+      'Les fondations',
+      'Semaines 1 à 4 : prononciation, pronoms, phrases sans « être », présent avec ka, possessifs, articles : parler de soi, de sa famille, de sa maison.',
+    ],
+    2: [
+      'L’autonomie',
+      'Semaines 5 à 8 : négation et questions, raconter au passé, parler de ses projets au futur, faire ses courses au marché.',
+    ],
+    3: [
+      'La fluidité',
+      'Semaines 9 à 12 : sentiments et santé, se déplacer et téléphoner, le créole de tous les jours, grande conversation en famille.',
+    ],
+  },
+  TASKS: TASKS_BASE(
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis écouter la chanson ou la vidéo de la semaine et noter 3 expressions.',
+  ),
+  ROUTINE: [
+    ['10 min', 'Cartes mémoire à voix haute'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis écoute en créole ou mission orale'],
+  ],
+  FAM: {
+    1: [
+      'La journée',
+      'Les verbes de la routine. Présent : mwen ka + verbe (mwen ka lévé). Futur : mwen ké + verbe (mwen ké lévé). Le verbe ne change jamais.',
+    ],
+    2: ['Se déplacer', 'Aller, venir, monter, descendre, sortir, revenir… Pas de « à » après : mwen ka alé lavil.'],
+    3: [
+      'Les verbes d’état',
+      'Savoir, connaître, vouloir, aimer, avoir… Pas de ka au présent : mwen sav, mwen vlé, mwen ni (Mart. tini). Au futur, ké comme les autres : mwen ké sav.',
+    ],
+    4: ['Maison, repas, achats', 'Manger, boire, cuisiner, acheter, vendre, payer, chercher. Tous sur le même modèle.'],
+    5: ['Sentiments et loisirs', 'Rire, pleurer, jouer, chanter, danser, aider, lire, écouter.'],
+    6: [
+      'Les plus fréquents',
+      'Les verbes courts du quotidien : fè, di, wè, pran, ba, palé… Attention : ba (donner) devient ban devant mwen et nou : ban mwen (donne-moi).',
+    ],
+  },
+  famOrder: [6, 1, 2, 3, 4, 5],
+  famIntro:
+    'Apprends une famille à la fois : le modèle d’abord, puis la liste. Ordre conseillé : famille 6, puis 1, 2, 3, 4 et 5. La famille 3 est la plus importante : c’est elle qui n’a pas de ka au présent.',
+  kicker: 'Créole de Guadeloupe et de Martinique · du débutant à la conversation · 45 minutes par jour, 6 jours sur 7',
+  cube: ['Bonjou', 'Mèsi', 'Kenbé', 'Lanmou', 'Souplé', 'Dousman'],
+  verbsTitle: 'Conjugaison',
+  verbsBand: 'présent et futur, 6 familles par thème, et un quiz.',
+  verbsIntro: 'verbes, avec leur présent, leur futur (à la 1re personne) et leur traduction.',
+  verbForms: ['Présent (je)', 'Futur (je)'],
+  verbSearch: 'Chercher un verbe (créole ou français)',
+  verbQuizNote:
+    'Écris la forme avec « je » : présent = mwen ka + verbe (mais sans ka pour les verbes d’état, famille 3), futur = mwen ké + verbe. Les formes martiniquaises « an ka / an ké » sont acceptées, et les accents ne sont pas obligatoires.',
+  verbRules: [
+    'Règles à retenir',
+    'Le verbe ne change jamais : ce sont les petits mots devant qui donnent le temps. Présent : ka + verbe (mwen ka manjé). Passé : verbe seul (mwen manjé = j’ai mangé). Imparfait : té ka (mwen té ka manjé). Futur : ké (mwen ké manjé). Conditionnel : té ké (mwen té ké manjé). Négatif : pa juste après le sujet (mwen pa ka manjé ; futur : mwen pa ké manjé, Mart. an pé ké manjé). Verbes d’état : pas de ka au présent (mwen sav), té au passé (mwen té sav).',
+  ],
+  notesExample: '✗ Mwen manjé (pour « je mange ») → ✓ Mwen ka manjé',
+  lastWeekDone: 'Programme terminé : mèsi onpil, kenbé rèd !',
+  // Les téléphones n'ont pas de voix créole : pas de lecture à voix haute pour ce cours.
+  speak: null,
+  speakLabel: '',
+  nz: nzCr,
+  verbNz: nzCr,
+  colors: {
+    deep: T.headCr,
+    blue: T.hibiscus,
     red: T.coral,
     ok: T.mint,
     soft: T.raised,

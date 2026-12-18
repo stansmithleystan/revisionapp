@@ -3,7 +3,7 @@
 Les morceaux sont sous licence Creative Commons Attribution 4.0 (CC BY 4.0) : on peut les utiliser et les
 redistribuer à condition de citer l'auteur. Les crédits affichés dans l'app sont dans src/lib/musicCredits.ts.
 
-Usage : python3 scripts/music/real.py <dossier des mp3>
+Usage : python3 scripts/music/real.py <dossier des mp3> [id …]   (sans id : tous les morceaux)
 Le dossier contient <id>.mp3 pour chaque id ci-dessous (fichiers des pages Free Music Archive listées).
 Chaque morceau reçoit un fondu de 1,5 s au début et de 3 s à la fin (la boucle repart en douceur),
 puis est converti en AAC 96 kb/s avec afconvert (macOS) vers assets/music/<id>.m4a.
@@ -31,6 +31,8 @@ TRACKS = {
     "lr": ("African Village Life", "african-life-1/african-village-life-1"),
     "sw": ("Serengeti Song", "african-life-1/serengeti-song-1"),
     "pl": ("African Folk Scene", "african-life-1/african-folk-scene-1"),
+    "ko": ("Asian Atmosphere", "eastern-horizons/asian-atmosphere"),
+    "cr": ("Island Paradise", "beach-life/island-paradise"),
 }
 FMA = "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/"
 FADE_IN, FADE_OUT = 1.5, 3.0
@@ -57,9 +59,11 @@ def fade(wav: Path):
         w.writeframes(data.tobytes())
 
 
-def main(src: Path):
+def main(src: Path, only: list[str]):
     with tempfile.TemporaryDirectory() as tmp:
         for id_, (title, _) in TRACKS.items():
+            if only and id_ not in only:
+                continue
             wav = Path(tmp) / f"{id_}.wav"
             m4a = OUT / f"{id_}.m4a"
             subprocess.run(["afconvert", "-f", "WAVE", "-d", "LEI16@44100", str(src / f"{id_}.mp3"), str(wav)], check=True)
@@ -69,4 +73,4 @@ def main(src: Path):
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]), sys.argv[2:])
