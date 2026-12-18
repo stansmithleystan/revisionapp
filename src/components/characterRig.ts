@@ -7,7 +7,7 @@
  */
 import * as THREE from 'three';
 
-export type CharacterKind = 'amf' | 'fr' | 've' | 'en' | 'es' | 'ln' | 'ja' | 'pl' | 'sw';
+export type CharacterKind = 'amf' | 'fr' | 've' | 'en' | 'es' | 'ln' | 'ja' | 'pl' | 'sw' | 'lr';
 
 type Look = {
   skin: number;
@@ -18,7 +18,7 @@ type Look = {
   pants: number;
   shoes: number;
   /** Chapeau : aucun, béret, casquette ou chapeau conique peul (tengaade). */
-  hat?: { kind: 'beret' | 'cap' | 'tengaade' | 'headwrap'; color: number };
+  hat?: { kind: 'beret' | 'cap' | 'tengaade' | 'headwrap' | 'fedora'; color: number };
 };
 
 const LOOKS: Record<CharacterKind, Look> = {
@@ -71,6 +71,16 @@ const LOOKS: Record<CharacterKind, Look> = {
     pants: 0x7a9a1e,
     shoes: 0x3a2a1a,
     hat: { kind: 'headwrap', color: 0xf2a65a },
+  },
+  // Sapeur de Bacongo (Brazzaville) : costume rose, chemise blanche, nœud papillon, chapeau et canne.
+  lr: {
+    skin: 0x6e4228,
+    hair: 0x120c0a,
+    hairStyle: 'short',
+    top: 0xe8579a,
+    pants: 0xe8579a,
+    shoes: 0x120c0a,
+    hat: { kind: 'fedora', color: 0x1b1d24 },
   },
 };
 
@@ -245,6 +255,28 @@ export function build(kind: CharacterKind): Rig {
       body.add(band);
     });
   }
+  if (kind === 'lr') {
+    // Plastron de chemise blanche, nœud papillon jaune, pochette verte et deux boutons dorés.
+    const shirt = new THREE.Mesh(new THREE.ConeGeometry(0.13, 0.32, 3), mat(0xf2f3f7));
+    shirt.rotation.x = Math.PI;
+    shirt.position.set(0, 1.62, 0.24);
+    const bow = new THREE.Group();
+    [-1, 1].forEach((side) => {
+      const wing = new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.12, 4), mat(0xf5c400, 0.4));
+      wing.rotation.z = (side * Math.PI) / 2;
+      wing.position.x = side * 0.06;
+      bow.add(wing);
+    });
+    bow.position.set(0, 1.7, 0.27);
+    const pocket = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.07, 0.03), mat(0x2ea043, 0.5));
+    pocket.position.set(0.17, 1.46, 0.26);
+    body.add(shirt, bow, pocket);
+    [1.3, 1.16].forEach((y) => {
+      const button = new THREE.Mesh(new THREE.SphereGeometry(0.025, 8, 6), mat(0xf5b700, 0.3));
+      button.position.set(0, y, 0.27);
+      body.add(button);
+    });
+  }
   if (kind === 'fr') {
     // Marinière : rayures bleues.
     [1.18, 1.32, 1.46].forEach((y) => {
@@ -307,6 +339,14 @@ export function build(kind: CharacterKind): Rig {
     const crook = new THREE.Mesh(new THREE.TorusGeometry(0.08, 0.03, 6, 12, Math.PI), wood);
     crook.position.set(0.08, 0.19, 0.1);
     armL.add(staff, crook);
+  }
+  if (kind === 'lr') {
+    // Canne noire à pommeau doré, tenue dans la main gauche.
+    const cane = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 1.0, 10), mat(0x1b1d24, 0.3));
+    cane.position.set(0, -1.25, 0.1);
+    const knob = new THREE.Mesh(new THREE.SphereGeometry(0.05, 12, 10), mat(0xf5b700, 0.3));
+    knob.position.set(0, -0.75, 0.1);
+    armL.add(cane, knob);
   }
   if (kind === 'en') {
     const book = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.38, 0.08), mat(0xc8102e, 0.5));
@@ -424,6 +464,18 @@ export function build(kind: CharacterKind): Rig {
     }
   }
 
+  if (L.hat?.kind === 'fedora') {
+    // Chapeau de sapeur : bord rond, calotte et ruban rouge.
+    const felt = mat(L.hat.color, 0.5);
+    const brim = new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.46, 0.03, 28), felt);
+    brim.position.y = 0.5;
+    const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.27, 0.3, 0.26, 24), felt);
+    crown.position.y = 0.64;
+    const ribbon = new THREE.Mesh(new THREE.CylinderGeometry(0.305, 0.305, 0.06, 24), mat(0xdc241f, 0.5));
+    ribbon.position.y = 0.55;
+    head.add(brim, crown, ribbon);
+  }
+
   root.position.y = -1.25;
   return { root, body, head, armL, armR, legL: legs[0], legR: legs[1] };
 }
@@ -527,6 +579,26 @@ export function pose(kind: CharacterKind, r: Rig, t: number) {
       r.armL.rotation.x = -0.15;
       r.armR.rotation.z = 0.25 + Math.max(0, s(t * 0.9)) * 1.9 + s(t * 7) * 0.12;
       r.head.rotation.z = -s(t * 4) * 0.04;
+      break;
+    }
+    case 'lr': {
+      // La sape : quelques pas de parade, canne qui balance, puis il soulève son chapeau en saluant.
+      const cyc = t % 6;
+      if (cyc < 3.5) {
+        r.legL.rotation.x = s(t * 3) * 0.3;
+        r.legR.rotation.x = -s(t * 3) * 0.3;
+        r.body.position.y = Math.abs(s(t * 3)) * 0.03;
+        r.armL.rotation.x = -0.35 + s(t * 3) * 0.3;
+        r.armR.rotation.x = -s(t * 3) * 0.25;
+        r.head.rotation.x = -0.12;
+      } else {
+        const k = Math.sin(((cyc - 3.5) / 2.5) * Math.PI);
+        r.armR.rotation.z = 0.16 + k * 2.6;
+        r.armR.rotation.x = -k * 0.3;
+        r.head.rotation.x = k * 0.15;
+        r.head.rotation.z = -k * 0.1;
+        r.body.rotation.x = k * 0.06;
+      }
       break;
     }
     case 'ln': {

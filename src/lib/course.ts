@@ -1,5 +1,5 @@
 /**
- * Les cours de langue en 12 semaines (anglais, lingala, espagnol, japonais, pulaar, swahili) partagent les mêmes écrans.
+ * Les cours de langue en 12 semaines (anglais, lingala, laari, espagnol, japonais, pulaar, swahili) partagent les mêmes écrans.
  * Chaque cours est décrit ici : données, programme, textes propres à la langue, voix et couleurs.
  * Les écrans lisent le cours courant avec useCourse() ; chaque route le fournit avec <CourseContext.Provider>.
  */
@@ -18,6 +18,7 @@ const jaData: LangData = require('../data/japonais.json');
 const lnData: LangData = require('../data/lingala.json');
 const plData: LangData = require('../data/pulaar.json');
 const swData: LangData = require('../data/swahili.json');
+const lrData: LangData = require('../data/laari.json');
 
 export type CourseColors = {
   /** Bandeau d'en-tête, recto des cartes. */
@@ -32,13 +33,13 @@ export type CourseColors = {
 };
 
 export type Course = {
-  id: 'en' | 'ln' | 'es' | 'ja' | 'pl' | 'sw';
+  id: 'en' | 'ln' | 'es' | 'ja' | 'pl' | 'sw' | 'lr';
   /** « Anglais », « Lingala », « Espagnol ». */
   name: string;
   /** « anglais », « lingala » : pour « Français → anglais ». */
   lang: string;
   /** Racine des routes. */
-  base: '/anglais' | '/lingala' | '/espagnol' | '/japonais' | '/pulaar' | '/swahili';
+  base: '/anglais' | '/lingala' | '/espagnol' | '/japonais' | '/pulaar' | '/swahili' | '/laari';
   /** Clé de sauvegarde de la progression. */
   storageKey: string;
   weeks: Week[];
@@ -249,6 +250,83 @@ export const LN: Course = {
   colors: {
     deep: T.headLn,
     blue: T.sky,
+    red: T.coral,
+    ok: T.mint,
+    soft: T.raised,
+    onDeep: T.soft,
+    kicker: T.amber,
+  },
+};
+
+export const LR: Course = {
+  id: 'lr',
+  name: 'Laari',
+  lang: 'laari',
+  base: '/laari',
+  storageKey: 'lr12',
+  ...make(lrData),
+  PHASES: {
+    1: [
+      'Les fondations',
+      'Semaines 1 à 4 : prononciation, pronoms, être, présent, possessifs, classes de noms : parler de soi, de sa famille, de sa maison.',
+    ],
+    2: [
+      'L’autonomie',
+      'Semaines 5 à 8 : négation et questions, raconter au passé, parler de ses projets au futur, négocier au marché.',
+    ],
+    3: [
+      'La fluidité',
+      'Semaines 9 à 12 : sentiments et santé, se déplacer et téléphoner, le laari de Brazzaville, grande conversation en famille.',
+    ],
+  },
+  TASKS: TASKS_BASE(
+    'Lire les dialogues et le texte de lecture à voix haute, faire les questions de lecture, puis écouter la chanson ou la vidéo de la semaine et noter 3 expressions.',
+  ),
+  ROUTINE: [
+    ['10 min', 'Cartes mémoire à voix haute'],
+    ['10 min', 'Leçon : grammaire, « Pour aller plus loin » et vocabulaire'],
+    ['10 min', 'Dialogues et lecture à voix haute, traduction cachée'],
+    ['15 min', 'Exercices dans l’appli, puis écoute en laari ou mission orale'],
+  ],
+  FAM: {
+    1: ['La journée', 'Les verbes de la routine : kusala → ngieti sala (présent) → ngiena sala (futur).'],
+    2: ['Se déplacer', 'Entrer, sortir, rentrer, attendre, tourner, arriver. Tous réguliers.'],
+    3: [
+      'Parler et penser',
+      'Savoir, penser, demander, appeler, apprendre. Attention : kuzaba a une forme d’état, nzebi (je sais).',
+    ],
+    4: ['Maison, repas, achats', 'Cuisiner, acheter, vendre, payer, ouvrir, chercher. Tous réguliers.'],
+    5: ['Sentiments et loisirs', 'Rire, pleurer, jouer, chanter, danser, aider.'],
+    6: [
+      'Les plus fréquents',
+      'Les verbes courts du quotidien. kuenda et kuiza commencent par une voyelle : ngieti kwenda, ngieti kwiza. kuzola a une forme d’état : nzolele (j’aime, je veux).',
+    ],
+  },
+  famOrder: [6, 1, 2, 3, 4, 5],
+  famIntro:
+    'Apprends une famille à la fois : le modèle d’abord, puis la liste. Ordre conseillé : famille 6, puis 1, 2, 3, 4 et 5.',
+  kicker: 'Laari de Brazzaville · du débutant à la conversation · 45 minutes par jour, 6 jours sur 7',
+  cube: ['Mbote', 'Matondo', 'Luzolo', 'Tshiese', 'Dodokolo', 'Malembe'],
+  verbsTitle: 'Conjugaison',
+  verbsBand: 'présent et futur, 6 familles par thème, et un quiz.',
+  verbsIntro: 'verbes, avec leur présent, leur futur (à la 1re personne) et leur traduction.',
+  verbForms: ['Présent (je)', 'Futur (je)'],
+  verbSearch: 'Chercher un verbe (laari ou français)',
+  verbQuizNote:
+    'Écris la forme avec « je » : présent = ngieti + radical, futur = ngiena + radical. Pour kuenda et kuiza, « kwenda / kwiza » et « enda / iza » sont acceptés.',
+  verbRules: [
+    'Règles à retenir',
+    'Présent : ngieti + radical (kusala → ngieti sala). Futur : ngiena + radical (ngiena sala). Le radical, c’est l’infinitif sans ku- (kusala → sala). kuenda et kuiza gardent souvent le w : ngieti kwenda, ngieti kwiza. Quelques verbes ont une forme d’état qui se traduit au présent : nzebi (je sais), nzolele (j’aime, je veux).',
+  ],
+  notesExample: '✗ Ngieti sala ko → ✓ Ka ngieti sala ko',
+  lastWeekDone: 'Programme terminé : matondo mingi, malembe malembe !',
+  // Les téléphones n'ont pas de voix laari : pas de lecture à voix haute pour ce cours.
+  speak: null,
+  speakLabel: '',
+  nz: nzEn,
+  colors: {
+    deep: T.headLr,
+    blue: T.forest,
     red: T.coral,
     ok: T.mint,
     soft: T.raised,

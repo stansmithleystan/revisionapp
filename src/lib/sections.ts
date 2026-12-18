@@ -4,7 +4,7 @@
  */
 import type { CharacterKind } from '../components/characterRig';
 import { themes } from './content';
-import { EN, ES, JA, LN, PL, SW } from './course';
+import { EN, ES, JA, LN, LR, PL, SW } from './course';
 import type { Course } from './course';
 import { useLangProgress, weekDone } from './enProgress';
 import { lessons } from './francais';
@@ -71,7 +71,7 @@ export const CATEGORIES: { id: CategoryId; title: string; badge: string; color: 
     color: SECTION.en,
     deep: T.headEn,
     kind: 'en',
-    desc: 'Anglais, espagnol, lingala, swahili, pulaar et japonais, chacun en 12 semaines.',
+    desc: 'Anglais, espagnol, lingala, laari, swahili, pulaar et japonais, chacun en 12 semaines.',
   },
 ];
 
@@ -87,6 +87,7 @@ export function useSections(): Section[] {
     es: useLangProgress('es').state,
     ln: useLangProgress('ln').state,
     sw: useLangProgress('sw').state,
+    lr: useLangProgress('lr').state,
     pl: useLangProgress('pl').state,
     ja: useLangProgress('ja').state,
   };
@@ -168,6 +169,12 @@ export function useSections(): Section[] {
       'Du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
     ),
     course(
+      LR,
+      'Lr',
+      'Laari en 12 semaines',
+      'Le laari (kikongo) de Brazzaville, du débutant à la conversation : leçons, exercices corrigés, cartes mémoire et conjugaison.',
+    ),
+    course(
       SW ,
       'Sw',
       'Swahili en 12 semaines',
@@ -194,6 +201,6 @@ export function categoryOfPath(path: string): CategoryId | undefined {
   if (base === '/amf' || ['/parcours', '/theme', '/qcm', '/examen', '/erreurs', '/fiche'].includes(base)) return 'finance';
   if (base === '/politique' || base === '/ve') return 'culture';
   if (base === '/francais') return 'grammaire';
-  if (['/anglais', '/espagnol', '/lingala', '/swahili', '/pulaar', '/japonais'].includes(base)) return 'langues';
+  if (['/anglais', '/espagnol', '/lingala', '/laari', '/swahili', '/pulaar', '/japonais'].includes(base)) return 'langues';
   return undefined;
 }
