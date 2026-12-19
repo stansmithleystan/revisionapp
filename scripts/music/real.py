@@ -1,7 +1,7 @@
 """Bande son enregistrée : un morceau de Geoff Harvey (Purple Planet Music) par section.
 
 Les morceaux sont sous licence Creative Commons Attribution 4.0 (CC BY 4.0) : on peut les utiliser et les
-redistribuer à condition de citer l'auteur. Les crédits affichés dans l'app sont dans src/lib/musicCredits.ts.
+redistribuer à condition de citer l'auteur. Les crédits sont affichés sur l'accueil (src/app/index.tsx).
 
 Usage : python3 scripts/music/real.py <dossier des mp3> [id …]   (sans id : tous les morceaux)
 Le dossier contient <id>.mp3 pour chaque id ci-dessous (fichiers des pages Free Music Archive listées).
