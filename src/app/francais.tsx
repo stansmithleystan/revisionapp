@@ -120,6 +120,19 @@ export default function Francais() {
                 style={({ pressed }) => [
                   styles.feature,
                   depth,
+                  { backgroundColor: f.navy, borderWidth: 2, borderColor: f.yellow, opacity: pressed ? 0.85 : 1 },
+                ]}
+                onPress={() => router.navigate('/francais/assistant')}
+              >
+                <Text style={styles.featureTitle}>Assistant hors ligne</Text>
+                <Text style={[styles.featureSub, { color: f.navySoft }]}>
+                  Chercher une règle et faire des séries adaptées à vos erreurs
+                </Text>
+              </Pressable>
+              <Pressable
+                style={({ pressed }) => [
+                  styles.feature,
+                  depth,
                   { backgroundColor: f.navy, borderWidth: 1, borderColor: f.heading, opacity: pressed ? 0.85 : 1 },
                 ]}
                 onPress={() => router.navigate({ pathname: '/francais/exo/[id]', params: { id: 'melange' } })}

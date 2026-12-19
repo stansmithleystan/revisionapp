@@ -26,7 +26,44 @@ export const lessonMark = (id: number) => (id === 0 ? 'i' : id === 12 ? '★' : 
 export const setQuestions = (s: FrSet): FrQuestion[] =>
   s.items.map((it, i) => ({ ...it, k: `${s.id}:${i}`, lesson: s.lesson }));
 export const allFrQuestions = () => sets.flatMap(setQuestions);
+
+/** Mots gardés autour de la faute quand une dictée devient une question. */
+const CONTEXT_WORDS = 7;
+/**
+ * Chaque faute d'une dictée devient une question à deux choix : la phrase autour, la forme fautive
+ * et la correction. Clé « d:dictée:index de la faute ». Rattachée à la fiche mémo (leçon 12).
+ */
+export function dicteeQuestions(d: Dictee): FrQuestion[] {
+  const text = (p: DicteePart) => (typeof p === 'string' ? p : p[1]);
+  const out: FrQuestion[] = [];
+  let fault = 0;
+  d.parts.forEach((p, i) => {
+    if (typeof p === 'string') return;
+    const before = d.parts.slice(0, i).map(text).join('').split(/\s+/);
+    const after = d.parts.slice(i + 1).map(text).join('').split(/\s+/);
+    const pre = before.slice(-CONTEXT_WORDS).join(' ');
+    const post = after.slice(0, CONTEXT_WORDS + 1).join(' ');
+    const right = Math.random() < 0.5 ? 0 : 1;
+    out.push({
+      t: `${before.length > CONTEXT_WORDS ? '…' : ''}${pre}___${post}${after.length > CONTEXT_WORDS + 1 ? '…' : ''}`,
+      o: right === 0 ? [p[1], p[0]] : [p[0], p[1]],
+      a: right,
+      e: p[2],
+      k: `d:${d.id}:${fault}`,
+      lesson: 12,
+    });
+    fault++;
+  });
+  return out;
+}
+export const allDicteeQuestions = () => dictees.flatMap(dicteeQuestions);
+
 export const questionByKey = (k: string): FrQuestion | null => {
+  if (k.startsWith('d:')) {
+    const [, id, i] = k.split(':');
+    const d = dicteeById(id);
+    return (d && dicteeQuestions(d)[Number(i)]) || null;
+  }
   const [sid, i] = k.split(':');
   const s = setById(sid);
   const it = s?.items[Number(i)];
