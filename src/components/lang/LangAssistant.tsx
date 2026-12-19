@@ -17,13 +17,17 @@ import {
 } from '../../lib/assistant';
 import type { Entry, Kind, Memory, Q } from '../../lib/assistant';
 import { useCourse, useEnColors } from '../../lib/course';
+import { hasPersons, learn, paradigm, personSource } from '../../lib/conjugation';
+import { canReview } from '../../lib/corrector';
+import { ReviewPanel } from './ReviewPanel';
 import { useColors } from '../../lib/colors';
 import { currentWeek, useEnProgress } from '../../lib/enProgress';
 import { T } from '../../lib/theme';
 import { column, useBleed } from '../../lib/screen';
 
-type Tab = 'traduire' | 'exercices';
-type Result = { key: string; ok: boolean };
+type Tab = 'traduire' | 'exercices' | 'corriger';
+/** Réponse à une question ; `show` : ce qu'il faut retenir, quand ce n'est pas une entrée du lexique. */
+type Result = { key: string; ok: boolean; show?: [string, string] };
 
 /** Assistant hors ligne d'un cours de langue : dictionnaire et exercices générés à partir du cours. */
 export function LangAssistant() {
@@ -52,6 +56,7 @@ export function LangAssistant() {
             [
               ['traduire', 'Traduire'],
               ['exercices', 'Exercices'],
+              ...(canReview(C) ? [['corriger', 'Corriger']] : []),
             ] as [Tab, string][]
           ).map(([k, label]) => (
             <Pressable
@@ -66,7 +71,9 @@ export function LangAssistant() {
           ))}
         </View>
       </View>
-      <View style={styles.wrap}>{tab === 'traduire' ? <Translate /> : <Exercises />}</View>
+      <View style={styles.wrap}>
+        {tab === 'traduire' ? <Translate /> : tab === 'exercices' ? <Exercises /> : <Correct />}
+      </View>
     </ScrollView>
   );
 }
@@ -93,6 +100,8 @@ function SpeakBtn({ text }: { text: string }) {
 function EntryRow({ x }: { x: Entry }) {
   const c = useColors();
   const e = useEnColors();
+  const C = useCourse();
+  const [open, setOpen] = useState(false);
   return (
     <View style={[styles.row, { backgroundColor: e.soft }]}>
       <View style={{ flex: 1, gap: 2 }}>
@@ -101,8 +110,65 @@ function EntryRow({ x }: { x: Entry }) {
         <Text style={{ color: c.mute, fontSize: 12 }}>
           {x.verb ? `Verbe · ${x.verb.forms.join(' – ')}` : `Semaine ${x.n}`}
         </Text>
+        {x.verb && hasPersons(C) && (
+          <Pressable onPress={() => setOpen((o) => !o)} accessibilityRole="button" style={{ paddingVertical: 4 }}>
+            <Text style={{ color: e.blue, fontWeight: '700', fontSize: 13 }}>
+              {open ? 'Masquer la conjugaison' : 'Voir la conjugaison complète'}
+            </Text>
+          </Pressable>
+        )}
+        {open &&
+          x.verb &&
+          paradigm(C, x.verb).map((t) => (
+            <View key={t.label} style={{ marginTop: 4 }}>
+              <Text style={{ color: c.ink, fontWeight: '700', fontSize: 13 }}>{t.label}</Text>
+              {t.rows.map(([p, f]) => (
+                <Text key={p} style={{ color: c.ink, fontSize: 14 }}>
+                  <Text style={{ color: c.mute }}>{p} : </Text>
+                  {f}
+                </Text>
+              ))}
+            </View>
+          ))}
+        {open && (
+          <Text style={{ color: c.mute, fontSize: 12 }}>
+            Autres personnes d’après le tableau de la {personSource(C)}.
+          </Text>
+        )}
       </View>
       <SpeakBtn text={x.t} />
+    </View>
+  );
+}
+
+// ---------- Corriger ----------
+
+function Correct() {
+  const c = useColors();
+  const C = useCourse();
+  const { state } = useEnProgress();
+  const [t, setT] = useState('');
+  const dt = useDeferredValue(t);
+  return (
+    <View style={{ paddingTop: 16, gap: 10 }}>
+      <Text style={{ color: c.mute, fontSize: 14, lineHeight: 20 }}>
+        Écris quelques phrases en {C.lang} : l’assistant souligne les mots qui ne sont pas dans le cours, propose une
+        correction pour les fautes de frappe et repère les mots français.
+      </Text>
+      <TextInput
+        value={t}
+        onChangeText={setT}
+        multiline
+        textAlignVertical="top"
+        placeholder={`Ton texte en ${C.lang}`}
+        placeholderTextColor={c.mute}
+        autoCorrect={false}
+        spellCheck={false}
+        accessibilityLabel="Texte à corriger"
+        style={[styles.area, { color: c.ink, borderColor: c.line, backgroundColor: c.bg }]}
+      />
+      {C.letters && <Letters onPick={(l) => setT((x) => x + l)} />}
+      {dt.trim() !== '' && <ReviewPanel text={dt} week={currentWeek(state)} onChange={setT} />}
     </View>
   );
 }
@@ -324,6 +390,17 @@ function Exercises() {
       <Text style={{ color: c.mute, fontSize: 13, lineHeight: 19 }}>
         Chaque série est nouvelle. Les mots ratés reviennent plus souvent et sont ajoutés aux cartes à revoir.
       </Text>
+      <Text style={{ color: c.mute, fontSize: 12, lineHeight: 17 }}>
+        Conjugaison calculée par l’assistant :{' '}
+        {learn(C)
+          .map((m) =>
+            m.active
+              ? `${m.label}, activée (${m.right} / ${m.tested} justes en test)`
+              : `${m.label}, désactivée (pas assez fiable)`,
+          )
+          .join(' · ')}
+        .
+      </Text>
     </View>
   );
 }
@@ -348,9 +425,12 @@ function Summary({ rs }: { rs: Result[] }) {
   const C = useCourse();
   const ok = rs.filter((r) => r.ok).length;
   const byKey = useMemo(() => new Map(lexicon(C).map((x) => [x.key, x])), [C]);
-  const missed = [...new Set(rs.filter((r) => !r.ok).map((r) => r.key))]
-    .map((k) => byKey.get(k))
-    .filter((x): x is Entry => !!x);
+  const missed = [...new Map(rs.filter((r) => !r.ok).map((r) => [r.key, r])).values()]
+    .map((r) => {
+      const x = byKey.get(r.key);
+      return x ? { key: r.key, t: x.t, fr: x.fr } : r.show ? { key: r.key, t: r.show[0], fr: r.show[1] } : null;
+    })
+    .filter((x): x is { key: string; t: string; fr: string } => !!x);
   return (
     <FadeIn style={[styles.box, depth, { backgroundColor: e.deep }]}>
       <Text style={styles.score}>
@@ -541,16 +621,27 @@ function Write({ q, onAnswer, locked }: QProps & { q: Extract<Q, { kind: 'ecrire
   const [v, setV] = useState('');
   const [res, setRes] = useState<boolean | null>(null);
   const answer = q.kind === 'verbe' ? q.answer : q.answers.join(' · ');
+  const key = q.kind === 'verbe' ? q.key : q.e.key;
+  const show: [string, string] | undefined =
+    q.kind === 'verbe' ? [q.answer, `${q.inf.split(' · ')[0]}, ${q.label.toLowerCase()}`] : undefined;
   const check = () => {
     if (locked || !v.trim()) return;
     const ok = q.kind === 'verbe' ? verbOk(C, v, q.answer) : typedOk(C, v, q.answers);
     setRes(ok);
-    onAnswer([{ key: q.e.key, ok }]);
+    onAnswer([{ key, ok, show }]);
   };
   return (
     <View style={{ gap: 12 }}>
       {q.kind === 'verbe' ? (
-        <Prompt kicker={`${q.label} de ce verbe`} text={`${q.e.t} (${q.e.fr})`} speakText={q.e.t} />
+        <>
+          <Prompt kicker={`${q.label} de ce verbe`} text={`${q.inf} (${q.fr})`} speakText={q.inf} />
+          {q.src === 'modèle' && (
+            <Text style={{ color: c.mute, fontSize: 13, lineHeight: 18 }}>
+              Ce verbe n’est pas dans la fiche : sa forme a été calculée par l’assistant, d’après les verbes qui
+              se conjuguent comme lui.
+            </Text>
+          )}
+        </>
       ) : (
         <Prompt kicker={`Écris en ${C.lang}`} text={q.prompt} />
       )}
@@ -584,7 +675,7 @@ function Write({ q, onAnswer, locked }: QProps & { q: Extract<Q, { kind: 'ecrire
             <Pressable
               onPress={() => {
                 setRes(true);
-                onAnswer([{ key: q.e.key, ok: true }]);
+                onAnswer([{ key, ok: true, show }]);
               }}
               accessibilityRole="button"
               style={{ alignSelf: 'flex-start', paddingVertical: 4 }}
@@ -787,6 +878,7 @@ const styles = StyleSheet.create({
   tabText: { fontWeight: '700', fontSize: 15 },
   wrap: { paddingHorizontal: 20 },
   search: { borderWidth: 2, borderRadius: 12, minHeight: 46, paddingHorizontal: 12, fontSize: 16 },
+  area: { borderWidth: 2, borderRadius: 12, minHeight: 140, padding: 12, fontSize: 16, lineHeight: 23 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 10, borderRadius: 14, padding: 14 },
   rowT: { fontSize: 17, fontWeight: '800' },
   sp: { borderWidth: 1, borderRadius: 10, width: 40, height: 36, alignItems: 'center', justifyContent: 'center' },
