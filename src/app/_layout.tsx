@@ -8,6 +8,7 @@ import { useColors } from '../lib/colors';
 import { Music } from '../lib/music';
 import { CR, EN, ES, JA, KO, LN, LR, PL, SW } from '../lib/course';
 import { LangProgressProvider } from '../lib/enProgress';
+import { LastPage } from '../lib/lastPage';
 import { FrProgressProvider } from '../lib/frProgress';
 import { VeProgressProvider } from '../lib/veProgress';
 import { ProgressProvider } from '../lib/progress';
@@ -188,6 +189,8 @@ export default function RootLayout() {
                       </Stack>
                       {/* Bande son et bouton ♪ (masqués pendant l'écran de chargement). */}
                       {!loading && <Music />}
+                      {/* Appli native : rouvre la dernière page si le téléphone a fermé l'app en arrière-plan. */}
+                      <LastPage />
                       {loading && <Splash onDone={done} />}
                     </View>
                   </IntroDone.Provider>
