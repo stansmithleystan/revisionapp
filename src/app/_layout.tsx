@@ -146,6 +146,7 @@ export default function RootLayout() {
                         <Stack.Screen name="francais/lecon/[id]" options={{ title: 'Leçon', ...navyHeader }} />
                         <Stack.Screen name="francais/exo/[id]" options={{ title: 'Exercice', ...navyHeader }} />
                         <Stack.Screen name="francais/dictee/[id]" options={{ title: 'Dictée', ...navyHeader }} />
+                        <Stack.Screen name="francais/assistant" options={{ title: 'Assistant', ...navyHeader }} />
                         {/* Ve République */}
                         <Stack.Screen name="ve/chapitre/[i]" options={{ title: 'Chapitre', ...veHeader }} />
                         <Stack.Screen name="ve/jeu/[g]" options={{ title: 'Jeu', ...veHeader }} />
@@ -153,39 +154,48 @@ export default function RootLayout() {
                         <Stack.Screen name="anglais/semaine/[n]" options={{ title: 'Semaine', ...enHeader }} />
                         <Stack.Screen name="anglais/verbes" options={{ title: 'Verbes irréguliers', ...enHeader }} />
                         <Stack.Screen name="anglais/revision" options={{ title: 'Révision', ...enHeader }} />
+                        <Stack.Screen name="anglais/assistant" options={{ title: 'Assistant', ...enHeader }} />
                         {/* Lingala en 12 semaines */}
                         <Stack.Screen name="lingala/semaine/[n]" options={{ title: 'Semaine', ...lnHeader }} />
                         <Stack.Screen name="lingala/verbes" options={{ title: 'Conjugaison', ...lnHeader }} />
                         <Stack.Screen name="lingala/revision" options={{ title: 'Révision', ...lnHeader }} />
+                        <Stack.Screen name="lingala/assistant" options={{ title: 'Assistant', ...lnHeader }} />
                         {/* Espagnol en 12 semaines */}
                         <Stack.Screen name="espagnol/semaine/[n]" options={{ title: 'Semaine', ...esHeader }} />
                         <Stack.Screen name="espagnol/verbes" options={{ title: 'Verbes irréguliers', ...esHeader }} />
                         <Stack.Screen name="espagnol/revision" options={{ title: 'Révision', ...esHeader }} />
+                        <Stack.Screen name="espagnol/assistant" options={{ title: 'Assistant', ...esHeader }} />
                         {/* Japonais en 12 semaines */}
                         <Stack.Screen name="japonais/semaine/[n]" options={{ title: 'Semaine', ...jaHeader }} />
                         <Stack.Screen name="japonais/verbes" options={{ title: 'Conjugaison', ...jaHeader }} />
                         <Stack.Screen name="japonais/revision" options={{ title: 'Révision', ...jaHeader }} />
+                        <Stack.Screen name="japonais/assistant" options={{ title: 'Assistant', ...jaHeader }} />
                         <Stack.Screen name="japonais/kana" options={{ title: 'Kana', ...jaHeader }} />
                         {/* Pulaar en 12 semaines */}
                         <Stack.Screen name="pulaar/semaine/[n]" options={{ title: 'Semaine', ...plHeader }} />
                         <Stack.Screen name="pulaar/verbes" options={{ title: 'Conjugaison', ...plHeader }} />
                         <Stack.Screen name="pulaar/revision" options={{ title: 'Révision', ...plHeader }} />
+                        <Stack.Screen name="pulaar/assistant" options={{ title: 'Assistant', ...plHeader }} />
                         {/* Swahili en 12 semaines */}
                         <Stack.Screen name="swahili/semaine/[n]" options={{ title: 'Semaine', ...swHeader }} />
                         <Stack.Screen name="swahili/verbes" options={{ title: 'Conjugaison', ...swHeader }} />
                         <Stack.Screen name="swahili/revision" options={{ title: 'Révision', ...swHeader }} />
+                        <Stack.Screen name="swahili/assistant" options={{ title: 'Assistant', ...swHeader }} />
                         {/* Laari en 12 semaines */}
                         <Stack.Screen name="laari/semaine/[n]" options={{ title: 'Semaine', ...lrHeader }} />
                         <Stack.Screen name="laari/verbes" options={{ title: 'Conjugaison', ...lrHeader }} />
                         <Stack.Screen name="laari/revision" options={{ title: 'Révision', ...lrHeader }} />
+                        <Stack.Screen name="laari/assistant" options={{ title: 'Assistant', ...lrHeader }} />
                         {/* Coréen en 12 semaines */}
                         <Stack.Screen name="coreen/semaine/[n]" options={{ title: 'Semaine', ...koHeader }} />
                         <Stack.Screen name="coreen/verbes" options={{ title: 'Conjugaison', ...koHeader }} />
                         <Stack.Screen name="coreen/revision" options={{ title: 'Révision', ...koHeader }} />
+                        <Stack.Screen name="coreen/assistant" options={{ title: 'Assistant', ...koHeader }} />
                         {/* Créole en 12 semaines */}
                         <Stack.Screen name="creole/semaine/[n]" options={{ title: 'Semaine', ...crHeader }} />
                         <Stack.Screen name="creole/verbes" options={{ title: 'Conjugaison', ...crHeader }} />
                         <Stack.Screen name="creole/revision" options={{ title: 'Révision', ...crHeader }} />
+                        <Stack.Screen name="creole/assistant" options={{ title: 'Assistant', ...crHeader }} />
                       </Stack>
                       {/* Bande son et bouton ♪ (masqués pendant l'écran de chargement). */}
                       {!loading && <Music />}

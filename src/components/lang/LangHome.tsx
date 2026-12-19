@@ -144,6 +144,21 @@ export function LangHome() {
           </View>
         )}
 
+        <View style={[styles.band, depth, { backgroundColor: e.deep, borderWidth: 2, borderColor: e.blue }]}>
+          <Text style={[styles.bandTitle, { color: T.ink }]}>Assistant hors ligne</Text>
+          <Text style={[styles.bandText, { color: e.onDeep }]}>
+            Traduis un mot dans les deux sens et fais des séries d’exercices toujours nouvelles, sans connexion. Les
+            mots ratés reviennent plus souvent.
+          </Text>
+          <Pressable
+            onPress={() => router.push(`${C.base}/assistant` as Href)}
+            style={styles.bandBtn}
+            accessibilityRole="button"
+          >
+            <Text style={[styles.bandBtnText, { color: e.blue }]}>Ouvrir l’assistant</Text>
+          </Pressable>
+        </View>
+
         <View style={[styles.band, depth, { backgroundColor: e.red }]}>
           <Text style={styles.bandTitle}>{C.verbsTitle}</Text>
           <Text style={styles.bandText}>
