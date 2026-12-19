@@ -6,6 +6,8 @@
 import { foldPl, noAcc, okVerb, shuffled } from './anglais';
 import type { Verb } from './anglais';
 import type { Course } from './course';
+import { conjugations } from './conjugation';
+import type { ConjItem } from './conjugation';
 
 // ---------- Le lexique ----------
 
@@ -184,14 +186,14 @@ export type Memory = Record<string, number>;
 export const MAX_BOX = 5;
 
 /** Tirage pondéré : les entrées ratées ou jamais vues sortent bien plus souvent. */
-function weighted(entries: Entry[], mem: Memory, k: number, weakOnly: boolean): Entry[] {
+function weighted<T extends { key: string }>(entries: T[], mem: Memory, k: number, weakOnly: boolean): T[] {
   let pool = entries.map((e) => {
     const b = mem[e.key];
     const w = b == null ? 4 : (MAX_BOX + 1 - b) ** 2;
     return { e, w, b };
   });
   if (weakOnly) pool = pool.filter((x) => x.b != null && x.b <= 1);
-  const out: Entry[] = [];
+  const out: T[] = [];
   while (out.length < k && pool.length) {
     const tot = pool.reduce((s, x) => s + x.w, 0);
     let r = Math.random() * tot;
@@ -225,7 +227,16 @@ export type Q =
   | { kind: 'ordre'; e: Entry; prompt: string; tiles: string[]; answer: string[] }
   | { kind: 'trou'; e: Entry; before: string; after: string; fr: string; options: string[]; answer: string }
   | { kind: 'paires'; items: Entry[] }
-  | { kind: 'verbe'; e: Entry; form: number; label: string; answer: string };
+  | {
+      kind: 'verbe';
+      key: string;
+      inf: string;
+      fr: string;
+      label: string;
+      answer: string;
+      /** fiche des verbes, tableau d'une leçon (autres personnes) ou modèle appris (verbes des cartes). */
+      src: ConjItem['src'];
+    };
 
 /** Partie de la carte à afficher dans un QCM (on garde tout : kana et rōmaji, hangeul et romanisation). */
 const show = (s: string) => s;
@@ -327,10 +338,27 @@ export function makeSession(C: Course, mem: Memory, scope: Scope, count = 10): Q
   for (let tries = 0; out.length < count && tries < count * 6; tries++) {
     const kind = kinds[Math.floor(Math.random() * kinds.length)];
     if (kind === 'verbe') {
+      // Une fois sur trois la fiche (forme « je »), sinon les autres personnes et les verbes des cartes.
+      const extra = conjugations(C).filter((x) => x.n <= scope.upTo && !used.has(x.key));
+      if (extra.length && Math.random() < 2 / 3) {
+        const g = weighted(extra, mem, 1, scope.weakOnly)[0];
+        if (!g) continue;
+        used.add(g.key);
+        out.push({ kind, key: g.key, inf: g.inf, fr: g.fr, label: g.label, answer: g.answer, src: g.src });
+        continue;
+      }
       const e = pick(verbs, (x) => !!x.verb && x.verb.forms.length > 0);
       if (!e?.verb) continue;
       const form = Math.floor(Math.random() * e.verb.forms.length);
-      out.push({ kind, e, form, label: C.verbForms[form] ?? `Forme ${form + 1}`, answer: e.verb.forms[form] });
+      out.push({
+        kind,
+        key: e.key,
+        inf: e.t,
+        fr: e.fr,
+        label: C.verbForms[form] ?? `Forme ${form + 1}`,
+        answer: e.verb.forms[form],
+        src: 'fiche',
+      });
     } else if (kind === 'qcmFr' || kind === 'qcmCible' || kind === 'ecoute') {
       const e = pick(cards, () => true);
       if (!e) continue;

@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import type { TextInputInstance } from 'react-native';
 import { Reaction } from '../anim';
@@ -9,6 +9,8 @@ import type { CourseColors as EnColors } from '../../lib/course';
 import { useColors } from '../../lib/colors';
 import type { Colors } from '../../lib/colors';
 import { exScore, useEnProgress } from '../../lib/enProgress';
+import { canReview } from '../../lib/corrector';
+import { ReviewPanel } from './ReviewPanel';
 import type { ExState } from '../../lib/enProgress';
 
 const noAuto = { autoCorrect: false, autoCapitalize: 'none', spellCheck: false } as const;
@@ -44,7 +46,10 @@ function Ex({ n, ei, e, st }: { n: number; ei: number; e: Exercise; st?: ExState
   const refs = useRef<(TextInputInstance | null)[]>([]);
   // Dernière case touchée et position du curseur, pour y insérer les lettres spéciales (pulaar).
   const focused = useRef<{ k: number; ii: number; bi: number; start: number; end: number } | null>(null);
-  const { letters } = useCourse();
+  const C = useCourse();
+  const { letters } = C;
+  // Textes libres relus par l'assistant (index des questions).
+  const [reviewed, setReviewed] = useState<Record<number, boolean>>({});
   let fieldNo = 0;
 
   const insert = (ch: string) => {
@@ -104,7 +109,14 @@ function Ex({ n, ei, e, st }: { n: number; ei: number; e: Exercise; st?: ExState
   return (
     <View style={[styles.ex, { backgroundColor: en.soft }]}>
       <Text style={[styles.exTitle, { color: en.red }]}>Exercice {ei + 1}</Text>
-      <Text style={[styles.exInstr, { color: c.ink }]}>{e.t}</Text>
+      <Text style={[styles.exInstr, { color: c.ink }]}>
+        {canReview(C)
+          ? e.t.replace(
+              /Pas de correction automatique : relis-toi ou fais-toi corriger\./,
+              'Touche « Relire avec l’assistant » pour vérifier les mots, puis fais-toi corriger si tu peux.',
+            )
+          : e.t}
+      </Text>
       {letters && (
         <View style={styles.letters} accessibilityLabel="Lettres spéciales">
           {letters.map((ch) => (
@@ -146,6 +158,25 @@ function Ex({ n, ei, e, st }: { n: number; ei: number; e: Exercise; st?: ExState
               <>
                 <Text style={[styles.b, { color: c.ink }]}>{it.p}</Text>
                 {field(ii, 0, styles.area, { multiline: true, textAlignVertical: 'top', autoCapitalize: 'sentences' })}
+                {canReview(C) && (st?.v[ii]?.[0] ?? '').trim() !== '' && (
+                  <Pressable
+                    onPress={() => setReviewed((r) => ({ ...r, [ii]: !r[ii] }))}
+                    accessibilityRole="button"
+                    style={[styles.btn, { backgroundColor: en.blue, alignSelf: 'flex-start', marginTop: 8 }]}
+                  >
+                    <Text style={[styles.btnText, { color: c.bg }]}>
+                      {reviewed[ii] ? 'Masquer la relecture' : 'Relire avec l’assistant'}
+                    </Text>
+                  </Pressable>
+                )}
+                {reviewed[ii] && (
+                  <ReviewPanel
+                    text={st?.v[ii]?.[0] ?? ''}
+                    week={n}
+                    instruction={e.t}
+                    onChange={(t) => setExValue(n, ei, ii, 0, t)}
+                  />
+                )}
               </>
             ) : (
               <>
